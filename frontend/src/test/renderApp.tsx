@@ -1,0 +1,15 @@
+import { render } from '@testing-library/react'
+import { MemoryRouter } from 'react-router'
+import App from '../App'
+import { AuthProvider } from '../context/AuthProvider'
+
+/** Renders the whole app at the given URL, as if the user had typed it. */
+export function renderApp(path: string) {
+  return render(
+    <MemoryRouter initialEntries={[path]}>
+      <AuthProvider>
+        <App />
+      </AuthProvider>
+    </MemoryRouter>,
+  )
+}

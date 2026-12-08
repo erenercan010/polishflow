@@ -4,6 +4,7 @@ import com.polishflow.dto.ErrorResponse;
 import jakarta.servlet.http.HttpServletRequest;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
+import org.springframework.dao.DataIntegrityViolationException;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.http.converter.HttpMessageNotReadableException;
@@ -36,36 +37,57 @@ public class GlobalExceptionHandler {
             // Keep the first message if a field has several problems.
             fieldErrors.putIfAbsent(error.getField(), error.getDefaultMessage());
         }
-        return build(HttpStatus.BAD_REQUEST, "Validation failed", request, fieldErrors);
+        ErrorResponse body = new ErrorResponse(Instant.now(), HttpStatus.BAD_REQUEST.value(),
+                ErrorCode.VALIDATION_FAILED, "Validation failed", request.getRequestURI(), fieldErrors);
+        return ResponseEntity.badRequest().body(body);
     }
 
     /** The request body is missing or is not valid JSON. */
     @ExceptionHandler(HttpMessageNotReadableException.class)
     public ResponseEntity<ErrorResponse> handleUnreadableBody(HttpServletRequest request) {
-        return build(HttpStatus.BAD_REQUEST, "Request body is missing or malformed", request, null);
+        return build(HttpStatus.BAD_REQUEST, ErrorCode.MALFORMED_REQUEST,
+                "Request body is missing or malformed", request);
+    }
+
+    @ExceptionHandler(InvalidCredentialsException.class)
+    public ResponseEntity<ErrorResponse> handleInvalidCredentials(InvalidCredentialsException ex,
+                                                                  HttpServletRequest request) {
+        return build(HttpStatus.UNAUTHORIZED, ErrorCode.INVALID_CREDENTIALS, ex.getMessage(), request);
     }
 
     @ExceptionHandler(ResourceNotFoundException.class)
     public ResponseEntity<ErrorResponse> handleNotFound(ResourceNotFoundException ex,
                                                         HttpServletRequest request) {
-        return build(HttpStatus.NOT_FOUND, ex.getMessage(), request, null);
+        return build(HttpStatus.NOT_FOUND, ErrorCode.NOT_FOUND, ex.getMessage(), request);
     }
 
     /** No controller is mapped to the requested URL. */
     @ExceptionHandler(NoResourceFoundException.class)
     public ResponseEntity<ErrorResponse> handleUnknownPath(HttpServletRequest request) {
-        return build(HttpStatus.NOT_FOUND, "Resource not found", request, null);
+        return build(HttpStatus.NOT_FOUND, ErrorCode.NOT_FOUND, "Resource not found", request);
     }
 
     @ExceptionHandler(HttpRequestMethodNotSupportedException.class)
     public ResponseEntity<ErrorResponse> handleMethodNotSupported(HttpServletRequest request) {
-        return build(HttpStatus.METHOD_NOT_ALLOWED, "HTTP method not supported for this URL", request, null);
+        return build(HttpStatus.METHOD_NOT_ALLOWED, ErrorCode.METHOD_NOT_ALLOWED,
+                "HTTP method not supported for this URL", request);
     }
 
     @ExceptionHandler(DuplicateResourceException.class)
     public ResponseEntity<ErrorResponse> handleDuplicate(DuplicateResourceException ex,
                                                          HttpServletRequest request) {
-        return build(HttpStatus.CONFLICT, ex.getMessage(), request, null);
+        return build(HttpStatus.CONFLICT, ex.getCode(), ex.getMessage(), request);
+    }
+
+    /**
+     * A database constraint rejected the write. Services check for duplicates
+     * first, but two requests at the same moment can both pass that check; the
+     * unique index is what finally stops the second one.
+     */
+    @ExceptionHandler(DataIntegrityViolationException.class)
+    public ResponseEntity<ErrorResponse> handleConstraintViolation(HttpServletRequest request) {
+        return build(HttpStatus.CONFLICT, ErrorCode.CONFLICT,
+                "The request conflicts with existing data", request);
     }
 
     /**
@@ -75,14 +97,13 @@ public class GlobalExceptionHandler {
     @ExceptionHandler(Exception.class)
     public ResponseEntity<ErrorResponse> handleUnexpected(Exception ex, HttpServletRequest request) {
         log.error("Unexpected error on {} {}", request.getMethod(), request.getRequestURI(), ex);
-        return build(HttpStatus.INTERNAL_SERVER_ERROR, "An unexpected error occurred", request, null);
+        return build(HttpStatus.INTERNAL_SERVER_ERROR, ErrorCode.INTERNAL_ERROR,
+                "An unexpected error occurred", request);
     }
 
-    private ResponseEntity<ErrorResponse> build(HttpStatus status, String message,
-                                                HttpServletRequest request,
-                                                Map<String, String> fieldErrors) {
-        ErrorResponse body = new ErrorResponse(Instant.now(), status.value(), status.getReasonPhrase(),
-                message, request.getRequestURI(), fieldErrors);
-        return ResponseEntity.status(status).body(body);
+    private ResponseEntity<ErrorResponse> build(HttpStatus status, ErrorCode code, String message,
+                                                HttpServletRequest request) {
+        return ResponseEntity.status(status)
+                .body(ErrorResponse.of(status.value(), code, message, request.getRequestURI()));
     }
 }

@@ -49,6 +49,7 @@ class GlobalExceptionHandlerTest {
     void duplicateBecomes409() throws Exception {
         mockMvc.perform(get("/test/duplicate"))
                 .andExpect(status().isConflict())
+                .andExpect(jsonPath("$.code").value("EMAIL_TAKEN"))
                 .andExpect(jsonPath("$.message").value("Email already in use"));
     }
 
@@ -58,7 +59,7 @@ class GlobalExceptionHandlerTest {
                         .contentType(MediaType.APPLICATION_JSON)
                         .content("{\"name\": \"\"}"))
                 .andExpect(status().isBadRequest())
-                .andExpect(jsonPath("$.message").value("Validation failed"))
+                .andExpect(jsonPath("$.code").value("VALIDATION_FAILED"))
                 .andExpect(jsonPath("$.fieldErrors.name").value("name is required"));
     }
 
@@ -68,14 +69,14 @@ class GlobalExceptionHandlerTest {
                         .contentType(MediaType.APPLICATION_JSON)
                         .content("{not json"))
                 .andExpect(status().isBadRequest())
-                .andExpect(jsonPath("$.message").value("Request body is missing or malformed"));
+                .andExpect(jsonPath("$.code").value("MALFORMED_REQUEST"));
     }
 
     @Test
     void unexpectedErrorBecomes500WithoutLeakingDetails() throws Exception {
         mockMvc.perform(get("/test/crash"))
                 .andExpect(status().isInternalServerError())
-                .andExpect(jsonPath("$.message").value("An unexpected error occurred"))
+                .andExpect(jsonPath("$.code").value("INTERNAL_ERROR"))
                 .andExpect(content().string(not(containsString("secret internal detail"))));
     }
 
@@ -92,7 +93,7 @@ class GlobalExceptionHandlerTest {
 
         @GetMapping("/test/duplicate")
         void duplicate() {
-            throw new DuplicateResourceException("Email already in use");
+            throw new DuplicateResourceException(ErrorCode.EMAIL_TAKEN, "Email already in use");
         }
 
         @PostMapping("/test/validate")

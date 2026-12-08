@@ -1,0 +1,9 @@
+# Values used only while running tests, so tests never depend on a local .env.
+# Spring merges this file over src/main/resources/application.yml.
+spring:
+  datasource:
+    password: not-used-in-tests
+app:
+  jwt:
+    # Base64 of a fixed dummy string. NOT a real secret.
+    secret: dGVzdC1vbmx5LXNlY3JldC1rZXktZm9yLXVuaXQtdGVzdHMtMTIzNDU2Nzg5MA==
