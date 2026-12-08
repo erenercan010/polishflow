@@ -3,8 +3,8 @@
 A full-stack web application for learning Polish vocabulary with flashcards,
 spaced repetition (SM-2), quizzes and progress tracking.
 
-> **Status: Phase 1 (project setup).** The backend, frontend and database are
-> wired together and verified with a health check. Features come in later phases.
+> **Status: Phase 2 (database and backend foundation).** The schema, entities,
+> repositories, error handling and API docs are in place. Authentication is next.
 
 ## Tech stack
 
@@ -24,9 +24,13 @@ polishflow/
 │   ├── mvnw, mvnw.cmd       Maven wrapper (no Maven install needed)
 │   └── src/main/
 │       ├── java/com/polishflow/
+│       │   ├── config/      Spring configuration (OpenAPI)
 │       │   ├── controller/  HTTP endpoints
 │       │   ├── service/     Business logic
-│       │   └── dto/         Request/response objects
+│       │   ├── repository/  Database access (Spring Data JPA)
+│       │   ├── entity/      Classes mapped to database tables
+│       │   ├── dto/         Request/response objects
+│       │   └── exception/   Custom exceptions + global error handler
 │       └── resources/
 │           ├── application.yml
 │           └── db/migration/   Flyway SQL migrations
@@ -73,6 +77,46 @@ Prerequisites: JDK 21+, Node.js 20+, PostgreSQL 16+ (or Docker).
    ```
 
 Open http://localhost:5173 — all three rows should show "Çalışıyor".
+
+## API documentation
+
+With the backend running, Swagger UI is at http://localhost:8081/swagger-ui.html
+and the raw OpenAPI document at http://localhost:8081/v3/api-docs.
+
+Every error uses one JSON shape:
+
+```json
+{ "timestamp": "...", "status": 404, "error": "Not Found",
+  "message": "Resource not found", "path": "/api/..." }
+```
+
+Validation errors additionally contain `fieldErrors` (field name → message).
+
+## Database
+
+| Table             | Purpose                                         |
+|-------------------|-------------------------------------------------|
+| `users`           | Accounts (password stored as a hash)            |
+| `vocabulary`      | A user's words                                  |
+| `review_progress` | SM-2 spaced repetition state, one row per word  |
+| `daily_goals`     | A user's daily targets, one row per user        |
+| `daily_activity`  | What a user did on each calendar day            |
+| `quiz_results`    | History of finished quizzes                     |
+
+Design decisions:
+
+- **Flyway owns the schema.** Hibernate runs with `ddl-auto: validate`, so it
+  refuses to start if an entity and its table disagree, but never changes tables.
+- **No derived data is stored.** `review_progress` has no `user_id` (the owner is
+  the word's owner) and `quiz_results` has no `score` (it is computed from
+  correct/total). Two copies of a fact can disagree; one cannot.
+- **Duplicates are blocked by the database.** A unique index on
+  `(user_id, lower(polish_word), lower(turkish_translation))` rejects the same
+  word twice but still allows homonyms such as *zamek* (castle / lock).
+- **Enums are stored as text** with CHECK constraints, so rows stay readable
+  and reordering a Java enum cannot corrupt data.
+- **Deleting cascades.** Removing a user removes their words; removing a word
+  removes its review progress.
 
 ## Tests
 
