@@ -1,9 +1,10 @@
-export type ButtonVariant = 'primary' | 'secondary' | 'ghost'
+export type ButtonVariant = 'primary' | 'secondary' | 'ghost' | 'danger'
 
 const VARIANT_CLASSES: Record<ButtonVariant, string> = {
   primary: 'bg-indigo-600 text-white shadow-sm hover:bg-indigo-700',
   secondary: 'bg-white text-slate-700 ring-1 ring-slate-300 hover:bg-slate-50',
   ghost: 'text-slate-600 hover:bg-slate-100',
+  danger: 'bg-red-600 text-white shadow-sm hover:bg-red-700',
 }
 
 /** Shared look of every button, and of links that should look like a button. */

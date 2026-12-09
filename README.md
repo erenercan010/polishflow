@@ -3,8 +3,9 @@
 A full-stack web application for learning Polish vocabulary with flashcards,
 spaced repetition (SM-2), quizzes and progress tracking.
 
-> **Status: Phase 3 (authentication).** Users can register, log in and log out;
-> all other endpoints require a valid token. Vocabulary management is next.
+> **Status: Phase 4 (vocabulary management).** Users can register and log in,
+> then add, edit, delete, search, filter and sort their own words. Flashcards
+> and spaced repetition are next.
 
 ## Tech stack
 
@@ -38,6 +39,7 @@ polishflow/
 ├── frontend/                React single-page app
 │   └── src/
 │       ├── components/      Reusable UI pieces and route guards
+│       ├── hooks/           Data loading and debouncing
 │       ├── context/         Login state shared by all pages
 │       ├── layouts/         Page frames (auth card, app shell)
 │       ├── pages/           One component per screen
@@ -119,6 +121,26 @@ Validation errors additionally contain `fieldErrors` (field name → message).
 
 Known limitations: there are no refresh tokens and tokens cannot be revoked
 before they expire; the token is kept in `localStorage`.
+
+## Vocabulary
+
+| Endpoint                      | Purpose                                   |
+|-------------------------------|-------------------------------------------|
+| `GET /api/vocabulary`         | One page of the caller's words            |
+| `GET /api/vocabulary/{id}`    | One word                                  |
+| `POST /api/vocabulary`        | Add a word (also schedules its first review) |
+| `PUT /api/vocabulary/{id}`    | Change a word                             |
+| `DELETE /api/vocabulary/{id}` | Delete a word and its review progress     |
+
+`GET /api/vocabulary` accepts `search` (matches the Polish word and both
+translations, case-insensitive), `category`, `difficulty`, `sort`
+(`NEWEST`, `OLDEST`, `WORD_ASC`, `WORD_DESC`), `page` and `size` (max 100).
+
+- Every query is filtered by the user id from the token. A word that belongs
+  to someone else is answered with `404`, exactly like a word that does not
+  exist, so ids cannot be probed.
+- `%` and `_` typed into the search box are escaped and searched literally.
+- Sort order is chosen from a fixed list rather than a free column name.
 
 ## Database
 

@@ -36,6 +36,8 @@ server:
   port: ${SERVER_PORT:8081}
 
 app:
+  # "Today" (for due reviews, daily goals, streaks) is decided in this time zone.
+  timezone: ${APP_TIMEZONE:Europe/Warsaw}
   jwt:
     # No default on purpose: a signing secret must never live in the repository.
     secret: ${JWT_SECRET}

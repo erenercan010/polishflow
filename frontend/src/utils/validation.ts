@@ -34,3 +34,12 @@ export function validatePassword(password: string): string | undefined {
 export function validateRequired(value: string): string | undefined {
   return value ? undefined : tr.validation.required
 }
+
+export function validateMaxLength(value: string, max: number): string | undefined {
+  return value.trim().length > max ? tr.validation.maxLength(max) : undefined
+}
+
+export function validateRequiredText(value: string, max: number): string | undefined {
+  if (!value.trim()) return tr.validation.required
+  return validateMaxLength(value, max)
+}
