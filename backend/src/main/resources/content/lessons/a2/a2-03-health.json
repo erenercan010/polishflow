@@ -1,0 +1,21 @@
+{
+  "code": "a2-03-health",
+  "level": "A2",
+  "sequence": 3,
+  "topic": "HEALTH",
+  "title": "Eczanede ve doktorda",
+  "items": [
+    {"code": "a2-apteka", "type": "WORD", "partOfSpeech": "NOUN", "polish": "apteka", "turkish": "eczane", "english": "pharmacy", "example": "Apteka jest otwarta do dwudziestej.", "exampleTranslation": "Eczane saat yirmiye kadar açık."},
+    {"code": "a2-lekarz", "type": "WORD", "partOfSpeech": "NOUN", "polish": "lekarz", "turkish": "doktor", "english": "doctor", "example": "Muszę iść do lekarza.", "exampleTranslation": "Doktora gitmem lazım."},
+    {"code": "a2-lek", "type": "WORD", "partOfSpeech": "NOUN", "polish": "lek", "turkish": "ilaç", "english": "medicine", "example": "Ten lek jest na receptę.", "exampleTranslation": "Bu ilaç reçeteyle satılıyor."},
+    {"code": "a2-recepta", "type": "WORD", "partOfSpeech": "NOUN", "polish": "recepta", "turkish": "reçete", "english": "prescription", "example": "Mam receptę od lekarza.", "exampleTranslation": "Doktordan reçetem var."},
+    {"code": "a2-bol", "type": "WORD", "partOfSpeech": "NOUN", "polish": "ból", "turkish": "ağrı", "english": "pain", "example": "Czuję silny ból.", "exampleTranslation": "Şiddetli bir ağrı hissediyorum."},
+    {"code": "a2-goraczka", "type": "WORD", "partOfSpeech": "NOUN", "polish": "gorączka", "turkish": "ateş (yüksek ateş)", "english": "fever", "example": "Dziecko ma gorączkę.", "exampleTranslation": "Çocuğun ateşi var."},
+    {"code": "a2-chory", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "chory", "turkish": "hasta", "english": "ill", "example": "Jestem chory.", "exampleTranslation": "Hastayım.", "usageNote": "Kadınlar \"Jestem chora\" der."},
+    {"code": "a2-przeziebienie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "przeziębienie", "turkish": "soğuk algınlığı", "english": "a cold", "example": "Mam przeziębienie.", "exampleTranslation": "Soğuk algınlığım var."},
+    {"code": "a2-boli-mnie-glowa", "type": "EXPRESSION", "polish": "Boli mnie głowa.", "turkish": "Başım ağrıyor.", "english": "I have a headache.", "usageNote": "\"Boli mnie…\" kalıbıyla her ağrıyı söyleyebilirsiniz: \"Boli mnie gardło\" (boğazım), \"Boli mnie brzuch\" (karnım)."},
+    {"code": "a2-zle-sie-czuje", "type": "EXPRESSION", "polish": "Źle się czuję.", "turkish": "Kendimi kötü hissediyorum.", "english": "I don't feel well."},
+    {"code": "a2-czy-ma-pan-cos-na-kaszel", "type": "EXPRESSION", "polish": "Czy ma pan coś na kaszel?", "turkish": "Öksürük için bir şeyiniz var mı?", "english": "Do you have something for a cough?", "usageNote": "Eczacı kadınsa \"Czy ma pani…\" deyin. \"coś na…\" kalıbı: \"coś na ból głowy\" (baş ağrısı için bir şey)."},
+    {"code": "a2-chcialbym-umowic-sie-na-wizyte", "type": "EXPRESSION", "polish": "Chciałbym umówić się na wizytę.", "turkish": "Randevu almak istiyorum.", "english": "I'd like to make an appointment.", "usageNote": "Kadınlar \"Chciałabym\" der. \"Chciałbym\" (isterdim) kibar istek kalıbıdır."}
+  ]
+}

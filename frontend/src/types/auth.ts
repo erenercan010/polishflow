@@ -1,8 +1,12 @@
+import type { CefrLevel } from './catalog'
+
 /** Mirrors the backend's UserResponse record. */
 export interface User {
   id: number
   username: string
   email: string
+  /** null until the user has chosen a level (onboarding). */
+  cefrLevel: CefrLevel | null
   createdAt: string
 }
 

@@ -51,7 +51,7 @@ class AuthEndpointsSecurityTest {
     private UserService userService;
 
     private static final UserResponse EREN =
-            new UserResponse(7L, "eren", "eren@example.com", Instant.parse("2026-01-01T00:00:00Z"));
+            new UserResponse(7L, "eren", "eren@example.com", null, Instant.parse("2026-01-01T00:00:00Z"));
 
     @Test
     void registerIsPublicAndReturns201() throws Exception {

@@ -8,7 +8,7 @@ import { renderApp } from '../test/renderApp'
 
 vi.mock('../services/authService')
 
-const EREN = { id: 7, username: 'eren', email: 'eren@example.com', createdAt: '2026-01-01T00:00:00Z' }
+const EREN = { id: 7, username: 'eren', email: 'eren@example.com', cefrLevel: null, createdAt: '2026-01-01T00:00:00Z' }
 
 beforeEach(() => {
   localStorage.clear()
@@ -35,7 +35,7 @@ describe('RegisterPage', () => {
     expect(authService.register).not.toHaveBeenCalled()
   })
 
-  it('creates the account and opens the dashboard', async () => {
+  it('creates the account and asks for the level', async () => {
     vi.mocked(authService.register).mockResolvedValue({ token: 'token-123', user: EREN })
     renderApp('/register')
 
@@ -46,7 +46,7 @@ describe('RegisterPage', () => {
       confirm: 'secret-password',
     })
 
-    expect(await screen.findByText(tr.dashboard.welcome('eren'))).toBeInTheDocument()
+    expect(await screen.findByText(tr.onboarding.description)).toBeInTheDocument()
     expect(authService.register).toHaveBeenCalledWith({
       username: 'eren',
       email: 'eren@example.com',

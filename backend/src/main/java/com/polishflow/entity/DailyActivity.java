@@ -37,6 +37,9 @@ public class DailyActivity {
     @Column(name = "quizzes_completed", nullable = false)
     private int quizzesCompleted;
 
+    @Column(name = "lessons_completed", nullable = false)
+    private int lessonsCompleted;
+
     protected DailyActivity() {
     }
 
@@ -79,5 +82,13 @@ public class DailyActivity {
 
     public void setQuizzesCompleted(int quizzesCompleted) {
         this.quizzesCompleted = quizzesCompleted;
+    }
+
+    public int getLessonsCompleted() {
+        return lessonsCompleted;
+    }
+
+    public void setLessonsCompleted(int lessonsCompleted) {
+        this.lessonsCompleted = lessonsCompleted;
     }
 }

@@ -2,6 +2,8 @@ package com.polishflow.entity;
 
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
+import jakarta.persistence.EnumType;
+import jakarta.persistence.Enumerated;
 import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.GenerationType;
 import jakarta.persistence.Id;
@@ -31,6 +33,11 @@ public class User {
     /** BCrypt hash, never the plain password. */
     @Column(name = "password_hash", nullable = false)
     private String passwordHash;
+
+    /** The level the user is studying; null until they choose one after registering. */
+    @Enumerated(EnumType.STRING)
+    @Column(name = "cefr_level", length = 2)
+    private CefrLevel cefrLevel;
 
     @CreationTimestamp // Hibernate fills this in when the row is inserted
     @Column(name = "created_at", nullable = false, updatable = false)
@@ -72,6 +79,14 @@ public class User {
 
     public void setPasswordHash(String passwordHash) {
         this.passwordHash = passwordHash;
+    }
+
+    public CefrLevel getCefrLevel() {
+        return cefrLevel;
+    }
+
+    public void setCefrLevel(CefrLevel cefrLevel) {
+        this.cefrLevel = cefrLevel;
     }
 
     public Instant getCreatedAt() {

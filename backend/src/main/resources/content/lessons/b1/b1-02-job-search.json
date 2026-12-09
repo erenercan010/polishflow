@@ -1,0 +1,21 @@
+{
+  "code": "b1-02-job-search",
+  "level": "B1",
+  "sequence": 2,
+  "topic": "WORK",
+  "title": "İş arama ve mülakat",
+  "items": [
+    {"code": "b1-rozmowa-kwalifikacyjna", "type": "WORD", "partOfSpeech": "NOUN", "polish": "rozmowa kwalifikacyjna", "turkish": "iş görüşmesi, mülakat", "english": "job interview", "example": "Jutro mam rozmowę kwalifikacyjną.", "exampleTranslation": "Yarın iş görüşmem var."},
+    {"code": "b1-doswiadczenie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "doświadczenie", "turkish": "deneyim, tecrübe", "english": "experience", "example": "Nie mam jeszcze doświadczenia zawodowego.", "exampleTranslation": "Henüz iş deneyimim yok."},
+    {"code": "b1-wynagrodzenie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "wynagrodzenie", "turkish": "ücret, maaş", "english": "salary, pay", "example": "Wynagrodzenie jest wypłacane raz w miesiącu.", "exampleTranslation": "Ücret ayda bir ödeniyor.", "usageNote": "İlanlarda \"brutto\" (vergiler dâhil) ve \"netto\" (ele geçen) ayrımına dikkat edin. Günlük dilde \"pensja\" da denir."},
+    {"code": "b1-etat", "type": "WORD", "partOfSpeech": "NOUN", "polish": "etat", "turkish": "tam zamanlı kadro", "english": "full-time position", "example": "Pracuję na pełny etat.", "exampleTranslation": "Tam zamanlı çalışıyorum.", "usageNote": "\"na pełny etat\" tam zamanlı, \"na pół etatu\" yarı zamanlı demektir."},
+    {"code": "b1-urlop", "type": "WORD", "partOfSpeech": "NOUN", "polish": "urlop", "turkish": "izin (yıllık izin)", "english": "leave, holiday", "example": "W sierpniu biorę urlop.", "exampleTranslation": "Ağustosta izne çıkıyorum."},
+    {"code": "b1-zarabiac", "type": "WORD", "partOfSpeech": "VERB", "polish": "zarabiać", "turkish": "para kazanmak", "english": "to earn", "example": "Ile zarabia kelner w Polsce?", "exampleTranslation": "Polonya'da bir garson ne kadar kazanıyor?"},
+    {"code": "b1-zatrudnic", "type": "WORD", "partOfSpeech": "VERB", "polish": "zatrudnić", "turkish": "işe almak", "english": "to hire", "example": "Firma chce zatrudnić dwie osoby.", "exampleTranslation": "Şirket iki kişiyi işe almak istiyor."},
+    {"code": "b1-obowiazki", "type": "WORD", "partOfSpeech": "NOUN", "polish": "obowiązki", "turkish": "görevler, sorumluluklar", "english": "duties, responsibilities", "example": "Jakie będą moje obowiązki?", "exampleTranslation": "Görevlerim neler olacak?", "usageNote": "Bu anlamda çoğul kullanılır. Tekili: \"obowiązek\"."},
+    {"code": "b1-szukam-pracy-na-pol-etatu", "type": "EXPRESSION", "polish": "Szukam pracy na pół etatu.", "turkish": "Yarı zamanlı iş arıyorum.", "english": "I'm looking for a part-time job."},
+    {"code": "b1-mam-doswiadczenie-w-obsludze-klienta", "type": "EXPRESSION", "polish": "Mam doświadczenie w obsłudze klienta.", "turkish": "Müşteri hizmetlerinde deneyimim var.", "english": "I have experience in customer service.", "usageNote": "\"Mam doświadczenie w…\" kalıbından sonra alanı söyleyin: \"w sprzedaży\" (satışta), \"w gastronomii\" (yiyecek-içecek sektöründe)."},
+    {"code": "b1-jakie-sa-godziny-pracy", "type": "EXPRESSION", "polish": "Jakie są godziny pracy?", "turkish": "Çalışma saatleri nedir?", "english": "What are the working hours?"},
+    {"code": "b1-kiedy-moge-zaczac", "type": "EXPRESSION", "polish": "Kiedy mogę zacząć?", "turkish": "Ne zaman başlayabilirim?", "english": "When can I start?"}
+  ]
+}

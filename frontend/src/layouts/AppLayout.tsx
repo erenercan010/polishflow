@@ -1,4 +1,4 @@
-import { BookOpen, LayoutDashboard, LogOut, type LucideIcon } from 'lucide-react'
+import { BookOpen, LayoutDashboard, LogOut, Settings, type LucideIcon } from 'lucide-react'
 import { NavLink, Outlet } from 'react-router'
 import { Logo } from '../components/Logo'
 import { Button } from '../components/ui/Button'
@@ -14,7 +14,8 @@ interface NavItem {
 /** Add a line here when a new page is built; the navigation updates itself. */
 const NAV_ITEMS: NavItem[] = [
   { to: '/dashboard', label: tr.nav.dashboard, icon: LayoutDashboard },
-  { to: '/vocabulary', label: tr.nav.vocabulary, icon: BookOpen },
+  { to: '/catalog', label: tr.nav.catalog, icon: BookOpen },
+  { to: '/settings', label: tr.nav.settings, icon: Settings },
 ]
 
 function navLinkClasses({ isActive }: { isActive: boolean }): string {

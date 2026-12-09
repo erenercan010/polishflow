@@ -1,0 +1,21 @@
+{
+  "code": "a1-02-shopping",
+  "level": "A1",
+  "sequence": 2,
+  "topic": "SHOPPING",
+  "title": "Markette alışveriş",
+  "items": [
+    {"code": "a1-sklep", "type": "WORD", "partOfSpeech": "NOUN", "polish": "sklep", "turkish": "dükkân, mağaza", "english": "shop", "pronunciation": "sklep", "example": "Sklep jest otwarty.", "exampleTranslation": "Dükkân açık."},
+    {"code": "a1-chleb", "type": "WORD", "partOfSpeech": "NOUN", "polish": "chleb", "turkish": "ekmek", "english": "bread", "pronunciation": "hlep", "example": "Poproszę chleb.", "exampleTranslation": "Bir ekmek lütfen."},
+    {"code": "a1-mleko", "type": "WORD", "partOfSpeech": "NOUN", "polish": "mleko", "turkish": "süt", "english": "milk", "pronunciation": "mleko", "example": "Mleko jest w lodówce.", "exampleTranslation": "Süt buzdolabında."},
+    {"code": "a1-woda", "type": "WORD", "partOfSpeech": "NOUN", "polish": "woda", "turkish": "su", "english": "water", "pronunciation": "voda", "example": "Woda jest zimna.", "exampleTranslation": "Su soğuk."},
+    {"code": "a1-kupowac", "type": "WORD", "partOfSpeech": "VERB", "polish": "kupować", "turkish": "satın almak", "english": "to buy", "pronunciation": "kupovaç", "example": "Kupuję owoce.", "exampleTranslation": "Meyve alıyorum."},
+    {"code": "a1-drogi", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "drogi", "turkish": "pahalı", "english": "expensive", "pronunciation": "drogi", "example": "Ten ser jest drogi.", "exampleTranslation": "Bu peynir pahalı."},
+    {"code": "a1-tani", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "tani", "turkish": "ucuz", "english": "cheap", "pronunciation": "tani", "example": "Ten chleb jest tani.", "exampleTranslation": "Bu ekmek ucuz."},
+    {"code": "a1-pieniadze", "type": "WORD", "partOfSpeech": "NOUN", "polish": "pieniądze", "turkish": "para", "english": "money", "pronunciation": "pyenondze", "example": "Nie mam pieniędzy.", "exampleTranslation": "Param yok.", "usageNote": "Lehçede her zaman çoğul kullanılır."},
+    {"code": "a1-ile-to-kosztuje", "type": "EXPRESSION", "polish": "Ile to kosztuje?", "turkish": "Bu ne kadar?", "english": "How much is it?", "pronunciation": "ile to koştuye"},
+    {"code": "a1-poprosze-to", "type": "EXPRESSION", "polish": "Poproszę to.", "turkish": "Bunu alayım lütfen.", "english": "I'd like this, please.", "pronunciation": "poproşe to", "usageNote": "\"Poproszę\" bir şey sipariş ederken veya isterken en kibar ve en yaygın kalıptır. Ardından istediğiniz şeyi söyleyin: \"Poproszę kawę.\""},
+    {"code": "a1-czy-moge-zaplacic-karta", "type": "EXPRESSION", "polish": "Czy mogę zapłacić kartą?", "turkish": "Kartla ödeyebilir miyim?", "english": "Can I pay by card?", "pronunciation": "çı moge zapwaçiç karton", "usageNote": "Nakit ödemek için: \"Zapłacę gotówką.\""},
+    {"code": "a1-gdzie-jest-kasa", "type": "EXPRESSION", "polish": "Gdzie jest kasa?", "turkish": "Kasa nerede?", "english": "Where is the checkout?", "pronunciation": "gcye yest kasa", "usageNote": "\"Gdzie jest…?\" kalıbıyla her şeyin yerini sorabilirsiniz: \"Gdzie jest toaleta?\""}
+  ]
+}

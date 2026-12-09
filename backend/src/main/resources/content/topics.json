@@ -1,0 +1,13 @@
+[
+  {"code": "MEETING_PEOPLE", "nameTr": "Tanışma ve selamlaşma", "nameEn": "Meeting people", "sortOrder": 1},
+  {"code": "SHOPPING", "nameTr": "Alışveriş", "nameEn": "Shopping", "sortOrder": 2},
+  {"code": "RESTAURANT", "nameTr": "Restoran ve kafe", "nameEn": "Restaurants and cafés", "sortOrder": 3},
+  {"code": "TRANSPORT", "nameTr": "Toplu taşıma", "nameEn": "Public transport", "sortOrder": 4},
+  {"code": "DIRECTIONS", "nameTr": "Yol tarifi ve seyahat", "nameEn": "Travel and directions", "sortOrder": 5},
+  {"code": "HEALTH", "nameTr": "Sağlık ve eczane", "nameEn": "Healthcare and pharmacies", "sortOrder": 6},
+  {"code": "HOUSING", "nameTr": "Ev kiralama", "nameEn": "Renting an apartment", "sortOrder": 7},
+  {"code": "EDUCATION", "nameTr": "Üniversite ve eğitim", "nameEn": "University and education", "sortOrder": 8},
+  {"code": "WORK", "nameTr": "İş ve çalışma", "nameEn": "Work and employment", "sortOrder": 9},
+  {"code": "OFFICIAL_MATTERS", "nameTr": "Resmî işlemler", "nameEn": "Official matters", "sortOrder": 10},
+  {"code": "EVERYDAY_CONVERSATION", "nameTr": "Günlük konuşmalar", "nameEn": "Everyday conversations", "sortOrder": 11}
+]

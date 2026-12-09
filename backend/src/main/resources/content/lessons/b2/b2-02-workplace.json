@@ -1,0 +1,21 @@
+{
+  "code": "b2-02-workplace",
+  "level": "B2",
+  "sequence": 2,
+  "topic": "WORK",
+  "title": "İş yerinde iletişim",
+  "items": [
+    {"code": "b2-wypowiedzenie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "wypowiedzenie", "turkish": "fesih bildirimi, istifa", "english": "notice of termination", "example": "Złożyłem wypowiedzenie w zeszłym tygodniu.", "exampleTranslation": "Geçen hafta istifamı verdim.", "usageNote": "\"okres wypowiedzenia\" ihbar süresidir."},
+    {"code": "b2-nadgodziny", "type": "WORD", "partOfSpeech": "NOUN", "polish": "nadgodziny", "turkish": "fazla mesai", "english": "overtime", "example": "W tym miesiącu miałam dużo nadgodzin.", "exampleTranslation": "Bu ay çok fazla mesaim oldu.", "usageNote": "Her zaman çoğul kullanılır."},
+    {"code": "b2-podwyzka", "type": "WORD", "partOfSpeech": "NOUN", "polish": "podwyżka", "turkish": "zam (maaş zammı)", "english": "pay rise", "example": "Po roku dostałem podwyżkę.", "exampleTranslation": "Bir yıl sonra zam aldım."},
+    {"code": "b2-awans", "type": "WORD", "partOfSpeech": "NOUN", "polish": "awans", "turkish": "terfi", "english": "promotion", "example": "Gratuluję awansu!", "exampleTranslation": "Terfin için tebrikler!"},
+    {"code": "b2-termin", "type": "WORD", "partOfSpeech": "NOUN", "polish": "termin", "turkish": "son tarih; randevu tarihi", "english": "deadline; appointment date", "example": "Termin mija w piątek.", "exampleTranslation": "Son tarih cuma günü doluyor."},
+    {"code": "b2-negocjowac", "type": "WORD", "partOfSpeech": "VERB", "polish": "negocjować", "turkish": "pazarlık etmek, müzakere etmek", "english": "to negotiate", "example": "Warto negocjować warunki umowy.", "exampleTranslation": "Sözleşme şartlarını pazarlık etmeye değer."},
+    {"code": "b2-zobowiazanie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "zobowiązanie", "turkish": "yükümlülük, taahhüt", "english": "commitment, obligation", "example": "Mamy zobowiązania wobec klientów.", "exampleTranslation": "Müşterilere karşı yükümlülüklerimiz var."},
+    {"code": "b2-elastyczny", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "elastyczny", "turkish": "esnek", "english": "flexible", "example": "Firma oferuje elastyczny czas pracy.", "exampleTranslation": "Şirket esnek çalışma saatleri sunuyor."},
+    {"code": "b2-chcialbym-porozmawiac-o-podwyzce", "type": "EXPRESSION", "polish": "Chciałbym porozmawiać o podwyżce.", "turkish": "Zam konusunda konuşmak istiyorum.", "english": "I'd like to talk about a pay rise.", "usageNote": "Kadınlar \"Chciałabym\" der."},
+    {"code": "b2-nie-wyrobie-sie-w-terminie", "type": "EXPRESSION", "polish": "Nie wyrobię się w terminie.", "turkish": "Zamanında yetiştiremeyeceğim.", "english": "I won't make the deadline.", "usageNote": "Günlük konuşma dilinden bir ifadedir. Daha resmî biçimi: \"Nie zdążę w terminie.\""},
+    {"code": "b2-czy-mozemy-przelozyc-spotkanie", "type": "EXPRESSION", "polish": "Czy możemy przełożyć spotkanie?", "turkish": "Toplantıyı erteleyebilir miyiz?", "english": "Can we reschedule the meeting?"},
+    {"code": "b2-biore-to-na-siebie", "type": "EXPRESSION", "polish": "Biorę to na siebie.", "turkish": "Bunu ben üstleniyorum.", "english": "I'll take care of it.", "usageNote": "Bir işin veya sorumluluğun size ait olacağını belirtir."}
+  ]
+}

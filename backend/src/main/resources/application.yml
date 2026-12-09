@@ -38,6 +38,9 @@ server:
 app:
   # "Today" (for due reviews, daily goals, streaks) is decided in this time zone.
   timezone: ${APP_TIMEZONE:Europe/Warsaw}
+  content:
+    # Copy the lesson files from src/main/resources/content into the database at startup.
+    import-on-startup: ${CONTENT_IMPORT_ON_STARTUP:true}
   jwt:
     # No default on purpose: a signing secret must never live in the repository.
     secret: ${JWT_SECRET}

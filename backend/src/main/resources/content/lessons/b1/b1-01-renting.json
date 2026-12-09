@@ -1,0 +1,21 @@
+{
+  "code": "b1-01-renting",
+  "level": "B1",
+  "sequence": 1,
+  "topic": "HOUSING",
+  "title": "Ev kiralama",
+  "items": [
+    {"code": "b1-wynajmowac", "type": "WORD", "partOfSpeech": "VERB", "polish": "wynajmować", "turkish": "kiralamak", "english": "to rent", "example": "Wynajmuję pokój blisko uczelni.", "exampleTranslation": "Üniversiteye yakın bir oda kiralıyorum.", "usageNote": "Hem kiracı hem ev sahibi için kullanılır; kimin kiraladığı bağlamdan anlaşılır."},
+    {"code": "b1-czynsz", "type": "WORD", "partOfSpeech": "NOUN", "polish": "czynsz", "turkish": "kira; aidat", "english": "rent", "example": "Czynsz płacę do dziesiątego każdego miesiąca.", "exampleTranslation": "Kirayı her ayın onuna kadar ödüyorum.", "usageNote": "İlanlarda dikkat: \"czynsz\" bazen yalnızca bina yönetimine ödenen aidatı ifade eder, ev sahibine ödenen kira ayrıca yazılır. Toplam tutarı mutlaka sorun."},
+    {"code": "b1-kaucja", "type": "WORD", "partOfSpeech": "NOUN", "polish": "kaucja", "turkish": "depozito", "english": "deposit", "example": "Kaucja wynosi jeden czynsz.", "exampleTranslation": "Depozito bir kira bedeli kadar."},
+    {"code": "b1-umowa", "type": "WORD", "partOfSpeech": "NOUN", "polish": "umowa", "turkish": "sözleşme", "english": "contract", "example": "Podpisaliśmy umowę na rok.", "exampleTranslation": "Bir yıllık sözleşme imzaladık.", "usageNote": "Kira sözleşmesi: \"umowa najmu\"."},
+    {"code": "b1-wlasciciel", "type": "WORD", "partOfSpeech": "NOUN", "polish": "właściciel", "turkish": "ev sahibi, mal sahibi", "english": "owner, landlord", "example": "Właściciel mieszka w innym mieście.", "exampleTranslation": "Ev sahibi başka bir şehirde yaşıyor.", "usageNote": "Kadın için: \"właścicielka\"."},
+    {"code": "b1-wspollokator", "type": "WORD", "partOfSpeech": "NOUN", "polish": "współlokator", "turkish": "ev arkadaşı", "english": "flatmate", "example": "Mój współlokator studiuje medycynę.", "exampleTranslation": "Ev arkadaşım tıp okuyor.", "usageNote": "Kadın için: \"współlokatorka\"."},
+    {"code": "b1-umeblowany", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "umeblowany", "turkish": "eşyalı, mobilyalı", "english": "furnished", "example": "Pokój jest w pełni umeblowany.", "exampleTranslation": "Oda tamamen eşyalı."},
+    {"code": "b1-oplaty", "type": "WORD", "partOfSpeech": "NOUN", "polish": "opłaty", "turkish": "faturalar, ek ödemeler", "english": "charges, fees", "example": "Opłaty za prąd i gaz są dodatkowe.", "exampleTranslation": "Elektrik ve gaz ödemeleri ayrıca.", "usageNote": "Genellikle çoğul kullanılır. Tekili: \"opłata\"."},
+    {"code": "b1-szukam-mieszkania-do-wynajecia", "type": "EXPRESSION", "polish": "Szukam mieszkania do wynajęcia.", "turkish": "Kiralık daire arıyorum.", "english": "I'm looking for a flat to rent."},
+    {"code": "b1-czy-media-sa-wliczone-w-cene", "type": "EXPRESSION", "polish": "Czy media są wliczone w cenę?", "turkish": "Faturalar fiyata dâhil mi?", "english": "Are utilities included in the price?", "usageNote": "\"Media\" burada elektrik, su, gaz, ısınma ve internet demektir."},
+    {"code": "b1-kiedy-moge-obejrzec-mieszkanie", "type": "EXPRESSION", "polish": "Kiedy mogę obejrzeć mieszkanie?", "turkish": "Daireyi ne zaman görebilirim?", "english": "When can I view the flat?"},
+    {"code": "b1-na-jak-dlugo-jest-umowa", "type": "EXPRESSION", "polish": "Na jak długo jest umowa?", "turkish": "Sözleşme ne kadar süreli?", "english": "How long is the contract for?"}
+  ]
+}

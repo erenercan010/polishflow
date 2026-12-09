@@ -9,7 +9,7 @@ import { renderApp } from '../test/renderApp'
 
 vi.mock('../services/authService')
 
-const EREN = { id: 7, username: 'eren', email: 'eren@example.com', createdAt: '2026-01-01T00:00:00Z' }
+const EREN = { id: 7, username: 'eren', email: 'eren@example.com', cefrLevel: 'A1' as const, createdAt: '2026-01-01T00:00:00Z' }
 
 beforeEach(() => {
   localStorage.clear()

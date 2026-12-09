@@ -1,11 +1,17 @@
-# PolishFlow – Smart Polish Vocabulary Trainer
+# PolishFlow – Daily Polish Lessons
 
-A full-stack web application for learning Polish vocabulary with flashcards,
-spaced repetition (SM-2), quizzes and progress tracking.
+A full-stack web application for learning everyday Polish from A1 to B2.
+The application supplies the content: a shared catalog of words and
+expressions organised into short daily lessons. Users only bring their own
+progress, tracked with spaced repetition (SM-2), quizzes and statistics.
 
-> **Status: Phase 4 (vocabulary management).** Users can register and log in,
-> then add, edit, delete, search, filter and sort their own words. Flashcards
-> and spaced repetition are next.
+> **Status: Stage A (shared catalog and levels).** Users register, choose a
+> level, and browse the catalog with search and filters. Daily lessons,
+> reviews and exercises are next.
+>
+> PolishFlow started as a personal vocabulary notebook (see the Git history up
+> to "Add vocabulary management") and was then changed into a learning
+> platform, because learners come to learn, not to type word lists.
 
 ## Tech stack
 
@@ -122,51 +128,73 @@ Validation errors additionally contain `fieldErrors` (field name → message).
 Known limitations: there are no refresh tokens and tokens cannot be revoked
 before they expire; the token is kept in `localStorage`.
 
-## Vocabulary
+## Catalog and levels
 
-| Endpoint                      | Purpose                                   |
-|-------------------------------|-------------------------------------------|
-| `GET /api/vocabulary`         | One page of the caller's words            |
-| `GET /api/vocabulary/{id}`    | One word                                  |
-| `POST /api/vocabulary`        | Add a word (also schedules its first review) |
-| `PUT /api/vocabulary/{id}`    | Change a word                             |
-| `DELETE /api/vocabulary/{id}` | Delete a word and its review progress     |
+| Endpoint                   | Purpose                                         |
+|----------------------------|-------------------------------------------------|
+| `GET /api/catalog`         | One page of the shared catalog                  |
+| `GET /api/catalog/topics`  | The topics, for the filter                      |
+| `PUT /api/users/me/level`  | Choose or change the level (`A1`, `A2`, `B1`, `B2`) |
 
-`GET /api/vocabulary` accepts `search` (matches the Polish word and both
-translations, case-insensitive), `category`, `difficulty`, `sort`
-(`NEWEST`, `OLDEST`, `WORD_ASC`, `WORD_DESC`), `page` and `size` (max 100).
+`GET /api/catalog` accepts `search` (matches the Polish text and both
+translations, case-insensitive), `level`, `topic`, `type` (`WORD`,
+`EXPRESSION`), `page` and `size` (max 100). The catalog is read-only for users.
 
-- Every query is filtered by the user id from the token. A word that belongs
-  to someone else is answered with `404`, exactly like a word that does not
-  exist, so ids cannot be probed.
-- `%` and `_` typed into the search box are escaped and searched literally.
-- Sort order is chosen from a fixed list rather than a free column name.
+### Content
+
+The learning content lives in JSON files, not in Java code or SQL:
+
+```
+backend/src/main/resources/content/
+├── topics.json
+└── lessons/a1/a1-01-greetings.json, ...
+```
+
+- Each lesson is one file with 5–10 words and 3–5 expressions on one topic.
+- At startup the files are copied into the database. Every topic, lesson and
+  item has a stable `code`: existing rows are updated, new ones are created,
+  nothing is deleted (users' progress points at the items).
+- The files are validated first (unknown fields, missing translations,
+  duplicated Polish text, unknown topics, wrong item counts). The same checks
+  run in `ContentFilesTest`, so a broken lesson file fails `mvnw test`.
+- **Adding a lesson = adding a file.** No code or migration is needed.
+
+The current content (12 lessons, 144 items) is a starting set written for
+this project and has not yet been reviewed by a native speaker.
+
+Pronunciation uses the browser's text-to-speech (Web Speech API) with a
+Polish voice, plus a written hint for A1 items.
 
 ## Database
 
-| Table             | Purpose                                         |
-|-------------------|-------------------------------------------------|
-| `users`           | Accounts (password stored as a hash)            |
-| `vocabulary`      | A user's words                                  |
-| `review_progress` | SM-2 spaced repetition state, one row per word  |
-| `daily_goals`     | A user's daily targets, one row per user        |
-| `daily_activity`  | What a user did on each calendar day            |
-| `quiz_results`    | History of finished quizzes                     |
+| Table             | Purpose                                                    |
+|-------------------|------------------------------------------------------------|
+| `users`           | Accounts (password stored as a hash) and the chosen level  |
+| `topics`          | Real-life themes: shopping, transport, health, ...         |
+| `lessons`         | One day's content; ordered inside each level               |
+| `catalog_items`   | Shared words and expressions; each belongs to one lesson   |
+| `user_lessons`    | Which lesson a user was given on which day                 |
+| `review_progress` | One user's SM-2 state for one catalog item                 |
+| `daily_goals`     | A user's daily targets, one row per user                   |
+| `daily_activity`  | What a user did on each calendar day                       |
+| `quiz_results`    | History of finished quizzes                                |
 
 Design decisions:
 
 - **Flyway owns the schema.** Hibernate runs with `ddl-auto: validate`, so it
   refuses to start if an entity and its table disagree, but never changes tables.
-- **No derived data is stored.** `review_progress` has no `user_id` (the owner is
-  the word's owner) and `quiz_results` has no `score` (it is computed from
-  correct/total). Two copies of a fact can disagree; one cannot.
-- **Duplicates are blocked by the database.** A unique index on
-  `(user_id, lower(polish_word), lower(turkish_translation))` rejects the same
-  word twice but still allows homonyms such as *zamek* (castle / lock).
+- **Shared content, personal progress.** A catalog item exists once, however
+  many people learn it. Everything personal is in `user_lessons` and
+  `review_progress`, which is why `review_progress` carries `user_id`.
+- **An item belongs to exactly one lesson** (`catalog_items.lesson_id`), so no
+  join table is needed and nobody is shown the same item as "new" twice. An
+  item's level and topic are those of its lesson and are not stored again.
+- **The daily lesson is stored, not computed.** `user_lessons` has one row per
+  user and day, so refreshing the page always shows the same lesson.
+- **No derived data is stored.** `quiz_results` has no `score` (it is computed
+  from correct/total). Two copies of a fact can disagree; one cannot.
 - **Enums are stored as text** with CHECK constraints, so rows stay readable
   and reordering a Java enum cannot corrupt data.
-- **Deleting cascades.** Removing a user removes their words; removing a word
-  removes its review progress.
 
 ## Tests
 

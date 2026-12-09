@@ -7,6 +7,5 @@ import java.util.Optional;
 
 public interface ReviewProgressRepository extends JpaRepository<ReviewProgress, Long> {
 
-    /** "VocabularyUserId" walks the relation: progress -> vocabulary -> user -> id. */
-    Optional<ReviewProgress> findByVocabularyIdAndVocabularyUserId(Long vocabularyId, Long userId);
+    Optional<ReviewProgress> findByUserIdAndCatalogItemId(Long userId, Long catalogItemId);
 }

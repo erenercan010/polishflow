@@ -1,0 +1,21 @@
+{
+  "code": "a2-02-directions",
+  "level": "A2",
+  "sequence": 2,
+  "topic": "DIRECTIONS",
+  "title": "Yol sorma ve tarif etme",
+  "items": [
+    {"code": "a2-prosto", "type": "WORD", "partOfSpeech": "ADVERB", "polish": "prosto", "turkish": "düz, dosdoğru", "english": "straight ahead", "example": "Proszę iść prosto.", "exampleTranslation": "Düz gidin."},
+    {"code": "a2-skrecic", "type": "WORD", "partOfSpeech": "VERB", "polish": "skręcić", "turkish": "dönmek, sapmak", "english": "to turn", "example": "Trzeba skręcić za bankiem.", "exampleTranslation": "Bankadan sonra dönmek gerekiyor."},
+    {"code": "a2-w-lewo", "type": "WORD", "partOfSpeech": "ADVERB", "polish": "w lewo", "turkish": "sola", "english": "to the left", "example": "Proszę skręcić w lewo.", "exampleTranslation": "Sola dönün."},
+    {"code": "a2-w-prawo", "type": "WORD", "partOfSpeech": "ADVERB", "polish": "w prawo", "turkish": "sağa", "english": "to the right", "example": "Na światłach skręć w prawo.", "exampleTranslation": "Işıklarda sağa dön."},
+    {"code": "a2-blisko", "type": "WORD", "partOfSpeech": "ADVERB", "polish": "blisko", "turkish": "yakın, yakında", "english": "near", "example": "Dworzec jest blisko.", "exampleTranslation": "Gar yakın."},
+    {"code": "a2-daleko", "type": "WORD", "partOfSpeech": "ADVERB", "polish": "daleko", "turkish": "uzak, uzakta", "english": "far", "example": "Lotnisko jest daleko od centrum.", "exampleTranslation": "Havalimanı merkezden uzak."},
+    {"code": "a2-ulica", "type": "WORD", "partOfSpeech": "NOUN", "polish": "ulica", "turkish": "sokak, cadde", "english": "street", "example": "Mieszkam na tej ulicy.", "exampleTranslation": "Bu sokakta oturuyorum.", "usageNote": "Adreslerde \"ul.\" olarak kısaltılır."},
+    {"code": "a2-skrzyzowanie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "skrzyżowanie", "turkish": "kavşak", "english": "intersection", "example": "Bank jest przy skrzyżowaniu.", "exampleTranslation": "Banka kavşağın yanında."},
+    {"code": "a2-jak-dojsc-do-dworca", "type": "EXPRESSION", "polish": "Przepraszam, jak dojść do dworca?", "turkish": "Affedersiniz, gara nasıl gidebilirim?", "english": "Excuse me, how do I get to the station?", "usageNote": "\"dojść\" yürüyerek gitmek içindir. Araçla gidiyorsanız \"Jak dojechać do…?\" diye sorun."},
+    {"code": "a2-czy-to-daleko-stad", "type": "EXPRESSION", "polish": "Czy to daleko stąd?", "turkish": "Buradan uzak mı?", "english": "Is it far from here?"},
+    {"code": "a2-zgubilem-sie", "type": "EXPRESSION", "polish": "Zgubiłem się.", "turkish": "Kayboldum.", "english": "I'm lost.", "usageNote": "Erkekler \"Zgubiłem się\", kadınlar \"Zgubiłam się\" der. Lehçede geçmiş zaman fiilleri konuşanın cinsiyetine göre değişir."},
+    {"code": "a2-prosze-mi-pokazac-na-mapie", "type": "EXPRESSION", "polish": "Proszę mi pokazać na mapie.", "turkish": "Haritada gösterir misiniz?", "english": "Please show me on the map."}
+  ]
+}

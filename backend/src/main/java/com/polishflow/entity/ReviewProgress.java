@@ -9,7 +9,7 @@ import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.GenerationType;
 import jakarta.persistence.Id;
 import jakarta.persistence.JoinColumn;
-import jakarta.persistence.OneToOne;
+import jakarta.persistence.ManyToOne;
 import jakarta.persistence.Table;
 import org.hibernate.annotations.UpdateTimestamp;
 
@@ -17,8 +17,10 @@ import java.time.Instant;
 import java.time.LocalDate;
 
 /**
- * Spaced repetition (SM-2) state of one word. The owner is the owner of the
- * word, so there is deliberately no user field here.
+ * One user's spaced repetition (SM-2) state for one catalog item.
+ * <p>
+ * The catalog is shared, so this is where everything personal lives. A row is
+ * created when the user first meets the item; no row means "not seen yet".
  */
 @Entity
 @Table(name = "review_progress")
@@ -31,9 +33,13 @@ public class ReviewProgress {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
-    @OneToOne(fetch = FetchType.LAZY, optional = false)
-    @JoinColumn(name = "vocabulary_id", nullable = false, updatable = false)
-    private Vocabulary vocabulary;
+    @ManyToOne(fetch = FetchType.LAZY, optional = false)
+    @JoinColumn(name = "user_id", nullable = false, updatable = false)
+    private User user;
+
+    @ManyToOne(fetch = FetchType.LAZY, optional = false)
+    @JoinColumn(name = "catalog_item_id", nullable = false, updatable = false)
+    private CatalogItem catalogItem;
 
     /** Number of successful reviews in a row. */
     @Column(name = "repetition_count", nullable = false)
@@ -64,9 +70,10 @@ public class ReviewProgress {
     protected ReviewProgress() {
     }
 
-    /** Creates the starting state for a new word: due on the given day. */
-    public ReviewProgress(Vocabulary vocabulary, LocalDate firstReviewDate) {
-        this.vocabulary = vocabulary;
+    /** Creates the starting state for an item the user has just met. */
+    public ReviewProgress(User user, CatalogItem catalogItem, LocalDate firstReviewDate) {
+        this.user = user;
+        this.catalogItem = catalogItem;
         this.repetitionCount = 0;
         this.easinessFactor = INITIAL_EASINESS_FACTOR;
         this.intervalDays = 0;
@@ -78,8 +85,12 @@ public class ReviewProgress {
         return id;
     }
 
-    public Vocabulary getVocabulary() {
-        return vocabulary;
+    public User getUser() {
+        return user;
+    }
+
+    public CatalogItem getCatalogItem() {
+        return catalogItem;
     }
 
     public int getRepetitionCount() {

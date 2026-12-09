@@ -1,0 +1,21 @@
+{
+  "code": "b2-03-opinions",
+  "level": "B2",
+  "sequence": 3,
+  "topic": "EVERYDAY_CONVERSATION",
+  "title": "Fikir belirtme ve tartışma",
+  "items": [
+    {"code": "b2-zgadzac-sie", "type": "WORD", "partOfSpeech": "VERB", "polish": "zgadzać się", "turkish": "katılmak, aynı fikirde olmak", "english": "to agree", "example": "Zgadzam się z tobą.", "exampleTranslation": "Sana katılıyorum.", "usageNote": "\"z\" edatıyla kullanılır: \"zgadzam się z…\". Olumsuzu: \"Nie zgadzam się.\""},
+    {"code": "b2-watpic", "type": "WORD", "partOfSpeech": "VERB", "polish": "wątpić", "turkish": "şüphe etmek", "english": "to doubt", "example": "Wątpię, czy to dobry pomysł.", "exampleTranslation": "Bunun iyi bir fikir olduğundan şüpheliyim."},
+    {"code": "b2-przekonac", "type": "WORD", "partOfSpeech": "VERB", "polish": "przekonać", "turkish": "ikna etmek", "english": "to convince", "example": "Nie przekonałeś mnie.", "exampleTranslation": "Beni ikna etmedin."},
+    {"code": "b2-nieporozumienie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "nieporozumienie", "turkish": "yanlış anlaşılma", "english": "misunderstanding", "example": "To było zwykłe nieporozumienie.", "exampleTranslation": "Bu sadece bir yanlış anlaşılmaydı."},
+    {"code": "b2-przesadzac", "type": "WORD", "partOfSpeech": "VERB", "polish": "przesadzać", "turkish": "abartmak", "english": "to exaggerate", "example": "Nie przesadzaj, nie było tak źle.", "exampleTranslation": "Abartma, o kadar kötü değildi."},
+    {"code": "b2-wrazenie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "wrażenie", "turkish": "izlenim", "english": "impression", "example": "Mam wrażenie, że coś jest nie tak.", "exampleTranslation": "Bir şeylerin yolunda olmadığı izlenimine kapılıyorum.", "usageNote": "\"Mam wrażenie, że…\" fikrinizi yumuşatarak söylemenin yaygın bir yoludur."},
+    {"code": "b2-zaskoczony", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "zaskoczony", "turkish": "şaşırmış", "english": "surprised", "example": "Jestem zaskoczony tą decyzją.", "exampleTranslation": "Bu karara şaşırdım.", "usageNote": "Kadınlar \"zaskoczona\" der."},
+    {"code": "b2-mimo-wszystko", "type": "WORD", "partOfSpeech": "ADVERB", "polish": "mimo wszystko", "turkish": "her şeye rağmen, yine de", "english": "nevertheless, despite everything", "example": "Mimo wszystko warto spróbować.", "exampleTranslation": "Her şeye rağmen denemeye değer."},
+    {"code": "b2-szczerze-mowiac-nie-jestem-pewien", "type": "EXPRESSION", "polish": "Szczerze mówiąc, nie jestem pewien.", "turkish": "Açıkçası emin değilim.", "english": "To be honest, I'm not sure.", "usageNote": "Kadınlar \"pewna\" der. \"Szczerze mówiąc\" (açık konuşmak gerekirse) cümle başında tek başına da kullanılır."},
+    {"code": "b2-co-masz-na-mysli", "type": "EXPRESSION", "polish": "Co masz na myśli?", "turkish": "Ne demek istiyorsun?", "english": "What do you mean?"},
+    {"code": "b2-to-zalezy-od-sytuacji", "type": "EXPRESSION", "polish": "To zależy od sytuacji.", "turkish": "Duruma göre değişir.", "english": "It depends on the situation.", "usageNote": "Kısaca \"To zależy\" (duruma bağlı) da denir."},
+    {"code": "b2-nie-ma-sprawy", "type": "EXPRESSION", "polish": "Nie ma sprawy.", "turkish": "Sorun değil; önemli değil.", "english": "No problem.", "usageNote": "Samimi bir ifadedir; teşekküre veya özre karşılık söylenir."}
+  ]
+}

@@ -22,7 +22,7 @@ public class OpenApiConfig {
         return new OpenAPI()
                 .info(new Info()
                         .title("PolishFlow API")
-                        .description("REST API of PolishFlow - Smart Polish Vocabulary Trainer")
+                        .description("REST API of PolishFlow - daily Polish lessons from A1 to B2")
                         .version("0.1.0"))
                 .components(new Components().addSecuritySchemes(BEARER_SCHEME, new SecurityScheme()
                         .type(SecurityScheme.Type.HTTP)

@@ -1,0 +1,21 @@
+{
+  "code": "b2-01-office",
+  "level": "B2",
+  "sequence": 1,
+  "topic": "OFFICIAL_MATTERS",
+  "title": "Resmî dairede işlemler",
+  "items": [
+    {"code": "b2-urzad", "type": "WORD", "partOfSpeech": "NOUN", "polish": "urząd", "turkish": "resmî daire, devlet dairesi", "english": "government office", "example": "Muszę jutro iść do urzędu.", "exampleTranslation": "Yarın resmî daireye gitmem gerekiyor.", "usageNote": "Yabancıların oturum işlemleri \"urząd wojewódzki\"de (valilik), adres kaydı \"urząd miasta\"da (belediye) yapılır."},
+    {"code": "b2-wniosek", "type": "WORD", "partOfSpeech": "NOUN", "polish": "wniosek", "turkish": "başvuru, dilekçe", "english": "application", "example": "Wniosek trzeba wypełnić po polsku.", "exampleTranslation": "Başvurunun Lehçe doldurulması gerekiyor."},
+    {"code": "b2-zezwolenie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "zezwolenie", "turkish": "izin (resmî izin)", "english": "permit", "example": "Mam zezwolenie na pracę.", "exampleTranslation": "Çalışma iznim var.", "usageNote": "\"zezwolenie na pracę\" çalışma izni, \"zezwolenie na pobyt czasowy\" geçici oturum iznidir."},
+    {"code": "b2-karta-pobytu", "type": "WORD", "partOfSpeech": "NOUN", "polish": "karta pobytu", "turkish": "oturum kartı", "english": "residence card", "example": "Moja karta pobytu jest ważna do marca.", "exampleTranslation": "Oturum kartım marta kadar geçerli."},
+    {"code": "b2-zameldowanie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "zameldowanie", "turkish": "ikamet kaydı, adres kaydı", "english": "registration of residence", "example": "Do wniosku potrzebne jest zameldowanie.", "exampleTranslation": "Başvuru için ikamet kaydı gerekiyor."},
+    {"code": "b2-zalacznik", "type": "WORD", "partOfSpeech": "NOUN", "polish": "załącznik", "turkish": "ek (belge eki)", "english": "attachment", "example": "Proszę dołączyć wszystkie załączniki.", "exampleTranslation": "Lütfen bütün ekleri iliştirin."},
+    {"code": "b2-zlozyc", "type": "WORD", "partOfSpeech": "VERB", "polish": "złożyć", "turkish": "(belge, başvuru) sunmak, vermek", "english": "to submit", "example": "Dokumenty można złożyć osobiście lub pocztą.", "exampleTranslation": "Belgeler şahsen veya postayla verilebilir.", "usageNote": "Başka bağlamlarda \"katlamak\" veya \"bir araya getirmek\" anlamına da gelir."},
+    {"code": "b2-obowiazywac", "type": "WORD", "partOfSpeech": "VERB", "polish": "obowiązywać", "turkish": "yürürlükte olmak, geçerli olmak", "english": "to be in force", "example": "Nowe przepisy obowiązują od stycznia.", "exampleTranslation": "Yeni kurallar ocaktan itibaren yürürlükte."},
+    {"code": "b2-chcialbym-zlozyc-wniosek-o-karte-pobytu", "type": "EXPRESSION", "polish": "Chciałbym złożyć wniosek o kartę pobytu.", "turkish": "Oturum kartı için başvuruda bulunmak istiyorum.", "english": "I'd like to apply for a residence card.", "usageNote": "Kadınlar \"Chciałabym\" der. \"wniosek o…\" kalıbından sonra başvurulan şey gelir."},
+    {"code": "b2-jakie-dokumenty-sa-wymagane", "type": "EXPRESSION", "polish": "Jakie dokumenty są wymagane?", "turkish": "Hangi belgeler gerekli?", "english": "Which documents are required?"},
+    {"code": "b2-ile-trwa-rozpatrzenie-wniosku", "type": "EXPRESSION", "polish": "Ile trwa rozpatrzenie wniosku?", "turkish": "Başvurunun değerlendirilmesi ne kadar sürüyor?", "english": "How long does it take to process the application?"},
+    {"code": "b2-czy-moge-to-zalatwic-przez-internet", "type": "EXPRESSION", "polish": "Czy mogę to załatwić przez internet?", "turkish": "Bunu internet üzerinden halledebilir miyim?", "english": "Can I sort this out online?", "usageNote": "\"załatwić\" bir işi halletmek, sonuçlandırmak demektir; resmî işler için çok sık kullanılır."}
+  ]
+}

@@ -1,15 +1,15 @@
 import { Navigate, Route, Routes } from 'react-router'
 import { ProtectedRoute } from './components/ProtectedRoute'
 import { PublicOnlyRoute } from './components/PublicOnlyRoute'
+import { RequireLevel } from './components/RequireLevel'
 import { AppLayout } from './layouts/AppLayout'
+import { CatalogPage } from './pages/CatalogPage'
 import { DashboardPage } from './pages/DashboardPage'
 import { LandingPage } from './pages/LandingPage'
 import { LoginPage } from './pages/LoginPage'
+import { OnboardingPage } from './pages/OnboardingPage'
 import { RegisterPage } from './pages/RegisterPage'
-import { VocabularyCreatePage } from './pages/VocabularyCreatePage'
-import { VocabularyDetailPage } from './pages/VocabularyDetailPage'
-import { VocabularyEditPage } from './pages/VocabularyEditPage'
-import { VocabularyListPage } from './pages/VocabularyListPage'
+import { SettingsPage } from './pages/SettingsPage'
 
 /** The map from URL to page. */
 function App() {
@@ -22,12 +22,15 @@ function App() {
       </Route>
 
       <Route element={<ProtectedRoute />}>
-        <Route element={<AppLayout />}>
-          <Route path="/dashboard" element={<DashboardPage />} />
-          <Route path="/vocabulary" element={<VocabularyListPage />} />
-          <Route path="/vocabulary/new" element={<VocabularyCreatePage />} />
-          <Route path="/vocabulary/:id" element={<VocabularyDetailPage />} />
-          <Route path="/vocabulary/:id/edit" element={<VocabularyEditPage />} />
+        <Route path="/onboarding" element={<OnboardingPage />} />
+
+        {/* Everything below needs a chosen level. */}
+        <Route element={<RequireLevel />}>
+          <Route element={<AppLayout />}>
+            <Route path="/dashboard" element={<DashboardPage />} />
+            <Route path="/catalog" element={<CatalogPage />} />
+            <Route path="/settings" element={<SettingsPage />} />
+          </Route>
         </Route>
       </Route>
 
