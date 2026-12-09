@@ -1,3 +1,4 @@
+import { AiExplanationPanel } from '../ai/AiExplanationPanel'
 import { tr } from '../../i18n/tr'
 import type { CatalogItem } from '../../types/catalog'
 import { LevelBadge } from '../LevelBadge'
@@ -51,6 +52,7 @@ export function CatalogItemCard({ item }: { item: CatalogItem }) {
           {item.partOfSpeech ? tr.catalog.partsOfSpeech[item.partOfSpeech] : tr.catalog.types.EXPRESSION}
         </span>
       </div>
+      <AiExplanationPanel catalogItemId={item.id} />
     </li>
   )
 }

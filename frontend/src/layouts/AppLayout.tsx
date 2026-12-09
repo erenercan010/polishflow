@@ -1,3 +1,4 @@
+import { AiStatusProvider } from '../components/ai/AiStatusContext'
 import { BarChart3, BookOpen, Dumbbell, LayoutDashboard, LogOut, RotateCcw, Settings, type LucideIcon } from 'lucide-react'
 import { NavLink, Outlet } from 'react-router'
 import { Logo } from '../components/Logo'
@@ -63,7 +64,9 @@ export function AppLayout() {
 
       <main className="min-w-0 flex-1">
         <div className="mx-auto max-w-5xl px-4 py-6 md:px-8 md:py-8">
-          <Outlet />
+          <AiStatusProvider>
+            <Outlet />
+          </AiStatusProvider>
         </div>
       </main>
     </div>

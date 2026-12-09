@@ -88,6 +88,22 @@ public class GlobalExceptionHandler {
     }
 
     /** No controller is mapped to the requested URL. */
+    @ExceptionHandler(AiDisabledException.class)
+    public ResponseEntity<ErrorResponse> handleAiDisabled(AiDisabledException ex, HttpServletRequest request) {
+        return build(HttpStatus.SERVICE_UNAVAILABLE, ErrorCode.AI_DISABLED, ex.getMessage(), request);
+    }
+
+    @ExceptionHandler(AiUnavailableException.class)
+    public ResponseEntity<ErrorResponse> handleAiUnavailable(AiUnavailableException ex, HttpServletRequest request) {
+        // The cause was already logged where it happened; the client gets no details.
+        return build(HttpStatus.SERVICE_UNAVAILABLE, ErrorCode.AI_UNAVAILABLE, ex.getMessage(), request);
+    }
+
+    @ExceptionHandler(AiLimitReachedException.class)
+    public ResponseEntity<ErrorResponse> handleAiLimit(AiLimitReachedException ex, HttpServletRequest request) {
+        return build(HttpStatus.TOO_MANY_REQUESTS, ErrorCode.AI_LIMIT_REACHED, ex.getMessage(), request);
+    }
+
     @ExceptionHandler(NoResourceFoundException.class)
     public ResponseEntity<ErrorResponse> handleUnknownPath(HttpServletRequest request) {
         return build(HttpStatus.NOT_FOUND, ErrorCode.NOT_FOUND, "Resource not found", request);

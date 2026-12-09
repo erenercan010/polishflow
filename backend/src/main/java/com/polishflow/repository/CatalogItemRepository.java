@@ -10,6 +10,7 @@ import org.springframework.data.jpa.repository.Query;
 import org.springframework.data.repository.query.Param;
 
 import java.util.List;
+import java.util.Optional;
 
 public interface CatalogItemRepository extends JpaRepository<CatalogItem, Long> {
 
@@ -20,6 +21,9 @@ public interface CatalogItemRepository extends JpaRepository<CatalogItem, Long> 
      */
     @Query("select i from CatalogItem i join fetch i.lesson l join fetch l.topic")
     List<CatalogItem> findAllWithLessons();
+
+    @Query("select i from CatalogItem i join fetch i.lesson l join fetch l.topic where i.id = :id")
+    Optional<CatalogItem> findWithLesson(@Param("id") Long id);
 
     /** All items of one lesson in lesson order, with lesson and topic loaded. */
     @Query("""

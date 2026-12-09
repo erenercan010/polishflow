@@ -1,3 +1,4 @@
+import { AiExplanationPanel } from '../ai/AiExplanationPanel'
 import { tr } from '../../i18n/tr'
 import type { CatalogItem } from '../../types/catalog'
 import { SpeakButton } from '../SpeakButton'
@@ -42,6 +43,8 @@ export function StudyCard({ item }: { item: CatalogItem }) {
           {item.usageNote}
         </p>
       )}
+      {/* The key starts each card with the panel closed. */}
+      <AiExplanationPanel key={item.id} catalogItemId={item.id} />
     </article>
   )
 }

@@ -5,10 +5,11 @@ The application supplies the content: a shared catalog of words and
 expressions organised into short daily lessons. Users only bring their own
 progress, tracked with spaced repetition (SM-2), quizzes and statistics.
 
-> **Status: Stage E (goals and statistics).** Users register, choose a level,
-> get one lesson a day, review with SM-2 flashcards, practise with quizzes,
-> set a daily review goal, follow their statistics and browse the whole
-> catalog. Optional AI help is next.
+> **Status: Stage F (optional AI).** Users register, choose a level, get one
+> lesson a day, review with SM-2 flashcards, practise with quizzes, set a
+> daily review goal, follow their statistics, browse the whole catalog and,
+> if the server has a Claude API key, ask for an AI explanation of any word.
+> Finishing touches (screenshots, deployment) are next.
 >
 > PolishFlow started as a personal vocabulary notebook (see the Git history up
 > to "Add vocabulary management") and was then changed into a learning
@@ -244,6 +245,36 @@ the learner; a leaderboard would need server-side checking instead.
 - The statistics page loads the chart library (Recharts) only when it is
   opened, which keeps the first download small. The weekly chart has a table
   view with the same numbers.
+
+### Optional AI explanations
+
+| Endpoint                                | Purpose                                   |
+|-----------------------------------------|-------------------------------------------|
+| `GET /api/ai/status`                    | Whether AI is switched on                 |
+| `POST /api/ai/explanations/{itemId}`    | Grammar note, three new examples and a memory tip for one item |
+
+The course content is written and checked by hand; AI only adds to it.
+
+- **Optional.** Without `ANTHROPIC_API_KEY` the app starts normally, the AI
+  buttons are hidden and the endpoint answers `503 AI_DISABLED`. If the AI
+  service fails, the learner sees a short message and nothing else breaks.
+- **Clearly labelled.** Every AI text carries a "Yapay zekâ ile oluşturuldu"
+  badge, the model's name and a note that it may contain mistakes.
+- **Grounded.** The prompt contains the course's own translation, example and
+  usage note, and asks the model not to contradict them.
+- **Structured output.** The model must answer in a fixed JSON shape
+  (`AiExplanationContent`), so the page never has to parse free text.
+- **Generated once, shared by all.** The catalog is shared, so each item is
+  explained once and stored (`V5`, `ai_explanations`). Later requests are
+  instant and free.
+- **Cost limit.** One user can cause at most `AI_DAILY_LIMIT` (default 20)
+  new explanations a day; stored ones do not count.
+- **Key stays on the server.** It is read from the environment by the backend
+  only, never sent to the browser and never logged.
+
+To switch it on, put `ANTHROPIC_API_KEY=...` in `.env` (see `.env.example`)
+and restart the backend. The model defaults to `claude-opus-5-5` and can be
+changed with `AI_MODEL`.
 
 ### Content
 

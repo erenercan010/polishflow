@@ -1,6 +1,7 @@
 import { CircleCheck, CircleX, TriangleAlert } from 'lucide-react'
 import { tr } from '../../i18n/tr'
 import type { AnswerVerdict, QuizQuestion } from '../../types/quiz'
+import { AiExplanationPanel } from '../ai/AiExplanationPanel'
 import { SpeakButton } from '../SpeakButton'
 
 const STYLES: Record<AnswerVerdict, string> = {
@@ -44,6 +45,7 @@ export function AnswerFeedback({ verdict, question }: { verdict: AnswerVerdict; 
           </p>
         )}
         {item.usageNote && <p className="text-slate-600">{item.usageNote}</p>}
+        <AiExplanationPanel catalogItemId={item.id} />
       </div>
     </div>
   )

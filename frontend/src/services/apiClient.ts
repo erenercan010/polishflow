@@ -14,6 +14,9 @@ export type ErrorCode =
   | 'LEVEL_NOT_SELECTED'
   | 'REVIEW_NOT_DUE'
   | 'NOT_ENOUGH_WORDS'
+  | 'AI_DISABLED'
+  | 'AI_UNAVAILABLE'
+  | 'AI_LIMIT_REACHED'
   | 'INTERNAL_ERROR'
   | 'NETWORK_ERROR'
 

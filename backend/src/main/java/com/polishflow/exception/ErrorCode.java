@@ -21,5 +21,8 @@ public enum ErrorCode {
     REVIEW_NOT_DUE,
     /** A quiz needs a few learned words to ask about and to use as wrong options. */
     NOT_ENOUGH_WORDS,
+    AI_DISABLED,
+    AI_UNAVAILABLE,
+    AI_LIMIT_REACHED,
     INTERNAL_ERROR
 }
