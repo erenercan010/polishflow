@@ -5,9 +5,10 @@ The application supplies the content: a shared catalog of words and
 expressions organised into short daily lessons. Users only bring their own
 progress, tracked with spaced repetition (SM-2), quizzes and statistics.
 
-> **Status: Stage D (exercises).** Users register, choose a level, get one
-> lesson a day, review with SM-2 flashcards, practise with quizzes and browse
-> the whole catalog. Goals and statistics are next.
+> **Status: Stage E (goals and statistics).** Users register, choose a level,
+> get one lesson a day, review with SM-2 flashcards, practise with quizzes,
+> set a daily review goal, follow their statistics and browse the whole
+> catalog. Optional AI help is next.
 >
 > PolishFlow started as a personal vocabulary notebook (see the Git history up
 > to "Add vocabulary management") and was then changed into a learning
@@ -223,6 +224,26 @@ Four kinds of question, chosen at random per word (`QuizGenerator`):
 checks them. That gives instant feedback and keeps the server stateless. A
 result could be faked through the API, but the only person fooled would be
 the learner; a leaderboard would need server-side checking instead.
+
+### Goals and statistics
+
+| Endpoint          | Purpose                                   |
+|-------------------|-------------------------------------------|
+| `GET /api/stats`  | Everything the statistics page shows      |
+| `GET /api/goals`  | The daily review goal (default 20)        |
+| `PUT /api/goals`  | Change it (5–200)                         |
+
+- Words encountered, learning / reviewing / mastered, due today, lessons
+  completed, current and longest streak, quiz accuracy, the last seven days
+  and progress per level.
+- The database does the counting (`group by`, `count`, `sum`), so the work in
+  Java stays the same however long a user's history gets.
+- The Today page shows how many cards were reviewed against the goal.
+- `V4` drops the old "new words per day" goal: the daily lesson now decides
+  that, so the setting no longer meant anything.
+- The statistics page loads the chart library (Recharts) only when it is
+  opened, which keeps the first download small. The weekly chart has a table
+  view with the same numbers.
 
 ### Content
 

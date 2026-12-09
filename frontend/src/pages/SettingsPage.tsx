@@ -1,4 +1,5 @@
 import { useState, type FormEvent } from 'react'
+import { GoalForm } from '../components/GoalForm'
 import { LevelPicker } from '../components/LevelPicker'
 import { Alert } from '../components/ui/Alert'
 import { Button } from '../components/ui/Button'
@@ -43,6 +44,9 @@ export function SettingsPage() {
           {saving ? tr.common.saving : tr.common.save}
         </Button>
       </form>
+
+      <hr className="border-slate-200" />
+      <GoalForm />
     </div>
   )
 }

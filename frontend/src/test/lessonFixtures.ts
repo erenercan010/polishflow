@@ -41,6 +41,8 @@ export function today(lesson: DailyLesson | null): Today {
     completedLessonsInLevel: 1,
     totalLessonsInLevel: 3,
     reviewsDue: 4,
+    reviewsToday: 6,
+    dailyReviewsGoal: 20,
     currentStreak: 2,
   }
 }

@@ -21,5 +21,8 @@ export interface Today {
   completedLessonsInLevel: number
   totalLessonsInLevel: number
   reviewsDue: number
+  /** Cards reviewed so far today. */
+  reviewsToday: number
+  dailyReviewsGoal: number
   currentStreak: number
 }

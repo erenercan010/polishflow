@@ -56,6 +56,11 @@ function TodayContent({ today }: { today: Today }) {
           icon={<RotateCcw className="size-5" aria-hidden />}
           label={tr.today.reviewsDue}
           value={today.reviewsDue}
+          hint={
+            today.reviewsToday >= today.dailyReviewsGoal
+              ? tr.today.goalReached(today.dailyReviewsGoal)
+              : tr.today.goalProgress(today.reviewsToday, today.dailyReviewsGoal)
+          }
           action={
             today.reviewsDue > 0 ? (
               <Link to="/review" className="text-sm font-medium text-indigo-600 hover:text-indigo-800">

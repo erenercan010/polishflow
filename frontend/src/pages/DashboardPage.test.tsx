@@ -30,6 +30,7 @@ describe('Today page', () => {
     expect(screen.getByRole('link', { name: tr.today.start })).toHaveAttribute('href', '/lesson')
     expect(screen.getByText(tr.today.days(2))).toBeInTheDocument()
     expect(screen.getByText('1 / 3')).toBeInTheDocument()
+    expect(screen.getByText(tr.today.goalProgress(6, 20))).toBeInTheDocument()
     // 4 cards are due, so the tile links to the review session.
     expect(screen.getByRole('link', { name: tr.today.startReview })).toHaveAttribute('href', '/review')
   })

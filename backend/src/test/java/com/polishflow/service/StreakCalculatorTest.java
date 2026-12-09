@@ -37,4 +37,13 @@ class StreakCalculatorTest {
     private static List<LocalDate> days(int... daysAgo) {
         return java.util.Arrays.stream(daysAgo).mapToObj(TODAY::minusDays).toList();
     }
+
+    @Test
+    void longestStreakFindsTheLongestRunAnywhereInHistory() {
+        LocalDate d = LocalDate.of(2026, 11, 1);
+        List<LocalDate> days = List.of(d, d.plusDays(1), d.plusDays(5), d.plusDays(6), d.plusDays(7), d.plusDays(20));
+
+        assertThat(StreakCalculator.longestStreak(days)).isEqualTo(3);
+        assertThat(StreakCalculator.longestStreak(List.of())).isZero();
+    }
 }

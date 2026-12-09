@@ -1,4 +1,4 @@
-import { BookOpen, Dumbbell, LayoutDashboard, LogOut, RotateCcw, Settings, type LucideIcon } from 'lucide-react'
+import { BarChart3, BookOpen, Dumbbell, LayoutDashboard, LogOut, RotateCcw, Settings, type LucideIcon } from 'lucide-react'
 import { NavLink, Outlet } from 'react-router'
 import { Logo } from '../components/Logo'
 import { Button } from '../components/ui/Button'
@@ -16,6 +16,7 @@ const NAV_ITEMS: NavItem[] = [
   { to: '/dashboard', label: tr.nav.dashboard, icon: LayoutDashboard },
   { to: '/review', label: tr.nav.review, icon: RotateCcw },
   { to: '/practice', label: tr.nav.practice, icon: Dumbbell },
+  { to: '/stats', label: tr.nav.stats, icon: BarChart3 },
   { to: '/catalog', label: tr.nav.catalog, icon: BookOpen },
   { to: '/settings', label: tr.nav.settings, icon: Settings },
 ]

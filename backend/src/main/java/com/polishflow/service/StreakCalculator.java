@@ -29,4 +29,22 @@ public final class StreakCalculator {
         }
         return streak;
     }
+
+    /** The longest run of consecutive study days ever. */
+    public static int longestStreak(Collection<LocalDate> activeDays) {
+        Set<LocalDate> days = new HashSet<>(activeDays);
+        int longest = 0;
+        for (LocalDate day : days) {
+            // Only count from the first day of a run, so each run is walked once.
+            if (days.contains(day.minusDays(1))) {
+                continue;
+            }
+            int length = 0;
+            while (days.contains(day.plusDays(length))) {
+                length++;
+            }
+            longest = Math.max(longest, length);
+        }
+        return longest;
+    }
 }

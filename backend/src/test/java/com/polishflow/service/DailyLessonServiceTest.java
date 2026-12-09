@@ -63,6 +63,8 @@ class DailyLessonServiceTest {
     private ReviewProgressRepository reviewProgressRepository;
     @Mock
     private DailyActivityRepository dailyActivityRepository;
+    @Mock
+    private GoalService goalService;
 
     private DailyLessonService service;
     private User user;
@@ -70,7 +72,7 @@ class DailyLessonServiceTest {
     @BeforeEach
     void setUp() {
         service = new DailyLessonService(userRepository, lessonRepository, userLessonRepository,
-                catalogItemRepository, reviewProgressRepository, dailyActivityRepository,
+                catalogItemRepository, reviewProgressRepository, dailyActivityRepository, goalService,
                 Clock.fixed(NOW, WARSAW));
         user = new User("eren", "eren@example.com", "hash");
         ReflectionTestUtils.setField(user, "id", 7L);

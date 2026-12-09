@@ -1,5 +1,6 @@
 package com.polishflow.repository;
 
+import com.polishflow.dto.StatusCount;
 import com.polishflow.entity.ReviewProgress;
 import jakarta.persistence.LockModeType;
 import org.springframework.data.domain.Pageable;
@@ -32,6 +33,13 @@ public interface ReviewProgressRepository extends JpaRepository<ReviewProgress, 
             order by rp.nextReviewDate, rp.id
             """)
     List<ReviewProgress> findDue(@Param("userId") Long userId, @Param("date") LocalDate date, Pageable pageable);
+
+    /** How many of the user's items are in each learning status. */
+    @Query("""
+            select new com.polishflow.dto.StatusCount(rp.status, count(rp))
+            from ReviewProgress rp where rp.user.id = :userId group by rp.status
+            """)
+    List<StatusCount> countByStatus(@Param("userId") Long userId);
 
     /** Every item the user has met, with its lesson and topic loaded. */
     @Query("""

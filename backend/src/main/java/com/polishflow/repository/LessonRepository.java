@@ -1,5 +1,6 @@
 package com.polishflow.repository;
 
+import com.polishflow.dto.LevelCount;
 import com.polishflow.entity.CefrLevel;
 import com.polishflow.entity.Lesson;
 import org.springframework.data.domain.Pageable;
@@ -26,4 +27,7 @@ public interface LessonRepository extends JpaRepository<Lesson, Long> {
     List<Lesson> findNotCompleted(@Param("level") CefrLevel level, @Param("userId") Long userId, Pageable pageable);
 
     long countByCefrLevel(CefrLevel level);
+
+    @Query("select new com.polishflow.dto.LevelCount(l.cefrLevel, count(l)) from Lesson l group by l.cefrLevel")
+    List<LevelCount> countPerLevel();
 }

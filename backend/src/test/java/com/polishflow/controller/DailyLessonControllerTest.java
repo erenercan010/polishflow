@@ -41,7 +41,7 @@ class DailyLessonControllerTest {
     private DailyLessonService dailyLessonService;
 
     private static final TodayResponse NO_LESSON =
-            new TodayResponse(LocalDate.of(2026, 12, 9), CefrLevel.A1, null, 3, 3, 4, 2);
+            new TodayResponse(LocalDate.of(2026, 12, 9), CefrLevel.A1, null, 3, 3, 4, 5, 20, 2);
 
     @Test
     void todayRequiresALogin() throws Exception {

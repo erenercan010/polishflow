@@ -1,3 +1,4 @@
+import { lazy, Suspense } from 'react'
 import { Navigate, Route, Routes } from 'react-router'
 import { ProtectedRoute } from './components/ProtectedRoute'
 import { PublicOnlyRoute } from './components/PublicOnlyRoute'
@@ -13,6 +14,10 @@ import { PracticePage } from './pages/PracticePage'
 import { RegisterPage } from './pages/RegisterPage'
 import { ReviewPage } from './pages/ReviewPage'
 import { SettingsPage } from './pages/SettingsPage'
+
+// The statistics page carries the chart library; loading it only when the page
+// is opened keeps the first download small.
+const StatsPage = lazy(() => import('./pages/StatsPage').then((module) => ({ default: module.StatsPage })))
 
 /** The map from URL to page. */
 function App() {
@@ -34,6 +39,14 @@ function App() {
             <Route path="/lesson" element={<LessonPage />} />
             <Route path="/review" element={<ReviewPage />} />
             <Route path="/practice" element={<PracticePage />} />
+            <Route
+              path="/stats"
+              element={
+                <Suspense fallback={null}>
+                  <StatsPage />
+                </Suspense>
+              }
+            />
             <Route path="/catalog" element={<CatalogPage />} />
             <Route path="/settings" element={<SettingsPage />} />
           </Route>

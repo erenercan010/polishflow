@@ -56,19 +56,22 @@ public class DailyLessonService {
     private final CatalogItemRepository catalogItemRepository;
     private final ReviewProgressRepository reviewProgressRepository;
     private final DailyActivityRepository dailyActivityRepository;
+    private final GoalService goalService;
     private final Clock clock;
 
     public DailyLessonService(UserRepository userRepository, LessonRepository lessonRepository,
                               UserLessonRepository userLessonRepository,
                               CatalogItemRepository catalogItemRepository,
                               ReviewProgressRepository reviewProgressRepository,
-                              DailyActivityRepository dailyActivityRepository, Clock clock) {
+                              DailyActivityRepository dailyActivityRepository, GoalService goalService,
+                              Clock clock) {
         this.userRepository = userRepository;
         this.lessonRepository = lessonRepository;
         this.userLessonRepository = userLessonRepository;
         this.catalogItemRepository = catalogItemRepository;
         this.reviewProgressRepository = reviewProgressRepository;
         this.dailyActivityRepository = dailyActivityRepository;
+        this.goalService = goalService;
         this.clock = clock;
     }
 
@@ -161,6 +164,9 @@ public class DailyLessonService {
                 (int) userLessonRepository.countCompleted(user.getId(), level),
                 (int) lessonRepository.countByCefrLevel(level),
                 reviewProgressRepository.countByUserIdAndNextReviewDateLessThanEqual(user.getId(), today),
+                dailyActivityRepository.findByUserIdAndActivityDate(user.getId(), today)
+                        .map(DailyActivity::getWordsReviewed).orElse(0),
+                goalService.dailyReviewsGoal(user.getId()),
                 StreakCalculator.currentStreak(activeDays, today));
     }
 

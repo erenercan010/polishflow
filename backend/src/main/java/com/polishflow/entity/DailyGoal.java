@@ -10,13 +10,17 @@ import jakarta.persistence.JoinColumn;
 import jakarta.persistence.OneToOne;
 import jakarta.persistence.Table;
 
-/** The daily targets a user has chosen. One row per user. */
+/**
+ * How many cards a user wants to review per day. One row per user, created
+ * the first time they change the goal; until then the default applies.
+ */
 @Entity
 @Table(name = "daily_goals")
 public class DailyGoal {
 
-    public static final int DEFAULT_NEW_WORDS_GOAL = 5;
     public static final int DEFAULT_REVIEWS_GOAL = 20;
+    public static final int MIN_REVIEWS_GOAL = 5;
+    public static final int MAX_REVIEWS_GOAL = 200;
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
@@ -26,9 +30,6 @@ public class DailyGoal {
     @JoinColumn(name = "user_id", nullable = false, updatable = false)
     private User user;
 
-    @Column(name = "daily_new_words_goal", nullable = false)
-    private int dailyNewWordsGoal;
-
     @Column(name = "daily_reviews_goal", nullable = false)
     private int dailyReviewsGoal;
 
@@ -37,7 +38,6 @@ public class DailyGoal {
 
     public DailyGoal(User user) {
         this.user = user;
-        this.dailyNewWordsGoal = DEFAULT_NEW_WORDS_GOAL;
         this.dailyReviewsGoal = DEFAULT_REVIEWS_GOAL;
     }
 
@@ -47,14 +47,6 @@ public class DailyGoal {
 
     public User getUser() {
         return user;
-    }
-
-    public int getDailyNewWordsGoal() {
-        return dailyNewWordsGoal;
-    }
-
-    public void setDailyNewWordsGoal(int dailyNewWordsGoal) {
-        this.dailyNewWordsGoal = dailyNewWordsGoal;
     }
 
     public int getDailyReviewsGoal() {

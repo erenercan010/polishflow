@@ -16,5 +16,7 @@ public record TodayResponse(
         int completedLessonsInLevel,
         int totalLessonsInLevel,
         long reviewsDue,
+        int reviewsToday,
+        int dailyReviewsGoal,
         int currentStreak) {
 }
