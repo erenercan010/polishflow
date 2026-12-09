@@ -13,6 +13,14 @@ import java.util.List;
 
 public interface CatalogItemRepository extends JpaRepository<CatalogItem, Long> {
 
+    /**
+     * The whole catalog with lessons loaded; used for the wrong options of
+     * quiz questions. Fine for a few thousand rows; a much larger catalog
+     * would need a smarter query or a cache.
+     */
+    @Query("select i from CatalogItem i join fetch i.lesson l join fetch l.topic")
+    List<CatalogItem> findAllWithLessons();
+
     /** All items of one lesson in lesson order, with lesson and topic loaded. */
     @Query("""
             select i from CatalogItem i

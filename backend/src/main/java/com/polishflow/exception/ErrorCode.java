@@ -19,5 +19,7 @@ public enum ErrorCode {
     LEVEL_NOT_SELECTED,
     /** The card is not due for review yet (for example a double-submitted answer). */
     REVIEW_NOT_DUE,
+    /** A quiz needs a few learned words to ask about and to use as wrong options. */
+    NOT_ENOUGH_WORDS,
     INTERNAL_ERROR
 }

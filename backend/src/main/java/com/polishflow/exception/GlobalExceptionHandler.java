@@ -81,6 +81,12 @@ public class GlobalExceptionHandler {
         return build(HttpStatus.CONFLICT, ErrorCode.REVIEW_NOT_DUE, ex.getMessage(), request);
     }
 
+    @ExceptionHandler(NotEnoughWordsException.class)
+    public ResponseEntity<ErrorResponse> handleNotEnoughWords(NotEnoughWordsException ex,
+                                                              HttpServletRequest request) {
+        return build(HttpStatus.CONFLICT, ErrorCode.NOT_ENOUGH_WORDS, ex.getMessage(), request);
+    }
+
     /** No controller is mapped to the requested URL. */
     @ExceptionHandler(NoResourceFoundException.class)
     public ResponseEntity<ErrorResponse> handleUnknownPath(HttpServletRequest request) {

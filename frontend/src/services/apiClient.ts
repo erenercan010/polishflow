@@ -13,6 +13,7 @@ export type ErrorCode =
   | 'CONFLICT'
   | 'LEVEL_NOT_SELECTED'
   | 'REVIEW_NOT_DUE'
+  | 'NOT_ENOUGH_WORDS'
   | 'INTERNAL_ERROR'
   | 'NETWORK_ERROR'
 

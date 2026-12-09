@@ -5,9 +5,9 @@ The application supplies the content: a shared catalog of words and
 expressions organised into short daily lessons. Users only bring their own
 progress, tracked with spaced repetition (SM-2), quizzes and statistics.
 
-> **Status: Stage C (spaced repetition).** Users register, choose a level, get
-> one lesson a day, review what they learned with SM-2 flashcards and browse
-> the whole catalog. Exercises and quizzes are next.
+> **Status: Stage D (exercises).** Users register, choose a level, get one
+> lesson a day, review with SM-2 flashcards, practise with quizzes and browse
+> the whole catalog. Goals and statistics are next.
 >
 > PolishFlow started as a personal vocabulary notebook (see the Git history up
 > to "Add vocabulary management") and was then changed into a learning
@@ -191,6 +191,38 @@ mastered.
 - A card is looked up by user **and** item, so another user's card is `404`.
 - Every answer is counted in `daily_activity.words_reviewed` and keeps the
   streak alive.
+
+### Practice quizzes
+
+| Endpoint                     | Purpose                                         |
+|------------------------------|-------------------------------------------------|
+| `POST /api/quizzes`          | A new quiz about the user's learned words (default 10 questions) |
+| `POST /api/quizzes/results`  | Save a finished quiz                            |
+
+Four kinds of question, chosen at random per word (`QuizGenerator`):
+
+| Type                | The learner sees            | and                         |
+|---------------------|-----------------------------|-----------------------------|
+| `CHOOSE_TURKISH`    | Polish                      | picks the Turkish meaning   |
+| `CHOOSE_POLISH`     | Turkish                     | picks the Polish            |
+| `TYPE_POLISH`       | Turkish                     | types the Polish (words only) |
+| `COMPLETE_SENTENCE` | Example sentence with a gap | picks the missing word      |
+
+- Wrong options are taken from items of the same kind (word or expression),
+  preferably of the same level, so the right answer does not stand out.
+- A sentence question is only made when the word appears unchanged in its
+  example. Polish words change their endings (*kawa*, *kawę*), so many
+  examples cannot be used this way; the generator skips them.
+- Typed answers ignore case, extra spaces and final punctuation. Missing
+  Polish letters (*dziekuje* for *dziękuję*) count as "almost right": correct,
+  but the proper spelling is shown.
+- After every answer the word is explained: translation, example and usage.
+- `QuizGeneratorTest` runs the generator over every item of the real content.
+
+**Design decision:** questions are sent with their answers and the browser
+checks them. That gives instant feedback and keeps the server stateless. A
+result could be faked through the API, but the only person fooled would be
+the learner; a leaderboard would need server-side checking instead.
 
 ### Content
 

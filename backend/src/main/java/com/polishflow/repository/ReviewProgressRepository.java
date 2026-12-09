@@ -33,6 +33,16 @@ public interface ReviewProgressRepository extends JpaRepository<ReviewProgress, 
             """)
     List<ReviewProgress> findDue(@Param("userId") Long userId, @Param("date") LocalDate date, Pageable pageable);
 
+    /** Every item the user has met, with its lesson and topic loaded. */
+    @Query("""
+            select rp from ReviewProgress rp
+            join fetch rp.catalogItem i
+            join fetch i.lesson l
+            join fetch l.topic
+            where rp.user.id = :userId
+            """)
+    List<ReviewProgress> findAllWithItems(@Param("userId") Long userId);
+
     /**
      * One card, locked until the transaction ends. If the same answer is sent
      * twice at once, the second request waits and then sees the card is no
