@@ -5,15 +5,40 @@ The application supplies the content: a shared catalog of words and
 expressions organised into short daily lessons. Users only bring their own
 progress, tracked with spaced repetition (SM-2), quizzes and statistics.
 
-> **Status: Stage F (optional AI).** Users register, choose a level, get one
-> lesson a day, review with SM-2 flashcards, practise with quizzes, set a
-> daily review goal, follow their statistics, browse the whole catalog and,
-> if the server has a Claude API key, ask for an AI explanation of any word.
-> Finishing touches (screenshots, deployment) are next.
->
-> PolishFlow started as a personal vocabulary notebook (see the Git history up
-> to "Add vocabulary management") and was then changed into a learning
-> platform, because learners come to learn, not to type word lists.
+![Today page](docs/screenshots/02-today.png)
+
+## Features
+
+- **Levels and topics.** A1–B2, with real-life topics: greetings, shopping,
+  transport, health, renting a flat, job search, the office and more.
+- **One lesson a day.** 5–10 words and 3–5 expressions, each with Turkish and
+  English translations, an example sentence, part of speech, pronunciation
+  (text-to-speech) and a usage note.
+- **Spaced repetition.** Finished lessons become flashcards scheduled with the
+  SM-2 algorithm; every user has their own independent progress.
+- **Practice quizzes.** Multiple choice both ways, typing the Polish and
+  completing sentences, with instant feedback and an explanation after every
+  answer.
+- **Goals and statistics.** Daily review goal, current and longest streak,
+  words by learning stage, weekly activity chart, quiz accuracy, progress per
+  level.
+- **Optional AI.** With a Claude API key on the server, any word can get an
+  extra AI explanation, clearly labelled as AI-written. Without a key the app
+  works exactly the same.
+- **Turkish interface,** with all texts in one file so English or Polish can
+  be added.
+
+| Daily lesson | Review | Practice |
+|---|---|---|
+| ![Lesson](docs/screenshots/03-lesson.png) | ![Review](docs/screenshots/04-review.png) | ![Practice](docs/screenshots/05-practice.png) |
+
+| Statistics | Catalog | Start page |
+|---|---|---|
+| ![Statistics](docs/screenshots/06-stats.png) | ![Catalog](docs/screenshots/07-catalog.png) | ![Start page](docs/screenshots/01-landing.png) |
+
+PolishFlow started as a personal vocabulary notebook (see the Git history up
+to "Add vocabulary management") and was then changed into a learning
+platform, because learners come to learn, not to type word lists.
 
 ## Tech stack
 
@@ -21,8 +46,10 @@ progress, tracked with spaced repetition (SM-2), quizzes and statistics.
 |----------|--------------------------------------------------------|
 | Backend  | Java 21, Spring Boot 3.5, Spring Data JPA, Spring Security, JWT, Maven |
 | Database | PostgreSQL, Flyway migrations                          |
-| Frontend | React 19, TypeScript, Vite, React Router, Tailwind CSS, Lucide icons |
+| Frontend | React 19, TypeScript, Vite, React Router, Tailwind CSS, Recharts, Lucide icons |
+| AI (optional) | Claude API through the official Anthropic Java SDK         |
 | Testing  | JUnit 5, Mockito, Spring Boot Test, Vitest, React Testing Library |
+| Delivery | Docker, Docker Compose, nginx, GitHub Actions          |
 
 ## Project structure
 
@@ -33,7 +60,9 @@ polishflow/
 │   ├── mvnw, mvnw.cmd       Maven wrapper (no Maven install needed)
 │   └── src/main/
 │       ├── java/com/polishflow/
-│       │   ├── config/      Spring configuration (security, CORS, OpenAPI)
+│       │   ├── ai/          Optional AI explanations (Claude)
+│       │   ├── content/     Loads and checks the lesson files
+│       │   ├── config/      Spring configuration (security, CORS, OpenAPI, AI)
 │       │   ├── security/    JWT creation/checking and the request filter
 │       │   ├── controller/  HTTP endpoints
 │       │   ├── service/     Business logic
@@ -43,6 +72,7 @@ polishflow/
 │       │   └── exception/   Custom exceptions + global error handler
 │       └── resources/
 │           ├── application.yml
+│           ├── content/        Lessons as JSON files
 │           └── db/migration/   Flyway SQL migrations
 ├── frontend/                React single-page app
 │   └── src/
@@ -56,11 +86,26 @@ polishflow/
 │       ├── utils/           Validation and error-message helpers
 │       └── i18n/            Interface text (Turkish)
 ├── database/                One-time local database setup script
-├── docker-compose.yml       Optional PostgreSQL in Docker
+├── docs/screenshots/        Images used in this README
+├── .github/workflows/       CI: tests, lint, build, Docker images
+├── docker-compose.yml       The whole app (or only PostgreSQL) in Docker
 └── .env.example             Template for local configuration
 ```
 
-## Running locally
+## Running with Docker
+
+The quickest way: PostgreSQL, the API and the frontend in three containers.
+
+```
+cp .env.example .env        # set DB_PASSWORD and JWT_SECRET
+docker compose up --build
+```
+
+Open http://localhost:3000. nginx serves the frontend and forwards `/api` to
+the backend, so the browser talks to a single origin. The database keeps its
+data in a Docker volume.
+
+## Running locally (for development)
 
 Prerequisites: JDK 21+, Node.js 20+, PostgreSQL 16+ (or Docker).
 
@@ -311,9 +356,10 @@ Polish voice, plus a written hint for A1 items.
 | `catalog_items`   | Shared words and expressions; each belongs to one lesson   |
 | `user_lessons`    | Which lesson a user was given on which day                 |
 | `review_progress` | One user's SM-2 state for one catalog item                 |
-| `daily_goals`     | A user's daily targets, one row per user                   |
+| `daily_goals`     | A user's daily review goal (created when first changed)    |
 | `daily_activity`  | What a user did on each calendar day                       |
 | `quiz_results`    | History of finished quizzes                                |
+| `ai_explanations` | AI-written extra explanations, one per catalog item        |
 
 Design decisions:
 
@@ -338,3 +384,37 @@ Design decisions:
 cd backend  && ./mvnw test
 cd frontend && npm test
 ```
+
+- **Backend (122 tests):** services with Mockito (SM-2, streaks, daily
+  lesson rules, quiz generation, statistics, AI caching and limits), web
+  layer with MockMvc (security, validation, error codes), and the real lesson
+  files (`ContentFilesTest`, and the quiz generator run over every item).
+- **Frontend (48 tests):** pages rendered with React Testing Library the way
+  a user uses them: login, onboarding, lesson, review, practice, statistics,
+  goal setting, AI panel.
+- **CI:** every push runs both test suites, the linter, the production build
+  and the Docker image builds (`.github/workflows/ci.yml`).
+
+## Deployment
+
+The Docker images run anywhere that runs containers. A typical small setup:
+
+- a managed PostgreSQL (for example Neon, Supabase, Render or Railway);
+- the `backend` image with `DB_URL`, `DB_USERNAME`, `DB_PASSWORD`,
+  `JWT_SECRET` and, optionally, `ANTHROPIC_API_KEY` set as secrets;
+- the `frontend` image (or the `dist` folder on any static host, with `/api`
+  forwarded to the backend).
+
+Secrets are only ever read from the environment; none is in the repository.
+
+## Known limitations and next steps
+
+- The lesson content (12 lessons, 144 items) was written for this project and
+  has not yet been reviewed by a native speaker; more lessons per level are
+  needed.
+- Login tokens cannot be revoked before they expire and are kept in
+  `localStorage`; refresh tokens in an HttpOnly cookie would be safer.
+- Quiz answers are checked in the browser (see *Practice quizzes*); a
+  leaderboard would need server-side checking.
+- The interface is Turkish only so far; the texts are already in one file
+  (`frontend/src/i18n/tr.ts`) ready for translation.

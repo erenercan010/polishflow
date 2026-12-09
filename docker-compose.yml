@@ -1,8 +1,12 @@
-# Optional: run PostgreSQL in Docker instead of a local install.
-#   docker compose up -d
-# Reads DB_USERNAME / DB_PASSWORD from the .env file next to this file.
-# Published on host port 5433 so it does not clash with a local PostgreSQL on
-# 5432; set DB_URL=jdbc:postgresql://localhost:5433/polishflow when using it.
+# The whole app in Docker: PostgreSQL, the Spring Boot API and the React
+# frontend behind nginx.
+#
+#   cp .env.example .env      # then fill in DB_PASSWORD and JWT_SECRET
+#   docker compose up --build
+#   open http://localhost:3000
+#
+# Only the database (for local development with mvnw / npm run dev):
+#   docker compose up -d db   # then DB_URL=jdbc:postgresql://localhost:5433/polishflow
 services:
   db:
     image: postgres:18
@@ -10,10 +14,40 @@ services:
       POSTGRES_DB: polishflow
       POSTGRES_USER: ${DB_USERNAME}
       POSTGRES_PASSWORD: ${DB_PASSWORD}
+    # Host port 5433 so it does not clash with a local PostgreSQL on 5432.
     ports:
       - "5433:5432"
     volumes:
       - polishflow-db:/var/lib/postgresql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d polishflow"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  backend:
+    build: ./backend
+    environment:
+      # Inside Docker the database is reached by its service name.
+      DB_URL: jdbc:postgresql://db:5432/polishflow
+      DB_USERNAME: ${DB_USERNAME}
+      DB_PASSWORD: ${DB_PASSWORD}
+      JWT_SECRET: ${JWT_SECRET}
+      JWT_EXPIRATION_MINUTES: ${JWT_EXPIRATION_MINUTES:-1440}
+      # Optional; AI features stay off when empty.
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+      AI_MODEL: ${AI_MODEL:-claude-opus-5-5}
+      AI_DAILY_LIMIT: ${AI_DAILY_LIMIT:-20}
+    depends_on:
+      db:
+        condition: service_healthy
+
+  frontend:
+    build: ./frontend
+    ports:
+      - "3000:80"
+    depends_on:
+      - backend
 
 volumes:
   polishflow-db:
