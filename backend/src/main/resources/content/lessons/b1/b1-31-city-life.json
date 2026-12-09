@@ -1,0 +1,21 @@
+{
+  "code": "b1-31-city-life",
+  "level": "B1",
+  "sequence": 31,
+  "topic": "DIRECTIONS",
+  "title": "Şehir hayatı",
+  "items": [
+    {"code": "b1-blokowisko", "type": "WORD", "partOfSpeech": "NOUN", "polish": "blokowisko", "turkish": "apartman blokları semti", "english": "high-rise housing estate", "example": "Dorastałem na blokowisku w Łodzi.", "exampleTranslation": "Łódź'da apartman bloklarıyla dolu bir semtte büyüdüm.", "gender": "NEUTER", "plural": "blokowiska"},
+    {"code": "b1-przedmiescie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "przedmieście", "turkish": "banliyö", "english": "suburb", "example": "Coraz więcej rodzin przeprowadza się na przedmieścia.", "exampleTranslation": "Giderek daha fazla aile banliyöye taşınıyor.", "gender": "NEUTER", "plural": "przedmieścia"},
+    {"code": "b1-halas", "type": "WORD", "partOfSpeech": "NOUN", "polish": "hałas", "turkish": "gürültü", "english": "noise", "example": "W centrum jest za dużo hałasu.", "exampleTranslation": "Merkezde çok fazla gürültü var.", "gender": "MASCULINE_INANIMATE", "plural": "hałasy"},
+    {"code": "b1-komunikacja-miejska", "type": "WORD", "partOfSpeech": "NOUN", "polish": "komunikacja miejska", "turkish": "toplu taşıma", "english": "public transport", "example": "Komunikacja miejska w Warszawie jest bardzo dobra.", "exampleTranslation": "Varşova'da toplu taşıma çok iyi.", "gender": "FEMININE"},
+    {"code": "b1-infrastruktura", "type": "WORD", "partOfSpeech": "NOUN", "polish": "infrastruktura", "turkish": "altyapı", "english": "infrastructure", "example": "Miasto inwestuje w infrastrukturę.", "exampleTranslation": "Şehir altyapıya yatırım yapıyor.", "gender": "FEMININE"},
+    {"code": "b1-zielen", "type": "WORD", "partOfSpeech": "NOUN", "polish": "zieleń", "turkish": "yeşil alan; yeşillik", "english": "greenery", "example": "W naszej okolicy jest dużo zieleni.", "exampleTranslation": "Bizim civarda çok yeşil alan var.", "gender": "FEMININE"},
+    {"code": "b1-deptak", "type": "WORD", "partOfSpeech": "NOUN", "polish": "deptak", "turkish": "yaya caddesi; gezinti yolu", "english": "promenade", "example": "Wieczorem spacerujemy po deptaku.", "exampleTranslation": "Akşamları yaya caddesinde yürüyüş yaparız.", "gender": "MASCULINE_INANIMATE", "plural": "deptaki"},
+    {"code": "b1-zatloczony", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "zatłoczony", "turkish": "kalabalık", "english": "crowded", "example": "Rano tramwaje są zatłoczone.", "exampleTranslation": "Sabahları tramvaylar kalabalık."},
+    {"code": "b1-korzysc", "type": "WORD", "partOfSpeech": "NOUN", "polish": "korzyść", "turkish": "fayda", "english": "benefit", "example": "Mieszkanie w mieście ma wiele korzyści.", "exampleTranslation": "Şehirde yaşamanın birçok faydası var.", "gender": "FEMININE", "plural": "korzyści"},
+    {"code": "b1-wszedzie-jest-blisko", "type": "EXPRESSION", "polish": "Wszędzie jest blisko.", "turkish": "Her yer yakın.", "english": "Everything is close by.", "example": "Lubię centrum, bo wszędzie jest blisko.", "exampleTranslation": "Merkezi seviyorum, çünkü her yer yakın."},
+    {"code": "b1-wole-mieszkac-na-wsi", "type": "EXPRESSION", "polish": "Wolę mieszkać na wsi.", "turkish": "Köyde yaşamayı tercih ederim.", "english": "I prefer living in the country.", "example": "Miasto mnie męczy, wolę mieszkać na wsi.", "exampleTranslation": "Şehir beni yoruyor, köyde yaşamayı tercih ederim."},
+    {"code": "b1-zycie-toczy-sie-szybko", "type": "EXPRESSION", "polish": "Życie toczy się szybko.", "turkish": "Hayat hızlı akıyor.", "english": "Life moves fast.", "example": "W stolicy życie toczy się szybko.", "exampleTranslation": "Başkentte hayat hızlı akıyor."}
+  ]
+}

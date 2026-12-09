@@ -1,0 +1,22 @@
+{
+  "code": "a1-30-classroom",
+  "level": "A1",
+  "sequence": 30,
+  "topic": "EDUCATION",
+  "title": "Sınıfta",
+  "items": [
+    {"code": "a1-szkola", "type": "WORD", "partOfSpeech": "NOUN", "polish": "szkoła", "turkish": "okul", "english": "school", "pronunciation": "şkowa", "example": "Moja szkoła jest blisko domu.", "exampleTranslation": "Okulum eve yakın.", "gender": "FEMININE", "plural": "szkoły"},
+    {"code": "a1-nauczyciel", "type": "WORD", "partOfSpeech": "NOUN", "polish": "nauczyciel", "turkish": "öğretmen", "english": "teacher", "pronunciation": "nauçıçel", "example": "Nasz nauczyciel mówi bardzo wyraźnie.", "exampleTranslation": "Öğretmenimiz çok anlaşılır konuşuyor.", "usageNote": "Kadın öğretmen \"nauczycielka\"dır.", "gender": "MASCULINE_PERSONAL", "plural": "nauczyciele"},
+    {"code": "a1-uczen", "type": "WORD", "partOfSpeech": "NOUN", "polish": "uczeń", "turkish": "öğrenci (okulda)", "english": "pupil", "pronunciation": "uçen", "example": "W klasie jest dwudziestu uczniów.", "exampleTranslation": "Sınıfta yirmi öğrenci var.", "usageNote": "Kız öğrenci \"uczennica\"dır. Üniversite öğrencisi ise \"student\".", "gender": "MASCULINE_PERSONAL", "plural": "uczniowie"},
+    {"code": "a1-lekcja", "type": "WORD", "partOfSpeech": "NOUN", "polish": "lekcja", "turkish": "ders", "english": "lesson", "pronunciation": "lektsya", "example": "Lekcja zaczyna się o ósmej.", "exampleTranslation": "Ders sekizde başlıyor.", "gender": "FEMININE", "plural": "lekcje"},
+    {"code": "a1-ksiazka", "type": "WORD", "partOfSpeech": "NOUN", "polish": "książka", "turkish": "kitap", "english": "book", "pronunciation": "kşonşka", "example": "Pożyczyłem książkę z biblioteki.", "exampleTranslation": "Kütüphaneden bir kitap ödünç aldım.", "gender": "FEMININE", "plural": "książki"},
+    {"code": "a1-zeszyt", "type": "WORD", "partOfSpeech": "NOUN", "polish": "zeszyt", "turkish": "defter", "english": "exercise book", "pronunciation": "zeşıt", "example": "Zapisz nowe słowa w zeszycie.", "exampleTranslation": "Yeni kelimeleri deftere yaz.", "gender": "MASCULINE_INANIMATE", "plural": "zeszyty"},
+    {"code": "a1-dlugopis", "type": "WORD", "partOfSpeech": "NOUN", "polish": "długopis", "turkish": "tükenmez kalem", "english": "pen", "pronunciation": "dwugopis", "example": "Możesz pożyczyć mi długopis?", "exampleTranslation": "Bana bir kalem ödünç verebilir misin?", "gender": "MASCULINE_INANIMATE", "plural": "długopisy"},
+    {"code": "a1-slowo", "type": "WORD", "partOfSpeech": "NOUN", "polish": "słowo", "turkish": "kelime; söz", "english": "word", "pronunciation": "swovo", "example": "Nie znam tego słowa.", "exampleTranslation": "Bu kelimeyi bilmiyorum.", "gender": "NEUTER", "plural": "słowa"},
+    {"code": "a1-pytanie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "pytanie", "turkish": "soru", "english": "question", "pronunciation": "pıtanye", "example": "Czy mogę zadać pytanie?", "exampleTranslation": "Bir soru sorabilir miyim?", "gender": "NEUTER", "plural": "pytania"},
+    {"code": "a1-czytac", "type": "WORD", "partOfSpeech": "VERB", "polish": "czytać", "turkish": "okumak", "english": "to read", "pronunciation": "çıtaç", "example": "Wieczorem czytam dzieciom bajki.", "exampleTranslation": "Akşamları çocuklara masal okurum.", "aspect": "IMPERFECTIVE", "aspectPair": "przeczytać", "conjugation": {"tense": "PRESENT", "ja": "czytam", "ty": "czytasz", "onOna": "czyta", "my": "czytamy", "wy": "czytacie", "oni": "czytają", "pastMasculine": "czytał", "pastFeminine": "czytała", "imperative": "czytaj"}},
+    {"code": "a1-nie-rozumiem", "type": "EXPRESSION", "polish": "Nie rozumiem.", "turkish": "Anlamıyorum.", "english": "I don't understand.", "pronunciation": "nye rozumyem", "example": "Przepraszam, nie rozumiem. Może pan powtórzyć?", "exampleTranslation": "Affedersiniz, anlamıyorum. Tekrar eder misiniz?"},
+    {"code": "a1-co-znaczy-to-slowo", "type": "EXPRESSION", "polish": "Co znaczy to słowo?", "turkish": "Bu kelime ne demek?", "english": "What does this word mean?", "pronunciation": "tso znaçı to swovo", "example": "Co znaczy to słowo? – „Okno” to po turecku „pencere”.", "exampleTranslation": "Bu kelime ne demek? – \"Okno\" Türkçede \"pencere\" demek."},
+    {"code": "a1-jak-sie-to-pisze", "type": "EXPRESSION", "polish": "Jak się to pisze?", "turkish": "Bu nasıl yazılır?", "english": "How do you spell it?", "pronunciation": "yak şe to pişe", "example": "Jak się to pisze? – Przez „ó”.", "exampleTranslation": "Bu nasıl yazılır? – \"ó\" ile."}
+  ]
+}

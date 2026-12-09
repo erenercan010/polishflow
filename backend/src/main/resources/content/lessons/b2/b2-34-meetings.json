@@ -1,0 +1,21 @@
+{
+  "code": "b2-34-meetings",
+  "level": "B2",
+  "sequence": 34,
+  "topic": "WORK",
+  "title": "Toplantı yönetimi",
+  "items": [
+    {"code": "b2-porzadek-obrad", "type": "WORD", "partOfSpeech": "NOUN", "polish": "porządek obrad", "turkish": "gündem", "english": "agenda", "example": "Pierwszy punkt porządku obrad to budżet.", "exampleTranslation": "Gündemin ilk maddesi bütçe.", "gender": "MASCULINE_INANIMATE", "plural": "porządki obrad"},
+    {"code": "b2-protokol", "type": "WORD", "partOfSpeech": "NOUN", "polish": "protokół", "turkish": "tutanak; protokol", "english": "minutes; protocol", "example": "Kto dziś pisze protokół?", "exampleTranslation": "Bugün tutanağı kim yazıyor?", "gender": "MASCULINE_INANIMATE", "plural": "protokoły"},
+    {"code": "b2-glosowanie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "głosowanie", "turkish": "oylama", "english": "vote", "example": "Wynik głosowania był jednogłośny.", "exampleTranslation": "Oylama sonucu oybirliğiyle çıktı.", "gender": "NEUTER", "plural": "głosowania"},
+    {"code": "b2-burza-mozgow", "type": "WORD", "partOfSpeech": "NOUN", "polish": "burza mózgów", "turkish": "beyin fırtınası", "english": "brainstorming", "example": "Zróbmy burzę mózgów na temat kampanii.", "exampleTranslation": "Kampanya hakkında beyin fırtınası yapalım.", "gender": "FEMININE", "plural": "burze mózgów"},
+    {"code": "b2-podsumowanie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "podsumowanie", "turkish": "özet, değerlendirme", "english": "summary", "example": "Na koniec krótkie podsumowanie.", "exampleTranslation": "Son olarak kısa bir özet.", "gender": "NEUTER", "plural": "podsumowania"},
+    {"code": "b2-ustalenia", "type": "WORD", "partOfSpeech": "NOUN", "polish": "ustalenia", "turkish": "kararlar, varılan sonuçlar", "english": "findings, arrangements", "example": "Prześlę wszystkim ustalenia ze spotkania.", "exampleTranslation": "Toplantıda alınan kararları herkese göndereceğim.", "gender": "PLURAL_ONLY"},
+    {"code": "b2-moderator", "type": "WORD", "partOfSpeech": "NOUN", "polish": "moderator", "turkish": "moderatör", "english": "moderator", "example": "Moderator udzielił głosu kolejnej osobie.", "exampleTranslation": "Moderatör sözü bir sonraki kişiye verdi.", "gender": "MASCULINE_PERSONAL", "plural": "moderatorzy"},
+    {"code": "b2-punkt", "type": "WORD", "partOfSpeech": "NOUN", "polish": "punkt", "turkish": "madde; nokta; puan", "english": "item; point", "example": "Przejdźmy do następnego punktu.", "exampleTranslation": "Bir sonraki maddeye geçelim.", "gender": "MASCULINE_INANIMATE", "plural": "punkty"},
+    {"code": "b2-przedyskutowac", "type": "WORD", "partOfSpeech": "VERB", "polish": "przedyskutować", "turkish": "enine boyuna konuşmak", "english": "to discuss", "example": "Musimy to jeszcze przedyskutować z zespołem.", "exampleTranslation": "Bunu ekiple bir daha konuşmamız gerekiyor.", "aspect": "PERFECTIVE", "aspectPair": "dyskutować", "conjugation": {"tense": "FUTURE", "ja": "przedyskutuję", "ty": "przedyskutujesz", "onOna": "przedyskutuje", "my": "przedyskutujemy", "wy": "przedyskutujecie", "oni": "przedyskutują", "pastMasculine": "przedyskutował", "pastFeminine": "przedyskutowała", "imperative": "przedyskutuj"}},
+    {"code": "b2-oddaje-glos", "type": "EXPRESSION", "polish": "Oddaję głos…", "turkish": "Sözü …'e veriyorum.", "english": "I'll hand over to…", "example": "Dziękuję, a teraz oddaję głos Annie.", "exampleTranslation": "Teşekkürler, şimdi sözü Anna'ya veriyorum."},
+    {"code": "b2-wracajac-do-tematu", "type": "EXPRESSION", "polish": "Wracając do tematu", "turkish": "konuya dönecek olursak", "english": "coming back to the topic", "example": "Wracając do tematu: kiedy zaczynamy?", "exampleTranslation": "Konuya dönecek olursak: ne zaman başlıyoruz?"},
+    {"code": "b2-czy-sa-jakies-pytania", "type": "EXPRESSION", "polish": "Czy są jakieś pytania?", "turkish": "Sorusu olan var mı?", "english": "Are there any questions?", "example": "To wszystko z mojej strony. Czy są jakieś pytania?", "exampleTranslation": "Benden bu kadar. Sorusu olan var mı?"}
+  ]
+}

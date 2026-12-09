@@ -1,0 +1,21 @@
+{
+  "code": "b2-42-humour-and-idioms",
+  "level": "B2",
+  "sequence": 42,
+  "topic": "EVERYDAY_CONVERSATION",
+  "title": "Mizah ve deyimler",
+  "items": [
+    {"code": "b2-ironia", "type": "WORD", "partOfSpeech": "NOUN", "polish": "ironia", "turkish": "ironi", "english": "irony", "example": "Nie wyczuł ironii w moim głosie.", "exampleTranslation": "Sesimdeki ironiyi sezmedi.", "gender": "FEMININE"},
+    {"code": "b2-sarkazm", "type": "WORD", "partOfSpeech": "NOUN", "polish": "sarkazm", "turkish": "iğneleme, alay", "english": "sarcasm", "example": "Jego sarkazm bywa męczący.", "exampleTranslation": "Onun alaycılığı bazen yorucu oluyor.", "gender": "MASCULINE_INANIMATE"},
+    {"code": "b2-dowcip", "type": "WORD", "partOfSpeech": "NOUN", "polish": "dowcip", "turkish": "fıkra; espri", "english": "joke", "example": "Opowiedz jakiś dowcip!", "exampleTranslation": "Bir fıkra anlat!", "gender": "MASCULINE_INANIMATE", "plural": "dowcipy"},
+    {"code": "b2-anegdota", "type": "WORD", "partOfSpeech": "NOUN", "polish": "anegdota", "turkish": "anekdot", "english": "anecdote", "example": "Profesor zawsze zaczyna od anegdoty.", "exampleTranslation": "Profesör her zaman bir anekdotla başlar.", "gender": "FEMININE", "plural": "anegdoty"},
+    {"code": "b2-puenta", "type": "WORD", "partOfSpeech": "NOUN", "polish": "puenta", "turkish": "fıkranın can alıcı noktası", "english": "punchline", "example": "Nie zrozumiałem puenty.", "exampleTranslation": "Fıkranın esprisini anlamadım.", "gender": "FEMININE", "plural": "puenty"},
+    {"code": "b2-dowcipny", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "dowcipny", "turkish": "esprili", "english": "witty", "example": "To bardzo dowcipny człowiek.", "exampleTranslation": "Çok esprili bir insan."},
+    {"code": "b2-ironiczny", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "ironiczny", "turkish": "ironik", "english": "ironic", "example": "Powiedział to ironicznym tonem.", "exampleTranslation": "Bunu ironik bir tonla söyledi."},
+    {"code": "b2-miec-muchy-w-nosie", "type": "EXPRESSION", "polish": "Mieć muchy w nosie", "turkish": "keyifsiz, huysuz olmak", "english": "to be in a huff", "example": "Szef ma dziś muchy w nosie, nie pytaj go o urlop.", "exampleTranslation": "Patron bugün huysuz, ona izni sorma."},
+    {"code": "b2-jak-slon-w-skladzie-porcelany", "type": "EXPRESSION", "polish": "Jak słoń w składzie porcelany", "turkish": "züccaciye dükkânındaki fil gibi", "english": "like a bull in a china shop", "example": "Wszedł do kuchni jak słoń w składzie porcelany.", "exampleTranslation": "Mutfağa züccaciye dükkânındaki fil gibi girdi."},
+    {"code": "b2-robic-z-igly-widly", "type": "EXPRESSION", "polish": "Robić z igły widły", "turkish": "pireyi deve yapmak", "english": "to make a mountain out of a molehill", "example": "Nie rób z igły wideł, to drobiazg.", "exampleTranslation": "Pireyi deve yapma, önemsiz bir şey."},
+    {"code": "b2-wiedziec-co-w-trawie-piszczy", "type": "EXPRESSION", "polish": "Wiedzieć, co w trawie piszczy", "turkish": "olup biteni bilmek", "english": "to know what's going on", "example": "Sąsiadka zawsze wie, co w trawie piszczy.", "exampleTranslation": "Komşu her zaman olup biteni bilir."},
+    {"code": "b2-nie-moj-cyrk-nie-moje-malpy", "type": "EXPRESSION", "polish": "Nie mój cyrk, nie moje małpy.", "turkish": "Benim sorunum değil.", "english": "Not my circus, not my monkeys.", "example": "Kłócą się? Nie mój cyrk, nie moje małpy.", "exampleTranslation": "Kavga mı ediyorlar? Benim sorunum değil."}
+  ]
+}

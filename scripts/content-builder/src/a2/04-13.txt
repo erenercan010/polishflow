@@ -1,0 +1,139 @@
+L 4 | MEETING_PEOPLE | Kendinden bahsetmek | about-me
+W VERB | pochodzić | -li olmak, kökenli olmak | to come from | Pochodzę z małego miasta na wschodzie Turcji. | Türkiye'nin doğusundaki küçük bir şehirdenim. | ipf::pochodzę,pochodzisz,pochodzi,pochodzimy,pochodzicie,pochodzą:pochodził,pochodziła:
+W VERB | urodzić się | doğmak | to be born | Urodziłam się w Izmirze w 1995 roku. | 1995'te İzmir'de doğdum. | pf:rodzić się:urodzę się,urodzisz się,urodzi się,urodzimy się,urodzicie się,urodzą się:urodził się,urodziła się:
+W NOUN | wiek | yaş; yüzyıl | age; century | W moim wieku trudno zmienić zawód. | Benim yaşımda meslek değiştirmek zor. | mi:wieki
+W NOUN | zawód | meslek | profession | Z zawodu jestem inżynierem. | Meslek olarak mühendisim. | mi:zawody | "zawód" aynı zamanda hayal kırıklığı demektir: sprawić komuś zawód.
+W NOUN | cudzoziemiec | yabancı (kişi) | foreigner | W naszej firmie pracuje wielu cudzoziemców. | Şirketimizde birçok yabancı çalışıyor. | mp:cudzoziemcy | Kadın için "cudzoziemka" kullanılır. Günlük dilde "obcokrajowiec" da denir.
+W NOUN | stan cywilny | medeni hâl | marital status | W formularzu trzeba podać stan cywilny. | Formda medeni hâli belirtmek gerekiyor. | mi:
+W ADJECTIVE | wolny | boş; serbest; bekâr; yavaş | free; vacant; single; slow | Przepraszam, czy to miejsce jest wolne? | Affedersiniz, bu yer boş mu? | - | Bağlama göre anlamı değişir: wolny czas (boş zaman), wolny pokój (boş oda), jestem wolny (bekârım).
+W NOUN | zainteresowanie | ilgi; ilgi alanı | interest | Moje zainteresowania to historia i podróże. | İlgi alanlarım tarih ve seyahat. | n:zainteresowania
+E | Od jak dawna mieszkasz w Polsce? | Ne zamandır Polonya'da yaşıyorsun? | How long have you lived in Poland? | Od jak dawna mieszkasz w Polsce? – Od dwóch lat. | Ne zamandır Polonya'da yaşıyorsun? – İki yıldır.
+E | Przyjechałem tu do pracy. | Buraya çalışmak için geldim. (erkek) | I came here to work. | Przyjechałem tu do pracy pięć lat temu i zostałem. | Beş yıl önce buraya çalışmak için geldim ve kaldım. | Kadınlar "Przyjechałam" der.
+E | Czym się interesujesz? | Neyle ilgileniyorsun? | What are you interested in? | Czym się interesujesz? – Fotografią i podróżami. | Nelerle ilgileniyorsun? – Fotoğrafçılık ve seyahatle. | Cevapta isim -ą/-em ekini alır (narzędnik): interesuję się sportem.
+E | Opowiedz mi coś o sobie. | Bana biraz kendinden bahset. | Tell me something about yourself. | Opowiedz mi coś o sobie. Skąd pochodzisz? | Bana biraz kendinden bahset. Nerelisin?
+
+L 5 | FAMILY | İlişkiler ve evlilik | relationships
+W NOUN | para | çift | couple, pair | Są bardzo szczęśliwą parą. | Çok mutlu bir çiftler. | f:pary
+W NOUN | ślub | nikâh, düğün töreni | wedding ceremony | Ślub odbędzie się w czerwcu. | Nikâh haziranda olacak. | mi:śluby | "brać ślub" evlenmek demektir.
+W NOUN | narzeczony | nişanlı (erkek) | fiancé | Mój narzeczony jest Polakiem. | Nişanlım Polonyalı. | mp:narzeczeni | Kadın nişanlı "narzeczona"dır.
+W NOUN | chłopak | erkek arkadaş; delikanlı | boyfriend; boy | Ola ma nowego chłopaka. | Ola'nın yeni bir erkek arkadaşı var. | mp:chłopcy
+W NOUN | dziewczyna | kız; kız arkadaş | girl; girlfriend | Moja dziewczyna studiuje prawo. | Kız arkadaşım hukuk okuyor. | f:dziewczyny
+W NOUN | wnuk | torun (erkek) | grandson | Dziadek bawi się z wnukiem w ogrodzie. | Dede bahçede torunuyla oynuyor. | mp:wnukowie | Kız torun "wnuczka"dır. Torunlar topluca "wnuki" diye de anılır.
+W NOUN | kuzyn | kuzen (erkek) | cousin | Mój kuzyn mieszka w Niemczech. | Kuzenim Almanya'da yaşıyor. | mp:kuzyni | Kadın kuzen "kuzynka"dır.
+W VERB | rozwieść się | boşanmak | to get divorced | Rodzice mojego kolegi rozwiedli się w zeszłym roku. | Arkadaşımın annesiyle babası geçen yıl boşandı. | pf:rozwodzić się:rozwiodę się,rozwiedziesz się,rozwiedzie się,rozwiedziemy się,rozwiedziecie się,rozwiodą się:rozwiódł się,rozwiodła się:
+E | Bierzemy ślub w maju. | Mayısta evleniyoruz. | We're getting married in May. | Mamy wspaniałą wiadomość: bierzemy ślub w maju! | Harika bir haberimiz var: mayısta evleniyoruz!
+E | Jesteśmy razem od trzech lat. | Üç yıldır birlikteyiz. | We've been together for three years. | Poznaliśmy się na studiach i jesteśmy razem od trzech lat. | Üniversitede tanıştık ve üç yıldır birlikteyiz.
+E | Jestem podobny do ojca. | Babama benziyorum. (erkek) | I look like my father. | Wszyscy mówią, że jestem podobny do ojca. | Herkes babama benzediğimi söylüyor. | Kadınlar "Jestem podobna do…" der.
+E | Dobrze się dogadujemy. | İyi anlaşıyoruz. | We get on well. | Z teściową dobrze się dogadujemy. | Kayınvalidemle iyi anlaşıyoruz.
+
+L 6 | HOME | Evcil hayvanlar | pets
+W NOUN | pies | köpek | dog | Codziennie wychodzę z psem na spacer. | Her gün köpekle yürüyüşe çıkıyorum. | ma:psy
+W NOUN | kot | kedi | cat | Nasz kot śpi prawie cały dzień. | Kedimiz neredeyse bütün gün uyuyor. | ma:koty
+W NOUN | zwierzę | hayvan | animal | Czy w tym mieszkaniu można mieć zwierzęta? | Bu dairede hayvan beslemek serbest mi? | n:zwierzęta
+W NOUN | ptak | kuş | bird | Rano słyszę ptaki za oknem. | Sabahları pencerenin dışında kuşları duyuyorum. | ma:ptaki
+W NOUN | chomik | hamster | hamster | Dzieci dostały chomika na urodziny. | Çocuklara doğum günlerinde hamster hediye edildi. | ma:chomiki
+W NOUN | weterynarz | veteriner | vet | Pies jest chory, musimy iść do weterynarza. | Köpek hasta, veterinere gitmemiz lazım. | mp:weterynarze
+W VERB | karmić | beslemek, yem vermek | to feed | Kto dziś karmi kota? | Bugün kediyi kim besliyor? | ipf:nakarmić:karmię,karmisz,karmi,karmimy,karmicie,karmią:karmił,karmiła:karm
+W NOUN | smycz | tasma | lead, leash | W parku pies musi być na smyczy. | Parkta köpek tasmalı olmalı. | f:smycze
+E | Mam psa. | Bir köpeğim var. | I have a dog. | Mam psa i dwa koty. | Bir köpeğim ve iki kedim var. | Canlı eril isimler belirtme hâlinde -a eki alır: mam psa, mam kota.
+E | Czy on gryzie? | Isırır mı? | Does he bite? | Ładny pies! Czy on gryzie? – Nie, jest bardzo łagodny. | Güzel köpek! Isırır mı? – Hayır, çok uysal.
+E | Uwaga, zły pies! | Dikkat, köpek var! | Beware of the dog! | Na bramie wisi tabliczka: „Uwaga, zły pies!”. | Kapıda bir tabela asılı: "Dikkat, köpek var!"
+E | Wyprowadzam psa. | Köpeği gezdiriyorum. | I'm walking the dog. | Zadzwonię za chwilę, teraz wyprowadzam psa. | Birazdan ararım, şu an köpeği gezdiriyorum.
+
+L 7 | HOME | Ev işleri | housework
+W VERB | sprzątać | toplamak, temizlemek | to tidy up, to clean | W sobotę zawsze sprzątamy całe mieszkanie. | Cumartesi hep bütün evi temizleriz. | ipf:posprzątać:sprzątam,sprzątasz,sprząta,sprzątamy,sprzątacie,sprzątają:sprzątał,sprzątała:sprzątaj
+W VERB | prać | (çamaşır) yıkamak | to do the laundry | Piorę ubrania raz w tygodniu. | Giysileri haftada bir yıkarım. | ipf:wyprać:piorę,pierzesz,pierze,pierzemy,pierzecie,piorą:prał,prała:pierz
+W VERB | zmywać | bulaşık yıkamak | to wash up | Ty gotujesz, a ja zmywam. | Sen yemek yap, ben bulaşık yıkarım. | ipf:zmyć:zmywam,zmywasz,zmywa,zmywamy,zmywacie,zmywają:zmywał,zmywała:zmywaj | Tam hâli "zmywać naczynia"dır (kapları yıkamak).
+W VERB | odkurzać | elektrikli süpürgeyle temizlemek | to vacuum | Odkurzam pokój dwa razy w tygodniu. | Odayı haftada iki kez süpürürüm. | ipf:odkurzyć:odkurzam,odkurzasz,odkurza,odkurzamy,odkurzacie,odkurzają:odkurzał,odkurzała:odkurzaj
+W NOUN | śmieci | çöp | rubbish | Śmieci wyrzucamy do różnych pojemników. | Çöpleri farklı konteynerlere atıyoruz. | pt: | Polonya'da çöp ayrıştırılır: papier (kâğıt), plastik, szkło (cam), bio (organik).
+W NOUN | pralka | çamaşır makinesi | washing machine | Pralka znowu się zepsuła. | Çamaşır makinesi yine bozuldu. | f:pralki
+W NOUN | zmywarka | bulaşık makinesi | dishwasher | Włóż talerze do zmywarki. | Tabakları bulaşık makinesine koy. | f:zmywarki
+W ADJECTIVE | brudny | kirli | dirty | Twoje buty są całe brudne. | Ayakkabıların baştan aşağı kirli. | -
+W ADJECTIVE | czysty | temiz | clean | Ręczniki są już czyste. | Havlular artık temiz. | -
+E | Wynieś śmieci, proszę. | Çöpü çıkarır mısın lütfen? | Take the rubbish out, please. | Wynieś śmieci, proszę, kosz jest pełny. | Çöpü çıkarır mısın lütfen, kova dolu.
+E | Kto dziś zmywa? | Bugün bulaşığı kim yıkıyor? | Whose turn is it to wash up? | Kto dziś zmywa? – Ty, ja zmywałem wczoraj. | Bugün bulaşığı kim yıkıyor? – Sen, dün ben yıkadım.
+E | Mam bałagan w pokoju. | Odam dağınık. | My room is a mess. | Nie wchodź, mam straszny bałagan w pokoju. | Girme, odam korkunç dağınık.
+
+L 8 | HOME | Banyo ve kişisel bakım | bathroom
+W NOUN | ręcznik | havlu | towel | Czysty ręcznik jest w szafce. | Temiz havlu dolapta. | mi:ręczniki
+W NOUN | mydło | sabun | soap | Skończyło się mydło. | Sabun bitti. | n:mydła
+W NOUN | szampon | şampuan | shampoo | Ten szampon jest dla dzieci. | Bu şampuan çocuklar için. | mi:szampony
+W NOUN | szczoteczka | küçük fırça; diş fırçası | small brush; toothbrush | Zapomniałem szczoteczki do zębów. | Diş fırçamı unuttum. | f:szczoteczki | Diş fırçası tam olarak "szczoteczka do zębów"dür.
+W NOUN | pasta | macun; ezme | paste | Kup pastę do zębów. | Diş macunu al. | f:pasty | Dikkat: Lehçede makarnaya "pasta" değil "makaron" denir.
+W NOUN | prysznic | duş | shower | Biorę prysznic rano i wieczorem. | Sabah ve akşam duş alırım. | mi:prysznice | "brać prysznic" duş almak demektir.
+W NOUN | lustro | ayna | mirror | Lustro w łazience jest zaparowane. | Banyodaki ayna buğulanmış. | n:lustra
+W VERB | czesać się | taranmak | to comb one's hair | Czeszę się przed lustrem. | Aynanın karşısında saçımı tararım. | ipf:uczesać się:czeszę się,czeszesz się,czesze się,czeszemy się,czeszecie się,czeszą się:czesał się,czesała się:czesz się
+W VERB | golić się | tıraş olmak | to shave | Mój mąż goli się codziennie. | Kocam her gün tıraş olur. | ipf:ogolić się:golę się,golisz się,goli się,golimy się,golicie się,golą się:golił się,goliła się:gol się
+E | Czy mogę wziąć prysznic? | Duş alabilir miyim? | Can I take a shower? | Czy mogę wziąć prysznic przed wyjściem? | Çıkmadan önce duş alabilir miyim?
+E | Nie ma ciepłej wody. | Sıcak su yok. | There's no hot water. | Nie ma ciepłej wody, chyba coś się zepsuło. | Sıcak su yok, galiba bir şey bozuldu.
+E | Łazienka jest zajęta. | Banyo dolu. | The bathroom is occupied. | Poczekaj chwilę, łazienka jest zajęta. | Biraz bekle, banyo dolu.
+
+L 9 | HOME | Mutfak eşyaları | kitchen-equipment
+W NOUN | kuchenka | ocak | cooker | Zupa stoi na kuchence. | Çorba ocağın üstünde duruyor. | f:kuchenki | Mikrodalga fırın "kuchenka mikrofalowa"dır.
+W NOUN | piekarnik | fırın | oven | Ciasto piecze się w piekarniku. | Kek fırında pişiyor. | mi:piekarniki
+W NOUN | garnek | tencere | pot | Wlej wodę do dużego garnka. | Büyük tencereye su koy. | mi:garnki
+W NOUN | patelnia | tava | frying pan | Usmaż jajka na patelni. | Yumurtaları tavada kızart. | f:patelnie
+W NOUN | czajnik | su ısıtıcısı, çaydanlık | kettle | Włącz czajnik, zrobię herbatę. | Su ısıtıcısını aç, çay yapacağım. | mi:czajniki
+W NOUN | łyżka | kaşık | spoon | Potrzebuję łyżki do zupy. | Çorba için bir kaşığa ihtiyacım var. | f:łyżki
+W NOUN | widelec | çatal | fork | Brakuje jednego widelca. | Bir çatal eksik. | mi:widelce
+W NOUN | szklanka | bardak | glass | Poproszę szklankę wody. | Bir bardak su lütfen. | f:szklanki
+W NOUN | kubek | kupa | mug | To jest mój ulubiony kubek. | Bu benim en sevdiğim kupa. | mi:kubki
+E | Nakryj do stołu. | Sofrayı kur. | Lay the table. | Nakryj do stołu, obiad jest prawie gotowy. | Sofrayı kur, yemek neredeyse hazır.
+E | Uważaj, gorące! | Dikkat, sıcak! | Careful, it's hot! | Uważaj, gorące! Nie dotykaj garnka. | Dikkat, sıcak! Tencereye dokunma.
+E | Woda się gotuje. | Su kaynıyor. | The water is boiling. | Woda się gotuje, możesz wrzucić makaron. | Su kaynıyor, makarnayı atabilirsin.
+
+L 10 | HOUSING | Bina ve mahalle | neighbourhood
+W NOUN | blok | apartman (blok) | block of flats | Mieszkamy w bloku z lat siedemdziesiątych. | Yetmişlerden kalma bir apartmanda oturuyoruz. | mi:bloki
+W NOUN | winda | asansör | lift | Winda znowu nie działa. | Asansör yine çalışmıyor. | f:windy
+W NOUN | schody | merdiven | stairs | Idę schodami, bo winda jest zepsuta. | Merdivenden çıkıyorum, çünkü asansör bozuk. | pt: | Her zaman çoğuldur.
+W NOUN | piwnica | bodrum, kiler | cellar | Rowery trzymamy w piwnicy. | Bisikletleri bodrumda tutuyoruz. | f:piwnice
+W NOUN | ogród | bahçe | garden | Dziadek uprawia warzywa w ogrodzie. | Dedem bahçede sebze yetiştiriyor. | mi:ogrody
+W NOUN | dzielnica | semt, ilçe | district | To spokojna dzielnica z dużą ilością zieleni. | Burası yeşili bol, sakin bir semt. | f:dzielnice
+W NOUN | osiedle | site, konut bölgesi | housing estate | Na naszym osiedlu jest szkoła i przychodnia. | Sitemizde bir okul ve bir sağlık merkezi var. | n:osiedla
+W NOUN | parking | otopark | car park | Parking pod blokiem jest zawsze pełny. | Apartmanın önündeki otopark hep dolu. | mi:parkingi
+E | Mieszkam na parterze. | Zemin katta oturuyorum. | I live on the ground floor. | Mieszkam na parterze, więc mam mały ogródek. | Zemin katta oturuyorum, bu yüzden küçük bir bahçem var.
+E | Jak się mieszka w tej okolicy? | Bu civarda yaşamak nasıl? | What's it like living around here? | Jak się mieszka w tej okolicy? – Spokojnie, ale daleko do centrum. | Bu civarda yaşamak nasıl? – Sakin ama merkeze uzak.
+E | Sąsiedzi są bardzo głośni. | Komşular çok gürültülü. | The neighbours are very noisy. | Sąsiedzi są bardzo głośni, imprezują co weekend. | Komşular çok gürültülü, her hafta sonu parti yapıyorlar.
+E | Wszystko mam pod ręką. | Her şey elimin altında. | Everything is close at hand. | Sklep, apteka, przystanek – wszystko mam pod ręką. | Market, eczane, durak – her şey elimin altında.
+
+L 11 | FOOD | Yemek tarifi | recipes
+W NOUN | przepis | tarif; yönetmelik | recipe; regulation | Mam świetny przepis na sernik. | Harika bir cheesecake tarifim var. | mi:przepisy | Resmî dilde "przepisy" yönetmelik, kural demektir.
+W VERB | kroić | doğramak, kesmek | to cut, to slice | Kroję warzywa na sałatkę. | Salata için sebzeleri doğruyorum. | ipf:pokroić:kroję,kroisz,kroi,kroimy,kroicie,kroją:kroił,kroiła:krój
+W VERB | smażyć | kızartmak | to fry | Mama smaży naleśniki. | Annem krep yapıyor. | ipf:usmażyć:smażę,smażysz,smaży,smażymy,smażycie,smażą:smażył,smażyła:smaż
+W VERB | piec | (fırında) pişirmek | to bake | W niedzielę zawsze pieczemy ciasto. | Pazar günleri hep kek yaparız. | ipf:upiec:piekę,pieczesz,piecze,pieczemy,pieczecie,pieką:piekł,piekła:piecz | İsim olarak "piec" soba, fırın demektir.
+W VERB | mieszać | karıştırmak | to stir, to mix | Mieszaj sos, żeby się nie przypalił. | Sos dibine tutmasın diye karıştır. | ipf:wymieszać:mieszam,mieszasz,miesza,mieszamy,mieszacie,mieszają:mieszał,mieszała:mieszaj
+W VERB | dodać | eklemek | to add | Dodaj szczyptę soli i trochę pieprzu. | Bir tutam tuz ve biraz karabiber ekle. | pf:dodawać:dodam,dodasz,doda,dodamy,dodacie,dodadzą:dodał,dodała:dodaj
+W NOUN | mąka | un | flour | Potrzebujemy pół kilo mąki. | Yarım kilo una ihtiyacımız var. | f:mąki
+W NOUN | olej | (sıvı) yağ | oil | Rozgrzej olej na patelni. | Tavada yağı ısıt. | mi:oleje
+W NOUN | łyżeczka | çay kaşığı | teaspoon | Dodaj łyżeczkę cukru. | Bir çay kaşığı şeker ekle. | f:łyżeczki
+E | Jak to się robi? | Bu nasıl yapılıyor? | How do you make this? | Te pierogi są pyszne! Jak to się robi? | Bu pierogiler nefis! Nasıl yapılıyor?
+E | Podasz mi przepis? | Tarifini verir misin? | Will you give me the recipe? | Ciasto jest wspaniałe. Podasz mi przepis? | Kek harika. Tarifini verir misin?
+E | Gotowe! | Hazır! | Done! Ready! | Jeszcze pięć minut w piekarniku i gotowe! | Fırında beş dakika daha ve hazır!
+
+L 12 | FOOD | Tatlar | tastes
+W ADJECTIVE | słodki | tatlı | sweet | Ten sok jest za słodki. | Bu meyve suyu fazla tatlı. | -
+W ADJECTIVE | słony | tuzlu | salty | Lubię słone przekąski. | Tuzlu atıştırmalıkları severim. | -
+W ADJECTIVE | kwaśny | ekşi | sour | Cytryna jest bardzo kwaśna. | Limon çok ekşidir. | -
+W ADJECTIVE | gorzki | acı (tat) | bitter | Ta kawa jest bardzo gorzka. | Bu kahve çok acı. | - | Biber gibi yakan acılık için "ostry" kullanılır.
+W ADJECTIVE | pyszny | nefis, çok lezzetli | delicious | Obiad był pyszny, dziękuję! | Yemek nefisti, teşekkürler! | -
+W ADJECTIVE | tłusty | yağlı | fatty, greasy | Staram się nie jeść tłustego jedzenia. | Yağlı yiyecekler yememeye çalışıyorum. | -
+W NOUN | smak | tat, lezzet | taste, flavour | Jaki smak lodów wybierasz? | Dondurmanın hangi tadını seçiyorsun? | mi:smaki
+W VERB | smakować | tadı olmak; (yemek) hoşa gitmek | to taste; to be tasty | Jak ci smakuje zupa? | Çorbayı beğendin mi? | ipf:posmakować:smakuję,smakujesz,smakuje,smakujemy,smakujecie,smakują:smakował,smakowała:smakuj | "Smakuje mi" = (yemek) hoşuma gidiyor. Beğenen kişi -mi/-ci gibi zamirlerle (datif) söylenir.
+W NOUN | przyprawa | baharat | spice | W tej kuchni używa się dużo przypraw. | Bu mutfakta çok baharat kullanılır. | f:przyprawy
+E | Bardzo mi smakowało. | Çok beğendim. (yemeği) | I really enjoyed it. | Dziękuję za obiad, bardzo mi smakowało. | Yemek için teşekkürler, çok beğendim.
+E | Za mało soli. | Tuzu az. | Not enough salt. | Spróbuj sosu. Chyba za mało soli. | Sosun tadına bak. Galiba tuzu az.
+E | Spróbuj! | Tadına bak! | Taste it! | Spróbuj, to polski żurek. | Tadına bak, bu Polonya'nın żurek çorbası.
+
+L 13 | FOOD | Polonya mutfağı | polish-cuisine
+W NOUN | pieróg | pierogi (Polonya mantısı) | dumpling | Pierogi ruskie są z ziemniakami i serem. | Pierogi ruskie patatesli ve peynirlidir. | mi:pierogi | Neredeyse her zaman çoğul kullanılır: pierogi.
+W NOUN | bigos | bigos (lahanalı ve etli yemek) | hunter's stew | Bigos jest najlepszy na drugi dzień. | Bigos en çok ertesi gün lezzetli olur. | mi:bigosy
+W NOUN | żurek | żurek (ekşi çavdar çorbası) | sour rye soup | Na Wielkanoc jemy żurek z jajkiem. | Paskalyada yumurtalı żurek yeriz. | mi:żurki
+W NOUN | kiełbasa | sucuk, sosis | sausage | Na grillu była kiełbasa i kurczak. | Mangalda sucuk ve tavuk vardı. | f:kiełbasy | Polonya'da kiełbasa genellikle domuz etinden yapılır.
+W NOUN | rosół | et suyu çorbası | clear broth | W niedzielę babcia zawsze gotuje rosół. | Pazar günleri büyükannem hep et suyu çorbası pişirir. | mi:rosoły
+W NOUN | kotlet | pirzola, pane et | cutlet | Kotlet schabowy to klasyka polskiej kuchni. | Kotlet schabowy Polonya mutfağının klasiğidir. | mi:kotlety
+W NOUN | naleśnik | krep | pancake, crêpe | Na deser zrobię naleśniki z dżemem. | Tatlı olarak reçelli krep yapacağım. | mi:naleśniki
+W NOUN | placek | yassı kek; mücver | flat cake; fritter | Placki ziemniaczane jem ze śmietaną. | Patates mücverini ekşi kremayla yerim. | mi:placki
+W NOUN | sernik | sernik, peynirli kek | cheesecake | Sernik mojej mamy jest najlepszy. | Annemin sernik'i en iyisidir. | mi:serniki
+E | Co jest typowe dla polskiej kuchni? | Polonya mutfağına özgü olan ne? | What's typical of Polish cuisine? | Co jest typowe dla polskiej kuchni? – Pierogi, bigos i żurek. | Polonya mutfağına özgü olan ne? – Pierogi, bigos ve żurek.
+E | Czy to jest z wieprzowiną? | Bunda domuz eti var mı? | Does this contain pork? | Przepraszam, czy to jest z wieprzowiną? Nie jem wieprzowiny. | Affedersiniz, bunda domuz eti var mı? Domuz eti yemiyorum.
+E | Poproszę jeszcze jedną porcję. | Bir porsiyon daha lütfen. | Another portion, please. | Pyszne! Poproszę jeszcze jedną porcję. | Nefis! Bir porsiyon daha lütfen.

@@ -1,0 +1,21 @@
+{
+  "code": "b2-26-digital-society",
+  "level": "B2",
+  "sequence": 26,
+  "topic": "TECHNOLOGY",
+  "title": "Dijital toplum",
+  "items": [
+    {"code": "b2-cyfryzacja", "type": "WORD", "partOfSpeech": "NOUN", "polish": "cyfryzacja", "turkish": "dijitalleşme", "english": "digitalisation", "example": "Cyfryzacja urzędów ułatwia życie.", "exampleTranslation": "Dairelerin dijitalleşmesi hayatı kolaylaştırıyor.", "gender": "FEMININE"},
+    {"code": "b2-profil-zaufany", "type": "WORD", "partOfSpeech": "NOUN", "polish": "profil zaufany", "turkish": "e-devlet kimliği (Polonya)", "english": "trusted profile (e-ID)", "example": "Wniosek podpisałem profilem zaufanym.", "exampleTranslation": "Başvuruyu e-devlet kimliğimle imzaladım.", "gender": "MASCULINE_INANIMATE", "plural": "profile zaufane"},
+    {"code": "b2-inwigilacja", "type": "WORD", "partOfSpeech": "NOUN", "polish": "inwigilacja", "turkish": "gözetim, fişleme", "english": "surveillance", "example": "Obywatele boją się inwigilacji.", "exampleTranslation": "Vatandaşlar gözetlenmekten korkuyor.", "gender": "FEMININE"},
+    {"code": "b2-wykluczenie-cyfrowe", "type": "WORD", "partOfSpeech": "NOUN", "polish": "wykluczenie cyfrowe", "turkish": "dijital dışlanma", "english": "digital exclusion", "example": "Wielu seniorów dotyka wykluczenie cyfrowe.", "exampleTranslation": "Birçok yaşlı dijital dışlanma yaşıyor.", "gender": "NEUTER"},
+    {"code": "b2-regulacja", "type": "WORD", "partOfSpeech": "NOUN", "polish": "regulacja", "turkish": "düzenleme", "english": "regulation", "example": "Unia przygotowuje regulacje dotyczące AI.", "exampleTranslation": "AB yapay zekâyla ilgili düzenlemeler hazırlıyor.", "gender": "FEMININE", "plural": "regulacje"},
+    {"code": "b2-dezinformator", "type": "WORD", "partOfSpeech": "NOUN", "polish": "dezinformator", "turkish": "dezenformasyon yayan kişi", "english": "spreader of disinformation", "example": "Platformy blokują konta dezinformatorów.", "exampleTranslation": "Platformlar dezenformasyon yayanların hesaplarını engelliyor.", "gender": "MASCULINE_PERSONAL", "plural": "dezinformatorzy"},
+    {"code": "b2-anonimowy", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "anonimowy", "turkish": "anonim", "english": "anonymous", "example": "W sieci nikt nie jest naprawdę anonimowy.", "exampleTranslation": "İnternette kimse gerçekten anonim değildir."},
+    {"code": "b2-slad-cyfrowy", "type": "WORD", "partOfSpeech": "NOUN", "polish": "ślad cyfrowy", "turkish": "dijital ayak izi", "english": "digital footprint", "example": "Każdy z nas zostawia ślad cyfrowy.", "exampleTranslation": "Her birimiz dijital ayak izi bırakıyoruz.", "gender": "MASCULINE_INANIMATE", "plural": "ślady cyfrowe"},
+    {"code": "b2-e-administracja", "type": "WORD", "partOfSpeech": "NOUN", "polish": "e-administracja", "turkish": "e-devlet", "english": "e-government", "example": "E-administracja w Polsce działa coraz lepiej.", "exampleTranslation": "Polonya'da e-devlet giderek daha iyi çalışıyor.", "gender": "FEMININE"},
+    {"code": "b2-zalatwic-sprawe-online", "type": "EXPRESSION", "polish": "Załatwić sprawę online", "turkish": "işi internetten halletmek", "english": "to deal with something online", "example": "Dziś większość spraw załatwisz online.", "exampleTranslation": "Bugün işlerin çoğunu internetten halledebilirsin."},
+    {"code": "b2-higiena-cyfrowa", "type": "EXPRESSION", "polish": "Higiena cyfrowa", "turkish": "dijital hijyen", "english": "digital hygiene", "example": "Higiena cyfrowa to m.in. odpoczynek od ekranu.", "exampleTranslation": "Dijital hijyen, diğer şeylerin yanı sıra ekrandan uzak durmaktır."},
+    {"code": "b2-byc-non-stop-online", "type": "EXPRESSION", "polish": "Być non stop online", "turkish": "sürekli çevrimiçi olmak", "english": "to be online all the time", "example": "Nastolatki są non stop online.", "exampleTranslation": "Ergenler sürekli çevrimiçi."}
+  ]
+}

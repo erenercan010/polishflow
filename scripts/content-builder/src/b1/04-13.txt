@@ -1,0 +1,139 @@
+L 4 | MEETING_PEOPLE | İlişkiler | relationships
+W NOUN | związek | ilişki; birlik | relationship; union | Jesteśmy w związku od trzech lat. | Üç yıldır birlikteyiz. | mi:związki
+W NOUN | małżeństwo | evlilik; evli çift | marriage; married couple | Ich małżeństwo trwa już trzydzieści lat. | Evlilikleri otuz yıldır sürüyor. | n:małżeństwa
+W NOUN | rozwód | boşanma | divorce | Po rozwodzie dzieci zostały z matką. | Boşanmadan sonra çocuklar annesiyle kaldı. | mi:rozwody
+W NOUN | zaufanie | güven | trust | Zaufanie to podstawa każdego związku. | Güven her ilişkinin temelidir. | n:
+W NOUN | kłótnia | kavga, tartışma | argument, quarrel | Mieliśmy wczoraj poważną kłótnię. | Dün ciddi bir kavga ettik. | f:kłótnie
+W VERB | pogodzić się | barışmak | to make up | Po kłótni szybko się pogodziliśmy. | Kavgadan sonra çabucak barıştık. | pf:godzić się:pogodzę się,pogodzisz się,pogodzi się,pogodzimy się,pogodzicie się,pogodzą się:pogodził się,pogodziła się:pogódź się
+W VERB | zakochać się | âşık olmak | to fall in love | Zakochał się w niej od pierwszego wejrzenia. | Ona ilk görüşte âşık oldu. | pf:zakochiwać się:zakocham się,zakochasz się,zakocha się,zakochamy się,zakochacie się,zakochają się:zakochał się,zakochała się:zakochaj się
+W VERB | rozstać się | ayrılmak (çift) | to split up | Rozstali się po pięciu latach. | Beş yıl sonra ayrıldılar. | pf:rozstawać się:rozstanę się,rozstaniesz się,rozstanie się,rozstaniemy się,rozstaniecie się,rozstaną się:rozstał się,rozstała się:rozstań się
+E | Jesteśmy tylko przyjaciółmi. | Sadece arkadaşız. | We're just friends. | To nie mój chłopak, jesteśmy tylko przyjaciółmi. | O benim sevgilim değil, sadece arkadaşız.
+E | Zerwała ze mną. | Benden ayrıldı. (kız) | She broke up with me. | Wczoraj moja dziewczyna zerwała ze mną. | Dün kız arkadaşım benden ayrıldı.
+E | Między nami wszystko skończone. | Aramızda her şey bitti. | It's over between us. | Nie dzwoń więcej, między nami wszystko skończone. | Artık arama, aramızda her şey bitti.
+E | Ona ma kogoś. | Onun birisi var. | She's seeing someone. | Nie zapraszaj Kasi na randkę, ona ma kogoś. | Kasia'ya çıkma teklif etme, onun birisi var.
+
+L 5 | FAMILY | Aile hayatı | family-life
+W VERB | wychowywać | yetiştirmek, büyütmek | to bring up | Sama wychowuje trójkę dzieci. | Üç çocuğu tek başına büyütüyor. | ipf:wychować:wychowuję,wychowujesz,wychowuje,wychowujemy,wychowujecie,wychowują:wychowywał,wychowywała:wychowuj
+W VERB | opiekować się | bakmak, ilgilenmek | to look after | Opiekuję się chorą mamą. | Hasta anneme bakıyorum. | ipf:zaopiekować się:opiekuję się,opiekujesz się,opiekuje się,opiekujemy się,opiekujecie się,opiekują się:opiekował się,opiekowała się:opiekuj się
+W NOUN | ciąża | hamilelik | pregnancy | Moja siostra jest w ciąży. | Kız kardeşim hamile. | f:ciąże
+W VERB | urodzić | doğurmak | to give birth | Żona urodziła zdrowego syna. | Eşim sağlıklı bir oğlan doğurdu. | pf:rodzić:urodzę,urodzisz,urodzi,urodzimy,urodzicie,urodzą:urodził,urodziła:urodź | "urodzić się" doğmak demektir: Urodziłem się w Ankarze.
+W NOUN | niania | dadı, bebek bakıcısı | nanny, babysitter | W piątki z dziećmi zostaje niania. | Cuma günleri çocuklarla dadı kalıyor. | f:nianie
+W NOUN | emeryt | emekli | pensioner | Dziadek jest emerytem od dziesięciu lat. | Dedem on yıldır emekli. | mp:emeryci | Kadın emekli "emerytka"dır.
+W NOUN | pokolenie | kuşak, nesil | generation | W naszym domu mieszkają trzy pokolenia. | Evimizde üç kuşak yaşıyor. | n:pokolenia
+W ADJECTIVE | samotny | yalnız; bekâr | lonely; single | Od śmierci żony dziadek czuje się samotny. | Karısı öldüğünden beri dedem kendini yalnız hissediyor. | -
+W NOUN | dzieciństwo | çocukluk | childhood | Dzieciństwo spędziłem na wsi. | Çocukluğum köyde geçti. | n:
+E | Jest podobny do ojca. | Babasına benziyor. | He looks like his father. | Twój syn jest bardzo podobny do ojca. | Oğlun babasına çok benziyor.
+E | Spodziewamy się dziecka. | Bebek bekliyoruz. | We're expecting a baby. | Mamy dobrą wiadomość: spodziewamy się dziecka! | İyi bir haberimiz var: bebek bekliyoruz!
+E | To rodzinne. | Ailede var. (kalıtsal) | It runs in the family. | Wszyscy mamy kręcone włosy, to rodzinne. | Hepimizin saçı kıvırcık, bu ailede var.
+
+L 6 | HOUSING | Evdeki arızalar | home-repairs
+W NOUN | awaria | arıza | breakdown, failure | Z powodu awarii nie ma wody. | Arıza yüzünden su yok. | f:awarie
+W NOUN | hydraulik | tesisatçı | plumber | Hydraulik przyjdzie jutro rano. | Tesisatçı yarın sabah gelecek. | mp:hydraulicy
+W NOUN | elektryk | elektrikçi | electrician | Trzeba wezwać elektryka. | Elektrikçi çağırmak lazım. | mp:elektrycy
+W VERB | cieknąć | damlamak, sızdırmak | to leak, to drip | Z kranu cieknie woda. | Musluktan su damlıyor. | ipf::cieknę,ciekniesz,cieknie,ciekniemy,ciekniecie,ciekną:ciekł,ciekła:
+W NOUN | usterka | arıza, kusur | fault, defect | Proszę zgłosić usterkę administratorowi. | Lütfen arızayı yöneticiye bildirin. | f:usterki
+W NOUN | ogrzewanie | ısıtma, kalorifer | heating | Ogrzewanie nie działa od wczoraj. | Kalorifer dünden beri çalışmıyor. | n:
+W NOUN | administracja | (bina) yönetim; idare | building management; administration | Zadzwoń do administracji budynku. | Bina yönetimini ara. | f:administracje
+W NOUN | gniazdko | priz | socket | Gniazdko w kuchni iskrzy. | Mutfaktaki priz kıvılcım çıkarıyor. | n:gniazdka
+W NOUN | rura | boru | pipe | W nocy pękła rura w łazience. | Gece banyoda boru patladı. | f:rury
+E | Coś się zepsuło. | Bir şey bozuldu. | Something has broken. | Coś się zepsuło w lodówce, w ogóle nie chłodzi. | Buzdolabında bir şey bozuldu, hiç soğutmuyor.
+E | Sąsiad nas zalał. | Komşu evimizi su bastırdı. | The neighbour flooded our flat. | Sąsiad nas zalał, cały sufit jest mokry. | Üst komşu evimizi su bastırdı, bütün tavan ıslak.
+E | Wywaliło korki. | Sigortalar attı. | The fuses have blown. | Włączyłem czajnik i wywaliło korki. | Su ısıtıcısını açtım ve sigortalar attı. | Günlük konuşma dilidir.
+
+L 7 | HEALTH | Hastalık ve tedavi | treatment
+W NOUN | objaw | belirti | symptom | Jakie ma pan objawy? | Belirtileriniz neler? | mi:objawy
+W NOUN | leczenie | tedavi | treatment | Leczenie potrwa dwa tygodnie. | Tedavi iki hafta sürecek. | n:leczenia
+W NOUN | zastrzyk | iğne, enjeksiyon | injection | Pielęgniarka zrobiła mi zastrzyk. | Hemşire bana iğne yaptı. | mi:zastrzyki
+W NOUN | operacja | ameliyat; işlem | operation, surgery | Operacja przebiegła bez komplikacji. | Ameliyat sorunsuz geçti. | f:operacje
+W NOUN | zapalenie | iltihap | inflammation | Lekarz stwierdził zapalenie płuc. | Doktor zatürre teşhisi koydu. | n:zapalenia | "zapalenie płuc" zatürre, "zapalenie gardła" boğaz iltihabıdır.
+W NOUN | antybiotyk | antibiyotik | antibiotic | Musisz brać antybiotyk przez tydzień. | Bir hafta antibiyotik kullanman gerekiyor. | mi:antybiotyki
+W VERB | wyzdrowieć | iyileşmek | to recover | Mam nadzieję, że szybko wyzdrowiejesz. | Umarım çabuk iyileşirsin. | pf:zdrowieć:wyzdrowieję,wyzdrowiejesz,wyzdrowieje,wyzdrowiejemy,wyzdrowiejecie,wyzdrowieją:wyzdrowiał,wyzdrowiała:wyzdrowiej
+W NOUN | skierowanie | sevk | referral | Do specjalisty potrzebne jest skierowanie. | Uzmana gitmek için sevk gerekli. | n:skierowania
+W NOUN | specjalista | uzman | specialist | Czekam pół roku na wizytę u specjalisty. | Uzman randevusu için altı ay bekliyorum. | mp:specjaliści
+E | Szybkiego powrotu do zdrowia! | Geçmiş olsun! | Get well soon! | Słyszałem, że jesteś chory. Szybkiego powrotu do zdrowia! | Hasta olduğunu duydum. Geçmiş olsun!
+E | Czuję się już lepiej. | Artık daha iyi hissediyorum. | I feel better now. | Dziękuję, czuję się już lepiej. | Teşekkürler, artık daha iyi hissediyorum.
+E | Mam wysoką gorączkę. | Ateşim yüksek. | I have a high temperature. | Od wczoraj mam wysoką gorączkę i dreszcze. | Dünden beri ateşim yüksek ve titriyorum.
+
+L 8 | HEALTH | Ruh sağlığı | wellbeing
+W NOUN | samopoczucie | kendini hissetme, genel durum | wellbeing, mood | Sport poprawia samopoczucie. | Spor insanı daha iyi hissettirir. | n:
+W NOUN | zmęczenie | yorgunluk | tiredness | Ze zmęczenia zasnąłem w autobusie. | Yorgunluktan otobüste uyuyakaldım. | n:
+W NOUN | bezsenność | uykusuzluk | insomnia | Od miesięcy cierpię na bezsenność. | Aylardır uykusuzluk çekiyorum. | f:
+W NOUN | depresja | depresyon | depression | Depresja to poważna choroba. | Depresyon ciddi bir hastalıktır. | f:depresje
+W NOUN | psycholog | psikolog | psychologist | Rozmowa z psychologiem bardzo mi pomogła. | Psikologla konuşmak bana çok yardımcı oldu. | mp:psycholodzy
+W ADJECTIVE | wypoczęty | dinlenmiş | rested | Po urlopie jestem wypoczęty i pełen energii. | Tatilden sonra dinlenmiş ve enerji doluyum. | -
+W VERB | martwić się | endişelenmek | to worry | Nie martw się, wszystko będzie dobrze. | Endişelenme, her şey yoluna girecek. | ipf:zmartwić się:martwię się,martwisz się,martwi się,martwimy się,martwicie się,martwią się:martwił się,martwiła się:martw się
+W NOUN | równowaga | denge | balance | Trudno znaleźć równowagę między pracą a życiem prywatnym. | İş ile özel hayat arasında denge kurmak zor. | f:
+E | Jestem wykończony. | Bitkinim. (erkek) | I'm exhausted. | Pracowałem dwanaście godzin, jestem wykończony. | On iki saat çalıştım, bitkinim. | Kadınlar "Jestem wykończona" der.
+E | Muszę odpocząć. | Dinlenmem lazım. | I need a rest. | Nie mam siły, muszę odpocząć. | Hiç gücüm yok, dinlenmem lazım.
+E | Nie mogę zasnąć. | Uyuyamıyorum. | I can't fall asleep. | Od kilku dni nie mogę zasnąć przez stres. | Birkaç gündür stres yüzünden uyuyamıyorum.
+E | Mam doła. | Moralim bozuk. | I'm feeling down. | Pada od tygodnia i mam doła. | Bir haftadır yağmur yağıyor ve moralim bozuk. | Günlük konuşma dilidir.
+
+L 9 | FOOD | Pişirme teknikleri | cooking-techniques
+W VERB | dusić | buğulamak, az suda pişirmek; boğmak | to stew; to strangle | Duszę mięso z warzywami przez godzinę. | Eti sebzelerle bir saat buğuluyorum. | ipf:udusić:duszę,dusisz,dusi,dusimy,dusicie,duszą:dusił,dusiła:duś
+W VERB | grillować | ızgara yapmak, mangal yapmak | to grill, to barbecue | Latem grillujemy w ogrodzie. | Yazın bahçede mangal yaparız. | ipf::grilluję,grillujesz,grilluje,grillujemy,grillujecie,grillują:grillował,grillowała:grilluj
+W VERB | trzeć | rendelemek; ovmak | to grate; to rub | Trę ser na tarce. | Peyniri rendeliyorum. | ipf:zetrzeć:trę,trzesz,trze,trzemy,trzecie,trą:tarł,tarła:trzyj
+W VERB | obierać | soymak | to peel | Obieram ziemniaki na obiad. | Öğle yemeği için patates soyuyorum. | ipf:obrać:obieram,obierasz,obiera,obieramy,obieracie,obierają:obierał,obierała:obieraj
+W VERB | zagotować | kaynatmak | to bring to the boil | Zagotuj wodę i wrzuć makaron. | Suyu kaynat ve makarnayı at. | pf:gotować:zagotuję,zagotujesz,zagotuje,zagotujemy,zagotujecie,zagotują:zagotował,zagotowała:zagotuj
+W NOUN | składnik | malzeme, bileşen | ingredient | Wszystkie składniki kupiłam na targu. | Bütün malzemeleri pazardan aldım. | mi:składniki
+W NOUN | tarka | rende | grater | Gdzie jest tarka do warzyw? | Sebze rendesi nerede? | f:tarki
+W NOUN | drożdże | maya | yeast | Do pączków potrzebne są drożdże. | Pączki için maya gerekli. | pt:
+W ADJECTIVE | surowy | çiğ; sert, katı | raw; strict | Nie jedz surowego mięsa. | Çiğ et yeme. | -
+E | Do smaku. | Damak tadına göre. | To taste. | Dodaj sól i pieprz do smaku. | Damak tadına göre tuz ve karabiber ekle.
+E | Na małym ogniu. | Kısık ateşte. | On a low heat. | Gotuj sos na małym ogniu przez dziesięć minut. | Sosu kısık ateşte on dakika pişir.
+E | Coś się przypaliło! | Bir şey yanıyor! (yemek) | Something's burning! | Czujesz ten zapach? Coś się przypaliło! | Bu kokuyu alıyor musun? Bir şey yanmış!
+
+L 10 | SHOPPING | Şikâyet ve iade | complaints-and-returns
+W NOUN | wada | kusur | defect | Ta kurtka ma wadę fabryczną. | Bu montta fabrika hatası var. | f:wady
+W NOUN | gwarancja | garanti | warranty | Telefon jest jeszcze na gwarancji. | Telefon hâlâ garantide. | f:gwarancje
+W VERB | odesłać | geri göndermek | to send back | Odesłałem paczkę do sklepu. | Paketi mağazaya geri gönderdim. | pf:odsyłać:odeślę,odeślesz,odeśle,odeślemy,odeślecie,odeślą:odesłał,odesłała:odeślij
+W VERB | wymienić | değiştirmek (başkasıyla) | to exchange | Chciałbym wymienić ten sweter na większy. | Bu kazağı daha büyüğüyle değiştirmek istiyorum. | pf:wymieniać:wymienię,wymienisz,wymieni,wymienimy,wymienicie,wymienią:wymienił,wymieniła:wymień
+W ADJECTIVE | wadliwy | kusurlu | faulty | Dostałem wadliwy produkt. | Kusurlu bir ürün aldım. | -
+W NOUN | obsługa klienta | müşteri hizmetleri | customer service | Zadzwoń do obsługi klienta. | Müşteri hizmetlerini ara. | f:
+W VERB | zwrócić | iade etmek; geri vermek | to return, to give back | Sklep zwrócił mi pieniądze. | Mağaza paramı iade etti. | pf:zwracać:zwrócę,zwrócisz,zwróci,zwrócimy,zwrócicie,zwrócą:zwrócił,zwróciła:zwróć
+W NOUN | rabat | indirim | discount | Dostałam dziesięć procent rabatu. | Yüzde on indirim aldım. | mi:rabaty
+W NOUN | towar | mal, ürün | goods | Towar dostarczymy w ciągu dwóch dni. | Ürünü iki gün içinde teslim edeceğiz. | mi:towary
+E | Chciałbym złożyć reklamację. | Şikâyette bulunmak istiyorum. | I'd like to make a complaint. | Dzień dobry, chciałbym złożyć reklamację, ten telefon nie działa. | İyi günler, şikâyette bulunmak istiyorum, bu telefon çalışmıyor.
+E | Czy mogę dostać zwrot pieniędzy? | Paramı geri alabilir miyim? | Can I get a refund? | Kurtka jest za mała. Czy mogę dostać zwrot pieniędzy? | Mont küçük geldi. Paramı geri alabilir miyim?
+E | To nie moja wina. | Bu benim suçum değil. | It's not my fault. | Ekran pękł sam, to nie moja wina. | Ekran kendi kendine çatladı, bu benim suçum değil.
+
+L 11 | TRAVEL | Seyahat planlama | travel-planning
+W NOUN | schronisko | dağ evi; hayvan barınağı | mountain hostel; animal shelter | W górach nocowaliśmy w schronisku. | Dağlarda dağ evinde kaldık. | n:schroniska
+W NOUN | pole namiotowe | kamp alanı | campsite | Nad jeziorem jest tanie pole namiotowe. | Gölün kenarında ucuz bir kamp alanı var. | n:pola namiotowe
+W NOUN | wyżywienie | yemek (pansiyon) | board, meals | Wybraliśmy hotel z pełnym wyżywieniem. | Tam pansiyon bir otel seçtik. | n:
+W NOUN | ubezpieczenie | sigorta | insurance | Przed wyjazdem wykup ubezpieczenie. | Yola çıkmadan önce sigorta yaptır. | n:ubezpieczenia
+W NOUN | biuro podróży | seyahat acentası | travel agency | Wycieczkę kupiliśmy w biurze podróży. | Turu seyahat acentasından aldık. | n:biura podróży
+W NOUN | wiza | vize | visa | Obywatele Turcji potrzebują wizy do strefy Schengen. | Türkiye vatandaşlarının Schengen bölgesine girmek için vizeye ihtiyacı var. | f:wizy
+W NOUN | cel podróży | seyahat amacı; varış yeri | purpose of travel; destination | Jaki jest cel pana podróży? | Seyahatinizin amacı nedir? | mi:cele podróży
+W ADJECTIVE | egzotyczny | egzotik | exotic | Marzę o egzotycznych wakacjach. | Egzotik bir tatilin hayalini kuruyorum. | -
+W NOUN | wyjazd | yolculuk, gidiş | trip, departure | Przed wyjazdem musimy zrobić zakupy. | Yolculuktan önce alışveriş yapmamız lazım. | mi:wyjazdy
+E | Jedziemy w ciemno. | Plansız gidiyoruz. | We're going without a plan. | Nie mamy rezerwacji, jedziemy w ciemno. | Rezervasyonumuz yok, plansız gidiyoruz.
+E | Wszystko w cenie. | Her şey fiyata dahil. | Everything is included. | Mamy pakiet all inclusive, wszystko w cenie. | Her şey dahil paketimiz var, her şey fiyata dahil.
+E | Jedziemy na tydzień. | Bir haftalığına gidiyoruz. | We're going for a week. | Jedziemy na tydzień nad morze. | Bir haftalığına denize gidiyoruz.
+
+L 12 | TRANSPORT | Şehir trafiği | city-traffic
+W NOUN | objazd | sapma, alternatif güzergâh | detour | Z powodu remontu jest objazd. | Yol çalışması yüzünden sapma var. | mi:objazdy
+W NOUN | fotoradar | hız radarı | speed camera | Na tej drodze stoi fotoradar. | Bu yolda hız radarı var. | mi:fotoradary
+W NOUN | pierwszeństwo | geçiş üstünlüğü; öncelik | right of way; priority | Pieszy na pasach ma pierwszeństwo. | Yaya geçidindeki yayanın geçiş üstünlüğü vardır. | n:
+W NOUN | pieszy | yaya | pedestrian | Kierowca nie zauważył pieszego. | Sürücü yayayı fark etmedi. | mp:piesi
+W NOUN | rowerzysta | bisikletli | cyclist | Rowerzyści powinni jeździć ścieżką rowerową. | Bisikletliler bisiklet yolunu kullanmalı. | mp:rowerzyści
+W NOUN | godziny szczytu | yoğun saatler | rush hour | W godzinach szczytu autobusy są przepełnione. | Yoğun saatlerde otobüsler tıklım tıklım. | pt:
+W VERB | wyprzedzać | sollamak | to overtake | Nie wyprzedzaj na zakręcie! | Virajda sollama! | ipf:wyprzedzić:wyprzedzam,wyprzedzasz,wyprzedza,wyprzedzamy,wyprzedzacie,wyprzedzają:wyprzedzał,wyprzedzała:wyprzedzaj
+W NOUN | strefa płatnego parkowania | ücretli park bölgesi | paid parking zone | W centrum jest strefa płatnego parkowania. | Merkezde ücretli park bölgesi var. | f:strefy płatnego parkowania
+W NOUN | ruch | trafik; hareket | traffic; movement | W piątek po południu jest duży ruch. | Cuma öğleden sonra trafik yoğun. | mi:
+E | Utknąłem w korku. | Trafikte kaldım. (erkek) | I'm stuck in traffic. | Przepraszam, spóźnię się, utknąłem w korku. | Kusura bakma, geç kalacağım, trafikte kaldım. | Kadınlar "Utknęłam w korku" der.
+E | Prawo jazdy i dowód rejestracyjny, proszę. | Ehliyet ve ruhsat lütfen. | Driving licence and registration, please. | Dzień dobry, kontrola drogowa. Prawo jazdy i dowód rejestracyjny, proszę. | İyi günler, trafik kontrolü. Ehliyet ve ruhsat lütfen.
+E | Złapać gumę | lastik patlatmak | to get a flat tyre | W drodze na lotnisko złapaliśmy gumę. | Havaalanına giderken lastiğimiz patladı. | Günlük konuşma dilidir.
+
+L 13 | WORK | Ekip çalışması | teamwork
+W NOUN | zebranie | toplantı | meeting | Zebranie zespołu jest w poniedziałek. | Ekip toplantısı pazartesi. | n:zebrania
+W NOUN | zespół | ekip; grup (müzik) | team; band | Pracuję w małym zespole. | Küçük bir ekipte çalışıyorum. | mi:zespoły
+W NOUN | współpraca | iş birliği | cooperation | Dziękuję za dobrą współpracę. | İyi iş birliği için teşekkürler. | f:
+W NOUN | prezentacja | sunum | presentation | Jutro mam prezentację dla klienta. | Yarın müşteriye sunumum var. | f:prezentacje
+W NOUN | projekt | proje | project | Projekt musi być gotowy do końca roku. | Proje yıl sonuna kadar hazır olmalı. | mi:projekty
+W VERB | przygotować | hazırlamak | to prepare | Przygotuję prezentację na jutro. | Sunumu yarına hazırlayacağım. | pf:przygotowywać:przygotuję,przygotujesz,przygotuje,przygotujemy,przygotujecie,przygotują:przygotował,przygotowała:przygotuj
+W NOUN | współpracownik | iş arkadaşı | co-worker | Moi współpracownicy są bardzo pomocni. | İş arkadaşlarım çok yardımsever. | mp:współpracownicy
+W VERB | ustalić | kararlaştırmak, belirlemek | to agree on, to establish | Musimy ustalić datę spotkania. | Toplantı tarihini belirlememiz lazım. | pf:ustalać:ustalę,ustalisz,ustali,ustalimy,ustalicie,ustalą:ustalił,ustaliła:ustal
+W NOUN | harmonogram | takvim, program | schedule | Harmonogram projektu jest bardzo napięty. | Projenin takvimi çok sıkışık. | mi:harmonogramy
+E | Kto się tym zajmie? | Bununla kim ilgilenecek? | Who will deal with this? | Mamy nowe zlecenie. Kto się tym zajmie? | Yeni bir siparişimiz var. Bununla kim ilgilenecek?
+E | Wróćmy do tematu. | Konuya dönelim. | Let's get back to the point. | Wróćmy do tematu, mamy mało czasu. | Konuya dönelim, vaktimiz az.
+E | Jesteśmy w kontakcie. | Haberleşiriz. | We'll be in touch. | Dziękuję za spotkanie, jesteśmy w kontakcie. | Görüşme için teşekkürler, haberleşiriz.

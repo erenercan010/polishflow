@@ -1,0 +1,21 @@
+{
+  "code": "b2-68-spa-and-wellness",
+  "level": "B2",
+  "sequence": 68,
+  "topic": "HEALTH",
+  "title": "Kür ve dinlenme",
+  "items": [
+    {"code": "b2-uzdrowisko", "type": "WORD", "partOfSpeech": "NOUN", "polish": "uzdrowisko", "turkish": "kaplıca kasabası", "english": "spa town", "example": "Babcia jedzie na trzy tygodnie do uzdrowiska.", "exampleTranslation": "Büyükannem üç haftalığına kaplıcaya gidiyor.", "gender": "NEUTER", "plural": "uzdrowiska"},
+    {"code": "b2-kuracja", "type": "WORD", "partOfSpeech": "NOUN", "polish": "kuracja", "turkish": "kür, tedavi", "english": "course of treatment", "example": "Kuracja obejmuje kąpiele i masaże.", "exampleTranslation": "Kür banyo ve masajları kapsıyor.", "gender": "FEMININE", "plural": "kuracje"},
+    {"code": "b2-masaz", "type": "WORD", "partOfSpeech": "NOUN", "polish": "masaż", "turkish": "masaj", "english": "massage", "example": "Po masażu czuję się jak nowo narodzony.", "exampleTranslation": "Masajdan sonra yeniden doğmuş gibi hissediyorum.", "gender": "MASCULINE_INANIMATE", "plural": "masaże"},
+    {"code": "b2-sauna", "type": "WORD", "partOfSpeech": "NOUN", "polish": "sauna", "turkish": "sauna", "english": "sauna", "example": "Po treningu idę do sauny.", "exampleTranslation": "Antrenmandan sonra saunaya gidiyorum.", "gender": "FEMININE", "plural": "sauny"},
+    {"code": "b2-akupunktura", "type": "WORD", "partOfSpeech": "NOUN", "polish": "akupunktura", "turkish": "akupunktur", "english": "acupuncture", "example": "Akupunktura pomogła mi na ból pleców.", "exampleTranslation": "Akupunktur sırt ağrıma iyi geldi.", "gender": "FEMININE"},
+    {"code": "b2-medycyna-niekonwencjonalna", "type": "WORD", "partOfSpeech": "NOUN", "polish": "medycyna niekonwencjonalna", "turkish": "alternatif tıp", "english": "alternative medicine", "example": "Lekarze ostrzegają przed niesprawdzoną medycyną niekonwencjonalną.", "exampleTranslation": "Doktorlar kanıtlanmamış alternatif tıbba karşı uyarıyor.", "gender": "FEMININE"},
+    {"code": "b2-relaks", "type": "WORD", "partOfSpeech": "NOUN", "polish": "relaks", "turkish": "rahatlama, gevşeme", "english": "relaxation", "example": "Potrzebuję chwili relaksu.", "exampleTranslation": "Biraz rahatlamaya ihtiyacım var.", "gender": "MASCULINE_INANIMATE"},
+    {"code": "b2-woda-mineralna", "type": "WORD", "partOfSpeech": "NOUN", "polish": "woda mineralna", "turkish": "maden suyu (şifalı)", "english": "mineral water", "example": "W uzdrowisku pije się wody mineralne.", "exampleTranslation": "Kaplıca kasabasında şifalı maden suları içilir.", "gender": "FEMININE", "plural": "wody mineralne"},
+    {"code": "b2-sanatorium", "type": "WORD", "partOfSpeech": "NOUN", "polish": "sanatorium", "turkish": "sanatoryum", "english": "sanatorium", "example": "Dziadek dostał skierowanie do sanatorium.", "exampleTranslation": "Dedem sanatoryuma sevk aldı.", "usageNote": "Tekilde çekimde değişmez.", "gender": "NEUTER", "plural": "sanatoria"},
+    {"code": "b2-naladowac-baterie", "type": "EXPRESSION", "polish": "Naładować baterie", "turkish": "pilleri şarj etmek (dinlenmek)", "english": "to recharge one's batteries", "example": "Weekend w górach pozwolił mi naładować baterie.", "exampleTranslation": "Dağlardaki hafta sonu pillerimi şarj etmemi sağladı."},
+    {"code": "b2-wyjazd-do-spa", "type": "EXPRESSION", "polish": "Wyjazd do spa", "turkish": "spa tatili", "english": "spa break", "example": "Na rocznicę dostałam wyjazd do spa.", "exampleTranslation": "Yıl dönümümüzde hediye olarak spa tatili aldım."},
+    {"code": "b2-cialo-i-umysl", "type": "EXPRESSION", "polish": "Ciało i umysł", "turkish": "beden ve zihin", "english": "body and mind", "example": "Joga relaksuje ciało i umysł.", "exampleTranslation": "Yoga bedeni ve zihni rahatlatır."}
+  ]
+}

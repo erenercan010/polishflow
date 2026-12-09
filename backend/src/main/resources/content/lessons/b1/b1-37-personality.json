@@ -1,0 +1,21 @@
+{
+  "code": "b1-37-personality",
+  "level": "B1",
+  "sequence": 37,
+  "topic": "EMOTIONS",
+  "title": "Kişilik 2",
+  "items": [
+    {"code": "b1-ambitny", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "ambitny", "turkish": "hırslı", "english": "ambitious", "example": "Jest bardzo ambitna i chce zostać dyrektorką.", "exampleTranslation": "Çok hırslı ve müdür olmak istiyor."},
+    {"code": "b1-skromny", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "skromny", "turkish": "alçakgönüllü; mütevazı", "english": "modest", "example": "Mimo sukcesu został skromnym człowiekiem.", "exampleTranslation": "Başarısına rağmen alçakgönüllü biri olarak kaldı."},
+    {"code": "b1-zarozumialy", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "zarozumiały", "turkish": "kibirli", "english": "arrogant, conceited", "example": "Nie lubię go, jest zarozumiały.", "exampleTranslation": "Ondan hoşlanmıyorum, kibirli."},
+    {"code": "b1-zyczliwy", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "życzliwy", "turkish": "iyi niyetli, nazik", "english": "kind, friendly", "example": "Sąsiedzi są bardzo życzliwi.", "exampleTranslation": "Komşular çok iyi niyetli."},
+    {"code": "b1-egoistyczny", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "egoistyczny", "turkish": "bencil", "english": "selfish", "example": "To było bardzo egoistyczne zachowanie.", "exampleTranslation": "Bu çok bencilce bir davranıştı."},
+    {"code": "b1-spontaniczny", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "spontaniczny", "turkish": "spontane, kendiliğinden", "english": "spontaneous", "example": "Lubię spontaniczne wyjazdy.", "exampleTranslation": "Plansız yolculukları severim."},
+    {"code": "b1-wrazliwy", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "wrażliwy", "turkish": "duyarlı, hassas", "english": "sensitive", "example": "Jest wrażliwy na krytykę.", "exampleTranslation": "Eleştiriye karşı hassastır."},
+    {"code": "b1-odwazny", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "odważny", "turkish": "cesur", "english": "brave", "example": "To była odważna decyzja.", "exampleTranslation": "Bu cesur bir karardı."},
+    {"code": "b1-pewny-siebie", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "pewny siebie", "turkish": "kendinden emin", "english": "self-confident", "example": "Na rozmowie bądź pewny siebie.", "exampleTranslation": "Görüşmede kendinden emin ol."},
+    {"code": "b1-ma-zlote-serce", "type": "EXPRESSION", "polish": "Ma złote serce.", "turkish": "Altın gibi bir kalbi var.", "english": "He has a heart of gold.", "example": "Babcia każdemu pomaga, ma złote serce.", "exampleTranslation": "Büyükannem herkese yardım eder, altın gibi bir kalbi var."},
+    {"code": "b1-ma-charakter", "type": "EXPRESSION", "polish": "Ma charakter.", "turkish": "Karakterlidir, kişilik sahibidir.", "english": "She has a strong character.", "example": "Nie da sobą rządzić, ma charakter.", "exampleTranslation": "Kimsenin kendisini yönetmesine izin vermez, kişilik sahibidir."},
+    {"code": "b1-woda-sodowa-uderzyla-mu-do-glowy", "type": "EXPRESSION", "polish": "Woda sodowa uderzyła mu do głowy.", "turkish": "Başarı başını döndürdü.", "english": "Success went to his head.", "example": "Od kiedy jest sławny, woda sodowa uderzyła mu do głowy.", "exampleTranslation": "Ünlü olduğundan beri başarı başını döndürdü."}
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "code": "a1-11-time-of-day",
+  "level": "A1",
+  "sequence": 11,
+  "topic": "TIME",
+  "title": "Saat ve günün bölümleri",
+  "items": [
+    {"code": "a1-godzina", "type": "WORD", "partOfSpeech": "NOUN", "polish": "godzina", "turkish": "saat", "english": "hour; o'clock", "pronunciation": "gocina", "example": "Czekam na ciebie już godzinę.", "exampleTranslation": "Bir saattir seni bekliyorum.", "gender": "FEMININE", "plural": "godziny"},
+    {"code": "a1-minuta", "type": "WORD", "partOfSpeech": "NOUN", "polish": "minuta", "turkish": "dakika", "english": "minute", "pronunciation": "minuta", "example": "Autobus przyjedzie za dziesięć minut.", "exampleTranslation": "Otobüs on dakika sonra gelecek.", "gender": "FEMININE", "plural": "minuty"},
+    {"code": "a1-rano", "type": "WORD", "partOfSpeech": "ADVERB", "polish": "rano", "turkish": "sabah, sabahleyin", "english": "in the morning", "pronunciation": "rano", "example": "Rano zawsze piję kawę.", "exampleTranslation": "Sabahları hep kahve içerim."},
+    {"code": "a1-wieczor", "type": "WORD", "partOfSpeech": "NOUN", "polish": "wieczór", "turkish": "akşam", "english": "evening", "pronunciation": "vyeçur", "example": "To był bardzo miły wieczór.", "exampleTranslation": "Çok hoş bir akşamdı.", "usageNote": "\"Akşamleyin\" demek için \"wieczorem\" kullanılır.", "gender": "MASCULINE_INANIMATE", "plural": "wieczory"},
+    {"code": "a1-teraz", "type": "WORD", "partOfSpeech": "ADVERB", "polish": "teraz", "turkish": "şimdi", "english": "now", "pronunciation": "teras", "example": "Teraz nie mam czasu, zadzwonię później.", "exampleTranslation": "Şimdi vaktim yok, sonra arayacağım."},
+    {"code": "a1-dzisiaj", "type": "WORD", "partOfSpeech": "ADVERB", "polish": "dzisiaj", "turkish": "bugün", "english": "today", "pronunciation": "cişay", "example": "Dzisiaj jest piękna pogoda.", "exampleTranslation": "Bugün hava çok güzel.", "usageNote": "Kısa biçimi \"dziś\"tir; anlamı aynıdır."},
+    {"code": "a1-jutro", "type": "WORD", "partOfSpeech": "ADVERB", "polish": "jutro", "turkish": "yarın", "english": "tomorrow", "pronunciation": "yutro", "example": "Jutro mam ważny egzamin.", "exampleTranslation": "Yarın önemli bir sınavım var."},
+    {"code": "a1-wczoraj", "type": "WORD", "partOfSpeech": "ADVERB", "polish": "wczoraj", "turkish": "dün", "english": "yesterday", "pronunciation": "fçoray", "example": "Wczoraj byłem w kinie.", "exampleTranslation": "Dün sinemadaydım."},
+    {"code": "a1-czas", "type": "WORD", "partOfSpeech": "NOUN", "polish": "czas", "turkish": "zaman, vakit", "english": "time", "pronunciation": "ças", "example": "Nie mam czasu na zakupy.", "exampleTranslation": "Alışverişe vaktim yok.", "gender": "MASCULINE_INANIMATE", "plural": "czasy"},
+    {"code": "a1-ktora-jest-godzina", "type": "EXPRESSION", "polish": "Która jest godzina?", "turkish": "Saat kaç?", "english": "What time is it?", "pronunciation": "ktura yest gocina", "example": "Przepraszam, która jest godzina? – Wpół do trzeciej.", "exampleTranslation": "Affedersiniz, saat kaç? – İki buçuk.", "usageNote": "\"Wpół do trzeciej\" kelimesi kelimesine \"üçe yarım (kala)\" demektir, yani 2.30."},
+    {"code": "a1-o-ktorej", "type": "EXPRESSION", "polish": "O której?", "turkish": "Saat kaçta?", "english": "At what time?", "pronunciation": "o kturey", "example": "Spotkajmy się jutro. – O której? – O szóstej.", "exampleTranslation": "Yarın buluşalım. – Saat kaçta? – Altıda."},
+    {"code": "a1-przepraszam-za-spoznienie", "type": "EXPRESSION", "polish": "Przepraszam za spóźnienie.", "turkish": "Geciktiğim için özür dilerim.", "english": "Sorry I'm late.", "pronunciation": "pşepraşam za spujnyenye", "example": "Przepraszam za spóźnienie, był straszny korek.", "exampleTranslation": "Geciktiğim için özür dilerim, korkunç bir trafik vardı."},
+    {"code": "a1-dobry-wieczor", "type": "EXPRESSION", "polish": "Dobry wieczór.", "turkish": "İyi akşamlar.", "english": "Good evening.", "pronunciation": "dobrı vyeçur", "example": "Dobry wieczór, mam rezerwację na nazwisko Kaya.", "exampleTranslation": "İyi akşamlar, Kaya adına rezervasyonum var.", "usageNote": "Akşam karşılaşınca söylenir. Ayrılırken \"Do widzenia\" ya da geceyse \"Dobranoc\" denir."}
+  ]
+}

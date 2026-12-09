@@ -1,0 +1,21 @@
+{
+  "code": "b2-19-tourism",
+  "level": "B2",
+  "sequence": 19,
+  "topic": "TRAVEL",
+  "title": "Turizm",
+  "items": [
+    {"code": "b2-turystyka-masowa", "type": "WORD", "partOfSpeech": "NOUN", "polish": "turystyka masowa", "turkish": "kitle turizmi", "english": "mass tourism", "example": "Turystyka masowa niszczy Wenecję.", "exampleTranslation": "Kitle turizmi Venedik'i mahvediyor.", "gender": "FEMININE"},
+    {"code": "b2-agroturystyka", "type": "WORD", "partOfSpeech": "NOUN", "polish": "agroturystyka", "turkish": "çiftlik turizmi", "english": "agritourism", "example": "Wakacje spędziliśmy w agroturystyce na Podlasiu.", "exampleTranslation": "Tatili Podlasie'de bir çiftlik evinde geçirdik.", "gender": "FEMININE", "plural": "agroturystyki"},
+    {"code": "b2-atrakcja", "type": "WORD", "partOfSpeech": "NOUN", "polish": "atrakcja", "turkish": "cazibe merkezi, turistik yer", "english": "attraction", "example": "Główną atrakcją miasta jest rynek.", "exampleTranslation": "Şehrin ana cazibe merkezi çarşı meydanıdır.", "gender": "FEMININE", "plural": "atrakcje"},
+    {"code": "b2-malowniczy", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "malowniczy", "turkish": "pitoresk, resim gibi", "english": "picturesque", "example": "Mieszkamy w malowniczej wsi w górach.", "exampleTranslation": "Dağlarda resim gibi bir köyde yaşıyoruz."},
+    {"code": "b2-zabytkowy", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "zabytkowy", "turkish": "tarihî", "english": "historic", "example": "Zabytkowe kamienice zostały odnowione.", "exampleTranslation": "Tarihî konaklar restore edildi."},
+    {"code": "b2-kurort", "type": "WORD", "partOfSpeech": "NOUN", "polish": "kurort", "turkish": "tatil beldesi", "english": "resort", "example": "Sopot to znany kurort nad Bałtykiem.", "exampleTranslation": "Sopot, Baltık kıyısında ünlü bir tatil beldesidir.", "gender": "MASCULINE_INANIMATE", "plural": "kurorty"},
+    {"code": "b2-wczasy", "type": "WORD", "partOfSpeech": "NOUN", "polish": "wczasy", "turkish": "tatil (genelde paket)", "english": "holiday", "example": "Rodzice pojechali na wczasy do Kołobrzegu.", "exampleTranslation": "Annemle babam Kołobrzeg'e tatile gitti.", "gender": "PLURAL_ONLY"},
+    {"code": "b2-sezon-turystyczny", "type": "WORD", "partOfSpeech": "NOUN", "polish": "sezon turystyczny", "turkish": "turizm sezonu", "english": "tourist season", "example": "W sezonie turystycznym ceny rosną dwukrotnie.", "exampleTranslation": "Turizm sezonunda fiyatlar iki katına çıkıyor.", "gender": "MASCULINE_INANIMATE", "plural": "sezony turystyczne"},
+    {"code": "b2-branza-turystyczna", "type": "WORD", "partOfSpeech": "NOUN", "polish": "branża turystyczna", "turkish": "turizm sektörü", "english": "tourism industry", "example": "Pandemia uderzyła w branżę turystyczną.", "exampleTranslation": "Pandemi turizm sektörünü vurdu.", "gender": "FEMININE"},
+    {"code": "b2-poza-utartym-szlakiem", "type": "EXPRESSION", "polish": "Poza utartym szlakiem", "turkish": "alışılmış rotaların dışında", "english": "off the beaten track", "example": "Szukamy miejsc poza utartym szlakiem.", "exampleTranslation": "Alışılmış rotaların dışında yerler arıyoruz."},
+    {"code": "b2-last-minute", "type": "EXPRESSION", "polish": "Last minute", "turkish": "son dakika (tatil)", "english": "last minute", "example": "Kupiliśmy wycieczkę last minute do Grecji.", "exampleTranslation": "Yunanistan'a son dakika turu aldık."},
+    {"code": "b2-zwiedzac-na-wlasna-reke", "type": "EXPRESSION", "polish": "Zwiedzać na własną rękę", "turkish": "kendi başına gezmek", "english": "to explore on one's own", "example": "Wolimy zwiedzać na własną rękę niż z przewodnikiem.", "exampleTranslation": "Rehberle gezmektense kendi başımıza gezmeyi tercih ederiz."}
+  ]
+}

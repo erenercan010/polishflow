@@ -1,0 +1,139 @@
+L 44 | OFFICIAL_MATTERS | Resmî işlemler | formalities
+W NOUN | urząd skarbowy | vergi dairesi | tax office | Zeznanie podatkowe złożyłem w urzędzie skarbowym. | Vergi beyannamemi vergi dairesine verdim. | mi:urzędy skarbowe
+W NOUN | zaświadczenie | belge, resmî yazı | certificate | Potrzebuję zaświadczenia o zatrudnieniu. | Çalıştığıma dair bir belgeye ihtiyacım var. | n:zaświadczenia
+W NOUN | termin ważności | geçerlilik süresi; son kullanma tarihi | expiry date | Sprawdź termin ważności paszportu. | Pasaportunun geçerlilik süresini kontrol et. | mi:terminy ważności
+W VERB | przedłużyć | uzatmak | to extend | Muszę przedłużyć wizę. | Vizemi uzatmam lazım. | pf:przedłużać:przedłużę,przedłużysz,przedłuży,przedłużymy,przedłużycie,przedłużą:przedłużył,przedłużyła:przedłuż
+W NOUN | obywatelstwo | vatandaşlık | citizenship | Po dziesięciu latach dostał polskie obywatelstwo. | On yıl sonra Polonya vatandaşlığı aldı. | n:obywatelstwa
+W NOUN | wydział | şube, birim; fakülte | department; faculty | Proszę iść do wydziału komunikacji. | Lütfen trafik tescil birimine gidin. | mi:wydziały
+W NOUN | pieczątka | mühür, kaşe | stamp | Brakuje pieczątki na dokumencie. | Belgede mühür eksik. | f:pieczątki
+W NOUN | opłata skarbowa | harç | stamp duty, official fee | Opłata skarbowa wynosi siedemnaście złotych. | Harç on yedi zloti. | f:opłaty skarbowe
+W NOUN | pełnomocnictwo | vekâletname | power of attorney | Brat odebrał dokumenty na podstawie pełnomocnictwa. | Kardeşim belgeleri vekâletnameyle aldı. | n:pełnomocnictwa
+E | Proszę pobrać numerek. | Lütfen sıra numarası alın. | Please take a number. | Proszę pobrać numerek z automatu przy wejściu. | Lütfen girişteki makineden sıra numarası alın.
+E | Sprawa jest w toku. | İşlem devam ediyor. | The case is being processed. | Pana sprawa jest w toku, proszę czekać na list. | İşleminiz devam ediyor, lütfen mektubu bekleyin.
+E | Umówić się na wizytę w urzędzie | dairede randevu almak | to book an appointment at the office | Przez internet można umówić się na wizytę w urzędzie. | İnternetten dairede randevu alınabilir.
+
+L 45 | HEALTH | Eczanede | pharmacy
+W NOUN | dawka | doz | dose | Nie przekraczaj zalecanej dawki. | Önerilen dozu aşma. | f:dawki
+W NOUN | skutki uboczne | yan etkiler | side effects | Ten lek może mieć skutki uboczne. | Bu ilacın yan etkileri olabilir. | pt:
+W NOUN | ulotka | prospektüs; el ilanı | leaflet | Przeczytaj ulotkę przed użyciem. | Kullanmadan önce prospektüsü oku. | f:ulotki
+W NOUN | syrop | şurup | syrup | Kup syrop na kaszel dla dziecka. | Çocuk için öksürük şurubu al. | mi:syropy
+W NOUN | maść | merhem | ointment | Smaruj kolano maścią dwa razy dziennie. | Dizine günde iki kez merhem sür. | f:maści
+W ADJECTIVE | przeciwbólowy | ağrı kesici | painkilling | Wziąłem lek przeciwbólowy. | Ağrı kesici aldım. | -
+W NOUN | plaster | yara bandı; dilim | plaster; slice | Masz plaster? Skaleczyłem się. | Yara bandın var mı? Elimi kestim. | mi:plastry
+W NOUN | krople | damla (ilaç) | drops | Lekarz przepisał mi krople do oczu. | Doktor bana göz damlası yazdı. | pt:
+W ADJECTIVE | bezpłatny | ücretsiz | free of charge | Ten lek jest bezpłatny dla seniorów. | Bu ilaç yaşlılar için ücretsiz. | -
+E | Bez recepty | reçetesiz | over the counter | Czy ten lek jest dostępny bez recepty? | Bu ilaç reçetesiz alınabiliyor mu?
+E | Trzy razy dziennie po jedzeniu | günde üç kez, yemekten sonra | three times a day after meals | Proszę brać tabletki trzy razy dziennie po jedzeniu. | Lütfen tabletleri günde üç kez yemekten sonra alın.
+E | Czy ma pan coś na ból głowy? | Baş ağrısı için bir şeyiniz var mı? | Have you got anything for a headache? | Dzień dobry, czy ma pan coś na ból głowy? | İyi günler, baş ağrısı için bir şeyiniz var mı?
+
+L 46 | RESTAURANT | Dışarıda yemek | eating-out
+W NOUN | karta win | şarap listesi | wine list | Czy mogę prosić kartę win? | Şarap listesini alabilir miyim? | f:karty win
+W NOUN | danie dnia | günün yemeği | dish of the day | Danie dnia kosztuje trzydzieści złotych. | Günün yemeği otuz zloti. | n:dania dnia
+W NOUN | degustacja | tadım | tasting | Byliśmy na degustacji polskich serów. | Polonya peynirleri tadımına katıldık. | f:degustacje
+W NOUN | knajpa | lokanta, bar (günlük dil) | pub, eatery (colloquial) | Na rogu jest fajna knajpa z dobrym piwem. | Köşede iyi birası olan hoş bir mekân var. | f:knajpy
+W NOUN | stołówka | yemekhane | canteen | W pracy jemy obiad na stołówce. | İşte öğle yemeğini yemekhanede yiyoruz. | f:stołówki
+W NOUN | kuchnia włoska | İtalyan mutfağı | Italian cuisine | Uwielbiam kuchnię włoską. | İtalyan mutfağına bayılırım. | f:
+W NOUN | bar mleczny | süt barı, ucuz lokanta | milk bar | W barze mlecznym zjesz tani obiad. | Süt barında ucuza öğle yemeği yiyebilirsin. | mi:bary mleczne | Polonya'ya özgü, ev yemeği sunan ucuz lokantalardır.
+W ADJECTIVE | wyśmienity | nefis, enfes | excellent, delicious | Zupa była wyśmienita. | Çorba enfesti. | -
+W ADJECTIVE | przesolony | aşırı tuzlu | too salty | Niestety ryba była przesolona. | Maalesef balık aşırı tuzluydu. | -
+E | Na wynos | paket (götürmek için) | to take away | Poproszę dwie kawy na wynos. | İki kahve, paket lütfen.
+E | Polecam schabowego. | Şnitzeli tavsiye ederim. | I recommend the pork chop. | Co pan poleca? – Polecam schabowego z ziemniakami. | Ne tavsiye edersiniz? – Patatesli şnitzeli tavsiye ederim.
+E | Zapraszam, ja stawiam. | Buyur, benden. | Be my guest, it's on me. | Zostaw portfel, dziś ja stawiam. | Cüzdanını bırak, bugün benden.
+
+L 47 | EDUCATION | Öğrenme becerileri | study-skills
+W NOUN | umiejętność | beceri | skill | Ta praca wymaga umiejętności komunikacyjnych. | Bu iş iletişim becerileri gerektiriyor. | f:umiejętności
+W NOUN | wiedza | bilgi (birikim) | knowledge | Ma ogromną wiedzę o historii. | Tarih hakkında çok geniş bir bilgisi var. | f:
+W VERB | rozwijać | geliştirmek | to develop | Chcę rozwijać swoje zainteresowania. | İlgi alanlarımı geliştirmek istiyorum. | ipf:rozwinąć:rozwijam,rozwijasz,rozwija,rozwijamy,rozwijacie,rozwijają:rozwijał,rozwijała:rozwijaj
+W NOUN | notatki | notlar | notes | Pożyczysz mi notatki z wykładu? | Dersin notlarını bana ödünç verir misin? | pt:
+W NOUN | ściąga | kopya kâğıdı | cheat sheet | Nauczyciel znalazł ściągę w piórniku. | Öğretmen kalem kutusunda kopya kâğıdı buldu. | f:ściągi
+W NOUN | powtórka | tekrar (ders) | revision | Przed egzaminem robimy powtórkę materiału. | Sınavdan önce konuları tekrar ediyoruz. | f:powtórki
+W NOUN | koncentracja | konsantrasyon | concentration | Mam problem z koncentracją. | Konsantrasyon sorunum var. | f:
+W VERB | zapamiętać | aklında tutmak, ezberlemek | to memorise, to remember | Nie mogę zapamiętać tych dat. | Bu tarihleri aklımda tutamıyorum. | pf:zapamiętywać:zapamiętam,zapamiętasz,zapamięta,zapamiętamy,zapamiętacie,zapamiętają:zapamiętał,zapamiętała:zapamiętaj
+W NOUN | postęp | ilerleme | progress | Robisz duże postępy w polskim! | Lehçede büyük ilerleme kaydediyorsun! | mi:postępy
+E | Uczyć się na pamięć | ezberlemek | to learn by heart | Uczę się wierszy na pamięć. | Şiirleri ezberliyorum.
+E | Ćwiczenie czyni mistrza. | Pratik mükemmelleştirir. | Practice makes perfect. | Nie poddawaj się, ćwiczenie czyni mistrza. | Pes etme, pratik mükemmelleştirir.
+E | Nie mogę się skupić. | Konsantre olamıyorum. | I can't concentrate. | Jest za głośno, nie mogę się skupić. | Çok gürültülü, konsantre olamıyorum.
+
+L 48 | WORK | İş başvurusu | job-application
+W NOUN | CV | özgeçmiş | CV, résumé | Wyślij CV na adres firmy. | Özgeçmişini şirketin adresine gönder. | n:CV | Okunuşu "si-wi"dır; çekimde değişmez.
+W NOUN | list motywacyjny | ön yazı | cover letter | Do CV dołącz list motywacyjny. | Özgeçmişe ön yazı ekle. | mi:listy motywacyjne
+W NOUN | kwalifikacje | nitelikler | qualifications | Ma pan odpowiednie kwalifikacje. | Uygun niteliklere sahipsiniz. | pt:
+W VERB | aplikować | başvurmak | to apply | Aplikowałem na stanowisko kierownika. | Müdürlük pozisyonuna başvurdum. | ipf:zaaplikować:aplikuję,aplikujesz,aplikuje,aplikujemy,aplikujecie,aplikują:aplikował,aplikowała:aplikuj
+W NOUN | rekrutacja | işe alım süreci | recruitment | Rekrutacja trwa do końca miesiąca. | İşe alım süreci ay sonuna kadar sürüyor. | f:rekrutacje
+W NOUN | ogłoszenie | ilan, duyuru | advertisement, notice | Znalazłem ogłoszenie o pracy w internecie. | İnternette bir iş ilanı buldum. | n:ogłoszenia
+W NOUN | wymagania | gereklilikler | requirements | Spełniam wszystkie wymagania. | Bütün gereklilikleri karşılıyorum. | pt:
+W NOUN | kandydat | aday | candidate | Na to stanowisko jest pięćdziesięciu kandydatów. | Bu pozisyon için elli aday var. | mp:kandydaci
+W NOUN | stanowisko | pozisyon, görev | position, post | Awansowałam na stanowisko kierowniczki. | Müdürlük pozisyonuna terfi ettim. | n:stanowiska
+E | Mocne strony | güçlü yönler | strengths | Jakie są pana mocne strony? | Güçlü yönleriniz nelerdir?
+E | Odezwiemy się do pana. | Size döneceğiz. | We'll get back to you. | Dziękujemy za rozmowę, odezwiemy się do pana w ciągu tygodnia. | Görüşme için teşekkürler, bir hafta içinde size döneceğiz.
+E | Dlaczego chce pan u nas pracować? | Neden bizde çalışmak istiyorsunuz? | Why do you want to work for us? | Na początek: dlaczego chce pan u nas pracować? | Başlangıç olarak: neden bizde çalışmak istiyorsunuz?
+
+L 49 | TRANSPORT | Araba bakımı | car-maintenance
+W NOUN | przegląd | muayene; gözden geçirme | inspection, service | Samochód musi przejść przegląd techniczny. | Arabanın teknik muayeneden geçmesi gerekiyor. | mi:przeglądy
+W NOUN | opona | lastik | tyre | Przed zimą zmieniamy opony. | Kıştan önce lastikleri değiştiriyoruz. | f:opony
+W NOUN | silnik | motor | engine | Silnik dziwnie hałasuje. | Motor tuhaf ses çıkarıyor. | mi:silniki
+W NOUN | hamulec | fren | brake | Hamulce trzeba wymienić. | Frenlerin değişmesi gerekiyor. | mi:hamulce
+W NOUN | akumulator | akü | car battery | Rano akumulator był rozładowany. | Sabah akü boşalmıştı. | mi:akumulatory
+W NOUN | myjnia | oto yıkama | car wash | Pojadę na myjnię, auto jest brudne. | Oto yıkamaya gideceğim, araba kirli. | f:myjnie
+W NOUN | wycieraczka | silecek; paspas | windscreen wiper; doormat | Wycieraczki źle działają w deszczu. | Silecekler yağmurda kötü çalışıyor. | f:wycieraczki
+W VERB | holować | çekmek (araç) | to tow | Pomoc drogowa holowała nas do warsztatu. | Yol yardım bizi tamirhaneye çekti. | ipf:odholować:holuję,holujesz,holuje,holujemy,holujecie,holują:holował,holowała:holuj
+W NOUN | kontrolka | gösterge ışığı | warning light | Zapaliła się czerwona kontrolka. | Kırmızı uyarı ışığı yandı. | f:kontrolki
+E | Samochód nie chce zapalić. | Araba çalışmıyor. | The car won't start. | Jest mróz i samochód nie chce zapalić. | Ayaz var ve araba çalışmıyor.
+E | Złapałem kapcia. | Lastiğim patladı. (erkek) | I've got a flat. | Złapałem kapcia na autostradzie. | Otoyolda lastiğim patladı. | Günlük dildir.
+E | Ubezpieczenie OC | zorunlu trafik sigortası | third-party liability insurance | Każdy samochód musi mieć ubezpieczenie OC. | Her arabanın zorunlu trafik sigortası olmalı.
+
+L 50 | SOCIAL_LIFE | Nişan ve düğün | weddings
+W NOUN | ślub cywilny | resmî nikâh | civil wedding | Wzięliśmy ślub cywilny w urzędzie stanu cywilnego. | Evlendirme dairesinde resmî nikâh kıydık. | mi:śluby cywilne
+W NOUN | panna młoda | gelin | bride | Panna młoda wyglądała przepięknie. | Gelin çok güzel görünüyordu. | f:panny młode
+W NOUN | pan młody | damat | groom | Pan młody bardzo się denerwował. | Damat çok heyecanlanmıştı. | mp:panowie młodzi
+W NOUN | obrączka | alyans | wedding ring | Zgubiłem obrączkę na plaży. | Alyansımı plajda kaybettim. | f:obrączki
+W NOUN | zaręczyny | nişan | engagement | Zaręczyny były bardzo romantyczne. | Nişan çok romantikti. | pt:
+W VERB | oświadczyć się | evlenme teklif etmek | to propose | Oświadczył się jej w Paryżu. | Ona Paris'te evlenme teklif etti. | pf:oświadczać się:oświadczę się,oświadczysz się,oświadczy się,oświadczymy się,oświadczycie się,oświadczą się:oświadczył się,oświadczyła się:oświadcz się
+W NOUN | toast | kadeh kaldırma | toast | Wznieśmy toast za młodą parę! | Genç çift için kadeh kaldıralım! | mi:toasty
+W NOUN | narzeczona | nişanlı (kadın) | fiancée | Moja narzeczona jest z Gdańska. | Nişanlım Gdańsklı. | f:narzeczone | Erkek nişanlı "narzeczony"dir.
+W NOUN | miesiąc miodowy | balayı | honeymoon | W miesiąc miodowy pojechaliśmy na Bali. | Balayında Bali'ye gittik. | mi:miesiące miodowe
+E | Gorzko, gorzko! | Öpüşün! (düğünde) | Kiss! Kiss! | Goście krzyczeli „gorzko, gorzko!” i młodzi się pocałowali. | Konuklar "öpüşün, öpüşün!" diye bağırdı ve gençler öpüştü. | Polonya düğünlerinde konuklar böyle bağırınca gelin ile damat öpüşür.
+E | Sto lat młodej parze! | Genç çifte nice mutlu yıllar! | Long live the newlyweds! | Wszyscy wstali i zaśpiewali: sto lat młodej parze! | Herkes ayağa kalktı ve şarkı söyledi: genç çifte nice mutlu yıllar!
+E | Wziąć ślub | evlenmek (nikâh kıymak) | to get married | Wzięliśmy ślub w zeszłym roku. | Geçen yıl evlendik.
+
+L 51 | EMOTIONS | Çatışma ve uzlaşma | conflict
+W NOUN | konflikt | çatışma, anlaşmazlık | conflict | Między sąsiadami doszło do konfliktu. | Komşular arasında anlaşmazlık çıktı. | mi:konflikty
+W NOUN | kompromis | uzlaşma, orta yol | compromise | Musimy znaleźć kompromis. | Bir orta yol bulmamız lazım. | mi:kompromisy
+W VERB | przeprosić | özür dilemek | to apologise | Przeprosiłem ją za spóźnienie. | Geç kaldığım için ondan özür diledim. | pf:przepraszać:przeproszę,przeprosisz,przeprosi,przeprosimy,przeprosicie,przeproszą:przeprosił,przeprosiła:przeproś
+W VERB | wybaczyć | affetmek | to forgive | Nigdy mu tego nie wybaczę. | Bunu ona asla affetmeyeceğim. | pf:wybaczać:wybaczę,wybaczysz,wybaczy,wybaczymy,wybaczycie,wybaczą:wybaczył,wybaczyła:wybacz
+W VERB | krytykować | eleştirmek | to criticise | Szef ciągle mnie krytykuje. | Patron beni sürekli eleştiriyor. | ipf:skrytykować:krytykuję,krytykujesz,krytykuje,krytykujemy,krytykujecie,krytykują:krytykował,krytykowała:krytykuj
+W NOUN | pretensja | sitem, şikâyet | grudge, complaint | Nie miej do mnie pretensji. | Bana sitem etme. | f:pretensje
+W VERB | obwiniać | suçlamak | to blame | Nie obwiniaj siebie, to nie twoja wina. | Kendini suçlama, bu senin hatan değil. | ipf:obwinić:obwiniam,obwiniasz,obwinia,obwiniamy,obwiniacie,obwiniają:obwiniał,obwiniała:obwiniaj
+W NOUN | spór | anlaşmazlık, ihtilaf | dispute | Spór o granicę działki trwa latami. | Arsa sınırı anlaşmazlığı yıllardır sürüyor. | mi:spory
+W VERB | rozwiązać | çözmek | to solve | Razem rozwiążemy ten problem. | Bu sorunu birlikte çözeceğiz. | pf:rozwiązywać:rozwiążę,rozwiążesz,rozwiąże,rozwiążemy,rozwiążecie,rozwiążą:rozwiązał,rozwiązała:rozwiąż
+E | Porozmawiajmy spokojnie. | Sakince konuşalım. | Let's talk calmly. | Nie krzycz, porozmawiajmy spokojnie. | Bağırma, sakince konuşalım.
+E | Nie chciałem cię urazić. | Seni kırmak istemedim. (erkek) | I didn't mean to offend you. | Przepraszam, nie chciałem cię urazić. | Özür dilerim, seni kırmak istemedim. | Kadınlar "Nie chciałam" der.
+E | Zakopać topór wojenny | baltayı gömmek | to bury the hatchet | Po latach bracia zakopali topór wojenny. | Yıllar sonra kardeşler baltayı gömdü.
+
+L 52 | MEDIA_SOCIETY | Haber ve dezenformasyon | fake-news
+W NOUN | źródło | kaynak | source | Zawsze sprawdzaj źródło informacji. | Bilginin kaynağını her zaman kontrol et. | n:źródła
+W ADJECTIVE | wiarygodny | güvenilir | reliable, credible | To nie jest wiarygodna strona. | Bu güvenilir bir site değil. | -
+W NOUN | nagłówek | manşet, başlık | headline | Nagłówek był bardzo sensacyjny. | Manşet çok sansasyoneldi. | mi:nagłówki
+W NOUN | komentarz | yorum | comment | Nie czytam komentarzy pod artykułami. | Makalelerin altındaki yorumları okumam. | mi:komentarze
+W NOUN | hejt | nefret söylemi, linç | online hate | Po wywiadzie spadła na nią fala hejtu. | Röportajdan sonra ona bir nefret dalgası yöneldi. | mi:
+W NOUN | dezinformacja | dezenformasyon | disinformation | Dezinformacja szybko rozprzestrzenia się w sieci. | Dezenformasyon internette hızla yayılıyor. | f:
+W NOUN | influencer | fenomen, influencer | influencer | Ten influencer ma milion obserwujących. | Bu fenomenin bir milyon takipçisi var. | mp:influencerzy
+W NOUN | subskrypcja | abonelik | subscription | Wykupiłem subskrypcję gazety online. | Çevrimiçi gazeteye abone oldum. | f:subskrypcje
+W VERB | rozpowszechniać | yaymak | to spread | Nie rozpowszechniaj niesprawdzonych informacji. | Doğrulanmamış bilgileri yayma. | ipf:rozpowszechnić:rozpowszechniam,rozpowszechniasz,rozpowszechnia,rozpowszechniamy,rozpowszechniacie,rozpowszechniają:rozpowszechniał,rozpowszechniała:rozpowszechniaj
+E | Gdzie to przeczytałeś? | Bunu nerede okudun? | Where did you read that? | To nieprawda. Gdzie to przeczytałeś? | Bu doğru değil. Bunu nerede okudun?
+E | Według mediów | medyaya göre | according to the media | Według mediów wybory wygrała opozycja. | Medyaya göre seçimleri muhalefet kazandı.
+E | Wyrwane z kontekstu | bağlamından koparılmış | taken out of context | Jego słowa zostały wyrwane z kontekstu. | Sözleri bağlamından koparıldı.
+
+L 53 | HOME | Bahçe | garden
+W NOUN | roślina | bitki | plant | Na balkonie mam dużo roślin. | Balkonda çok bitkim var. | f:rośliny
+W VERB | podlewać | sulamak | to water | Podlewam kwiaty co drugi dzień. | Çiçekleri iki günde bir suluyorum. | ipf:podlać:podlewam,podlewasz,podlewa,podlewamy,podlewacie,podlewają:podlewał,podlewała:podlewaj
+W VERB | kosić | biçmek | to mow | W sobotę koszę trawę. | Cumartesi çim biçiyorum. | ipf:skosić:koszę,kosisz,kosi,kosimy,kosicie,koszą:kosił,kosiła:koś
+W NOUN | grządka | tarh, sebze yatağı | vegetable bed | Na grządce rosną pomidory i ogórki. | Tarhta domates ve salatalık yetişiyor. | f:grządki
+W NOUN | nasiona | tohumlar | seeds | Wiosną sieję nasiona w doniczkach. | İlkbaharda saksılara tohum ekiyorum. | pt:
+W VERB | sadzić | dikmek | to plant | Dziadek sadzi drzewa owocowe. | Dedem meyve ağaçları dikiyor. | ipf:posadzić:sadzę,sadzisz,sadzi,sadzimy,sadzicie,sadzą:sadził,sadziła:sadź
+W NOUN | działka | bahçeli küçük arsa; hobi bahçesi | allotment | W weekendy jeździmy na działkę. | Hafta sonları hobi bahçemize gideriz. | f:działki
+W NOUN | doniczka | saksı | flowerpot | Kot zrzucił doniczkę z parapetu. | Kedi saksıyı pencere pervazından düşürdü. | f:doniczki
+W NOUN | chwast | yabani ot | weed | Cały dzień wyrywałam chwasty. | Bütün gün yabani ot yolup durdum. | mi:chwasty
+E | Mieć rękę do roślin | bitkilerle arası iyi olmak | to have green fingers | Mama ma rękę do roślin, wszystko jej rośnie. | Annemin bitkilerle arası çok iyi, her şey yetişiyor.
+E | Zbierać plony | hasat toplamak | to harvest | W sierpniu zbieramy plony z działki. | Ağustosta bahçeden hasat topluyoruz.
+E | Kwiaty uschły. | Çiçekler kurudu. | The flowers have withered. | Nie podlewałem przez tydzień i kwiaty uschły. | Bir hafta sulamadım ve çiçekler kurudu.

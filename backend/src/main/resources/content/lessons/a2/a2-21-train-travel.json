@@ -1,0 +1,21 @@
+{
+  "code": "a2-21-train-travel",
+  "level": "A2",
+  "sequence": 21,
+  "topic": "TRANSPORT",
+  "title": "Trenle yolculuk",
+  "items": [
+    {"code": "a2-peron", "type": "WORD", "partOfSpeech": "NOUN", "polish": "peron", "turkish": "peron", "english": "platform", "example": "Pociąg odjeżdża z peronu trzeciego.", "exampleTranslation": "Tren üçüncü perondan kalkıyor.", "gender": "MASCULINE_INANIMATE", "plural": "perony"},
+    {"code": "a2-rozklad-jazdy", "type": "WORD", "partOfSpeech": "NOUN", "polish": "rozkład jazdy", "turkish": "sefer tarifesi", "english": "timetable", "example": "Sprawdź rozkład jazdy w aplikacji.", "exampleTranslation": "Sefer saatlerini uygulamadan kontrol et.", "gender": "MASCULINE_INANIMATE", "plural": "rozkłady jazdy"},
+    {"code": "a2-opoznienie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "opóźnienie", "turkish": "gecikme, rötar", "english": "delay", "example": "Pociąg ma czterdzieści minut opóźnienia.", "exampleTranslation": "Trenin kırk dakika rötarı var.", "gender": "NEUTER", "plural": "opóźnienia"},
+    {"code": "a2-wagon", "type": "WORD", "partOfSpeech": "NOUN", "polish": "wagon", "turkish": "vagon", "english": "carriage", "example": "Nasze miejsca są w wagonie numer pięć.", "exampleTranslation": "Yerlerimiz beş numaralı vagonda.", "gender": "MASCULINE_INANIMATE", "plural": "wagony"},
+    {"code": "a2-miejscowka", "type": "WORD", "partOfSpeech": "NOUN", "polish": "miejscówka", "turkish": "koltuk rezervasyonu", "english": "seat reservation", "example": "W tym pociągu miejscówka jest obowiązkowa.", "exampleTranslation": "Bu trende koltuk rezervasyonu zorunlu.", "gender": "FEMININE", "plural": "miejscówki"},
+    {"code": "a2-odjazd", "type": "WORD", "partOfSpeech": "NOUN", "polish": "odjazd", "turkish": "kalkış", "english": "departure", "example": "Do odjazdu zostało pięć minut.", "exampleTranslation": "Kalkışa beş dakika kaldı.", "gender": "MASCULINE_INANIMATE", "plural": "odjazdy"},
+    {"code": "a2-przyjazd", "type": "WORD", "partOfSpeech": "NOUN", "polish": "przyjazd", "turkish": "varış", "english": "arrival", "example": "Przyjazd do Gdańska jest o czternastej.", "exampleTranslation": "Gdańsk'a varış saat on dörtte.", "gender": "MASCULINE_INANIMATE", "plural": "przyjazdy"},
+    {"code": "a2-podrozny", "type": "WORD", "partOfSpeech": "NOUN", "polish": "podróżny", "turkish": "yolcu", "english": "traveller", "example": "Podróżni proszeni są o zajęcie miejsc.", "exampleTranslation": "Yolcuların yerlerini almaları rica olunur.", "usageNote": "Taşıtlardaki yolcu için daha çok \"pasażer\" kullanılır.", "gender": "MASCULINE_PERSONAL", "plural": "podróżni"},
+    {"code": "a2-konduktor", "type": "WORD", "partOfSpeech": "NOUN", "polish": "konduktor", "turkish": "kondüktör", "english": "ticket inspector", "example": "Konduktor sprawdza bilety.", "exampleTranslation": "Kondüktör biletleri kontrol ediyor.", "gender": "MASCULINE_PERSONAL", "plural": "konduktorzy"},
+    {"code": "a2-z-ktorego-peronu-odjezdza-pociag-do-krakowa", "type": "EXPRESSION", "polish": "Z którego peronu odjeżdża pociąg do Krakowa?", "turkish": "Krakow treni hangi perondan kalkıyor?", "english": "Which platform does the Kraków train leave from?", "example": "Przepraszam, z którego peronu odjeżdża pociąg do Krakowa?", "exampleTranslation": "Affedersiniz, Krakow treni hangi perondan kalkıyor?"},
+    {"code": "a2-czy-to-miejsce-jest-zajete", "type": "EXPRESSION", "polish": "Czy to miejsce jest zajęte?", "turkish": "Bu yer dolu mu?", "english": "Is this seat taken?", "example": "Przepraszam, czy to miejsce jest zajęte? – Nie, proszę siadać.", "exampleTranslation": "Affedersiniz, bu yer dolu mu? – Hayır, buyurun oturun."},
+    {"code": "a2-bilet-w-jedna-strone-prosze", "type": "EXPRESSION", "polish": "Bilet w jedną stronę, proszę.", "turkish": "Tek yön bir bilet lütfen.", "english": "A single ticket, please.", "example": "Bilet w jedną stronę do Poznania, proszę.", "exampleTranslation": "Poznań'a tek yön bir bilet lütfen.", "usageNote": "Gidiş-dönüş bilet \"bilet w obie strony\" ya da \"bilet powrotny\"dur."}
+  ]
+}

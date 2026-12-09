@@ -1,0 +1,21 @@
+{
+  "code": "b2-09-healthcare-system",
+  "level": "B2",
+  "sequence": 9,
+  "topic": "HEALTH",
+  "title": "Sağlık sistemi",
+  "items": [
+    {"code": "b2-ubezpieczenie-zdrowotne", "type": "WORD", "partOfSpeech": "NOUN", "polish": "ubezpieczenie zdrowotne", "turkish": "sağlık sigortası", "english": "health insurance", "example": "Bez ubezpieczenia zdrowotnego leczenie jest drogie.", "exampleTranslation": "Sağlık sigortası olmadan tedavi pahalı.", "gender": "NEUTER", "plural": "ubezpieczenia zdrowotne"},
+    {"code": "b2-oddzial", "type": "WORD", "partOfSpeech": "NOUN", "polish": "oddział", "turkish": "servis, bölüm; şube", "english": "ward; branch", "example": "Leży na oddziale kardiologii.", "exampleTranslation": "Kardiyoloji servisinde yatıyor.", "gender": "MASCULINE_INANIMATE", "plural": "oddziały"},
+    {"code": "b2-izba-przyjec", "type": "WORD", "partOfSpeech": "NOUN", "polish": "izba przyjęć", "turkish": "acil kabul", "english": "admissions", "example": "Karetka zawiozła go na izbę przyjęć.", "exampleTranslation": "Ambulans onu acil kabule götürdü.", "gender": "FEMININE", "plural": "izby przyjęć"},
+    {"code": "b2-rehabilitacja", "type": "WORD", "partOfSpeech": "NOUN", "polish": "rehabilitacja", "turkish": "fizik tedavi, rehabilitasyon", "english": "rehabilitation", "example": "Po operacji czeka mnie długa rehabilitacja.", "exampleTranslation": "Ameliyattan sonra beni uzun bir fizik tedavi bekliyor.", "gender": "FEMININE"},
+    {"code": "b2-diagnoza", "type": "WORD", "partOfSpeech": "NOUN", "polish": "diagnoza", "turkish": "teşhis", "english": "diagnosis", "example": "Lekarz postawił trafną diagnozę.", "exampleTranslation": "Doktor doğru teşhis koydu.", "gender": "FEMININE", "plural": "diagnozy"},
+    {"code": "b2-rokowanie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "rokowanie", "turkish": "prognoz", "english": "prognosis", "example": "Rokowania są dobre.", "exampleTranslation": "Prognoz iyi.", "gender": "NEUTER", "plural": "rokowania"},
+    {"code": "b2-opieka-zdrowotna", "type": "WORD", "partOfSpeech": "NOUN", "polish": "opieka zdrowotna", "turkish": "sağlık hizmetleri", "english": "healthcare", "example": "Publiczna opieka zdrowotna jest przeciążona.", "exampleTranslation": "Kamu sağlık hizmetleri aşırı yüklü.", "gender": "FEMININE"},
+    {"code": "b2-lekarz-rodzinny", "type": "WORD", "partOfSpeech": "NOUN", "polish": "lekarz rodzinny", "turkish": "aile hekimi", "english": "GP, family doctor", "example": "Najpierw idź do lekarza rodzinnego.", "exampleTranslation": "Önce aile hekimine git.", "gender": "MASCULINE_PERSONAL", "plural": "lekarze rodzinni"},
+    {"code": "b2-hospitalizowac", "type": "WORD", "partOfSpeech": "VERB", "polish": "hospitalizować", "turkish": "hastaneye yatırmak", "english": "to hospitalise", "example": "Pacjenta trzeba hospitalizować.", "exampleTranslation": "Hastanın hastaneye yatırılması gerekiyor.", "aspect": "BIASPECTUAL", "conjugation": {"tense": "PRESENT", "ja": "hospitalizuję", "ty": "hospitalizujesz", "onOna": "hospitalizuje", "my": "hospitalizujemy", "wy": "hospitalizujecie", "oni": "hospitalizują", "pastMasculine": "hospitalizował", "pastFeminine": "hospitalizowała", "imperative": "hospitalizuj"}},
+    {"code": "b2-prywatnie-czy-na-nfz", "type": "EXPRESSION", "polish": "Prywatnie czy na NFZ?", "turkish": "Özel mi, devlet sigortasıyla mı?", "english": "Private or on the National Health Fund?", "example": "Idziesz do okulisty prywatnie czy na NFZ?", "exampleTranslation": "Göz doktoruna özel mi gidiyorsun, sigortayla mı?", "usageNote": "NFZ, Polonya'nın ulusal sağlık fonudur."},
+    {"code": "b2-wypisac-ze-szpitala", "type": "EXPRESSION", "polish": "Wypisać ze szpitala", "turkish": "hastaneden taburcu etmek", "english": "to discharge from hospital", "example": "Jutro wypiszą mnie ze szpitala.", "exampleTranslation": "Yarın beni hastaneden taburcu edecekler."},
+    {"code": "b2-druga-opinia", "type": "EXPRESSION", "polish": "Druga opinia", "turkish": "ikinci görüş", "english": "second opinion", "example": "Przed operacją warto zasięgnąć drugiej opinii.", "exampleTranslation": "Ameliyattan önce ikinci bir görüş almakta fayda var."}
+  ]
+}

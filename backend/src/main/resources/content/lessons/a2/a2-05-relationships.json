@@ -1,0 +1,21 @@
+{
+  "code": "a2-05-relationships",
+  "level": "A2",
+  "sequence": 5,
+  "topic": "FAMILY",
+  "title": "İlişkiler ve evlilik",
+  "items": [
+    {"code": "a2-para", "type": "WORD", "partOfSpeech": "NOUN", "polish": "para", "turkish": "çift", "english": "couple, pair", "example": "Są bardzo szczęśliwą parą.", "exampleTranslation": "Çok mutlu bir çiftler.", "gender": "FEMININE", "plural": "pary"},
+    {"code": "a2-slub", "type": "WORD", "partOfSpeech": "NOUN", "polish": "ślub", "turkish": "nikâh, düğün töreni", "english": "wedding ceremony", "example": "Ślub odbędzie się w czerwcu.", "exampleTranslation": "Nikâh haziranda olacak.", "usageNote": "\"brać ślub\" evlenmek demektir.", "gender": "MASCULINE_INANIMATE", "plural": "śluby"},
+    {"code": "a2-narzeczony", "type": "WORD", "partOfSpeech": "NOUN", "polish": "narzeczony", "turkish": "nişanlı (erkek)", "english": "fiancé", "example": "Mój narzeczony jest Polakiem.", "exampleTranslation": "Nişanlım Polonyalı.", "usageNote": "Kadın nişanlı \"narzeczona\"dır.", "gender": "MASCULINE_PERSONAL", "plural": "narzeczeni"},
+    {"code": "a2-chlopak", "type": "WORD", "partOfSpeech": "NOUN", "polish": "chłopak", "turkish": "erkek arkadaş; delikanlı", "english": "boyfriend; boy", "example": "Ola ma nowego chłopaka.", "exampleTranslation": "Ola'nın yeni bir erkek arkadaşı var.", "gender": "MASCULINE_PERSONAL", "plural": "chłopcy"},
+    {"code": "a2-dziewczyna", "type": "WORD", "partOfSpeech": "NOUN", "polish": "dziewczyna", "turkish": "kız; kız arkadaş", "english": "girl; girlfriend", "example": "Moja dziewczyna studiuje prawo.", "exampleTranslation": "Kız arkadaşım hukuk okuyor.", "gender": "FEMININE", "plural": "dziewczyny"},
+    {"code": "a2-wnuk", "type": "WORD", "partOfSpeech": "NOUN", "polish": "wnuk", "turkish": "torun (erkek)", "english": "grandson", "example": "Dziadek bawi się z wnukiem w ogrodzie.", "exampleTranslation": "Dede bahçede torunuyla oynuyor.", "usageNote": "Kız torun \"wnuczka\"dır. Torunlar topluca \"wnuki\" diye de anılır.", "gender": "MASCULINE_PERSONAL", "plural": "wnukowie"},
+    {"code": "a2-kuzyn", "type": "WORD", "partOfSpeech": "NOUN", "polish": "kuzyn", "turkish": "kuzen (erkek)", "english": "cousin", "example": "Mój kuzyn mieszka w Niemczech.", "exampleTranslation": "Kuzenim Almanya'da yaşıyor.", "usageNote": "Kadın kuzen \"kuzynka\"dır.", "gender": "MASCULINE_PERSONAL", "plural": "kuzyni"},
+    {"code": "a2-rozwiesc-sie", "type": "WORD", "partOfSpeech": "VERB", "polish": "rozwieść się", "turkish": "boşanmak", "english": "to get divorced", "example": "Rodzice mojego kolegi rozwiedli się w zeszłym roku.", "exampleTranslation": "Arkadaşımın annesiyle babası geçen yıl boşandı.", "aspect": "PERFECTIVE", "aspectPair": "rozwodzić się", "conjugation": {"tense": "FUTURE", "ja": "rozwiodę się", "ty": "rozwiedziesz się", "onOna": "rozwiedzie się", "my": "rozwiedziemy się", "wy": "rozwiedziecie się", "oni": "rozwiodą się", "pastMasculine": "rozwiódł się", "pastFeminine": "rozwiodła się"}},
+    {"code": "a2-bierzemy-slub-w-maju", "type": "EXPRESSION", "polish": "Bierzemy ślub w maju.", "turkish": "Mayısta evleniyoruz.", "english": "We're getting married in May.", "example": "Mamy wspaniałą wiadomość: bierzemy ślub w maju!", "exampleTranslation": "Harika bir haberimiz var: mayısta evleniyoruz!"},
+    {"code": "a2-jestesmy-razem-od-trzech-lat", "type": "EXPRESSION", "polish": "Jesteśmy razem od trzech lat.", "turkish": "Üç yıldır birlikteyiz.", "english": "We've been together for three years.", "example": "Poznaliśmy się na studiach i jesteśmy razem od trzech lat.", "exampleTranslation": "Üniversitede tanıştık ve üç yıldır birlikteyiz."},
+    {"code": "a2-jestem-podobny-do-ojca", "type": "EXPRESSION", "polish": "Jestem podobny do ojca.", "turkish": "Babama benziyorum. (erkek)", "english": "I look like my father.", "example": "Wszyscy mówią, że jestem podobny do ojca.", "exampleTranslation": "Herkes babama benzediğimi söylüyor.", "usageNote": "Kadınlar \"Jestem podobna do…\" der."},
+    {"code": "a2-dobrze-sie-dogadujemy", "type": "EXPRESSION", "polish": "Dobrze się dogadujemy.", "turkish": "İyi anlaşıyoruz.", "english": "We get on well.", "example": "Z teściową dobrze się dogadujemy.", "exampleTranslation": "Kayınvalidemle iyi anlaşıyoruz."}
+  ]
+}

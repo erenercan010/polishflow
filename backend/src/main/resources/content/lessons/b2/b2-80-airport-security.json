@@ -1,0 +1,21 @@
+{
+  "code": "b2-80-airport-security",
+  "level": "B2",
+  "sequence": 80,
+  "topic": "TRAVEL",
+  "title": "Havalimanı güvenliği",
+  "items": [
+    {"code": "b2-skaner-ciala", "type": "WORD", "partOfSpeech": "NOUN", "polish": "skaner ciała", "turkish": "vücut tarayıcısı", "english": "body scanner", "example": "Na lotnisku przeszedłem przez skaner ciała.", "exampleTranslation": "Havalimanında vücut tarayıcısından geçtim.", "gender": "MASCULINE_INANIMATE", "plural": "skanery ciała"},
+    {"code": "b2-nadbagaz", "type": "WORD", "partOfSpeech": "NOUN", "polish": "nadbagaż", "turkish": "fazla bagaj", "english": "excess baggage", "example": "Za nadbagaż zapłaciłem sto złotych.", "exampleTranslation": "Fazla bagaj için yüz zloti ödedim.", "gender": "MASCULINE_INANIMATE"},
+    {"code": "b2-bagaz-podreczny", "type": "WORD", "partOfSpeech": "NOUN", "polish": "bagaż podręczny", "turkish": "el bagajı", "english": "hand luggage", "example": "Płyny w bagażu podręcznym są ograniczone.", "exampleTranslation": "El bagajında sıvılar sınırlıdır.", "gender": "MASCULINE_INANIMATE", "plural": "bagaże podręczne"},
+    {"code": "b2-strefa-wolnoclowa", "type": "WORD", "partOfSpeech": "NOUN", "polish": "strefa wolnocłowa", "turkish": "gümrüksüz bölge", "english": "duty-free zone", "example": "W strefie wolnocłowej kupiłam perfumy.", "exampleTranslation": "Gümrüksüz bölgede parfüm aldım.", "gender": "FEMININE", "plural": "strefy wolnocłowe"},
+    {"code": "b2-miedzyladowanie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "międzylądowanie", "turkish": "ara iniş", "english": "stopover", "example": "Lecimy z międzylądowaniem w Stambule.", "exampleTranslation": "İstanbul'da ara inişli uçuyoruz.", "gender": "NEUTER", "plural": "międzylądowania"},
+    {"code": "b2-jet-lag", "type": "WORD", "partOfSpeech": "NOUN", "polish": "jet lag", "turkish": "jet lag, saat farkı yorgunluğu", "english": "jet lag", "example": "Po locie z Azji długo miałem jet lag.", "exampleTranslation": "Asya'dan uçtuktan sonra uzun süre jet lag yaşadım.", "gender": "MASCULINE_INANIMATE"},
+    {"code": "b2-przejscie-graniczne", "type": "WORD", "partOfSpeech": "NOUN", "polish": "przejście graniczne", "turkish": "sınır kapısı", "english": "border crossing", "example": "Na przejściu granicznym była długa kolejka.", "exampleTranslation": "Sınır kapısında uzun bir kuyruk vardı.", "gender": "NEUTER", "plural": "przejścia graniczne"},
+    {"code": "b2-przedmiot-zabroniony", "type": "WORD", "partOfSpeech": "NOUN", "polish": "przedmiot zabroniony", "turkish": "yasaklı eşya", "english": "prohibited item", "example": "Nożyczki to przedmiot zabroniony w samolocie.", "exampleTranslation": "Makas uçakta yasaklı eşyadır.", "gender": "MASCULINE_INANIMATE", "plural": "przedmioty zabronione"},
+    {"code": "b2-kontrola-paszportowa", "type": "WORD", "partOfSpeech": "NOUN", "polish": "kontrola paszportowa", "turkish": "pasaport kontrolü", "english": "passport control", "example": "Przy kontroli paszportowej zapytano mnie o cel podróży.", "exampleTranslation": "Pasaport kontrolünde seyahat amacım soruldu.", "gender": "FEMININE", "plural": "kontrole paszportowe"},
+    {"code": "b2-miec-cos-do-oclenia", "type": "EXPRESSION", "polish": "Mieć coś do oclenia", "turkish": "gümrüğe tabi eşyası olmak", "english": "to have something to declare", "example": "Czy ma pan coś do oclenia?", "exampleTranslation": "Gümrüğe tabi eşyanız var mı?"},
+    {"code": "b2-zdjac-pasek-i-buty", "type": "EXPRESSION", "polish": "Zdjąć pasek i buty", "turkish": "kemer ve ayakkabıları çıkarmak", "english": "to take off one's belt and shoes", "example": "Przy bramce trzeba zdjąć pasek i buty.", "exampleTranslation": "Güvenlik kapısında kemer ve ayakkabıları çıkarmak gerekiyor."},
+    {"code": "b2-zostac-zawroconym-z-granicy", "type": "EXPRESSION", "polish": "Zostać zawróconym z granicy", "turkish": "sınırdan geri çevrilmek", "english": "to be turned back at the border", "example": "Bez wizy możesz zostać zawrócony z granicy.", "exampleTranslation": "Vizesiz sınırdan geri çevrilebilirsin."}
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "code": "a2-37-plans-and-sequence",
+  "level": "A2",
+  "sequence": 37,
+  "topic": "TIME",
+  "title": "Planlar ve zaman sırası",
+  "items": [
+    {"code": "a2-kalendarz", "type": "WORD", "partOfSpeech": "NOUN", "polish": "kalendarz", "turkish": "takvim; ajanda", "english": "calendar; diary", "example": "Zapiszę to w kalendarzu.", "exampleTranslation": "Bunu ajandama yazayım.", "gender": "MASCULINE_INANIMATE", "plural": "kalendarze"},
+    {"code": "a2-plan", "type": "WORD", "partOfSpeech": "NOUN", "polish": "plan", "turkish": "plan", "english": "plan", "example": "Jakie masz plany na wakacje?", "exampleTranslation": "Tatil için ne planların var?", "gender": "MASCULINE_INANIMATE", "plural": "plany"},
+    {"code": "a2-data", "type": "WORD", "partOfSpeech": "NOUN", "polish": "data", "turkish": "tarih (gün)", "english": "date", "example": "Proszę wpisać datę urodzenia.", "exampleTranslation": "Lütfen doğum tarihinizi yazın.", "gender": "FEMININE", "plural": "daty"},
+    {"code": "a2-wczesnie", "type": "WORD", "partOfSpeech": "ADVERB", "polish": "wcześnie", "turkish": "erken", "english": "early", "example": "Jutro muszę wstać bardzo wcześnie.", "exampleTranslation": "Yarın çok erken kalkmam lazım."},
+    {"code": "a2-pozno", "type": "WORD", "partOfSpeech": "ADVERB", "polish": "późno", "turkish": "geç", "english": "late", "example": "Jest już późno, idę do domu.", "exampleTranslation": "Saat geç oldu, eve gidiyorum."},
+    {"code": "a2-najpierw", "type": "WORD", "partOfSpeech": "ADVERB", "polish": "najpierw", "turkish": "önce, ilk önce", "english": "first", "example": "Najpierw zjedz, potem wyjdziesz.", "exampleTranslation": "Önce ye, sonra çıkarsın."},
+    {"code": "a2-potem", "type": "WORD", "partOfSpeech": "ADVERB", "polish": "potem", "turkish": "sonra", "english": "then, afterwards", "example": "Idziemy do kina, a potem na pizzę.", "exampleTranslation": "Sinemaya gidiyoruz, sonra da pizza yemeye."},
+    {"code": "a2-w-koncu", "type": "WORD", "partOfSpeech": "ADVERB", "polish": "w końcu", "turkish": "sonunda; nihayet", "english": "finally, in the end", "example": "W końcu znalazłem dobrą pracę.", "exampleTranslation": "Sonunda iyi bir iş buldum."},
+    {"code": "a2-wkrotce", "type": "WORD", "partOfSpeech": "ADVERB", "polish": "wkrótce", "turkish": "yakında", "english": "soon", "example": "Wkrótce przeprowadzamy się do nowego mieszkania.", "exampleTranslation": "Yakında yeni eve taşınıyoruz."},
+    {"code": "a2-na-kiedy", "type": "EXPRESSION", "polish": "Na kiedy?", "turkish": "Ne zamana?", "english": "By when?", "example": "Potrzebuję tego raportu. – Na kiedy? – Na jutro.", "exampleTranslation": "Bu rapora ihtiyacım var. – Ne zamana? – Yarına."},
+    {"code": "a2-za-tydzien", "type": "EXPRESSION", "polish": "Za tydzień.", "turkish": "Bir hafta sonra.", "english": "In a week.", "example": "Kiedy wracasz? – Za tydzień.", "exampleTranslation": "Ne zaman dönüyorsun? – Bir hafta sonra.", "usageNote": "\"za\" gelecekteki süreyi, \"temu\" geçmişteki süreyi anlatır."},
+    {"code": "a2-dwa-dni-temu", "type": "EXPRESSION", "polish": "Dwa dni temu.", "turkish": "İki gün önce.", "english": "Two days ago.", "example": "Kiedy przyjechałeś? – Dwa dni temu.", "exampleTranslation": "Ne zaman geldin? – İki gün önce."}
+  ]
+}

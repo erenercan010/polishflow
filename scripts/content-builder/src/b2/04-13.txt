@@ -1,0 +1,139 @@
+L 4 | WORK | Müzakereler | negotiations
+W NOUN | negocjacje | müzakereler | negotiations | Negocjacje trwały kilka tygodni. | Müzakereler birkaç hafta sürdü. | pt:
+W NOUN | oferta | teklif | offer | Przyjęliśmy ofertę konkurencji. | Rakibin teklifini kabul ettik. | f:oferty
+W NOUN | warunki | koşullar, şartlar | terms, conditions | Warunki umowy są dla nas niekorzystne. | Sözleşme şartları bizim için dezavantajlı. | pt:
+W NOUN | ustępstwo | taviz | concession | Obie strony musiały pójść na ustępstwa. | Her iki taraf da taviz vermek zorunda kaldı. | n:ustępstwa
+W NOUN | porozumienie | anlaşma, mutabakat | agreement | Wreszcie osiągnęliśmy porozumienie. | Sonunda anlaşmaya vardık. | n:porozumienia
+W NOUN | kontrahent | iş ortağı, karşı taraf | business partner, contractor | Nasz kontrahent spóźnia się z płatnością. | İş ortağımız ödemeyi geciktiriyor. | mp:kontrahenci
+W NOUN | stawka | ücret tarifesi; bahis | rate; stake | Jaka jest pani stawka godzinowa? | Saatlik ücretiniz nedir? | f:stawki
+W NOUN | przetarg | ihale | tender | Firma wygrała przetarg na budowę mostu. | Şirket köprü inşaatı ihalesini kazandı. | mi:przetargi
+W ADJECTIVE | korzystny | avantajlı, elverişli | favourable | To bardzo korzystna oferta. | Bu çok avantajlı bir teklif. | -
+E | Dojść do porozumienia | anlaşmaya varmak | to reach an agreement | Po długiej dyskusji doszliśmy do porozumienia. | Uzun bir tartışmadan sonra anlaşmaya vardık.
+E | To nasza ostateczna oferta. | Bu son teklifimiz. | This is our final offer. | Niżej nie zejdziemy, to nasza ostateczna oferta. | Daha aşağı inmeyiz, bu son teklifimiz.
+E | Grać w otwarte karty | açık oynamak | to put one's cards on the table | Zagrajmy w otwarte karty: ile możecie zapłacić? | Açık oynayalım: ne kadar ödeyebilirsiniz?
+
+L 5 | OFFICIAL_MATTERS | İdari süreçler | administrative-procedures
+W NOUN | odwołanie | itiraz; iptal | appeal; cancellation | Złożyłem odwołanie od decyzji urzędu. | Dairenin kararına itiraz ettim. | n:odwołania
+W NOUN | decyzja administracyjna | idari karar | administrative decision | Decyzja administracyjna jest ostateczna. | İdari karar kesindir. | f:decyzje administracyjne
+W NOUN | uzasadnienie | gerekçe | justification | Decyzja nie ma uzasadnienia. | Kararın gerekçesi yok. | n:uzasadnienia
+W VERB | rozpatrzyć | incelemek, değerlendirmek | to consider, to examine | Urząd rozpatrzy wniosek w ciągu miesiąca. | Daire başvuruyu bir ay içinde değerlendirecek. | pf:rozpatrywać:rozpatrzę,rozpatrzysz,rozpatrzy,rozpatrzymy,rozpatrzycie,rozpatrzą:rozpatrzył,rozpatrzyła:rozpatrz
+W NOUN | pełnomocnik | vekil | proxy, attorney | Sprawę załatwi mój pełnomocnik. | İşi vekilim halledecek. | mp:pełnomocnicy
+W NOUN | rozporządzenie | yönetmelik, kararname | regulation, ordinance | Nowe rozporządzenie wchodzi w życie od stycznia. | Yeni yönetmelik ocaktan itibaren yürürlüğe giriyor. | n:rozporządzenia
+W NOUN | wymóg | gereklilik, şart | requirement | Znajomość polskiego to wymóg formalny. | Lehçe bilmek resmî bir şarttır. | mi:wymogi
+W NOUN | poświadczenie | onay, tasdik | certification | Potrzebuję poświadczenia tłumaczenia. | Çevirinin tasdikine ihtiyacım var. | n:poświadczenia
+W ADJECTIVE | uprawniony | yetkili, hak sahibi | entitled, authorised | Tylko osoba uprawniona może odebrać dokument. | Belgeyi sadece yetkili kişi alabilir. | -
+E | W trybie pilnym | acil olarak | urgently, as a matter of urgency | Wniosek został rozpatrzony w trybie pilnym. | Başvuru acil olarak değerlendirildi.
+E | Zgodnie z przepisami | yönetmeliklere uygun olarak | in accordance with regulations | Wszystko zostało zrobione zgodnie z przepisami. | Her şey yönetmeliklere uygun yapıldı.
+E | Przysługuje panu prawo do odwołania. | İtiraz hakkınız var. | You have the right to appeal. | Od tej decyzji przysługuje panu prawo do odwołania. | Bu karara karşı itiraz hakkınız var.
+
+L 6 | MEDIA_SOCIETY | Ekonomi | economy
+W NOUN | gospodarka | ekonomi | economy | Polska gospodarka szybko się rozwija. | Polonya ekonomisi hızla büyüyor. | f:gospodarki
+W NOUN | inflacja | enflasyon | inflation | Inflacja zjada nasze oszczędności. | Enflasyon birikimlerimizi eritiyor. | f:
+W NOUN | recesja | durgunluk, resesyon | recession | Ekonomiści ostrzegają przed recesją. | Ekonomistler resesyona karşı uyarıyor. | f:recesje
+W NOUN | wzrost gospodarczy | ekonomik büyüme | economic growth | Wzrost gospodarczy wyniósł trzy procent. | Ekonomik büyüme yüzde üç oldu. | mi:
+W NOUN | kryzys | kriz | crisis | Kryzys dotknął wiele firm. | Kriz birçok şirketi etkiledi. | mi:kryzysy
+W NOUN | stopy procentowe | faiz oranları | interest rates | Bank centralny podniósł stopy procentowe. | Merkez bankası faiz oranlarını artırdı. | pt:
+W NOUN | deficyt | açık | deficit | Deficyt budżetowy rośnie. | Bütçe açığı büyüyor. | mi:deficyty
+W NOUN | eksport | ihracat | export | Eksport mebli to ważna gałąź gospodarki. | Mobilya ihracatı ekonominin önemli bir dalıdır. | mi:
+W NOUN | ceny | fiyatlar | prices | Ceny energii wzrosły o połowę. | Enerji fiyatları yarı yarıya arttı. | pt:
+E | Zaciskać pasa | kemerleri sıkmak | to tighten one's belt | W czasie kryzysu wszyscy musimy zaciskać pasa. | Kriz döneminde hepimiz kemerleri sıkmak zorundayız.
+E | Siła nabywcza | satın alma gücü | purchasing power | Inflacja obniża siłę nabywczą pieniądza. | Enflasyon paranın satın alma gücünü düşürüyor.
+E | Na rynku panuje niepewność. | Piyasada belirsizlik hâkim. | There is uncertainty in the market. | Po wyborach na rynku panuje niepewność. | Seçimlerden sonra piyasada belirsizlik hâkim.
+
+L 7 | EMOTIONS | İnce duygular | nuanced-feelings
+W ADJECTIVE | rozgoryczony | hayal kırıklığıyla kırgın, buruk | embittered | Po zwolnieniu był rozgoryczony. | İşten çıkarıldıktan sonra kırgın ve buruktu. | -
+W ADJECTIVE | przygnębiony | kederli, morali bozuk | depressed, dejected | Od tygodnia chodzi przygnębiony. | Bir haftadır morali bozuk dolaşıyor. | -
+W ADJECTIVE | oburzony | öfkeli, infial içinde | outraged | Mieszkańcy są oburzeni decyzją władz. | Halk yetkililerin kararına öfkeli. | -
+W ADJECTIVE | zniechęcony | cesareti kırılmış | discouraged | Po kolejnej porażce jestem zniechęcony. | Bir yenilgi daha aldıktan sonra cesaretim kırıldı. | -
+W ADJECTIVE | wzruszony | duygulanmış | moved, touched | Byłam wzruszona do łez. | Gözlerim yaşaracak kadar duygulandım. | -
+W NOUN | otucha | teselli, cesaret | comfort, encouragement | Jego słowa dodały mi otuchy. | Sözleri bana cesaret verdi. | f:
+W NOUN | niepokój | huzursuzluk, kaygı | anxiety, unease | Czuję niepokój przed operacją. | Ameliyattan önce kaygılıyım. | mi:niepokoje
+W NOUN | zażenowanie | mahcubiyet, utanç | embarrassment | Z zażenowaniem przyznał się do błędu. | Hatasını mahcubiyetle kabul etti. | n:
+W ADJECTIVE | rozdrażniony | sinirli, gergin | irritable | Gdy jest głodny, jest rozdrażniony. | Acıktığında sinirli olur. | -
+E | Kamień spadł mi z serca. | İçim rahatladı. | That's a weight off my mind. | Wyniki są dobre, kamień spadł mi z serca. | Sonuçlar iyi, içim rahatladı.
+E | Mieć mieszane uczucia | karışık duygular içinde olmak | to have mixed feelings | Mam mieszane uczucia co do tej przeprowadzki. | Bu taşınma konusunda karışık duygular içindeyim.
+E | Puściły mi nerwy. | Sinirlerim boşaldı. | I lost my temper. | Przepraszam, puściły mi nerwy. | Özür dilerim, sinirlerim boşaldı.
+
+L 8 | EDUCATION | Akademik yazım | academic-writing
+W NOUN | praca magisterska | yüksek lisans tezi | master's thesis | Piszę pracę magisterską o migracji. | Göç üzerine yüksek lisans tezi yazıyorum. | f:prace magisterskie
+W NOUN | promotor | tez danışmanı | supervisor | Promotor poprawił mój pierwszy rozdział. | Danışmanım ilk bölümümü düzeltti. | mp:promotorzy
+W NOUN | bibliografia | kaynakça | bibliography | Bibliografia musi mieć co najmniej trzydzieści pozycji. | Kaynakçada en az otuz kaynak olmalı. | f:bibliografie
+W NOUN | przypis | dipnot | footnote | Źródło podaj w przypisie. | Kaynağı dipnotta belirt. | mi:przypisy
+W NOUN | cytat | alıntı | quotation | Zacznij esej od cytatu. | Denemeye bir alıntıyla başla. | mi:cytaty
+W NOUN | plagiat | intihal | plagiarism | Za plagiat można stracić dyplom. | İntihal yüzünden diploma kaybedilebilir. | mi:plagiaty
+W NOUN | streszczenie | özet | summary, abstract | Do artykułu dołącz streszczenie po angielsku. | Makaleye İngilizce bir özet ekle. | n:streszczenia
+W NOUN | recenzent | hakem, eleştirmen | reviewer | Recenzent ocenił pracę bardzo wysoko. | Hakem çalışmayı çok yüksek değerlendirdi. | mp:recenzenci
+W NOUN | obrona | savunma | defence | Obrona pracy odbędzie się w czerwcu. | Tez savunması haziranda yapılacak. | f:obrony
+E | Bronić pracy | tez savunmak | to defend a thesis | W przyszłym tygodniu bronię pracy magisterskiej. | Gelecek hafta yüksek lisans tezimi savunuyorum.
+E | Przegląd literatury | literatür taraması | literature review | Pierwszy rozdział to przegląd literatury. | İlk bölüm literatür taraması.
+E | Na podstawie badań | araştırmalara dayanarak | based on research | Na podstawie badań można stwierdzić, że… | Araştırmalara dayanarak şu söylenebilir ki…
+
+L 9 | HEALTH | Sağlık sistemi | healthcare-system
+W NOUN | ubezpieczenie zdrowotne | sağlık sigortası | health insurance | Bez ubezpieczenia zdrowotnego leczenie jest drogie. | Sağlık sigortası olmadan tedavi pahalı. | n:ubezpieczenia zdrowotne
+W NOUN | oddział | servis, bölüm; şube | ward; branch | Leży na oddziale kardiologii. | Kardiyoloji servisinde yatıyor. | mi:oddziały
+W NOUN | izba przyjęć | acil kabul | admissions | Karetka zawiozła go na izbę przyjęć. | Ambulans onu acil kabule götürdü. | f:izby przyjęć
+W NOUN | rehabilitacja | fizik tedavi, rehabilitasyon | rehabilitation | Po operacji czeka mnie długa rehabilitacja. | Ameliyattan sonra beni uzun bir fizik tedavi bekliyor. | f:
+W NOUN | diagnoza | teşhis | diagnosis | Lekarz postawił trafną diagnozę. | Doktor doğru teşhis koydu. | f:diagnozy
+W NOUN | rokowanie | prognoz | prognosis | Rokowania są dobre. | Prognoz iyi. | n:rokowania
+W NOUN | opieka zdrowotna | sağlık hizmetleri | healthcare | Publiczna opieka zdrowotna jest przeciążona. | Kamu sağlık hizmetleri aşırı yüklü. | f:
+W NOUN | lekarz rodzinny | aile hekimi | GP, family doctor | Najpierw idź do lekarza rodzinnego. | Önce aile hekimine git. | mp:lekarze rodzinni
+W VERB | hospitalizować | hastaneye yatırmak | to hospitalise | Pacjenta trzeba hospitalizować. | Hastanın hastaneye yatırılması gerekiyor. | bi::hospitalizuję,hospitalizujesz,hospitalizuje,hospitalizujemy,hospitalizujecie,hospitalizują:hospitalizował,hospitalizowała:hospitalizuj
+E | Prywatnie czy na NFZ? | Özel mi, devlet sigortasıyla mı? | Private or on the National Health Fund? | Idziesz do okulisty prywatnie czy na NFZ? | Göz doktoruna özel mi gidiyorsun, sigortayla mı? | NFZ, Polonya'nın ulusal sağlık fonudur.
+E | Wypisać ze szpitala | hastaneden taburcu etmek | to discharge from hospital | Jutro wypiszą mnie ze szpitala. | Yarın beni hastaneden taburcu edecekler.
+E | Druga opinia | ikinci görüş | second opinion | Przed operacją warto zasięgnąć drugiej opinii. | Ameliyattan önce ikinci bir görüş almakta fayda var.
+
+L 10 | EVERYDAY_CONVERSATION | Tartışma ve argüman | argumentation
+W NOUN | argument | argüman, gerekçe | argument | To mocny argument. | Bu güçlü bir argüman. | mi:argumenty
+W NOUN | teza | tez | thesis, claim | Autor stawia odważną tezę. | Yazar cesur bir tez ortaya koyuyor. | f:tezy
+W VERB | uzasadnić | gerekçelendirmek | to justify | Proszę uzasadnić swoją odpowiedź. | Lütfen cevabınızı gerekçelendirin. | pf:uzasadniać:uzasadnię,uzasadnisz,uzasadni,uzasadnimy,uzasadnicie,uzasadnią:uzasadnił,uzasadniła:uzasadnij
+W NOUN | zwolennik | taraftar, destekçi | supporter, advocate | Jestem zwolennikiem pracy zdalnej. | Uzaktan çalışmanın destekçisiyim. | mp:zwolennicy
+W NOUN | przeciwnik | karşıt, rakip | opponent | Przeciwnicy reformy protestowali. | Reformun karşıtları protesto etti. | mp:przeciwnicy
+W ADJECTIVE | sprzeczny | çelişkili | contradictory | Dostajemy sprzeczne informacje. | Çelişkili bilgiler alıyoruz. | -
+W NOUN | kontrargument | karşı argüman | counter-argument | Masz jakiś kontrargument? | Bir karşı argümanın var mı? | mi:kontrargumenty
+W VERB | podważyć | sorgulamak, çürütmek | to undermine, to challenge | Nowe badania podważyły tę teorię. | Yeni araştırmalar bu teoriyi sorguladı. | pf:podważać:podważę,podważysz,podważy,podważymy,podważycie,podważą:podważył,podważyła:podważ
+W VERB | przyznać | kabul etmek; vermek (ödül) | to admit; to award | Muszę przyznać, że miałeś rację. | Haklı olduğunu kabul etmeliyim. | pf:przyznawać:przyznam,przyznasz,przyzna,przyznamy,przyznacie,przyznają:przyznał,przyznała:przyznaj
+E | Z jednej strony…, z drugiej strony… | bir yandan…, öte yandan… | on the one hand…, on the other hand… | Z jednej strony to drogie, z drugiej strony bardzo praktyczne. | Bir yandan pahalı, öte yandan çok pratik.
+E | Nie da się ukryć, że… | …olduğu inkâr edilemez | there's no denying that… | Nie da się ukryć, że sytuacja jest trudna. | Durumun zor olduğu inkâr edilemez.
+E | Biorąc pod uwagę | göz önünde bulundurarak | taking into account | Biorąc pod uwagę koszty, to zły pomysł. | Maliyetleri göz önünde bulundurursak, bu kötü bir fikir.
+
+L 11 | MEDIA_SOCIETY | Enerji ve iklim politikası | energy-policy
+W NOUN | emisja | emisyon; yayın | emission; broadcast | Musimy ograniczyć emisję dwutlenku węgla. | Karbondioksit emisyonunu azaltmamız gerekiyor. | f:emisje
+W NOUN | odnawialne źródła energii | yenilenebilir enerji kaynakları | renewable energy sources | Inwestujemy w odnawialne źródła energii. | Yenilenebilir enerji kaynaklarına yatırım yapıyoruz. | pt:
+W NOUN | ślad węglowy | karbon ayak izi | carbon footprint | Latanie zwiększa nasz ślad węglowy. | Uçmak karbon ayak izimizi artırıyor. | mi:ślady węglowe
+W NOUN | smog | duman, hava kirliliği | smog | Zimą w Krakowie jest smog. | Kışın Krakow'da hava kirliliği olur. | mi:
+W NOUN | elektrownia | elektrik santrali | power plant | Elektrownia węglowa zostanie zamknięta. | Kömürlü santral kapatılacak. | f:elektrownie
+W NOUN | węgiel | kömür; karbon | coal; carbon | Polska wciąż jest uzależniona od węgla. | Polonya hâlâ kömüre bağımlı. | mi:
+W NOUN | zrównoważony rozwój | sürdürülebilir kalkınma | sustainable development | Firma stawia na zrównoważony rozwój. | Şirket sürdürülebilir kalkınmaya önem veriyor. | mi:
+W NOUN | panel słoneczny | güneş paneli | solar panel | Na dachu zamontowaliśmy panele słoneczne. | Çatıya güneş panelleri taktık. | mi:panele słoneczne
+W NOUN | farma wiatrowa | rüzgâr çiftliği | wind farm | Na Bałtyku powstanie farma wiatrowa. | Baltık'ta bir rüzgâr çiftliği kurulacak. | f:farmy wiatrowe
+E | Transformacja energetyczna | enerji dönüşümü | energy transition | Transformacja energetyczna wymaga ogromnych inwestycji. | Enerji dönüşümü büyük yatırımlar gerektiriyor.
+E | Neutralność klimatyczna | iklim nötrlüğü | climate neutrality | Unia dąży do neutralności klimatycznej do 2050 roku. | AB, 2050'ye kadar iklim nötrlüğünü hedefliyor.
+E | Działać na rzecz środowiska | çevre için çalışmak | to work for the environment | Wiele młodych osób działa na rzecz środowiska. | Birçok genç çevre için çalışıyor.
+
+L 12 | HOUSING | Mülkiyet hukuku | property-law
+W NOUN | księga wieczysta | tapu sicili | land and mortgage register | Sprawdź księgę wieczystą przed zakupem. | Satın almadan önce tapu sicilini kontrol et. | f:księgi wieczyste
+W NOUN | akt notarialny | noter senedi | notarial deed | Podpisaliśmy akt notarialny u notariusza. | Noterde noter senedini imzaladık. | mi:akty notarialne
+W NOUN | notariusz | noter | notary | Notariusz odczytał całą umowę. | Noter bütün sözleşmeyi okudu. | mp:notariusze
+W NOUN | hipoteka | ipotek | mortgage (charge) | Mieszkanie jest obciążone hipoteką. | Daire ipotekli. | f:hipoteki
+W NOUN | współwłasność | ortak mülkiyet | joint ownership | Dom jest naszą współwłasnością. | Ev ortak mülkiyetimizde. | f:
+W NOUN | spadek | miras; düşüş | inheritance; decrease | Dostała mieszkanie w spadku po babci. | Daire ona büyükannesinden miras kaldı. | mi:spadki
+W NOUN | właściciel nieruchomości | mülk sahibi | property owner | Właściciel nieruchomości płaci podatek od nieruchomości. | Mülk sahibi emlak vergisi öder. | mp:właściciele nieruchomości
+W NOUN | umowa przedwstępna | ön sözleşme | preliminary contract | Najpierw podpisuje się umowę przedwstępną. | Önce ön sözleşme imzalanır. | f:umowy przedwstępne
+W NOUN | zadatek | kaparo | deposit (non-refundable) | Wpłaciliśmy dziesięć procent zadatku. | Yüzde on kaparo ödedik. | mi:zadatki
+E | Przepisać mieszkanie na kogoś | evi birinin üzerine yapmak | to transfer a flat to someone | Rodzice przepisali mieszkanie na syna. | Anne babası evi oğullarının üzerine yaptı.
+E | Stan prawny | hukuki durum | legal status | Najpierw trzeba sprawdzić stan prawny działki. | Önce arsanın hukuki durumunu kontrol etmek gerekir.
+E | Rynek pierwotny i wtórny | sıfır ve ikinci el konut piyasası | primary and secondary market | Na rynku wtórnym ceny są niższe niż na pierwotnym. | İkinci el piyasada fiyatlar sıfır piyasaya göre daha düşük.
+
+L 13 | TECHNOLOGY | İşyerinde bilişim | it-at-work
+W NOUN | wdrożenie | uygulamaya geçirme, devreye alma | implementation, rollout | Wdrożenie nowego systemu trwało pół roku. | Yeni sistemin devreye alınması altı ay sürdü. | n:wdrożenia
+W NOUN | oprogramowanie | yazılım | software | Firma kupiła nowe oprogramowanie księgowe. | Şirket yeni muhasebe yazılımı aldı. | n:oprogramowania
+W NOUN | serwer | sunucu | server | Serwer nie odpowiada. | Sunucu yanıt vermiyor. | mi:serwery
+W NOUN | przetwarzanie w chmurze | bulut bilişim | cloud computing | Przetwarzanie w chmurze obniża koszty firmy. | Bulut bilişim şirketin maliyetlerini düşürüyor. | n:
+W NOUN | baza danych | veri tabanı | database | Baza danych zawiera dane klientów. | Veri tabanı müşteri verilerini içeriyor. | f:bazy danych
+W NOUN | wsparcie techniczne | teknik destek | technical support | Zadzwoń do wsparcia technicznego. | Teknik desteği ara. | n:
+W ADJECTIVE | kompatybilny | uyumlu | compatible | Ta drukarka nie jest kompatybilna z moim laptopem. | Bu yazıcı dizüstü bilgisayarımla uyumlu değil. | -
+W VERB | zaktualizować | güncellemek | to update | Zaktualizuj aplikację do najnowszej wersji. | Uygulamayı en son sürüme güncelle. | pf:aktualizować:zaktualizuję,zaktualizujesz,zaktualizuje,zaktualizujemy,zaktualizujecie,zaktualizują:zaktualizował,zaktualizowała:zaktualizuj
+W NOUN | uprawnienia | yetkiler | permissions | Nie mam uprawnień do tego folderu. | Bu klasör için yetkim yok. | pt:
+E | Awaria systemu | sistem arızası | system failure | Z powodu awarii systemu nie możemy przyjmować płatności. | Sistem arızası nedeniyle ödeme alamıyoruz.
+E | Zgłosić błąd | hata bildirmek | to report a bug | Jeśli coś nie działa, zgłoś błąd w systemie. | Bir şey çalışmıyorsa sisteme hata bildir.
+E | Praca hybrydowa | hibrit çalışma | hybrid working | W naszej firmie obowiązuje praca hybrydowa. | Şirketimizde hibrit çalışma uygulanıyor.

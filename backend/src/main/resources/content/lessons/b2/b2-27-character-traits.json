@@ -1,0 +1,21 @@
+{
+  "code": "b2-27-character-traits",
+  "level": "B2",
+  "sequence": 27,
+  "topic": "EMOTIONS",
+  "title": "Karakter özellikleri",
+  "items": [
+    {"code": "b2-bezczelny", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "bezczelny", "turkish": "küstah", "english": "cheeky, insolent", "example": "Ten chłopak jest bezczelny wobec nauczycieli.", "exampleTranslation": "Bu çocuk öğretmenlere karşı küstah."},
+    {"code": "b2-wyrozumialy", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "wyrozumiały", "turkish": "anlayışlı", "english": "understanding", "example": "Szef był wyrozumiały, kiedy chorowało mi dziecko.", "exampleTranslation": "Çocuğum hastayken patron anlayışlı davrandı."},
+    {"code": "b2-malostkowy", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "małostkowy", "turkish": "küçük hesaplar peşinde, dar kafalı", "english": "petty", "example": "Nie bądź małostkowy, to tylko dwa złote.", "exampleTranslation": "Küçük hesap yapma, sadece iki zloti."},
+    {"code": "b2-porywczy", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "porywczy", "turkish": "fevri, çabuk parlayan", "english": "hot-tempered", "example": "Jest porywczy, ale szybko się uspokaja.", "exampleTranslation": "Çabuk parlar ama çabuk da sakinleşir."},
+    {"code": "b2-zrownowazony", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "zrównoważony", "turkish": "dengeli", "english": "balanced, level-headed", "example": "To spokojny i zrównoważony człowiek.", "exampleTranslation": "Sakin ve dengeli bir insandır."},
+    {"code": "b2-roztrzepany", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "roztrzepany", "turkish": "dalgın, dağınık", "english": "scatterbrained", "example": "Jestem roztrzepana, ciągle coś gubię.", "exampleTranslation": "Dalgın biriyim, sürekli bir şey kaybediyorum."},
+    {"code": "b2-skrupulatny", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "skrupulatny", "turkish": "titiz", "english": "meticulous", "example": "Księgowa jest bardzo skrupulatna.", "exampleTranslation": "Muhasebeci çok titiz."},
+    {"code": "b2-przebiegly", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "przebiegły", "turkish": "kurnaz", "english": "cunning", "example": "Lis w bajkach jest zawsze przebiegły.", "exampleTranslation": "Masallarda tilki hep kurnazdır."},
+    {"code": "b2-naiwny", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "naiwny", "turkish": "saf", "english": "naive", "example": "Byłem naiwny, że mu uwierzyłem.", "exampleTranslation": "Ona inanmakla saflık ettim."},
+    {"code": "b2-miec-tupet", "type": "EXPRESSION", "polish": "Mieć tupet", "turkish": "yüzsüzlük etmek", "english": "to have a nerve", "example": "Ale ma tupet, żeby prosić o kolejną pożyczkę!", "exampleTranslation": "Bir borç daha istemeye yüzü var, ne yüzsüzlük!"},
+    {"code": "b2-miec-golebie-serce", "type": "EXPRESSION", "polish": "Mieć gołębie serce", "turkish": "yufka yürekli olmak", "english": "to be soft-hearted", "example": "Babcia ma gołębie serce, nikomu nie odmówi.", "exampleTranslation": "Büyükannem yufka yüreklidir, kimseyi geri çevirmez."},
+    {"code": "b2-byc-w-goracej-wodzie-kapanym", "type": "EXPRESSION", "polish": "Być w gorącej wodzie kąpanym", "turkish": "aceleci olmak", "english": "to be hot-headed", "example": "On jest w gorącej wodzie kąpany, nie umie czekać.", "exampleTranslation": "O çok aceleci, beklemeyi bilmez."}
+  ]
+}

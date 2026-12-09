@@ -1,0 +1,21 @@
+{
+  "code": "a2-20-by-car",
+  "level": "A2",
+  "sequence": 20,
+  "topic": "TRANSPORT",
+  "title": "Arabayla",
+  "items": [
+    {"code": "a2-prawo-jazdy", "type": "WORD", "partOfSpeech": "NOUN", "polish": "prawo jazdy", "turkish": "ehliyet", "english": "driving licence", "example": "Zrobiłem prawo jazdy w wieku osiemnastu lat.", "exampleTranslation": "On sekiz yaşında ehliyet aldım.", "usageNote": "\"zrobić prawo jazdy\" ehliyet almak demektir.", "gender": "NEUTER"},
+    {"code": "a2-benzyna", "type": "WORD", "partOfSpeech": "NOUN", "polish": "benzyna", "turkish": "benzin", "english": "petrol", "example": "Benzyna znowu zdrożała.", "exampleTranslation": "Benzine yine zam geldi.", "gender": "FEMININE"},
+    {"code": "a2-stacja-benzynowa", "type": "WORD", "partOfSpeech": "NOUN", "polish": "stacja benzynowa", "turkish": "benzin istasyonu", "english": "petrol station", "example": "Zatrzymajmy się na stacji benzynowej.", "exampleTranslation": "Benzin istasyonunda duralım.", "gender": "FEMININE", "plural": "stacje benzynowe"},
+    {"code": "a2-korek", "type": "WORD", "partOfSpeech": "NOUN", "polish": "korek", "turkish": "trafik sıkışıklığı; mantar tıpa", "english": "traffic jam; cork", "example": "W godzinach szczytu są ogromne korki.", "exampleTranslation": "Yoğun saatlerde müthiş trafik olur.", "gender": "MASCULINE_INANIMATE", "plural": "korki"},
+    {"code": "a2-wypadek", "type": "WORD", "partOfSpeech": "NOUN", "polish": "wypadek", "turkish": "kaza", "english": "accident", "example": "Na autostradzie był wypadek.", "exampleTranslation": "Otoyolda kaza oldu.", "gender": "MASCULINE_INANIMATE", "plural": "wypadki"},
+    {"code": "a2-prowadzic", "type": "WORD", "partOfSpeech": "VERB", "polish": "prowadzić", "turkish": "(araç) kullanmak; yönetmek", "english": "to drive; to run", "example": "Nie piję, bo prowadzę.", "exampleTranslation": "İçmiyorum, çünkü araba kullanıyorum.", "aspect": "IMPERFECTIVE", "aspectPair": "poprowadzić", "conjugation": {"tense": "PRESENT", "ja": "prowadzę", "ty": "prowadzisz", "onOna": "prowadzi", "my": "prowadzimy", "wy": "prowadzicie", "oni": "prowadzą", "pastMasculine": "prowadził", "pastFeminine": "prowadziła", "imperative": "prowadź"}},
+    {"code": "a2-parkowac", "type": "WORD", "partOfSpeech": "VERB", "polish": "parkować", "turkish": "park etmek", "english": "to park", "example": "Tutaj nie wolno parkować.", "exampleTranslation": "Buraya park etmek yasak.", "aspect": "IMPERFECTIVE", "aspectPair": "zaparkować", "conjugation": {"tense": "PRESENT", "ja": "parkuję", "ty": "parkujesz", "onOna": "parkuje", "my": "parkujemy", "wy": "parkujecie", "oni": "parkują", "pastMasculine": "parkował", "pastFeminine": "parkowała", "imperative": "parkuj"}},
+    {"code": "a2-mandat", "type": "WORD", "partOfSpeech": "NOUN", "polish": "mandat", "turkish": "(trafik) cezası", "english": "fine, ticket", "example": "Dostałem mandat za zbyt szybką jazdę.", "exampleTranslation": "Hız yaptığım için ceza yedim.", "gender": "MASCULINE_INANIMATE", "plural": "mandaty"},
+    {"code": "a2-swiatla", "type": "WORD", "partOfSpeech": "NOUN", "polish": "światła", "turkish": "trafik ışıkları", "english": "traffic lights", "example": "Na światłach skręć w prawo.", "exampleTranslation": "Işıklarda sağa dön.", "usageNote": "Tekil \"światło\" ışık demektir.", "gender": "PLURAL_ONLY"},
+    {"code": "a2-zapnij-pasy", "type": "EXPRESSION", "polish": "Zapnij pasy.", "turkish": "Kemerini bağla.", "english": "Fasten your seat belt.", "example": "Zapnij pasy, ruszamy.", "exampleTranslation": "Kemerini bağla, yola çıkıyoruz."},
+    {"code": "a2-gdzie-mozna-zaparkowac", "type": "EXPRESSION", "polish": "Gdzie można zaparkować?", "turkish": "Nereye park edilebilir?", "english": "Where can I park?", "example": "Przepraszam, gdzie można tu zaparkować?", "exampleTranslation": "Affedersiniz, buralarda nereye park edilebilir?"},
+    {"code": "a2-stoimy-w-korku", "type": "EXPRESSION", "polish": "Stoimy w korku.", "turkish": "Trafikte kaldık.", "english": "We're stuck in traffic.", "example": "Spóźnimy się, stoimy w korku.", "exampleTranslation": "Geç kalacağız, trafikte kaldık."}
+  ]
+}

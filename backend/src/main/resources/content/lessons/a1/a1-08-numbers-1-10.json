@@ -1,0 +1,22 @@
+{
+  "code": "a1-08-numbers-1-10",
+  "level": "A1",
+  "sequence": 8,
+  "topic": "TIME",
+  "title": "Sayılar: 1–10",
+  "items": [
+    {"code": "a1-jeden", "type": "WORD", "partOfSpeech": "NUMERAL", "polish": "jeden", "turkish": "bir", "english": "one", "pronunciation": "yeden", "example": "Mam tylko jeden klucz.", "exampleTranslation": "Sadece bir anahtarım var.", "usageNote": "İsmin cinsiyetine göre değişir: jeden (eril), jedna (dişil), jedno (nötr)."},
+    {"code": "a1-dwa", "type": "WORD", "partOfSpeech": "NUMERAL", "polish": "dwa", "turkish": "iki", "english": "two", "pronunciation": "dva", "example": "Mamy dwa koty.", "exampleTranslation": "İki kedimiz var.", "usageNote": "Dişil isimlerle \"dwie\" olur: dwie kawy. Erkek kişilerle \"dwóch\" kullanılır: dwóch braci."},
+    {"code": "a1-trzy", "type": "WORD", "partOfSpeech": "NUMERAL", "polish": "trzy", "turkish": "üç", "english": "three", "pronunciation": "tşı", "example": "Kupiłem trzy jabłka.", "exampleTranslation": "Üç elma aldım."},
+    {"code": "a1-cztery", "type": "WORD", "partOfSpeech": "NUMERAL", "polish": "cztery", "turkish": "dört", "english": "four", "pronunciation": "çterı", "example": "Ten pokój ma cztery okna.", "exampleTranslation": "Bu odanın dört penceresi var."},
+    {"code": "a1-piec", "type": "WORD", "partOfSpeech": "NUMERAL", "polish": "pięć", "turkish": "beş", "english": "five", "pronunciation": "pyenç", "example": "Spotkanie zaczyna się za pięć minut.", "exampleTranslation": "Toplantı beş dakika sonra başlıyor.", "usageNote": "Beş ve üstü sayılardan sonra isim -ów/-ych gibi eklerle (genitif çoğul) gelir: pięć minut, pięć złotych."},
+    {"code": "a1-szesc", "type": "WORD", "partOfSpeech": "NUMERAL", "polish": "sześć", "turkish": "altı", "english": "six", "pronunciation": "şeşç", "example": "W poniedziałek mam sześć lekcji.", "exampleTranslation": "Pazartesi altı dersim var."},
+    {"code": "a1-siedem", "type": "WORD", "partOfSpeech": "NUMERAL", "polish": "siedem", "turkish": "yedi", "english": "seven", "pronunciation": "şedem", "example": "Tydzień ma siedem dni.", "exampleTranslation": "Haftada yedi gün vardır."},
+    {"code": "a1-osiem", "type": "WORD", "partOfSpeech": "NUMERAL", "polish": "osiem", "turkish": "sekiz", "english": "eight", "pronunciation": "oşem", "example": "Pracuję osiem godzin dziennie.", "exampleTranslation": "Günde sekiz saat çalışıyorum."},
+    {"code": "a1-dziewiec", "type": "WORD", "partOfSpeech": "NUMERAL", "polish": "dziewięć", "turkish": "dokuz", "english": "nine", "pronunciation": "cevyenç", "example": "Sklep otwierają o dziewiątej.", "exampleTranslation": "Mağazayı saat dokuzda açıyorlar.", "usageNote": "Saat söylerken sıra sayısı kullanılır: o dziewiątej (dokuzda)."},
+    {"code": "a1-dziesiec", "type": "WORD", "partOfSpeech": "NUMERAL", "polish": "dziesięć", "turkish": "on", "english": "ten", "pronunciation": "ceşenç", "example": "To kosztuje dziesięć złotych.", "exampleTranslation": "Bu on zloti."},
+    {"code": "a1-jaki-jest-twoj-numer-telefonu", "type": "EXPRESSION", "polish": "Jaki jest twój numer telefonu?", "turkish": "Telefon numaran ne?", "english": "What's your phone number?", "pronunciation": "yaki yest tfuy numer telefonu", "example": "Jaki jest twój numer telefonu? – Zaraz ci napiszę.", "exampleTranslation": "Telefon numaran ne? – Hemen sana yazayım."},
+    {"code": "a1-mieszkam-pod-numerem-piec", "type": "EXPRESSION", "polish": "Mieszkam pod numerem pięć.", "turkish": "Beş numarada oturuyorum.", "english": "I live at number five.", "pronunciation": "myeşkam pot numerem pyenç", "example": "Mieszkam na ulicy Polnej pod numerem pięć.", "exampleTranslation": "Polna Sokağı'nda beş numarada oturuyorum."},
+    {"code": "a1-czy-moze-pan-powtorzyc-numer", "type": "EXPRESSION", "polish": "Czy może pan powtórzyć numer?", "turkish": "Numarayı tekrar eder misiniz?", "english": "Could you repeat the number?", "pronunciation": "çı moje pan poftujıç numer", "example": "Przepraszam, czy może pan powtórzyć numer?", "exampleTranslation": "Affedersiniz, numarayı tekrar eder misiniz?", "usageNote": "Kadına: \"Czy może pani powtórzyć…?\""}
+  ]
+}

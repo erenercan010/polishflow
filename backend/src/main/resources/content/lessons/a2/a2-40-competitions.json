@@ -1,0 +1,21 @@
+{
+  "code": "a2-40-competitions",
+  "level": "A2",
+  "sequence": 40,
+  "topic": "HOBBIES",
+  "title": "Spor ve yarışmalar",
+  "items": [
+    {"code": "a2-narty", "type": "WORD", "partOfSpeech": "NOUN", "polish": "narty", "turkish": "kayak (takımı)", "english": "skis", "example": "Zimą jeździmy na nartach w Zakopanem.", "exampleTranslation": "Kışın Zakopane'de kayak yaparız.", "usageNote": "\"jeździć na nartach\" kayak yapmak demektir.", "gender": "PLURAL_ONLY"},
+    {"code": "a2-trening", "type": "WORD", "partOfSpeech": "NOUN", "polish": "trening", "turkish": "antrenman", "english": "training", "example": "Trening trwa półtorej godziny.", "exampleTranslation": "Antrenman bir buçuk saat sürüyor.", "gender": "MASCULINE_INANIMATE", "plural": "treningi"},
+    {"code": "a2-wygrac", "type": "WORD", "partOfSpeech": "VERB", "polish": "wygrać", "turkish": "kazanmak (yarışmada)", "english": "to win", "example": "Mam nadzieję, że wygramy finał.", "exampleTranslation": "Umarım finali kazanırız.", "aspect": "PERFECTIVE", "aspectPair": "wygrywać", "conjugation": {"tense": "FUTURE", "ja": "wygram", "ty": "wygrasz", "onOna": "wygra", "my": "wygramy", "wy": "wygracie", "oni": "wygrają", "pastMasculine": "wygrał", "pastFeminine": "wygrała", "imperative": "wygraj"}},
+    {"code": "a2-przegrac", "type": "WORD", "partOfSpeech": "VERB", "polish": "przegrać", "turkish": "kaybetmek (yarışmada)", "english": "to lose", "example": "Nasza drużyna przegrała zero do dwóch.", "exampleTranslation": "Takımımız sıfıra iki kaybetti.", "usageNote": "Bir eşyayı kaybetmek \"zgubić\"tir.", "aspect": "PERFECTIVE", "aspectPair": "przegrywać", "conjugation": {"tense": "FUTURE", "ja": "przegram", "ty": "przegrasz", "onOna": "przegra", "my": "przegramy", "wy": "przegracie", "oni": "przegrają", "pastMasculine": "przegrał", "pastFeminine": "przegrała", "imperative": "przegraj"}},
+    {"code": "a2-kibic", "type": "WORD", "partOfSpeech": "NOUN", "polish": "kibic", "turkish": "taraftar", "english": "fan, supporter", "example": "Na stadionie było pięćdziesiąt tysięcy kibiców.", "exampleTranslation": "Stadyumda elli bin taraftar vardı.", "gender": "MASCULINE_PERSONAL", "plural": "kibice"},
+    {"code": "a2-stadion", "type": "WORD", "partOfSpeech": "NOUN", "polish": "stadion", "turkish": "stadyum", "english": "stadium", "example": "Stadion Narodowy jest w Warszawie.", "exampleTranslation": "Ulusal Stadyum Varşova'da.", "gender": "MASCULINE_INANIMATE", "plural": "stadiony"},
+    {"code": "a2-zawody", "type": "WORD", "partOfSpeech": "NOUN", "polish": "zawody", "turkish": "yarışma, müsabaka", "english": "competition", "example": "W niedzielę są zawody pływackie.", "exampleTranslation": "Pazar günü yüzme yarışması var.", "usageNote": "Yarışma anlamında çoğuldur. Tekil \"zawód\" ise meslek demektir.", "gender": "PLURAL_ONLY"},
+    {"code": "a2-bramka", "type": "WORD", "partOfSpeech": "NOUN", "polish": "bramka", "turkish": "gol; kale", "english": "goal", "example": "Napastnik strzelił dwie bramki.", "exampleTranslation": "Forvet iki gol attı.", "gender": "FEMININE", "plural": "bramki"},
+    {"code": "a2-wynik", "type": "WORD", "partOfSpeech": "NOUN", "polish": "wynik", "turkish": "sonuç; skor", "english": "result; score", "example": "Jaki jest wynik meczu?", "exampleTranslation": "Maçın skoru ne?", "gender": "MASCULINE_INANIMATE", "plural": "wyniki"},
+    {"code": "a2-komu-kibicujesz", "type": "EXPRESSION", "polish": "Komu kibicujesz?", "turkish": "Hangi takımı tutuyorsun?", "english": "Which team do you support?", "example": "Komu kibicujesz? – Legii Warszawa.", "exampleTranslation": "Hangi takımı tutuyorsun? – Legia Varşova'yı."},
+    {"code": "a2-gol", "type": "EXPRESSION", "polish": "Gol!", "turkish": "Gol!", "english": "Goal!", "example": "Gol! Prowadzimy jeden do zera!", "exampleTranslation": "Gol! Bir sıfır öndeyiz!"},
+    {"code": "a2-byl-remis", "type": "EXPRESSION", "polish": "Był remis.", "turkish": "Berabere bitti.", "english": "It was a draw.", "example": "Jak skończył się mecz? – Był remis, jeden do jednego.", "exampleTranslation": "Maç nasıl bitti? – Berabere, bire bir."}
+  ]
+}

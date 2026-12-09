@@ -1,0 +1,21 @@
+{
+  "code": "b2-90-backpacking",
+  "level": "B2",
+  "sequence": 90,
+  "topic": "TRAVEL",
+  "title": "Sırt çantalı gezginlik",
+  "items": [
+    {"code": "b2-autostop", "type": "WORD", "partOfSpeech": "NOUN", "polish": "autostop", "turkish": "otostop", "english": "hitchhiking", "example": "Przejechałem autostopem całą Europę.", "exampleTranslation": "Bütün Avrupa'yı otostopla gezdim.", "gender": "MASCULINE_INANIMATE"},
+    {"code": "b2-przygoda", "type": "WORD", "partOfSpeech": "NOUN", "polish": "przygoda", "turkish": "macera", "english": "adventure", "example": "To była przygoda życia.", "exampleTranslation": "Hayatımın macerasıydı.", "gender": "FEMININE", "plural": "przygody"},
+    {"code": "b2-wedrowka", "type": "WORD", "partOfSpeech": "NOUN", "polish": "wędrówka", "turkish": "yürüyüş (uzun), gezi", "english": "hike, trek", "example": "Po całodniowej wędrówce rozbiliśmy obóz.", "exampleTranslation": "Bütün gün süren yürüyüşten sonra kamp kurduk.", "gender": "FEMININE", "plural": "wędrówki"},
+    {"code": "b2-bezdroza", "type": "WORD", "partOfSpeech": "NOUN", "polish": "bezdroża", "turkish": "ıssız yerler, yolsuz araziler", "english": "wilderness, back roads", "example": "Lubimy podróżować po bezdrożach.", "exampleTranslation": "Issız yerlerde seyahat etmeyi severiz.", "gender": "PLURAL_ONLY"},
+    {"code": "b2-plecakowicz", "type": "WORD", "partOfSpeech": "NOUN", "polish": "plecakowicz", "turkish": "sırt çantalı gezgin", "english": "backpacker", "example": "Hostel był pełen plecakowiczów.", "exampleTranslation": "Hostel sırt çantalı gezginlerle doluydu.", "gender": "MASCULINE_PERSONAL", "plural": "plecakowicze"},
+    {"code": "b2-wloczega", "type": "WORD", "partOfSpeech": "NOUN", "polish": "włóczęga", "turkish": "serseri; amaçsız gezinti", "english": "vagabond; wandering", "example": "Lata włóczęgi po Azji wiele mnie nauczyły.", "exampleTranslation": "Asya'da geçen gezgin yıllarım bana çok şey öğretti.", "gender": "FEMININE", "plural": "włóczęgi"},
+    {"code": "b2-budzet-podrozy", "type": "WORD", "partOfSpeech": "NOUN", "polish": "budżet podróży", "turkish": "seyahat bütçesi", "english": "travel budget", "example": "Budżet podróży to dwadzieścia euro dziennie.", "exampleTranslation": "Seyahat bütçesi günde yirmi avro.", "gender": "MASCULINE_INANIMATE", "plural": "budżety podróży"},
+    {"code": "b2-hostel", "type": "WORD", "partOfSpeech": "NOUN", "polish": "hostel", "turkish": "hostel", "english": "hostel", "example": "Nocowaliśmy w tanich hostelach.", "exampleTranslation": "Ucuz hostellerde kaldık.", "gender": "MASCULINE_INANIMATE", "plural": "hostele"},
+    {"code": "b2-trasa", "type": "WORD", "partOfSpeech": "NOUN", "polish": "trasa", "turkish": "güzergâh, rota", "english": "route", "example": "Trasa prowadzi przez trzy kraje.", "exampleTranslation": "Güzergâh üç ülkeden geçiyor.", "gender": "FEMININE", "plural": "trasy"},
+    {"code": "b2-zlapac-stopa", "type": "EXPRESSION", "polish": "Złapać stopa", "turkish": "otostop çekmek", "english": "to hitch a ride", "example": "Na granicy złapaliśmy stopa do Wilna.", "exampleTranslation": "Sınırda Vilnius'a otostop çektik."},
+    {"code": "b2-podroz-dookola-swiata", "type": "EXPRESSION", "polish": "Podróż dookoła świata", "turkish": "dünya turu", "english": "round-the-world trip", "example": "Po studiach wybieram się w podróż dookoła świata.", "exampleTranslation": "Üniversiteden sonra dünya turuna çıkıyorum."},
+    {"code": "b2-zyc-na-walizkach", "type": "EXPRESSION", "polish": "Żyć na walizkach", "turkish": "sürekli yolda olmak", "english": "to live out of a suitcase", "example": "Od roku żyję na walizkach.", "exampleTranslation": "Bir yıldır sürekli yoldayım."}
+  ]
+}

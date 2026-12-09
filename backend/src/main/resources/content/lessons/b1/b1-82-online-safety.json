@@ -1,0 +1,21 @@
+{
+  "code": "b1-82-online-safety",
+  "level": "B1",
+  "sequence": 82,
+  "topic": "TECHNOLOGY",
+  "title": "İnternet güvenliği",
+  "items": [
+    {"code": "b1-oszustwo", "type": "WORD", "partOfSpeech": "NOUN", "polish": "oszustwo", "turkish": "dolandırıcılık", "english": "fraud, scam", "example": "To wygląda na oszustwo.", "exampleTranslation": "Bu dolandırıcılığa benziyor.", "gender": "NEUTER", "plural": "oszustwa"},
+    {"code": "b1-oszust", "type": "WORD", "partOfSpeech": "NOUN", "polish": "oszust", "turkish": "dolandırıcı", "english": "fraudster", "example": "Oszuści podszywają się pod bank.", "exampleTranslation": "Dolandırıcılar kendilerini banka olarak tanıtıyor.", "gender": "MASCULINE_PERSONAL", "plural": "oszuści"},
+    {"code": "b1-haker", "type": "WORD", "partOfSpeech": "NOUN", "polish": "haker", "turkish": "bilgisayar korsanı", "english": "hacker", "example": "Hakerzy włamali się na moje konto.", "exampleTranslation": "Korsanlar hesabıma girdi.", "gender": "MASCULINE_PERSONAL", "plural": "hakerzy"},
+    {"code": "b1-dane-osobowe", "type": "WORD", "partOfSpeech": "NOUN", "polish": "dane osobowe", "turkish": "kişisel veriler", "english": "personal data", "example": "Nie podawaj nikomu danych osobowych.", "exampleTranslation": "Kişisel verilerini kimseye verme.", "gender": "PLURAL_ONLY"},
+    {"code": "b1-zabezpieczyc", "type": "WORD", "partOfSpeech": "VERB", "polish": "zabezpieczyć", "turkish": "korumak, güvenceye almak", "english": "to secure", "example": "Zabezpiecz telefon kodem PIN.", "exampleTranslation": "Telefonunu PIN koduyla koru.", "aspect": "PERFECTIVE", "aspectPair": "zabezpieczać", "conjugation": {"tense": "FUTURE", "ja": "zabezpieczę", "ty": "zabezpieczysz", "onOna": "zabezpieczy", "my": "zabezpieczymy", "wy": "zabezpieczycie", "oni": "zabezpieczą", "pastMasculine": "zabezpieczył", "pastFeminine": "zabezpieczyła", "imperative": "zabezpiecz"}},
+    {"code": "b1-podejrzany", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "podejrzany", "turkish": "şüpheli", "english": "suspicious", "example": "Nie klikaj w podejrzane linki.", "exampleTranslation": "Şüpheli bağlantılara tıklama."},
+    {"code": "b1-weryfikacja", "type": "WORD", "partOfSpeech": "NOUN", "polish": "weryfikacja", "turkish": "doğrulama", "english": "verification", "example": "Bank wymaga dwustopniowej weryfikacji.", "exampleTranslation": "Banka iki aşamalı doğrulama istiyor.", "gender": "FEMININE", "plural": "weryfikacje"},
+    {"code": "b1-wlamac-sie", "type": "WORD", "partOfSpeech": "VERB", "polish": "włamać się", "turkish": "(zorla) girmek; hacklemek", "english": "to break in; to hack", "example": "Ktoś włamał się do naszego samochodu.", "exampleTranslation": "Biri arabamıza zorla girdi.", "aspect": "PERFECTIVE", "aspectPair": "włamywać się", "conjugation": {"tense": "FUTURE", "ja": "włamię się", "ty": "włamiesz się", "onOna": "włamie się", "my": "włamiemy się", "wy": "włamiecie się", "oni": "włamią się", "pastMasculine": "włamał się", "pastFeminine": "włamała się", "imperative": "włam się"}},
+    {"code": "b1-bezpieczenstwo", "type": "WORD", "partOfSpeech": "NOUN", "polish": "bezpieczeństwo", "turkish": "güvenlik", "english": "safety, security", "example": "Dbaj o bezpieczeństwo w sieci.", "exampleTranslation": "İnternette güvenliğine dikkat et.", "gender": "NEUTER"},
+    {"code": "b1-nie-daj-sie-nabrac", "type": "EXPRESSION", "polish": "Nie daj się nabrać!", "turkish": "Kanma!", "english": "Don't get fooled!", "example": "To fałszywy SMS, nie daj się nabrać!", "exampleTranslation": "Bu sahte bir SMS, kanma!"},
+    {"code": "b1-zmien-haslo", "type": "EXPRESSION", "polish": "Zmień hasło.", "turkish": "Şifreni değiştir.", "english": "Change your password.", "example": "Ktoś znał twoje hasło? Zmień hasło natychmiast!", "exampleTranslation": "Biri şifreni mi biliyordu? Şifreni hemen değiştir!"},
+    {"code": "b1-metoda-na-wnuczka", "type": "EXPRESSION", "polish": "Metoda „na wnuczka”", "turkish": "\"torun\" dolandırıcılığı", "english": "the grandchild scam", "example": "Oszuści metodą „na wnuczka” okradają starszych ludzi.", "exampleTranslation": "Dolandırıcılar \"torun\" yöntemiyle yaşlıları soyuyor.", "usageNote": "Dolandırıcı, telefonda kendini yaşlı birinin torunu gibi tanıtıp para ister."}
+  ]
+}

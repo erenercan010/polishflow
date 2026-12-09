@@ -1,0 +1,21 @@
+{
+  "code": "b2-55-crime",
+  "level": "B2",
+  "sequence": 55,
+  "topic": "OFFICIAL_MATTERS",
+  "title": "Suç ve güvenlik",
+  "items": [
+    {"code": "b2-przestepczosc", "type": "WORD", "partOfSpeech": "NOUN", "polish": "przestępczość", "turkish": "suç oranı, suçluluk", "english": "crime (rate)", "example": "Przestępczość w mieście spadła.", "exampleTranslation": "Şehirde suç oranı düştü.", "gender": "FEMININE"},
+    {"code": "b2-wlamanie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "włamanie", "turkish": "hırsızlık (zorla girme)", "english": "burglary", "example": "Podczas urlopu było u nas włamanie.", "exampleTranslation": "Tatildeyken evimize hırsız girdi.", "gender": "NEUTER", "plural": "włamania"},
+    {"code": "b2-napad", "type": "WORD", "partOfSpeech": "NOUN", "polish": "napad", "turkish": "soygun, saldırı", "english": "robbery, assault", "example": "Doszło do napadu na bank.", "exampleTranslation": "Bir banka soygunu yaşandı.", "gender": "MASCULINE_INANIMATE", "plural": "napady"},
+    {"code": "b2-monitoring", "type": "WORD", "partOfSpeech": "NOUN", "polish": "monitoring", "turkish": "güvenlik kamerası sistemi", "english": "CCTV", "example": "Sprawcę nagrał monitoring.", "exampleTranslation": "Faili güvenlik kameraları kaydetti.", "gender": "MASCULINE_INANIMATE"},
+    {"code": "b2-sprawca", "type": "WORD", "partOfSpeech": "NOUN", "polish": "sprawca", "turkish": "fail", "english": "perpetrator", "example": "Policja szuka sprawcy wypadku.", "exampleTranslation": "Polis kazanın failini arıyor.", "gender": "MASCULINE_PERSONAL", "plural": "sprawcy"},
+    {"code": "b2-ochrona", "type": "WORD", "partOfSpeech": "NOUN", "polish": "ochrona", "turkish": "koruma; güvenlik görevlisi", "english": "protection; security", "example": "Wezwij ochronę!", "exampleTranslation": "Güvenliği çağır!", "gender": "FEMININE"},
+    {"code": "b2-porwanie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "porwanie", "turkish": "kaçırma", "english": "kidnapping", "example": "Porwanie dziecka wstrząsnęło miastem.", "exampleTranslation": "Çocuğun kaçırılması şehri sarstı.", "gender": "NEUTER", "plural": "porwania"},
+    {"code": "b2-swiadek-koronny", "type": "WORD", "partOfSpeech": "NOUN", "polish": "świadek koronny", "turkish": "itirafçı tanık", "english": "crown witness", "example": "Świadek koronny zeznawał przeciwko gangowi.", "exampleTranslation": "İtirafçı tanık çeteye karşı ifade verdi.", "gender": "MASCULINE_PERSONAL", "plural": "świadkowie koronni"},
+    {"code": "b2-zatrzymac", "type": "WORD", "partOfSpeech": "VERB", "polish": "zatrzymać", "turkish": "gözaltına almak; durdurmak", "english": "to detain; to stop", "example": "Policja zatrzymała dwóch mężczyzn.", "exampleTranslation": "Polis iki erkeği gözaltına aldı.", "aspect": "PERFECTIVE", "aspectPair": "zatrzymywać", "conjugation": {"tense": "FUTURE", "ja": "zatrzymam", "ty": "zatrzymasz", "onOna": "zatrzyma", "my": "zatrzymamy", "wy": "zatrzymacie", "oni": "zatrzymają", "pastMasculine": "zatrzymał", "pastFeminine": "zatrzymała", "imperative": "zatrzymaj"}},
+    {"code": "b2-na-goracym-uczynku", "type": "EXPRESSION", "polish": "Na gorącym uczynku", "turkish": "suçüstü", "english": "red-handed", "example": "Złodzieja złapano na gorącym uczynku.", "exampleTranslation": "Hırsız suçüstü yakalandı."},
+    {"code": "b2-wszczac-sledztwo", "type": "EXPRESSION", "polish": "Wszcząć śledztwo", "turkish": "soruşturma başlatmak", "english": "to launch an investigation", "example": "Prokuratura wszczęła śledztwo.", "exampleTranslation": "Savcılık soruşturma başlattı."},
+    {"code": "b2-slad-zaginal", "type": "EXPRESSION", "polish": "Ślad zaginął.", "turkish": "İz kayboldu.", "english": "The trail went cold.", "example": "Po złodziejach ślad zaginął.", "exampleTranslation": "Hırsızların izi kayboldu."}
+  ]
+}

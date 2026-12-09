@@ -1,0 +1,21 @@
+{
+  "code": "a2-50-connectors",
+  "level": "A2",
+  "sequence": 50,
+  "topic": "EVERYDAY_CONVERSATION",
+  "title": "Bağlaçlar",
+  "items": [
+    {"code": "a2-bo", "type": "WORD", "partOfSpeech": "CONJUNCTION", "polish": "bo", "turkish": "çünkü", "english": "because", "example": "Nie przyjdę, bo jestem chory.", "exampleTranslation": "Gelmeyeceğim, çünkü hastayım."},
+    {"code": "a2-ale", "type": "WORD", "partOfSpeech": "CONJUNCTION", "polish": "ale", "turkish": "ama", "english": "but", "example": "Jest zimno, ale słonecznie.", "exampleTranslation": "Hava soğuk ama güneşli."},
+    {"code": "a2-wiec", "type": "WORD", "partOfSpeech": "CONJUNCTION", "polish": "więc", "turkish": "bu yüzden, yani", "english": "so", "example": "Pada deszcz, więc zostajemy w domu.", "exampleTranslation": "Yağmur yağıyor, bu yüzden evde kalıyoruz."},
+    {"code": "a2-jesli", "type": "WORD", "partOfSpeech": "CONJUNCTION", "polish": "jeśli", "turkish": "eğer", "english": "if", "example": "Jeśli masz czas, zadzwoń.", "exampleTranslation": "Vaktin varsa ara."},
+    {"code": "a2-ze", "type": "WORD", "partOfSpeech": "CONJUNCTION", "polish": "że", "turkish": "-dığını, ki", "english": "that", "example": "Wiem, że jesteś zmęczony.", "exampleTranslation": "Yorgun olduğunu biliyorum.", "usageNote": "Önünde her zaman virgül olur: Myślę, że…"},
+    {"code": "a2-albo", "type": "WORD", "partOfSpeech": "CONJUNCTION", "polish": "albo", "turkish": "ya da, veya", "english": "or", "example": "Możemy iść do kina albo do teatru.", "exampleTranslation": "Sinemaya ya da tiyatroya gidebiliriz.", "usageNote": "Seçenek soran sorularda \"czy\" kullanılır: Kawa czy herbata?"},
+    {"code": "a2-dlatego", "type": "WORD", "partOfSpeech": "ADVERB", "polish": "dlatego", "turkish": "bu yüzden", "english": "that's why", "example": "Byłem chory, dlatego nie przyszedłem.", "exampleTranslation": "Hastaydım, bu yüzden gelmedim."},
+    {"code": "a2-zeby", "type": "WORD", "partOfSpeech": "CONJUNCTION", "polish": "żeby", "turkish": "-mek için; -sin diye", "english": "in order to; so that", "example": "Uczę się polskiego, żeby znaleźć lepszą pracę.", "exampleTranslation": "Daha iyi bir iş bulmak için Lehçe öğreniyorum."},
+    {"code": "a2-chociaz", "type": "WORD", "partOfSpeech": "CONJUNCTION", "polish": "chociaż", "turkish": "-e rağmen; gerçi", "english": "although", "example": "Chociaż było zimno, poszliśmy na spacer.", "exampleTranslation": "Hava soğuk olmasına rağmen yürüyüşe çıktık."},
+    {"code": "a2-i-tak-dalej", "type": "EXPRESSION", "polish": "I tak dalej.", "turkish": "Ve benzeri.", "english": "And so on.", "example": "Kupiliśmy chleb, mleko, ser i tak dalej.", "exampleTranslation": "Ekmek, süt, peynir ve benzeri şeyler aldık.", "usageNote": "Yazıda kısaltması \"itd.\"dir."},
+    {"code": "a2-z-jednej-strony", "type": "EXPRESSION", "polish": "Z jednej strony", "turkish": "bir yandan", "english": "on the one hand", "example": "Z jednej strony praca jest ciekawa, z drugiej strony bardzo męcząca.", "exampleTranslation": "Bir yandan iş ilginç, öte yandan çok yorucu."},
+    {"code": "a2-na-przyklad", "type": "EXPRESSION", "polish": "Na przykład.", "turkish": "Örneğin.", "english": "For example.", "example": "Lubię owoce, na przykład jabłka i gruszki.", "exampleTranslation": "Meyveleri severim, örneğin elma ve armut.", "usageNote": "Yazıda kısaltması \"np.\"dir."}
+  ]
+}

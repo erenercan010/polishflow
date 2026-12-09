@@ -1,0 +1,21 @@
+{
+  "code": "b1-47-study-skills",
+  "level": "B1",
+  "sequence": 47,
+  "topic": "EDUCATION",
+  "title": "Öğrenme becerileri",
+  "items": [
+    {"code": "b1-umiejetnosc", "type": "WORD", "partOfSpeech": "NOUN", "polish": "umiejętność", "turkish": "beceri", "english": "skill", "example": "Ta praca wymaga umiejętności komunikacyjnych.", "exampleTranslation": "Bu iş iletişim becerileri gerektiriyor.", "gender": "FEMININE", "plural": "umiejętności"},
+    {"code": "b1-wiedza", "type": "WORD", "partOfSpeech": "NOUN", "polish": "wiedza", "turkish": "bilgi (birikim)", "english": "knowledge", "example": "Ma ogromną wiedzę o historii.", "exampleTranslation": "Tarih hakkında çok geniş bir bilgisi var.", "gender": "FEMININE"},
+    {"code": "b1-rozwijac", "type": "WORD", "partOfSpeech": "VERB", "polish": "rozwijać", "turkish": "geliştirmek", "english": "to develop", "example": "Chcę rozwijać swoje zainteresowania.", "exampleTranslation": "İlgi alanlarımı geliştirmek istiyorum.", "aspect": "IMPERFECTIVE", "aspectPair": "rozwinąć", "conjugation": {"tense": "PRESENT", "ja": "rozwijam", "ty": "rozwijasz", "onOna": "rozwija", "my": "rozwijamy", "wy": "rozwijacie", "oni": "rozwijają", "pastMasculine": "rozwijał", "pastFeminine": "rozwijała", "imperative": "rozwijaj"}},
+    {"code": "b1-notatki", "type": "WORD", "partOfSpeech": "NOUN", "polish": "notatki", "turkish": "notlar", "english": "notes", "example": "Pożyczysz mi notatki z wykładu?", "exampleTranslation": "Dersin notlarını bana ödünç verir misin?", "gender": "PLURAL_ONLY"},
+    {"code": "b1-sciaga", "type": "WORD", "partOfSpeech": "NOUN", "polish": "ściąga", "turkish": "kopya kâğıdı", "english": "cheat sheet", "example": "Nauczyciel znalazł ściągę w piórniku.", "exampleTranslation": "Öğretmen kalem kutusunda kopya kâğıdı buldu.", "gender": "FEMININE", "plural": "ściągi"},
+    {"code": "b1-powtorka", "type": "WORD", "partOfSpeech": "NOUN", "polish": "powtórka", "turkish": "tekrar (ders)", "english": "revision", "example": "Przed egzaminem robimy powtórkę materiału.", "exampleTranslation": "Sınavdan önce konuları tekrar ediyoruz.", "gender": "FEMININE", "plural": "powtórki"},
+    {"code": "b1-koncentracja", "type": "WORD", "partOfSpeech": "NOUN", "polish": "koncentracja", "turkish": "konsantrasyon", "english": "concentration", "example": "Mam problem z koncentracją.", "exampleTranslation": "Konsantrasyon sorunum var.", "gender": "FEMININE"},
+    {"code": "b1-zapamietac", "type": "WORD", "partOfSpeech": "VERB", "polish": "zapamiętać", "turkish": "aklında tutmak, ezberlemek", "english": "to memorise, to remember", "example": "Nie mogę zapamiętać tych dat.", "exampleTranslation": "Bu tarihleri aklımda tutamıyorum.", "aspect": "PERFECTIVE", "aspectPair": "zapamiętywać", "conjugation": {"tense": "FUTURE", "ja": "zapamiętam", "ty": "zapamiętasz", "onOna": "zapamięta", "my": "zapamiętamy", "wy": "zapamiętacie", "oni": "zapamiętają", "pastMasculine": "zapamiętał", "pastFeminine": "zapamiętała", "imperative": "zapamiętaj"}},
+    {"code": "b1-postep", "type": "WORD", "partOfSpeech": "NOUN", "polish": "postęp", "turkish": "ilerleme", "english": "progress", "example": "Robisz duże postępy w polskim!", "exampleTranslation": "Lehçede büyük ilerleme kaydediyorsun!", "gender": "MASCULINE_INANIMATE", "plural": "postępy"},
+    {"code": "b1-uczyc-sie-na-pamiec", "type": "EXPRESSION", "polish": "Uczyć się na pamięć", "turkish": "ezberlemek", "english": "to learn by heart", "example": "Uczę się wierszy na pamięć.", "exampleTranslation": "Şiirleri ezberliyorum."},
+    {"code": "b1-cwiczenie-czyni-mistrza", "type": "EXPRESSION", "polish": "Ćwiczenie czyni mistrza.", "turkish": "Pratik mükemmelleştirir.", "english": "Practice makes perfect.", "example": "Nie poddawaj się, ćwiczenie czyni mistrza.", "exampleTranslation": "Pes etme, pratik mükemmelleştirir."},
+    {"code": "b1-nie-moge-sie-skupic", "type": "EXPRESSION", "polish": "Nie mogę się skupić.", "turkish": "Konsantre olamıyorum.", "english": "I can't concentrate.", "example": "Jest za głośno, nie mogę się skupić.", "exampleTranslation": "Çok gürültülü, konsantre olamıyorum."}
+  ]
+}

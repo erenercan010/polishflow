@@ -1,0 +1,21 @@
+{
+  "code": "b1-56-camping",
+  "level": "B1",
+  "sequence": 56,
+  "topic": "TRAVEL",
+  "title": "Kamp",
+  "items": [
+    {"code": "b1-namiot", "type": "WORD", "partOfSpeech": "NOUN", "polish": "namiot", "turkish": "çadır", "english": "tent", "example": "Rozbiliśmy namiot nad jeziorem.", "exampleTranslation": "Çadırı gölün kenarına kurduk.", "gender": "MASCULINE_INANIMATE", "plural": "namioty"},
+    {"code": "b1-spiwor", "type": "WORD", "partOfSpeech": "NOUN", "polish": "śpiwór", "turkish": "uyku tulumu", "english": "sleeping bag", "example": "W nocy było zimno nawet w śpiworze.", "exampleTranslation": "Gece uyku tulumunda bile soğuktu.", "gender": "MASCULINE_INANIMATE", "plural": "śpiwory"},
+    {"code": "b1-ognisko", "type": "WORD", "partOfSpeech": "NOUN", "polish": "ognisko", "turkish": "kamp ateşi", "english": "campfire", "example": "Wieczorem piekliśmy kiełbaski na ognisku.", "exampleTranslation": "Akşam kamp ateşinde sosis kızarttık.", "gender": "NEUTER", "plural": "ogniska"},
+    {"code": "b1-latarka", "type": "WORD", "partOfSpeech": "NOUN", "polish": "latarka", "turkish": "el feneri", "english": "torch", "example": "Weź latarkę, w lesie jest ciemno.", "exampleTranslation": "El fenerini al, ormanda karanlık.", "gender": "FEMININE", "plural": "latarki"},
+    {"code": "b1-kompas", "type": "WORD", "partOfSpeech": "NOUN", "polish": "kompas", "turkish": "pusula", "english": "compass", "example": "Bez kompasu zgubilibyśmy się w lesie.", "exampleTranslation": "Pusula olmasa ormanda kaybolurduk.", "gender": "MASCULINE_INANIMATE", "plural": "kompasy"},
+    {"code": "b1-komar", "type": "WORD", "partOfSpeech": "NOUN", "polish": "komar", "turkish": "sivrisinek", "english": "mosquito", "example": "Nad jeziorem jest pełno komarów.", "exampleTranslation": "Göl kenarı sivrisinek dolu.", "gender": "MASCULINE_ANIMATE", "plural": "komary"},
+    {"code": "b1-biwak", "type": "WORD", "partOfSpeech": "NOUN", "polish": "biwak", "turkish": "kamp (doğada geceleme)", "english": "bivouac, camp", "example": "Biwak rozbiliśmy pod lasem.", "exampleTranslation": "Kampı ormanın kenarına kurduk.", "gender": "MASCULINE_INANIMATE", "plural": "biwaki"},
+    {"code": "b1-zapalki", "type": "WORD", "partOfSpeech": "NOUN", "polish": "zapałki", "turkish": "kibrit", "english": "matches", "example": "Zapomnieliśmy zapałek!", "exampleTranslation": "Kibritleri unuttuk!", "gender": "PLURAL_ONLY"},
+    {"code": "b1-przyczepa-kempingowa", "type": "WORD", "partOfSpeech": "NOUN", "polish": "przyczepa kempingowa", "turkish": "karavan", "english": "caravan", "example": "Podróżujemy po Europie przyczepą kempingową.", "exampleTranslation": "Avrupa'yı karavanla geziyoruz.", "gender": "FEMININE", "plural": "przyczepy kempingowe"},
+    {"code": "b1-rozbic-namiot", "type": "EXPRESSION", "polish": "Rozbić namiot", "turkish": "çadır kurmak", "english": "to pitch a tent", "example": "Czy można tu rozbić namiot?", "exampleTranslation": "Buraya çadır kurulabilir mi?"},
+    {"code": "b1-spac-pod-golym-niebem", "type": "EXPRESSION", "polish": "Spać pod gołym niebem", "turkish": "açık havada uyumak", "english": "to sleep under the stars", "example": "Latem lubię spać pod gołym niebem.", "exampleTranslation": "Yazın açık havada uyumayı severim."},
+    {"code": "b1-blisko-natury", "type": "EXPRESSION", "polish": "Blisko natury", "turkish": "doğaya yakın", "english": "close to nature", "example": "Na biwaku czujemy się blisko natury.", "exampleTranslation": "Kampta kendimizi doğaya yakın hissediyoruz."}
+  ]
+}

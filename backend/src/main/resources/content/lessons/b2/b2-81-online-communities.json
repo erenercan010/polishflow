@@ -1,0 +1,21 @@
+{
+  "code": "b2-81-online-communities",
+  "level": "B2",
+  "sequence": 81,
+  "topic": "SOCIAL_LIFE",
+  "title": "Çevrimiçi topluluklar",
+  "items": [
+    {"code": "b2-forum", "type": "WORD", "partOfSpeech": "NOUN", "polish": "forum", "turkish": "forum", "english": "forum", "example": "Na forum znalazłem rozwiązanie problemu.", "exampleTranslation": "Sorunun çözümünü bir forumda buldum.", "usageNote": "Tekilde çekimde değişmez: na forum.", "gender": "NEUTER", "plural": "fora"},
+    {"code": "b2-spolecznosc", "type": "WORD", "partOfSpeech": "NOUN", "polish": "społeczność", "turkish": "topluluk", "english": "community", "example": "Społeczność graczy jest bardzo aktywna.", "exampleTranslation": "Oyuncu topluluğu çok aktif.", "gender": "FEMININE", "plural": "społeczności"},
+    {"code": "b2-moderowac", "type": "WORD", "partOfSpeech": "VERB", "polish": "moderować", "turkish": "moderatörlük yapmak", "english": "to moderate", "example": "Moderuję grupę dla rodziców.", "exampleTranslation": "Ebeveynler için bir grubun moderatörlüğünü yapıyorum.", "aspect": "IMPERFECTIVE", "conjugation": {"tense": "PRESENT", "ja": "moderuję", "ty": "moderujesz", "onOna": "moderuje", "my": "moderujemy", "wy": "moderujecie", "oni": "moderują", "pastMasculine": "moderował", "pastFeminine": "moderowała", "imperative": "moderuj"}},
+    {"code": "b2-trolling", "type": "WORD", "partOfSpeech": "NOUN", "polish": "trolling", "turkish": "trollük", "english": "trolling", "example": "Trolling psuje dyskusję.", "exampleTranslation": "Trollük tartışmayı bozuyor.", "gender": "MASCULINE_INANIMATE"},
+    {"code": "b2-anonimowosc", "type": "WORD", "partOfSpeech": "NOUN", "polish": "anonimowość", "turkish": "anonimlik", "english": "anonymity", "example": "Anonimowość sprzyja agresji w sieci.", "exampleTranslation": "Anonimlik internette saldırganlığı körüklüyor.", "gender": "FEMININE"},
+    {"code": "b2-mem", "type": "WORD", "partOfSpeech": "NOUN", "polish": "mem", "turkish": "mim, caps", "english": "meme", "example": "Ten mem obiegł cały internet.", "exampleTranslation": "Bu mim bütün interneti dolaştı.", "gender": "MASCULINE_INANIMATE", "plural": "memy"},
+    {"code": "b2-zasiegi", "type": "WORD", "partOfSpeech": "NOUN", "polish": "zasięgi", "turkish": "erişim (sosyal medya)", "english": "reach", "example": "Post miał ogromne zasięgi.", "exampleTranslation": "Gönderinin erişimi çok büyüktü.", "gender": "PLURAL_ONLY"},
+    {"code": "b2-obserwujacy", "type": "WORD", "partOfSpeech": "NOUN", "polish": "obserwujący", "turkish": "takipçi", "english": "follower", "example": "Ma sto tysięcy obserwujących.", "exampleTranslation": "Yüz bin takipçisi var.", "gender": "MASCULINE_PERSONAL", "plural": "obserwujący"},
+    {"code": "b2-regulamin", "type": "WORD", "partOfSpeech": "NOUN", "polish": "regulamin", "turkish": "kurallar, yönetmelik", "english": "terms and rules", "example": "Przeczytaj regulamin grupy przed dodaniem posta.", "exampleTranslation": "Gönderi eklemeden önce grubun kurallarını oku.", "gender": "MASCULINE_INANIMATE", "plural": "regulaminy"},
+    {"code": "b2-stac-sie-viralem", "type": "EXPRESSION", "polish": "Stać się viralem", "turkish": "viral olmak", "english": "to go viral", "example": "Jego filmik stał się viralem w ciągu jednej nocy.", "exampleTranslation": "Videosu bir gecede viral oldu."},
+    {"code": "b2-nie-karmic-trolla", "type": "EXPRESSION", "polish": "Nie karmić trolla", "turkish": "trolü beslememek", "english": "don't feed the troll", "example": "Nie odpowiadaj mu, nie karm trolla.", "exampleTranslation": "Ona cevap verme, trolü besleme."},
+    {"code": "b2-banka-informacyjna", "type": "EXPRESSION", "polish": "Bańka informacyjna", "turkish": "bilgi balonu", "english": "filter bubble", "example": "Algorytmy zamykają nas w bańce informacyjnej.", "exampleTranslation": "Algoritmalar bizi bir bilgi balonuna hapsediyor."}
+  ]
+}

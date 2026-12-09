@@ -1,0 +1,21 @@
+{
+  "code": "b2-12-property-law",
+  "level": "B2",
+  "sequence": 12,
+  "topic": "HOUSING",
+  "title": "Mülkiyet hukuku",
+  "items": [
+    {"code": "b2-ksiega-wieczysta", "type": "WORD", "partOfSpeech": "NOUN", "polish": "księga wieczysta", "turkish": "tapu sicili", "english": "land and mortgage register", "example": "Sprawdź księgę wieczystą przed zakupem.", "exampleTranslation": "Satın almadan önce tapu sicilini kontrol et.", "gender": "FEMININE", "plural": "księgi wieczyste"},
+    {"code": "b2-akt-notarialny", "type": "WORD", "partOfSpeech": "NOUN", "polish": "akt notarialny", "turkish": "noter senedi", "english": "notarial deed", "example": "Podpisaliśmy akt notarialny u notariusza.", "exampleTranslation": "Noterde noter senedini imzaladık.", "gender": "MASCULINE_INANIMATE", "plural": "akty notarialne"},
+    {"code": "b2-notariusz", "type": "WORD", "partOfSpeech": "NOUN", "polish": "notariusz", "turkish": "noter", "english": "notary", "example": "Notariusz odczytał całą umowę.", "exampleTranslation": "Noter bütün sözleşmeyi okudu.", "gender": "MASCULINE_PERSONAL", "plural": "notariusze"},
+    {"code": "b2-hipoteka", "type": "WORD", "partOfSpeech": "NOUN", "polish": "hipoteka", "turkish": "ipotek", "english": "mortgage (charge)", "example": "Mieszkanie jest obciążone hipoteką.", "exampleTranslation": "Daire ipotekli.", "gender": "FEMININE", "plural": "hipoteki"},
+    {"code": "b2-wspolwlasnosc", "type": "WORD", "partOfSpeech": "NOUN", "polish": "współwłasność", "turkish": "ortak mülkiyet", "english": "joint ownership", "example": "Dom jest naszą współwłasnością.", "exampleTranslation": "Ev ortak mülkiyetimizde.", "gender": "FEMININE"},
+    {"code": "b2-spadek", "type": "WORD", "partOfSpeech": "NOUN", "polish": "spadek", "turkish": "miras; düşüş", "english": "inheritance; decrease", "example": "Dostała mieszkanie w spadku po babci.", "exampleTranslation": "Daire ona büyükannesinden miras kaldı.", "gender": "MASCULINE_INANIMATE", "plural": "spadki"},
+    {"code": "b2-wlasciciel-nieruchomosci", "type": "WORD", "partOfSpeech": "NOUN", "polish": "właściciel nieruchomości", "turkish": "mülk sahibi", "english": "property owner", "example": "Właściciel nieruchomości płaci podatek od nieruchomości.", "exampleTranslation": "Mülk sahibi emlak vergisi öder.", "gender": "MASCULINE_PERSONAL", "plural": "właściciele nieruchomości"},
+    {"code": "b2-umowa-przedwstepna", "type": "WORD", "partOfSpeech": "NOUN", "polish": "umowa przedwstępna", "turkish": "ön sözleşme", "english": "preliminary contract", "example": "Najpierw podpisuje się umowę przedwstępną.", "exampleTranslation": "Önce ön sözleşme imzalanır.", "gender": "FEMININE", "plural": "umowy przedwstępne"},
+    {"code": "b2-zadatek", "type": "WORD", "partOfSpeech": "NOUN", "polish": "zadatek", "turkish": "kaparo", "english": "deposit (non-refundable)", "example": "Wpłaciliśmy dziesięć procent zadatku.", "exampleTranslation": "Yüzde on kaparo ödedik.", "gender": "MASCULINE_INANIMATE", "plural": "zadatki"},
+    {"code": "b2-przepisac-mieszkanie-na-kogos", "type": "EXPRESSION", "polish": "Przepisać mieszkanie na kogoś", "turkish": "evi birinin üzerine yapmak", "english": "to transfer a flat to someone", "example": "Rodzice przepisali mieszkanie na syna.", "exampleTranslation": "Anne babası evi oğullarının üzerine yaptı."},
+    {"code": "b2-stan-prawny", "type": "EXPRESSION", "polish": "Stan prawny", "turkish": "hukuki durum", "english": "legal status", "example": "Najpierw trzeba sprawdzić stan prawny działki.", "exampleTranslation": "Önce arsanın hukuki durumunu kontrol etmek gerekir."},
+    {"code": "b2-rynek-pierwotny-i-wtorny", "type": "EXPRESSION", "polish": "Rynek pierwotny i wtórny", "turkish": "sıfır ve ikinci el konut piyasası", "english": "primary and secondary market", "example": "Na rynku wtórnym ceny są niższe niż na pierwotnym.", "exampleTranslation": "İkinci el piyasada fiyatlar sıfır piyasaya göre daha düşük."}
+  ]
+}

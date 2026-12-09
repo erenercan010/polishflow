@@ -1,0 +1,21 @@
+{
+  "code": "b1-80-diy-and-tools",
+  "level": "B1",
+  "sequence": 80,
+  "topic": "HOME",
+  "title": "Tamir ve aletler",
+  "items": [
+    {"code": "b1-narzedzie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "narzędzie", "turkish": "alet", "english": "tool", "example": "Gdzie trzymasz narzędzia?", "exampleTranslation": "Aletleri nerede tutuyorsun?", "gender": "NEUTER", "plural": "narzędzia"},
+    {"code": "b1-mlotek", "type": "WORD", "partOfSpeech": "NOUN", "polish": "młotek", "turkish": "çekiç", "english": "hammer", "example": "Podaj mi młotek.", "exampleTranslation": "Bana çekici uzat.", "gender": "MASCULINE_INANIMATE", "plural": "młotki"},
+    {"code": "b1-srubokret", "type": "WORD", "partOfSpeech": "NOUN", "polish": "śrubokręt", "turkish": "tornavida", "english": "screwdriver", "example": "Potrzebuję małego śrubokrętu.", "exampleTranslation": "Küçük bir tornavidaya ihtiyacım var.", "gender": "MASCULINE_INANIMATE", "plural": "śrubokręty"},
+    {"code": "b1-wiertarka", "type": "WORD", "partOfSpeech": "NOUN", "polish": "wiertarka", "turkish": "matkap", "english": "drill", "example": "Sąsiad od rana wierci wiertarką.", "exampleTranslation": "Komşu sabahtan beri matkapla delik açıyor.", "gender": "FEMININE", "plural": "wiertarki"},
+    {"code": "b1-gwozdz", "type": "WORD", "partOfSpeech": "NOUN", "polish": "gwóźdź", "turkish": "çivi", "english": "nail", "example": "Wbij gwóźdź w ścianę.", "exampleTranslation": "Duvara çivi çak.", "gender": "MASCULINE_INANIMATE", "plural": "gwoździe"},
+    {"code": "b1-sruba", "type": "WORD", "partOfSpeech": "NOUN", "polish": "śruba", "turkish": "vida", "english": "screw", "example": "Brakuje jednej śruby do szafy.", "exampleTranslation": "Dolap için bir vida eksik.", "gender": "FEMININE", "plural": "śruby"},
+    {"code": "b1-majsterkowac", "type": "WORD", "partOfSpeech": "VERB", "polish": "majsterkować", "turkish": "tamirat yapmak, kendin-yap işleri yapmak", "english": "to do DIY", "example": "Tata lubi majsterkować w garażu.", "exampleTranslation": "Babam garajda tamirat işleri yapmayı sever.", "aspect": "IMPERFECTIVE", "conjugation": {"tense": "PRESENT", "ja": "majsterkuję", "ty": "majsterkujesz", "onOna": "majsterkuje", "my": "majsterkujemy", "wy": "majsterkujecie", "oni": "majsterkują", "pastMasculine": "majsterkował", "pastFeminine": "majsterkowała", "imperative": "majsterkuj"}},
+    {"code": "b1-wkrecic", "type": "WORD", "partOfSpeech": "VERB", "polish": "wkręcić", "turkish": "vidalamak; (ampul) takmak", "english": "to screw in", "example": "Wkręć nową żarówkę.", "exampleTranslation": "Yeni ampulü tak.", "aspect": "PERFECTIVE", "aspectPair": "wkręcać", "conjugation": {"tense": "FUTURE", "ja": "wkręcę", "ty": "wkręcisz", "onOna": "wkręci", "my": "wkręcimy", "wy": "wkręcicie", "oni": "wkręcą", "pastMasculine": "wkręcił", "pastFeminine": "wkręciła", "imperative": "wkręć"}},
+    {"code": "b1-zarowka", "type": "WORD", "partOfSpeech": "NOUN", "polish": "żarówka", "turkish": "ampul", "english": "light bulb", "example": "Przepaliła się żarówka w kuchni.", "exampleTranslation": "Mutfaktaki ampul yandı.", "gender": "FEMININE", "plural": "żarówki"},
+    {"code": "b1-zlota-raczka", "type": "EXPRESSION", "polish": "Złota rączka", "turkish": "her işi yapan usta, eli her işe yatkın kişi", "english": "handyman", "example": "Mój mąż to złota rączka, wszystko naprawi.", "exampleTranslation": "Kocamın eli her işe yatkındır, her şeyi tamir eder."},
+    {"code": "b1-zrob-to-sam", "type": "EXPRESSION", "polish": "Zrób to sam", "turkish": "kendin yap", "english": "do it yourself", "example": "W sklepie „zrób to sam” kupiłem farbę.", "exampleTranslation": "\"Kendin yap\" mağazasından boya aldım."},
+    {"code": "b1-powiesic-polke", "type": "EXPRESSION", "polish": "Powiesić półkę", "turkish": "raf asmak", "english": "to put up a shelf", "example": "Pomożesz mi powiesić półkę?", "exampleTranslation": "Raf asmama yardım eder misin?"}
+  ]
+}

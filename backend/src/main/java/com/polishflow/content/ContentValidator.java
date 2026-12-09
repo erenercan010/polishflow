@@ -1,6 +1,9 @@
 package com.polishflow.content;
 
 import com.polishflow.entity.ItemType;
+import com.polishflow.entity.PartOfSpeech;
+import com.polishflow.entity.VerbAspect;
+import com.polishflow.entity.VerbConjugation;
 
 import java.util.ArrayList;
 import java.util.HashSet;
@@ -104,10 +107,48 @@ public final class ContentValidator {
         } else if ((item.type() == ItemType.WORD) != (item.partOfSpeech() != null)) {
             errors.add("item " + code + ": a WORD needs partOfSpeech and an EXPRESSION must not have one");
         }
+        validateGrammar(errors, item);
         // An example without its translation (or the reverse) is of no use to a learner.
         if ((item.example() == null) != (item.exampleTranslation() == null)) {
             errors.add("item " + code + ": example and exampleTranslation must be given together");
         }
+    }
+
+    /** Grammar fields belong to one kind of word each, and a conjugation must be complete. */
+    private static void validateGrammar(List<String> errors, ItemContent item) {
+        String code = item.code();
+        boolean noun = item.partOfSpeech() == PartOfSpeech.NOUN;
+        boolean verb = item.partOfSpeech() == PartOfSpeech.VERB;
+        if (!noun && (item.gender() != null || item.plural() != null)) {
+            errors.add("item " + code + ": gender and plural are only for nouns");
+        }
+        if (!verb && (item.aspect() != null || item.aspectPair() != null || item.conjugation() != null)) {
+            errors.add("item " + code + ": aspect, aspectPair and conjugation are only for verbs");
+        }
+        limit(errors, code, "plural", item.plural(), 200);
+        limit(errors, code, "aspectPair", item.aspectPair(), 200);
+
+        VerbConjugation forms = item.conjugation();
+        if (forms == null) {
+            return;
+        }
+        if (item.aspect() == null) {
+            errors.add("item " + code + ": a conjugation needs the verb's aspect");
+        }
+        if (forms.tense() == null || blank(forms.ja()) || blank(forms.ty()) || blank(forms.onOna())
+                || blank(forms.my()) || blank(forms.wy()) || blank(forms.oni())
+                || blank(forms.pastMasculine()) || blank(forms.pastFeminine())) {
+            errors.add("item " + code + ": conjugation needs tense, all six persons and both past forms");
+        }
+        // Perfective verbs have no present tense: their non-past forms are the future.
+        if (item.aspect() == VerbAspect.PERFECTIVE && forms.tense() == VerbConjugation.Tense.PRESENT
+                || item.aspect() == VerbAspect.IMPERFECTIVE && forms.tense() == VerbConjugation.Tense.FUTURE) {
+            errors.add("item " + code + ": conjugation tense does not match the aspect");
+        }
+    }
+
+    private static boolean blank(String value) {
+        return value == null || value.isBlank();
     }
 
     private static void requireText(List<String> errors, String kind, String code, String field,

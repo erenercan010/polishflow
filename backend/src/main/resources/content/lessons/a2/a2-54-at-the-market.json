@@ -1,0 +1,21 @@
+{
+  "code": "a2-54-at-the-market",
+  "level": "A2",
+  "sequence": 54,
+  "topic": "SHOPPING",
+  "title": "Pazarda",
+  "items": [
+    {"code": "a2-targ", "type": "WORD", "partOfSpeech": "NOUN", "polish": "targ", "turkish": "pazar (açık hava)", "english": "market", "example": "W sobotę kupujemy warzywa na targu.", "exampleTranslation": "Cumartesi sebzeleri pazardan alırız.", "gender": "MASCULINE_INANIMATE", "plural": "targi"},
+    {"code": "a2-sloik", "type": "WORD", "partOfSpeech": "NOUN", "polish": "słoik", "turkish": "kavanoz", "english": "jar", "example": "Babcia daje nam słoiki z dżemem.", "exampleTranslation": "Büyükannem bize kavanoz kavanoz reçel verir.", "gender": "MASCULINE_INANIMATE", "plural": "słoiki"},
+    {"code": "a2-puszka", "type": "WORD", "partOfSpeech": "NOUN", "polish": "puszka", "turkish": "teneke kutu", "english": "can, tin", "example": "Kup dwie puszki pomidorów.", "exampleTranslation": "İki kutu domates al.", "gender": "FEMININE", "plural": "puszki"},
+    {"code": "a2-opakowanie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "opakowanie", "turkish": "ambalaj, paket", "english": "packaging", "example": "Opakowanie można oddać do recyklingu.", "exampleTranslation": "Ambalaj geri dönüşüme verilebilir.", "gender": "NEUTER", "plural": "opakowania"},
+    {"code": "a2-kawalek", "type": "WORD", "partOfSpeech": "NOUN", "polish": "kawałek", "turkish": "parça, dilim", "english": "piece", "example": "Poproszę kawałek sera.", "exampleTranslation": "Bir parça peynir lütfen.", "gender": "MASCULINE_INANIMATE", "plural": "kawałki"},
+    {"code": "a2-plasterek", "type": "WORD", "partOfSpeech": "NOUN", "polish": "plasterek", "turkish": "ince dilim", "english": "slice", "example": "Pokrój ogórek w plasterki.", "exampleTranslation": "Salatalığı dilimle.", "gender": "MASCULINE_INANIMATE", "plural": "plasterki"},
+    {"code": "a2-polowa", "type": "WORD", "partOfSpeech": "NOUN", "polish": "połowa", "turkish": "yarı, yarım", "english": "half", "example": "Zjadłem połowę pizzy.", "exampleTranslation": "Pizzanın yarısını yedim.", "gender": "FEMININE", "plural": "połowy"},
+    {"code": "a2-truskawka", "type": "WORD", "partOfSpeech": "NOUN", "polish": "truskawka", "turkish": "çilek", "english": "strawberry", "example": "W czerwcu truskawki są najsłodsze.", "exampleTranslation": "Haziranda çilekler en tatlısıdır.", "gender": "FEMININE", "plural": "truskawki"},
+    {"code": "a2-cytryna", "type": "WORD", "partOfSpeech": "NOUN", "polish": "cytryna", "turkish": "limon", "english": "lemon", "example": "Herbata z cytryną to polska klasyka.", "exampleTranslation": "Limonlu çay Polonya'da bir klasiktir.", "gender": "FEMININE", "plural": "cytryny"},
+    {"code": "a2-po-ile-sa-pomidory", "type": "EXPRESSION", "polish": "Po ile są pomidory?", "turkish": "Domatesler kaça?", "english": "How much are the tomatoes?", "example": "Po ile są pomidory? – Osiem złotych za kilo.", "exampleTranslation": "Domatesler kaça? – Kilosu sekiz zloti."},
+    {"code": "a2-poprosze-pol-kilo", "type": "EXPRESSION", "polish": "Poproszę pół kilo.", "turkish": "Yarım kilo lütfen.", "english": "Half a kilo, please.", "example": "Czy ser jest świeży? To poproszę pół kilo.", "exampleTranslation": "Peynir taze mi? O zaman yarım kilo lütfen."},
+    {"code": "a2-moze-byc", "type": "EXPRESSION", "polish": "Może być?", "turkish": "Olur mu?", "english": "Is that OK?", "example": "Wyszło trochę więcej niż kilo, może być? – Może być.", "exampleTranslation": "Bir kilodan biraz fazla geldi, olur mu? – Olur."}
+  ]
+}

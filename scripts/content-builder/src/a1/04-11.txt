@@ -1,0 +1,115 @@
+L 4 | MEETING_PEOPLE | Kendini tanıtma | introductions
+W VERB | być | olmak | to be | Jestem studentem z Turcji. | Türkiyeli bir üniversite öğrencisiyim. | ipf::jestem,jesteś,jest,jesteśmy,jesteście,są:był,była:bądź | Düzensiz bir fiildir ve en sık kullanılan fiillerden biridir. Meslek söylerken isim -em/-ą ekini alır: Jestem lekarzem.
+W VERB | mieszkać | oturmak, yaşamak (bir yerde) | to live (somewhere) | Mieszkam w Warszawie od roku. | Bir yıldır Varşova'da oturuyorum. | ipf:zamieszkać:mieszkam,mieszkasz,mieszka,mieszkamy,mieszkacie,mieszkają:mieszkał,mieszkała:mieszkaj
+W VERB | nazywać się | adı … olmak | to be called | Nazywam się Ali Yılmaz. | Adım Ali Yılmaz. | ipf::nazywam się,nazywasz się,nazywa się,nazywamy się,nazywacie się,nazywają się:nazywał się,nazywała się: | Genellikle ad ve soyadıyla birlikte kullanılır. Yalnızca ad için "Mam na imię…" denir.
+W NOUN | nazwisko | soyadı | surname | Moje nazwisko to Kowalski. | Soyadım Kowalski. | n:nazwiska
+W NOUN | pan | bey; siz (bir erkeğe resmî hitap) | Mr; you (formal, to a man) | Czy pan mówi po angielsku? | İngilizce konuşuyor musunuz? (bir erkeğe) | mp:panowie | Resmî konuşmada "sen" yerine kullanılır ve fiil üçüncü tekil şahısla çekilir: "Czy pan ma czas?"
+W NOUN | pani | hanım; siz (bir kadına resmî hitap) | Mrs, Ms; you (formal, to a woman) | Czy pani jest z Krakowa? | Krakówlu musunuz? (bir kadına) | f:panie | Resmî hitapta kullanılır; fiil üçüncü tekil şahısla çekilir.
+W NOUN | student | üniversite öğrencisi | university student | Mój brat jest studentem. | Erkek kardeşim üniversite öğrencisi. | mp:studenci | Kadın öğrenci "studentka" olur. Okul öğrencisi için "uczeń" kullanılır.
+W NOUN | adres | adres | address | Jaki jest twój adres? | Adresin ne? | mi:adresy
+E | Skąd jesteś? | Nerelisin? | Where are you from? | Skąd jesteś? – Jestem z Turcji. | Nerelisin? – Türkiye'denim. | Resmî biçimi: "Skąd pan jest?" / "Skąd pani jest?"
+E | Jestem z Turcji. | Türkiye'denim. | I'm from Turkey. | Cześć, jestem Mehmet. Jestem z Turcji. | Merhaba, ben Mehmet. Türkiye'denim. | "z" edatından sonra ülke adı değişir: Turcja → z Turcji, Polska → z Polski.
+E | Ile masz lat? | Kaç yaşındasın? | How old are you? | Ile masz lat? – Mam dwadzieścia lat. | Kaç yaşındasın? – Yirmi yaşındayım. | Lehçede yaş "mieć" (sahip olmak) fiiliyle söylenir: "Mam 25 lat."
+E | Gdzie mieszkasz? | Nerede oturuyorsun? | Where do you live? | Gdzie mieszkasz? – Mieszkam na Mokotowie. | Nerede oturuyorsun? – Mokotów'da oturuyorum.
+
+L 5 | MEETING_PEOPLE | Ülkeler ve diller | countries-languages
+W NOUN | Polska | Polonya | Poland | Polska to piękny kraj. | Polonya güzel bir ülke. | f:
+W NOUN | Turcja | Türkiye | Turkey | Turcja leży w Europie i w Azji. | Türkiye hem Avrupa'da hem Asya'da yer alır. | f:
+W NOUN | kraj | ülke | country | Z jakiego kraju jesteś? | Hangi ülkedensin? | mi:kraje
+W NOUN | język | dil | language; tongue | Język polski jest trudny, ale ciekawy. | Lehçe zor ama ilginç. | mi:języki
+W VERB | mówić | konuşmak; söylemek | to speak; to say | Moja mama mówi po niemiecku. | Annem Almanca konuşuyor. | ipf:powiedzieć:mówię,mówisz,mówi,mówimy,mówicie,mówią:mówił,mówiła:mów | Bir dili konuşmak "mówić po + dil" kalıbıyla söylenir: po polsku, po turecku, po angielsku.
+W VERB | rozumieć | anlamak | to understand | Rozumiem wszystko, ale mówię słabo. | Her şeyi anlıyorum ama zayıf konuşuyorum. | ipf:zrozumieć:rozumiem,rozumiesz,rozumie,rozumiemy,rozumiecie,rozumieją:rozumiał,rozumiała:
+W VERB | uczyć się | öğrenmek; ders çalışmak | to learn; to study | Uczę się polskiego od roku. | Bir yıldır Lehçe öğreniyorum. | ipf:nauczyć się:uczę się,uczysz się,uczy się,uczymy się,uczycie się,uczą się:uczył się,uczyła się:ucz się | Öğrenilen şey -go/-ej ekiyle (genitif) gelir: uczyć się polskiego, uczyć się matematyki.
+W ADJECTIVE | polski | Polonya'ya ait; Leh | Polish | Lubię polską kuchnię. | Polonya mutfağını severim. | - | Sıfat olduğu için cinsiyete göre değişir: polski, polska, polskie.
+W ADJECTIVE | turecki | Türk; Türkiye'ye ait | Turkish | Mój kolega uczy się języka tureckiego. | Arkadaşım Türkçe öğreniyor. | -
+E | Mówisz po polsku? | Lehçe konuşuyor musun? | Do you speak Polish? | Mówisz po polsku? – Tak, trochę. | Lehçe konuşuyor musun? – Evet, biraz.
+E | Mówię trochę po polsku. | Biraz Lehçe konuşuyorum. | I speak a little Polish. | Przepraszam, mówię trochę po polsku, ale nie wszystko rozumiem. | Kusura bakmayın, biraz Lehçe konuşuyorum ama her şeyi anlamıyorum.
+E | Jestem Turkiem. | Türküm. (erkek) | I'm Turkish. (man) | Nie jestem Grekiem, jestem Turkiem. | Yunan değilim, Türküm. | Kadınlar "Jestem Turczynką" der.
+E | Jak to się mówi po polsku? | Bu Lehçede nasıl söylenir? | How do you say that in Polish? | Jak to się mówi po polsku? – To jest „jabłko”. | Bu Lehçede nasıl denir? – Bu "jabłko" (elma).
+
+L 6 | FAMILY | Aile | family
+W NOUN | rodzina | aile | family | Moja rodzina mieszka w Ankarze. | Ailem Ankara'da yaşıyor. | f:rodziny
+W NOUN | matka | anne | mother | Moja matka jest nauczycielką. | Annem öğretmen. | f:matki | Günlük konuşmada daha çok "mama" denir.
+W NOUN | ojciec | baba | father | Mój ojciec pracuje w banku. | Babam bankada çalışıyor. | mp:ojcowie | Günlük konuşmada daha çok "tata" denir.
+W NOUN | brat | erkek kardeş; ağabey | brother | Mam starszego brata. | Bir ağabeyim var. | mp:bracia | "starszy brat" ağabey, "młodszy brat" küçük erkek kardeş demektir.
+W NOUN | siostra | kız kardeş; abla | sister | Moja siostra ma dwadzieścia lat. | Kız kardeşim yirmi yaşında. | f:siostry
+W NOUN | syn | oğul | son | Nasz syn chodzi do szkoły. | Oğlumuz okula gidiyor. | mp:synowie
+W NOUN | córka | kız evlat | daughter | Ich córka studiuje medycynę. | Kızları tıp okuyor. | f:córki
+W NOUN | dziecko | çocuk | child | Dziecko śpi w swoim pokoju. | Çocuk odasında uyuyor. | n:dzieci | Çoğulu düzensizdir: dzieci.
+E | Masz rodzeństwo? | Kardeşin var mı? | Do you have any siblings? | Masz rodzeństwo? – Tak, mam brata i siostrę. | Kardeşin var mı? – Evet, bir erkek kardeşim ve bir kız kardeşim var.
+E | To jest moja mama. | Bu benim annem. | This is my mum. | Poznaj moją rodzinę: to jest moja mama, a to mój tata. | Ailemle tanış: bu annem, bu da babam.
+E | Jestem jedynakiem. | Tek çocuğum. (erkek) | I'm an only child. | Nie mam rodzeństwa, jestem jedynakiem. | Kardeşim yok, tek çocuğum. | Kadınlar "Jestem jedynaczką" der.
+E | Mam dwoje dzieci. | İki çocuğum var. | I have two children. | Mam dwoje dzieci: syna i córkę. | İki çocuğum var: bir oğlum ve bir kızım. | "dzieci" ile "dwa" değil "dwoje", "troje" gibi topluluk sayıları kullanılır.
+
+L 7 | FAMILY | Akrabalar ve evlilik | relatives
+W NOUN | mąż | koca, eş | husband | Mój mąż gotuje lepiej niż ja. | Kocam benden daha iyi yemek yapıyor. | mp:mężowie
+W NOUN | żona | karı, eş | wife | Jego żona jest z Gdańska. | Karısı Gdańsklı. | f:żony
+W NOUN | dziadek | dede | grandfather | Dziadek opowiada ciekawe historie. | Dedem ilginç hikâyeler anlatır. | mp:dziadkowie
+W NOUN | babcia | büyükanne, nine | grandmother | Babcia piecze pyszne ciasto. | Büyükannem nefis kek yapar. | f:babcie
+W NOUN | wujek | amca; dayı; enişte | uncle | Wujek mieszka na wsi. | Amcam köyde yaşıyor. | mp:wujkowie | Günlük dilde amca ve dayı ayrımı yapılmaz; ikisine de "wujek" denir.
+W NOUN | ciocia | teyze; hala; yenge | aunt | Ciocia przyjeżdża do nas w niedzielę. | Teyzem pazar günü bize geliyor. | f:ciocie | Günlük dilde teyze, hala ve yenge için kullanılır.
+W NOUN | rodzice | anne baba, ebeveynler | parents | Moi rodzice są już na emeryturze. | Annemle babam artık emekli. | pt: | Tekil "rodzic" (ebeveyn) daha çok resmî metinlerde geçer.
+W VERB | mieć | sahip olmak; -si olmak | to have | Mam dwóch braci i jedną siostrę. | İki erkek kardeşim ve bir kız kardeşim var. | ipf::mam,masz,ma,mamy,macie,mają:miał,miała:miej | Türkçedeki "var" yapısı çoğu zaman "mieć" ile kurulur: Mam samochód = Arabam var.
+E | Jesteś żonaty? | Evli misin? (erkeğe) | Are you married? (to a man) | Jesteś żonaty? – Nie, jestem kawalerem. | Evli misin? – Hayır, bekârım. | Kadına sorulurken "Jesteś mężatką?" denir.
+E | Mieszkam z rodzicami. | Ailemle oturuyorum. | I live with my parents. | Na razie mieszkam z rodzicami. | Şimdilik annemle babamla oturuyorum.
+E | Mamy dużą rodzinę. | Kalabalık bir aileyiz. | We have a big family. | Mamy dużą rodzinę, więc święta są zawsze głośne. | Kalabalık bir aileyiz, bu yüzden bayramlar hep gürültülü geçer.
+E | Jak ma na imię twoja siostra? | Kız kardeşinin adı ne? | What's your sister's name? | Jak ma na imię twoja siostra? – Ola. | Kız kardeşinin adı ne? – Ola.
+
+L 8 | TIME | Sayılar: 1–10 | numbers-1-10
+W NUMERAL | jeden | bir | one | Mam tylko jeden klucz. | Sadece bir anahtarım var. | - | İsmin cinsiyetine göre değişir: jeden (eril), jedna (dişil), jedno (nötr).
+W NUMERAL | dwa | iki | two | Mamy dwa koty. | İki kedimiz var. | - | Dişil isimlerle "dwie" olur: dwie kawy. Erkek kişilerle "dwóch" kullanılır: dwóch braci.
+W NUMERAL | trzy | üç | three | Kupiłem trzy jabłka. | Üç elma aldım. | -
+W NUMERAL | cztery | dört | four | Ten pokój ma cztery okna. | Bu odanın dört penceresi var. | -
+W NUMERAL | pięć | beş | five | Spotkanie zaczyna się za pięć minut. | Toplantı beş dakika sonra başlıyor. | - | Beş ve üstü sayılardan sonra isim -ów/-ych gibi eklerle (genitif çoğul) gelir: pięć minut, pięć złotych.
+W NUMERAL | sześć | altı | six | W poniedziałek mam sześć lekcji. | Pazartesi altı dersim var. | -
+W NUMERAL | siedem | yedi | seven | Tydzień ma siedem dni. | Haftada yedi gün vardır. | -
+W NUMERAL | osiem | sekiz | eight | Pracuję osiem godzin dziennie. | Günde sekiz saat çalışıyorum. | -
+W NUMERAL | dziewięć | dokuz | nine | Sklep otwierają o dziewiątej. | Mağazayı saat dokuzda açıyorlar. | - | Saat söylerken sıra sayısı kullanılır: o dziewiątej (dokuzda).
+W NUMERAL | dziesięć | on | ten | To kosztuje dziesięć złotych. | Bu on zloti. | -
+E | Jaki jest twój numer telefonu? | Telefon numaran ne? | What's your phone number? | Jaki jest twój numer telefonu? – Zaraz ci napiszę. | Telefon numaran ne? – Hemen sana yazayım.
+E | Mieszkam pod numerem pięć. | Beş numarada oturuyorum. | I live at number five. | Mieszkam na ulicy Polnej pod numerem pięć. | Polna Sokağı'nda beş numarada oturuyorum.
+E | Czy może pan powtórzyć numer? | Numarayı tekrar eder misiniz? | Could you repeat the number? | Przepraszam, czy może pan powtórzyć numer? | Affedersiniz, numarayı tekrar eder misiniz? | Kadına: "Czy może pani powtórzyć…?"
+
+L 9 | TIME | Büyük sayılar ve fiyatlar | numbers-prices
+W NUMERAL | jedenaście | on bir | eleven | Mój syn ma jedenaście lat. | Oğlum on bir yaşında. | -
+W NUMERAL | dwanaście | on iki | twelve | Rok ma dwanaście miesięcy. | Bir yılda on iki ay vardır. | -
+W NUMERAL | dwadzieścia | yirmi | twenty | Bilet kosztuje dwadzieścia złotych. | Bilet yirmi zloti. | -
+W NUMERAL | sto | yüz | a hundred | Ta kurtka kosztuje sto złotych. | Bu mont yüz zloti. | -
+W NUMERAL | tysiąc | bin | a thousand | Czynsz wynosi trzy tysiące złotych. | Kira üç bin zloti. | -
+W NOUN | złoty | zloti (Polonya para birimi) | zloty | Kawa kosztuje piętnaście złotych. | Kahve on beş zloti. | mi:złote | Kısaltması "zł"dir. Sayıya göre biçimi değişir: 1 złoty, 2 złote, 5 złotych.
+W NOUN | grosz | grosz (zlotinin yüzde biri), kuruş | grosz | Nie mam ani grosza. | Hiç param yok. | mi:grosze | "Nie mam ani grosza" kelimesi kelimesine "tek kuruşum yok" demektir.
+W NUMERAL | pierwszy | birinci | first | Mieszkam na pierwszym piętrze. | Birinci katta oturuyorum. | - | Sıfat gibi çekilir: pierwszy, pierwsza, pierwsze.
+E | Ile płacę? | Ne kadar ödüyorum? | How much do I pay? | Ile płacę? – Trzydzieści dwa złote. | Ne kadar ödüyorum? – Otuz iki zloti.
+E | To za drogo. | Bu çok pahalı. | That's too expensive. | Sto złotych? To za drogo. | Yüz zloti mi? Bu çok pahalı.
+E | Reszty nie trzeba. | Üstü kalsın. | Keep the change. | Proszę, reszty nie trzeba. | Buyurun, üstü kalsın.
+E | Płacę gotówką. | Nakit ödüyorum. | I'm paying cash. | Nie mam karty, płacę gotówką. | Kartım yok, nakit ödüyorum.
+
+L 10 | TIME | Haftanın günleri | days-of-week
+W NOUN | poniedziałek | pazartesi | Monday | W poniedziałek zaczynam nową pracę. | Pazartesi yeni işime başlıyorum. | mi:poniedziałki | Günlerin önünde "w" edatı kullanılır: w poniedziałek (pazartesi günü).
+W NOUN | wtorek | salı | Tuesday | We wtorek mam kurs polskiego. | Salı günü Lehçe kursum var. | mi:wtorki | "w" edatı w ile başlayan kelimeden önce "we" olur: we wtorek.
+W NOUN | środa | çarşamba | Wednesday | W środę idę do lekarza. | Çarşamba doktora gidiyorum. | f:środy | Dişil günler "w" ile -ę eki alır: w środę, w sobotę, w niedzielę.
+W NOUN | czwartek | perşembe | Thursday | W czwartek gramy w piłkę. | Perşembe günleri top oynuyoruz. | mi:czwartki
+W NOUN | piątek | cuma | Friday | W piątek wieczorem idziemy do kina. | Cuma akşamı sinemaya gidiyoruz. | mi:piątki
+W NOUN | sobota | cumartesi | Saturday | W sobotę śpię bardzo długo. | Cumartesi çok geç saate kadar uyurum. | f:soboty
+W NOUN | niedziela | pazar | Sunday | W niedzielę większość sklepów jest zamknięta. | Pazar günü mağazaların çoğu kapalıdır. | f:niedziele | Polonya'da pazar günleri büyük mağazaların çoğu kapalıdır.
+W NOUN | tydzień | hafta | week | Jadę do Turcji na tydzień. | Bir haftalığına Türkiye'ye gidiyorum. | mi:tygodnie
+W NOUN | weekend | hafta sonu | weekend | Ten weekend spędzam z rodziną. | Bu hafta sonunu ailemle geçiriyorum. | mi:weekendy
+E | Jaki dziś jest dzień? | Bugün günlerden ne? | What day is it today? | Jaki dziś jest dzień? – Czwartek. | Bugün günlerden ne? – Perşembe.
+E | Do poniedziałku! | Pazartesi görüşürüz! | See you on Monday! | Miłego weekendu i do poniedziałku! | İyi hafta sonları, pazartesi görüşürüz!
+E | Co robisz w weekend? | Hafta sonu ne yapıyorsun? | What are you doing at the weekend? | Co robisz w weekend? – Jadę w góry. | Hafta sonu ne yapıyorsun? – Dağlara gidiyorum.
+E | w przyszłym tygodniu | gelecek hafta | next week | Spotkajmy się w przyszłym tygodniu. | Gelecek hafta buluşalım. | Geçen hafta: "w zeszłym tygodniu".
+
+L 11 | TIME | Saat ve günün bölümleri | time-of-day
+W NOUN | godzina | saat | hour; o'clock | Czekam na ciebie już godzinę. | Bir saattir seni bekliyorum. | f:godziny
+W NOUN | minuta | dakika | minute | Autobus przyjedzie za dziesięć minut. | Otobüs on dakika sonra gelecek. | f:minuty
+W ADVERB | rano | sabah, sabahleyin | in the morning | Rano zawsze piję kawę. | Sabahları hep kahve içerim. | -
+W NOUN | wieczór | akşam | evening | To był bardzo miły wieczór. | Çok hoş bir akşamdı. | mi:wieczory | "Akşamleyin" demek için "wieczorem" kullanılır.
+W ADVERB | teraz | şimdi | now | Teraz nie mam czasu, zadzwonię później. | Şimdi vaktim yok, sonra arayacağım. | -
+W ADVERB | dzisiaj | bugün | today | Dzisiaj jest piękna pogoda. | Bugün hava çok güzel. | - | Kısa biçimi "dziś"tir; anlamı aynıdır.
+W ADVERB | jutro | yarın | tomorrow | Jutro mam ważny egzamin. | Yarın önemli bir sınavım var. | -
+W ADVERB | wczoraj | dün | yesterday | Wczoraj byłem w kinie. | Dün sinemadaydım. | -
+W NOUN | czas | zaman, vakit | time | Nie mam czasu na zakupy. | Alışverişe vaktim yok. | mi:czasy
+E | Która jest godzina? | Saat kaç? | What time is it? | Przepraszam, która jest godzina? – Wpół do trzeciej. | Affedersiniz, saat kaç? – İki buçuk. | "Wpół do trzeciej" kelimesi kelimesine "üçe yarım (kala)" demektir, yani 2.30.
+E | O której? | Saat kaçta? | At what time? | Spotkajmy się jutro. – O której? – O szóstej. | Yarın buluşalım. – Saat kaçta? – Altıda.
+E | Przepraszam za spóźnienie. | Geciktiğim için özür dilerim. | Sorry I'm late. | Przepraszam za spóźnienie, był straszny korek. | Geciktiğim için özür dilerim, korkunç bir trafik vardı.
+E | Dobry wieczór. | İyi akşamlar. | Good evening. | Dobry wieczór, mam rezerwację na nazwisko Kaya. | İyi akşamlar, Kaya adına rezervasyonum var. | Akşam karşılaşınca söylenir. Ayrılırken "Do widzenia" ya da geceyse "Dobranoc" denir.

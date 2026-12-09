@@ -1,0 +1,21 @@
+{
+  "code": "b2-58-sleep",
+  "level": "B2",
+  "sequence": 58,
+  "topic": "HEALTH",
+  "title": "Uyku",
+  "items": [
+    {"code": "b2-rytm-dobowy", "type": "WORD", "partOfSpeech": "NOUN", "polish": "rytm dobowy", "turkish": "biyolojik saat, günlük ritim", "english": "circadian rhythm", "example": "Praca zmianowa zaburza rytm dobowy.", "exampleTranslation": "Vardiyalı çalışma biyolojik saati bozar.", "gender": "MASCULINE_INANIMATE", "plural": "rytmy dobowe"},
+    {"code": "b2-drzemka", "type": "WORD", "partOfSpeech": "NOUN", "polish": "drzemka", "turkish": "şekerleme, kısa uyku", "english": "nap", "example": "Po obiedzie uciąłem sobie drzemkę.", "exampleTranslation": "Öğle yemeğinden sonra kısa bir şekerleme yaptım.", "gender": "FEMININE", "plural": "drzemki"},
+    {"code": "b2-chrapac", "type": "WORD", "partOfSpeech": "VERB", "polish": "chrapać", "turkish": "horlamak", "english": "to snore", "example": "Mój mąż strasznie chrapie.", "exampleTranslation": "Kocam korkunç horluyor.", "aspect": "IMPERFECTIVE", "conjugation": {"tense": "PRESENT", "ja": "chrapię", "ty": "chrapiesz", "onOna": "chrapie", "my": "chrapiemy", "wy": "chrapiecie", "oni": "chrapią", "pastMasculine": "chrapał", "pastFeminine": "chrapała", "imperative": "chrap"}},
+    {"code": "b2-koszmar", "type": "WORD", "partOfSpeech": "NOUN", "polish": "koszmar", "turkish": "kâbus", "english": "nightmare", "example": "Śnił mi się okropny koszmar.", "exampleTranslation": "Korkunç bir kâbus gördüm.", "gender": "MASCULINE_INANIMATE", "plural": "koszmary"},
+    {"code": "b2-sennosc", "type": "WORD", "partOfSpeech": "NOUN", "polish": "senność", "turkish": "uyku hâli", "english": "drowsiness", "example": "Ten lek może powodować senność.", "exampleTranslation": "Bu ilaç uyku hâli yapabilir.", "gender": "FEMININE"},
+    {"code": "b2-niewyspany", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "niewyspany", "turkish": "uykusunu alamamış", "english": "sleep-deprived", "example": "Jestem dziś niewyspany i rozkojarzony.", "exampleTranslation": "Bugün uykumu alamadım ve dalgınım."},
+    {"code": "b2-zasypiac", "type": "WORD", "partOfSpeech": "VERB", "polish": "zasypiać", "turkish": "uykuya dalmak", "english": "to fall asleep", "example": "Zasypiam przy telewizorze.", "exampleTranslation": "Televizyon karşısında uyuyakalıyorum.", "aspect": "IMPERFECTIVE", "aspectPair": "zasnąć", "conjugation": {"tense": "PRESENT", "ja": "zasypiam", "ty": "zasypiasz", "onOna": "zasypia", "my": "zasypiamy", "wy": "zasypiacie", "oni": "zasypiają", "pastMasculine": "zasypiał", "pastFeminine": "zasypiała", "imperative": "zasypiaj"}},
+    {"code": "b2-bezdech-senny", "type": "WORD", "partOfSpeech": "NOUN", "polish": "bezdech senny", "turkish": "uyku apnesi", "english": "sleep apnoea", "example": "Chrapanie może być objawem bezdechu sennego.", "exampleTranslation": "Horlama uyku apnesinin belirtisi olabilir.", "gender": "MASCULINE_INANIMATE"},
+    {"code": "b2-gleboki-sen", "type": "WORD", "partOfSpeech": "NOUN", "polish": "głęboki sen", "turkish": "derin uyku", "english": "deep sleep", "example": "Po całym dniu na nartach zapadłem w głęboki sen.", "exampleTranslation": "Bütün gün kayak yaptıktan sonra derin bir uykuya daldım.", "gender": "MASCULINE_INANIMATE"},
+    {"code": "b2-spac-jak-zabity", "type": "EXPRESSION", "polish": "Spać jak zabity", "turkish": "ölü gibi uyumak", "english": "to sleep like a log", "example": "Po wędrówce spałem jak zabity.", "exampleTranslation": "Yürüyüşten sonra ölü gibi uyudum."},
+    {"code": "b2-nie-zmruzyc-oka", "type": "EXPRESSION", "polish": "Nie zmrużyć oka", "turkish": "gözünü kırpmamak (hiç uyumamak)", "english": "not to sleep a wink", "example": "Przez hałas nie zmrużyłem oka.", "exampleTranslation": "Gürültü yüzünden gözümü bile kırpmadım."},
+    {"code": "b2-wstac-lewa-noga", "type": "EXPRESSION", "polish": "Wstać lewą nogą", "turkish": "ters tarafından kalkmak", "english": "to get out of bed on the wrong side", "example": "Co z tobą? Wstałeś lewą nogą?", "exampleTranslation": "Neyin var? Ters tarafından mı kalktın?"}
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "code": "b2-37-academia",
+  "level": "B2",
+  "sequence": 37,
+  "topic": "EDUCATION",
+  "title": "Akademik dünya",
+  "items": [
+    {"code": "b2-rektor", "type": "WORD", "partOfSpeech": "NOUN", "polish": "rektor", "turkish": "rektör", "english": "rector, vice-chancellor", "example": "Rektor otworzył nowy rok akademicki.", "exampleTranslation": "Rektör yeni akademik yılı açtı.", "gender": "MASCULINE_PERSONAL", "plural": "rektorzy"},
+    {"code": "b2-dziekan", "type": "WORD", "partOfSpeech": "NOUN", "polish": "dziekan", "turkish": "dekan", "english": "dean", "example": "Muszę złożyć podanie do dziekana.", "exampleTranslation": "Dekana dilekçe vermem lazım.", "gender": "MASCULINE_PERSONAL", "plural": "dziekani"},
+    {"code": "b2-doktorat", "type": "WORD", "partOfSpeech": "NOUN", "polish": "doktorat", "turkish": "doktora", "english": "doctorate", "example": "Robi doktorat z socjologii.", "exampleTranslation": "Sosyoloji doktorası yapıyor.", "gender": "MASCULINE_INANIMATE", "plural": "doktoraty"},
+    {"code": "b2-grant", "type": "WORD", "partOfSpeech": "NOUN", "polish": "grant", "turkish": "araştırma hibesi", "english": "research grant", "example": "Nasz zespół dostał grant na badania.", "exampleTranslation": "Ekibimiz araştırma için hibe aldı.", "gender": "MASCULINE_INANIMATE", "plural": "granty"},
+    {"code": "b2-publikacja", "type": "WORD", "partOfSpeech": "NOUN", "polish": "publikacja", "turkish": "yayın", "english": "publication", "example": "Ma na koncie trzydzieści publikacji naukowych.", "exampleTranslation": "Otuz bilimsel yayını var.", "gender": "FEMININE", "plural": "publikacje"},
+    {"code": "b2-konferencja", "type": "WORD", "partOfSpeech": "NOUN", "polish": "konferencja", "turkish": "konferans", "english": "conference", "example": "Wygłosiłem referat na konferencji w Pradze.", "exampleTranslation": "Prag'daki konferansta bildiri sundum.", "gender": "FEMININE", "plural": "konferencje"},
+    {"code": "b2-sesja-egzaminacyjna", "type": "WORD", "partOfSpeech": "NOUN", "polish": "sesja egzaminacyjna", "turkish": "sınav dönemi", "english": "exam session", "example": "W styczniu zaczyna się sesja egzaminacyjna.", "exampleTranslation": "Ocakta sınav dönemi başlıyor.", "gender": "FEMININE", "plural": "sesje egzaminacyjne"},
+    {"code": "b2-referat", "type": "WORD", "partOfSpeech": "NOUN", "polish": "referat", "turkish": "bildiri; (resmî) birim", "english": "paper, talk; section", "example": "Referat trwał dwadzieścia minut.", "exampleTranslation": "Bildiri yirmi dakika sürdü.", "gender": "MASCULINE_INANIMATE", "plural": "referaty"},
+    {"code": "b2-pracownik-naukowy", "type": "WORD", "partOfSpeech": "NOUN", "polish": "pracownik naukowy", "turkish": "akademisyen", "english": "academic, researcher", "example": "Jest pracownikiem naukowym na uniwersytecie.", "exampleTranslation": "Üniversitede akademisyen.", "gender": "MASCULINE_PERSONAL", "plural": "pracownicy naukowi"},
+    {"code": "b2-rok-akademicki", "type": "EXPRESSION", "polish": "Rok akademicki", "turkish": "akademik yıl", "english": "academic year", "example": "Rok akademicki w Polsce zaczyna się w październiku.", "exampleTranslation": "Polonya'da akademik yıl ekimde başlar."},
+    {"code": "b2-zdac-sesje", "type": "EXPRESSION", "polish": "Zdać sesję", "turkish": "sınav dönemini geçmek", "english": "to pass all one's exams", "example": "Udało mi się zdać sesję w pierwszym terminie.", "exampleTranslation": "Sınav dönemini ilk denemede geçmeyi başardım."},
+    {"code": "b2-miec-warunek", "type": "EXPRESSION", "polish": "Mieć warunek", "turkish": "dersi şartlı geçmek, alttan almak", "english": "to repeat a module", "example": "Mam warunek z ekonomii.", "exampleTranslation": "Ekonomiyi alttan alıyorum."}
+  ]
+}

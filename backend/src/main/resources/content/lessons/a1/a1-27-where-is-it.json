@@ -1,0 +1,22 @@
+{
+  "code": "a1-27-where-is-it",
+  "level": "A1",
+  "sequence": 27,
+  "topic": "DIRECTIONS",
+  "title": "Nerede? Konum bildirme",
+  "items": [
+    {"code": "a1-tutaj", "type": "WORD", "partOfSpeech": "ADVERB", "polish": "tutaj", "turkish": "burada, buraya", "english": "here", "pronunciation": "tutay", "example": "Czekam tutaj, przy wejściu.", "exampleTranslation": "Burada, girişin yanında bekliyorum.", "usageNote": "Kısa biçimi \"tu\"dur."},
+    {"code": "a1-tam", "type": "WORD", "partOfSpeech": "ADVERB", "polish": "tam", "turkish": "orada, oraya", "english": "there", "pronunciation": "tam", "example": "Widzisz ten budynek? Tam pracuję.", "exampleTranslation": "Şu binayı görüyor musun? Orada çalışıyorum."},
+    {"code": "a1-za", "type": "WORD", "partOfSpeech": "PREPOSITION", "polish": "za", "turkish": "arkasında; için", "english": "behind; for", "pronunciation": "za", "example": "Parking jest za sklepem.", "exampleTranslation": "Otopark marketin arkasında.", "usageNote": "Konum bildirirken isim -em/-ą ekini alır: za sklepem, za szkołą."},
+    {"code": "a1-przed", "type": "WORD", "partOfSpeech": "PREPOSITION", "polish": "przed", "turkish": "önünde; -den önce", "english": "in front of; before", "pronunciation": "pşet", "example": "Czekam na ciebie przed kinem.", "exampleTranslation": "Seni sinemanın önünde bekliyorum."},
+    {"code": "a1-miedzy", "type": "WORD", "partOfSpeech": "PREPOSITION", "polish": "między", "turkish": "arasında", "english": "between", "pronunciation": "myendzı", "example": "Apteka jest między bankiem a pocztą.", "exampleTranslation": "Eczane bankayla postanenin arasında."},
+    {"code": "a1-na", "type": "WORD", "partOfSpeech": "PREPOSITION", "polish": "na", "turkish": "üstünde; -da, -de", "english": "on; at", "pronunciation": "na", "example": "Książka leży na stole.", "exampleTranslation": "Kitap masanın üstünde duruyor.", "usageNote": "Bazı yerlerle \"w\" yerine \"na\" kullanılır: na poczcie, na dworcu, na uniwersytecie."},
+    {"code": "a1-w", "type": "WORD", "partOfSpeech": "PREPOSITION", "polish": "w", "turkish": "içinde; -da, -de", "english": "in", "pronunciation": "f", "example": "Klucze są w torbie.", "exampleTranslation": "Anahtarlar çantanın içinde.", "usageNote": "\"w\" ile başlayan kelimelerden önce \"we\" olur: we Wrocławiu."},
+    {"code": "a1-obok", "type": "WORD", "partOfSpeech": "PREPOSITION", "polish": "obok", "turkish": "yanında", "english": "next to", "pronunciation": "obok", "example": "Sklep jest obok banku.", "exampleTranslation": "Dükkân bankanın yanında."},
+    {"code": "a1-naprzeciwko", "type": "WORD", "partOfSpeech": "PREPOSITION", "polish": "naprzeciwko", "turkish": "karşısında", "english": "opposite", "pronunciation": "napşeçifko", "example": "Przystanek jest naprzeciwko szkoły.", "exampleTranslation": "Durak okulun karşısında."},
+    {"code": "a1-rog", "type": "WORD", "partOfSpeech": "NOUN", "polish": "róg", "turkish": "köşe; boynuz", "english": "corner; horn", "pronunciation": "ruk", "example": "Kawiarnia jest na rogu ulicy.", "exampleTranslation": "Kafe sokağın köşesinde.", "usageNote": "\"za rogiem\" köşeyi dönünce demektir.", "gender": "MASCULINE_INANIMATE", "plural": "rogi"},
+    {"code": "a1-gdzie-to-jest", "type": "EXPRESSION", "polish": "Gdzie to jest?", "turkish": "Bu nerede?", "english": "Where is it?", "pronunciation": "gce to yest", "example": "Muzeum Narodowe? Gdzie to jest?", "exampleTranslation": "Ulusal Müze mi? O nerede?"},
+    {"code": "a1-jestesmy-na-miejscu", "type": "EXPRESSION", "polish": "Jesteśmy na miejscu.", "turkish": "Vardık.", "english": "We're here.", "pronunciation": "yesteşmı na myeystsu", "example": "No, jesteśmy na miejscu. To ten dom.", "exampleTranslation": "Evet, vardık. Ev bu."},
+    {"code": "a1-to-niedaleko", "type": "EXPRESSION", "polish": "To niedaleko.", "turkish": "Uzak değil.", "english": "It's not far.", "pronunciation": "to nyedaleko", "example": "Chodźmy pieszo, to niedaleko.", "exampleTranslation": "Yürüyerek gidelim, uzak değil."}
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "code": "a2-55-drinks",
+  "level": "A2",
+  "sequence": 55,
+  "topic": "FOOD",
+  "title": "İçecekler",
+  "items": [
+    {"code": "a2-filizanka", "type": "WORD", "partOfSpeech": "NOUN", "polish": "filiżanka", "turkish": "fincan", "english": "cup", "example": "Wypijesz filiżankę kawy?", "exampleTranslation": "Bir fincan kahve içer misin?", "gender": "FEMININE", "plural": "filiżanki"},
+    {"code": "a2-woda-gazowana", "type": "WORD", "partOfSpeech": "NOUN", "polish": "woda gazowana", "turkish": "maden suyu, gazlı su", "english": "sparkling water", "example": "Poproszę wodę gazowaną z cytryną.", "exampleTranslation": "Limonlu maden suyu lütfen.", "usageNote": "Gazsız su \"woda niegazowana\"dır.", "gender": "FEMININE"},
+    {"code": "a2-wino", "type": "WORD", "partOfSpeech": "NOUN", "polish": "wino", "turkish": "şarap", "english": "wine", "example": "Do kolacji wypiliśmy butelkę wina.", "exampleTranslation": "Akşam yemeğinde bir şişe şarap içtik.", "gender": "NEUTER", "plural": "wina"},
+    {"code": "a2-alkohol", "type": "WORD", "partOfSpeech": "NOUN", "polish": "alkohol", "turkish": "alkol", "english": "alcohol", "example": "Nie piję alkoholu.", "exampleTranslation": "Alkol içmem.", "gender": "MASCULINE_INANIMATE", "plural": "alkohole"},
+    {"code": "a2-kakao", "type": "WORD", "partOfSpeech": "NOUN", "polish": "kakao", "turkish": "kakao", "english": "cocoa", "example": "Dzieci piją kakao na śniadanie.", "exampleTranslation": "Çocuklar kahvaltıda kakao içer.", "gender": "NEUTER"},
+    {"code": "a2-kompot", "type": "WORD", "partOfSpeech": "NOUN", "polish": "kompot", "turkish": "komposto", "english": "fruit compote drink", "example": "Do obiadu babcia podaje kompot.", "exampleTranslation": "Büyükannem yemekle birlikte komposto verir.", "gender": "MASCULINE_INANIMATE", "plural": "kompoty"},
+    {"code": "a2-lod", "type": "WORD", "partOfSpeech": "NOUN", "polish": "lód", "turkish": "buz", "english": "ice", "example": "Poproszę colę z lodem.", "exampleTranslation": "Buzlu bir kola lütfen.", "usageNote": "Çoğul \"lody\" dondurma anlamında kullanılır.", "gender": "MASCULINE_INANIMATE"},
+    {"code": "a2-slomka", "type": "WORD", "partOfSpeech": "NOUN", "polish": "słomka", "turkish": "pipet", "english": "straw", "example": "Dzieci piją sok przez słomkę.", "exampleTranslation": "Çocuklar meyve suyunu pipetle içiyor.", "gender": "FEMININE", "plural": "słomki"},
+    {"code": "a2-goraca-czekolada", "type": "WORD", "partOfSpeech": "NOUN", "polish": "gorąca czekolada", "turkish": "sıcak çikolata", "english": "hot chocolate", "example": "Zimą uwielbiam gorącą czekoladę.", "exampleTranslation": "Kışın sıcak çikolataya bayılırım.", "gender": "FEMININE"},
+    {"code": "a2-co-podac-do-picia", "type": "EXPRESSION", "polish": "Co podać do picia?", "turkish": "İçecek olarak ne alırsınız?", "english": "What can I get you to drink?", "example": "Dzień dobry, co podać do picia? – Poproszę sok jabłkowy.", "exampleTranslation": "İyi günler, içecek olarak ne alırsınız? – Elma suyu lütfen."},
+    {"code": "a2-bez-lodu-prosze", "type": "EXPRESSION", "polish": "Bez lodu, proszę.", "turkish": "Buzsuz, lütfen.", "english": "No ice, please.", "example": "Poproszę colę, ale bez lodu.", "exampleTranslation": "Bir kola lütfen, ama buzsuz."},
+    {"code": "a2-kawa-czy-herbata", "type": "EXPRESSION", "polish": "Kawa czy herbata?", "turkish": "Kahve mi, çay mı?", "english": "Coffee or tea?", "example": "Kawa czy herbata? – Herbata, poproszę.", "exampleTranslation": "Kahve mi, çay mı? – Çay lütfen."}
+  ]
+}

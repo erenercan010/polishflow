@@ -1,0 +1,21 @@
+{
+  "code": "b1-11-travel-planning",
+  "level": "B1",
+  "sequence": 11,
+  "topic": "TRAVEL",
+  "title": "Seyahat planlama",
+  "items": [
+    {"code": "b1-schronisko", "type": "WORD", "partOfSpeech": "NOUN", "polish": "schronisko", "turkish": "dağ evi; hayvan barınağı", "english": "mountain hostel; animal shelter", "example": "W górach nocowaliśmy w schronisku.", "exampleTranslation": "Dağlarda dağ evinde kaldık.", "gender": "NEUTER", "plural": "schroniska"},
+    {"code": "b1-pole-namiotowe", "type": "WORD", "partOfSpeech": "NOUN", "polish": "pole namiotowe", "turkish": "kamp alanı", "english": "campsite", "example": "Nad jeziorem jest tanie pole namiotowe.", "exampleTranslation": "Gölün kenarında ucuz bir kamp alanı var.", "gender": "NEUTER", "plural": "pola namiotowe"},
+    {"code": "b1-wyzywienie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "wyżywienie", "turkish": "yemek (pansiyon)", "english": "board, meals", "example": "Wybraliśmy hotel z pełnym wyżywieniem.", "exampleTranslation": "Tam pansiyon bir otel seçtik.", "gender": "NEUTER"},
+    {"code": "b1-ubezpieczenie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "ubezpieczenie", "turkish": "sigorta", "english": "insurance", "example": "Przed wyjazdem wykup ubezpieczenie.", "exampleTranslation": "Yola çıkmadan önce sigorta yaptır.", "gender": "NEUTER", "plural": "ubezpieczenia"},
+    {"code": "b1-biuro-podrozy", "type": "WORD", "partOfSpeech": "NOUN", "polish": "biuro podróży", "turkish": "seyahat acentası", "english": "travel agency", "example": "Wycieczkę kupiliśmy w biurze podróży.", "exampleTranslation": "Turu seyahat acentasından aldık.", "gender": "NEUTER", "plural": "biura podróży"},
+    {"code": "b1-wiza", "type": "WORD", "partOfSpeech": "NOUN", "polish": "wiza", "turkish": "vize", "english": "visa", "example": "Obywatele Turcji potrzebują wizy do strefy Schengen.", "exampleTranslation": "Türkiye vatandaşlarının Schengen bölgesine girmek için vizeye ihtiyacı var.", "gender": "FEMININE", "plural": "wizy"},
+    {"code": "b1-cel-podrozy", "type": "WORD", "partOfSpeech": "NOUN", "polish": "cel podróży", "turkish": "seyahat amacı; varış yeri", "english": "purpose of travel; destination", "example": "Jaki jest cel pana podróży?", "exampleTranslation": "Seyahatinizin amacı nedir?", "gender": "MASCULINE_INANIMATE", "plural": "cele podróży"},
+    {"code": "b1-egzotyczny", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "egzotyczny", "turkish": "egzotik", "english": "exotic", "example": "Marzę o egzotycznych wakacjach.", "exampleTranslation": "Egzotik bir tatilin hayalini kuruyorum."},
+    {"code": "b1-wyjazd", "type": "WORD", "partOfSpeech": "NOUN", "polish": "wyjazd", "turkish": "yolculuk, gidiş", "english": "trip, departure", "example": "Przed wyjazdem musimy zrobić zakupy.", "exampleTranslation": "Yolculuktan önce alışveriş yapmamız lazım.", "gender": "MASCULINE_INANIMATE", "plural": "wyjazdy"},
+    {"code": "b1-jedziemy-w-ciemno", "type": "EXPRESSION", "polish": "Jedziemy w ciemno.", "turkish": "Plansız gidiyoruz.", "english": "We're going without a plan.", "example": "Nie mamy rezerwacji, jedziemy w ciemno.", "exampleTranslation": "Rezervasyonumuz yok, plansız gidiyoruz."},
+    {"code": "b1-wszystko-w-cenie", "type": "EXPRESSION", "polish": "Wszystko w cenie.", "turkish": "Her şey fiyata dahil.", "english": "Everything is included.", "example": "Mamy pakiet all inclusive, wszystko w cenie.", "exampleTranslation": "Her şey dahil paketimiz var, her şey fiyata dahil."},
+    {"code": "b1-jedziemy-na-tydzien", "type": "EXPRESSION", "polish": "Jedziemy na tydzień.", "turkish": "Bir haftalığına gidiyoruz.", "english": "We're going for a week.", "example": "Jedziemy na tydzień nad morze.", "exampleTranslation": "Bir haftalığına denize gidiyoruz."}
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "code": "b1-49-car-maintenance",
+  "level": "B1",
+  "sequence": 49,
+  "topic": "TRANSPORT",
+  "title": "Araba bakımı",
+  "items": [
+    {"code": "b1-przeglad", "type": "WORD", "partOfSpeech": "NOUN", "polish": "przegląd", "turkish": "muayene; gözden geçirme", "english": "inspection, service", "example": "Samochód musi przejść przegląd techniczny.", "exampleTranslation": "Arabanın teknik muayeneden geçmesi gerekiyor.", "gender": "MASCULINE_INANIMATE", "plural": "przeglądy"},
+    {"code": "b1-opona", "type": "WORD", "partOfSpeech": "NOUN", "polish": "opona", "turkish": "lastik", "english": "tyre", "example": "Przed zimą zmieniamy opony.", "exampleTranslation": "Kıştan önce lastikleri değiştiriyoruz.", "gender": "FEMININE", "plural": "opony"},
+    {"code": "b1-silnik", "type": "WORD", "partOfSpeech": "NOUN", "polish": "silnik", "turkish": "motor", "english": "engine", "example": "Silnik dziwnie hałasuje.", "exampleTranslation": "Motor tuhaf ses çıkarıyor.", "gender": "MASCULINE_INANIMATE", "plural": "silniki"},
+    {"code": "b1-hamulec", "type": "WORD", "partOfSpeech": "NOUN", "polish": "hamulec", "turkish": "fren", "english": "brake", "example": "Hamulce trzeba wymienić.", "exampleTranslation": "Frenlerin değişmesi gerekiyor.", "gender": "MASCULINE_INANIMATE", "plural": "hamulce"},
+    {"code": "b1-akumulator", "type": "WORD", "partOfSpeech": "NOUN", "polish": "akumulator", "turkish": "akü", "english": "car battery", "example": "Rano akumulator był rozładowany.", "exampleTranslation": "Sabah akü boşalmıştı.", "gender": "MASCULINE_INANIMATE", "plural": "akumulatory"},
+    {"code": "b1-myjnia", "type": "WORD", "partOfSpeech": "NOUN", "polish": "myjnia", "turkish": "oto yıkama", "english": "car wash", "example": "Pojadę na myjnię, auto jest brudne.", "exampleTranslation": "Oto yıkamaya gideceğim, araba kirli.", "gender": "FEMININE", "plural": "myjnie"},
+    {"code": "b1-wycieraczka", "type": "WORD", "partOfSpeech": "NOUN", "polish": "wycieraczka", "turkish": "silecek; paspas", "english": "windscreen wiper; doormat", "example": "Wycieraczki źle działają w deszczu.", "exampleTranslation": "Silecekler yağmurda kötü çalışıyor.", "gender": "FEMININE", "plural": "wycieraczki"},
+    {"code": "b1-holowac", "type": "WORD", "partOfSpeech": "VERB", "polish": "holować", "turkish": "çekmek (araç)", "english": "to tow", "example": "Pomoc drogowa holowała nas do warsztatu.", "exampleTranslation": "Yol yardım bizi tamirhaneye çekti.", "aspect": "IMPERFECTIVE", "aspectPair": "odholować", "conjugation": {"tense": "PRESENT", "ja": "holuję", "ty": "holujesz", "onOna": "holuje", "my": "holujemy", "wy": "holujecie", "oni": "holują", "pastMasculine": "holował", "pastFeminine": "holowała", "imperative": "holuj"}},
+    {"code": "b1-kontrolka", "type": "WORD", "partOfSpeech": "NOUN", "polish": "kontrolka", "turkish": "gösterge ışığı", "english": "warning light", "example": "Zapaliła się czerwona kontrolka.", "exampleTranslation": "Kırmızı uyarı ışığı yandı.", "gender": "FEMININE", "plural": "kontrolki"},
+    {"code": "b1-samochod-nie-chce-zapalic", "type": "EXPRESSION", "polish": "Samochód nie chce zapalić.", "turkish": "Araba çalışmıyor.", "english": "The car won't start.", "example": "Jest mróz i samochód nie chce zapalić.", "exampleTranslation": "Ayaz var ve araba çalışmıyor."},
+    {"code": "b1-zlapalem-kapcia", "type": "EXPRESSION", "polish": "Złapałem kapcia.", "turkish": "Lastiğim patladı. (erkek)", "english": "I've got a flat.", "example": "Złapałem kapcia na autostradzie.", "exampleTranslation": "Otoyolda lastiğim patladı.", "usageNote": "Günlük dildir."},
+    {"code": "b1-ubezpieczenie-oc", "type": "EXPRESSION", "polish": "Ubezpieczenie OC", "turkish": "zorunlu trafik sigortası", "english": "third-party liability insurance", "example": "Każdy samochód musi mieć ubezpieczenie OC.", "exampleTranslation": "Her arabanın zorunlu trafik sigortası olmalı."}
+  ]
+}

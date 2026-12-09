@@ -1,0 +1,21 @@
+{
+  "code": "b2-98-consumer-law",
+  "level": "B2",
+  "sequence": 98,
+  "topic": "OFFICIAL_MATTERS",
+  "title": "Tüketici hukuku ve uyuşmazlıklar",
+  "items": [
+    {"code": "b2-rzecznik-praw-konsumenta", "type": "WORD", "partOfSpeech": "NOUN", "polish": "rzecznik praw konsumenta", "turkish": "tüketici hakları temsilcisi", "english": "consumer ombudsman", "example": "Zwróciłem się do rzecznika praw konsumenta.", "exampleTranslation": "Tüketici hakları temsilcisine başvurdum.", "gender": "MASCULINE_PERSONAL", "plural": "rzecznicy praw konsumenta"},
+    {"code": "b2-pozew", "type": "WORD", "partOfSpeech": "NOUN", "polish": "pozew", "turkish": "dava dilekçesi", "english": "lawsuit", "example": "Złożyliśmy pozew przeciwko deweloperowi.", "exampleTranslation": "Müteahhide karşı dava açtık.", "gender": "MASCULINE_INANIMATE", "plural": "pozwy"},
+    {"code": "b2-mediacja", "type": "WORD", "partOfSpeech": "NOUN", "polish": "mediacja", "turkish": "arabuluculuk", "english": "mediation", "example": "Spór rozwiązano w drodze mediacji.", "exampleTranslation": "Anlaşmazlık arabuluculuk yoluyla çözüldü.", "gender": "FEMININE", "plural": "mediacje"},
+    {"code": "b2-ugoda", "type": "WORD", "partOfSpeech": "NOUN", "polish": "ugoda", "turkish": "sulh, uzlaşma anlaşması", "english": "settlement", "example": "Strony zawarły ugodę.", "exampleTranslation": "Taraflar uzlaşmaya vardı.", "gender": "FEMININE", "plural": "ugody"},
+    {"code": "b2-roszczenie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "roszczenie", "turkish": "talep (hukuki)", "english": "claim", "example": "Firma odrzuciła moje roszczenie.", "exampleTranslation": "Şirket talebimi reddetti.", "gender": "NEUTER", "plural": "roszczenia"},
+    {"code": "b2-klauzula-niedozwolona", "type": "WORD", "partOfSpeech": "NOUN", "polish": "klauzula niedozwolona", "turkish": "haksız şart", "english": "unfair contract term", "example": "Umowa zawiera klauzule niedozwolone.", "exampleTranslation": "Sözleşmede haksız şartlar var.", "gender": "FEMININE", "plural": "klauzule niedozwolone"},
+    {"code": "b2-konsumencki", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "konsumencki", "turkish": "tüketiciye ait, tüketici", "english": "consumer (adj.)", "example": "Prawa konsumenckie chronią kupujących.", "exampleTranslation": "Tüketici hakları alıcıları korur."},
+    {"code": "b2-strona", "type": "WORD", "partOfSpeech": "NOUN", "polish": "strona", "turkish": "taraf; sayfa; yan", "english": "party; page; side", "example": "Obie strony podpisały porozumienie.", "exampleTranslation": "Her iki taraf da anlaşmayı imzaladı.", "gender": "FEMININE", "plural": "strony"},
+    {"code": "b2-pozwac", "type": "WORD", "partOfSpeech": "VERB", "polish": "pozwać", "turkish": "dava etmek", "english": "to sue", "example": "Pozwę ich do sądu!", "exampleTranslation": "Onları mahkemeye vereceğim!", "aspect": "PERFECTIVE", "aspectPair": "pozywać", "conjugation": {"tense": "FUTURE", "ja": "pozwę", "ty": "pozwiesz", "onOna": "pozwie", "my": "pozwiemy", "wy": "pozwiecie", "oni": "pozwą", "pastMasculine": "pozwał", "pastFeminine": "pozwała", "imperative": "pozwij"}},
+    {"code": "b2-dochodzic-swoich-praw", "type": "EXPRESSION", "polish": "Dochodzić swoich praw", "turkish": "hakkını aramak", "english": "to assert one's rights", "example": "Nie bój się dochodzić swoich praw.", "exampleTranslation": "Hakkını aramaktan korkma."},
+    {"code": "b2-na-drodze-sadowej", "type": "EXPRESSION", "polish": "Na drodze sądowej", "turkish": "yargı yoluyla", "english": "through the courts", "example": "Sprawa zostanie rozstrzygnięta na drodze sądowej.", "exampleTranslation": "Mesele yargı yoluyla çözülecek."},
+    {"code": "b2-drobny-druk", "type": "EXPRESSION", "polish": "Drobny druk", "turkish": "küçük puntolu yazı", "english": "the small print", "example": "Zawsze czytaj drobny druk w umowie.", "exampleTranslation": "Sözleşmedeki küçük puntolu yazıları her zaman oku."}
+  ]
+}

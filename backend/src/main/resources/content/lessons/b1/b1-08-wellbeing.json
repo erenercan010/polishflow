@@ -1,0 +1,21 @@
+{
+  "code": "b1-08-wellbeing",
+  "level": "B1",
+  "sequence": 8,
+  "topic": "HEALTH",
+  "title": "Ruh sağlığı",
+  "items": [
+    {"code": "b1-samopoczucie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "samopoczucie", "turkish": "kendini hissetme, genel durum", "english": "wellbeing, mood", "example": "Sport poprawia samopoczucie.", "exampleTranslation": "Spor insanı daha iyi hissettirir.", "gender": "NEUTER"},
+    {"code": "b1-zmeczenie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "zmęczenie", "turkish": "yorgunluk", "english": "tiredness", "example": "Ze zmęczenia zasnąłem w autobusie.", "exampleTranslation": "Yorgunluktan otobüste uyuyakaldım.", "gender": "NEUTER"},
+    {"code": "b1-bezsennosc", "type": "WORD", "partOfSpeech": "NOUN", "polish": "bezsenność", "turkish": "uykusuzluk", "english": "insomnia", "example": "Od miesięcy cierpię na bezsenność.", "exampleTranslation": "Aylardır uykusuzluk çekiyorum.", "gender": "FEMININE"},
+    {"code": "b1-depresja", "type": "WORD", "partOfSpeech": "NOUN", "polish": "depresja", "turkish": "depresyon", "english": "depression", "example": "Depresja to poważna choroba.", "exampleTranslation": "Depresyon ciddi bir hastalıktır.", "gender": "FEMININE", "plural": "depresje"},
+    {"code": "b1-psycholog", "type": "WORD", "partOfSpeech": "NOUN", "polish": "psycholog", "turkish": "psikolog", "english": "psychologist", "example": "Rozmowa z psychologiem bardzo mi pomogła.", "exampleTranslation": "Psikologla konuşmak bana çok yardımcı oldu.", "gender": "MASCULINE_PERSONAL", "plural": "psycholodzy"},
+    {"code": "b1-wypoczety", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "wypoczęty", "turkish": "dinlenmiş", "english": "rested", "example": "Po urlopie jestem wypoczęty i pełen energii.", "exampleTranslation": "Tatilden sonra dinlenmiş ve enerji doluyum."},
+    {"code": "b1-martwic-sie", "type": "WORD", "partOfSpeech": "VERB", "polish": "martwić się", "turkish": "endişelenmek", "english": "to worry", "example": "Nie martw się, wszystko będzie dobrze.", "exampleTranslation": "Endişelenme, her şey yoluna girecek.", "aspect": "IMPERFECTIVE", "aspectPair": "zmartwić się", "conjugation": {"tense": "PRESENT", "ja": "martwię się", "ty": "martwisz się", "onOna": "martwi się", "my": "martwimy się", "wy": "martwicie się", "oni": "martwią się", "pastMasculine": "martwił się", "pastFeminine": "martwiła się", "imperative": "martw się"}},
+    {"code": "b1-rownowaga", "type": "WORD", "partOfSpeech": "NOUN", "polish": "równowaga", "turkish": "denge", "english": "balance", "example": "Trudno znaleźć równowagę między pracą a życiem prywatnym.", "exampleTranslation": "İş ile özel hayat arasında denge kurmak zor.", "gender": "FEMININE"},
+    {"code": "b1-jestem-wykonczony", "type": "EXPRESSION", "polish": "Jestem wykończony.", "turkish": "Bitkinim. (erkek)", "english": "I'm exhausted.", "example": "Pracowałem dwanaście godzin, jestem wykończony.", "exampleTranslation": "On iki saat çalıştım, bitkinim.", "usageNote": "Kadınlar \"Jestem wykończona\" der."},
+    {"code": "b1-musze-odpoczac", "type": "EXPRESSION", "polish": "Muszę odpocząć.", "turkish": "Dinlenmem lazım.", "english": "I need a rest.", "example": "Nie mam siły, muszę odpocząć.", "exampleTranslation": "Hiç gücüm yok, dinlenmem lazım."},
+    {"code": "b1-nie-moge-zasnac", "type": "EXPRESSION", "polish": "Nie mogę zasnąć.", "turkish": "Uyuyamıyorum.", "english": "I can't fall asleep.", "example": "Od kilku dni nie mogę zasnąć przez stres.", "exampleTranslation": "Birkaç gündür stres yüzünden uyuyamıyorum."},
+    {"code": "b1-mam-dola", "type": "EXPRESSION", "polish": "Mam doła.", "turkish": "Moralim bozuk.", "english": "I'm feeling down.", "example": "Pada od tygodnia i mam doła.", "exampleTranslation": "Bir haftadır yağmur yağıyor ve moralim bozuk.", "usageNote": "Günlük konuşma dilidir."}
+  ]
+}

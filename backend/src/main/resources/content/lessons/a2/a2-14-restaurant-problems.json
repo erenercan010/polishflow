@@ -1,0 +1,21 @@
+{
+  "code": "a2-14-restaurant-problems",
+  "level": "A2",
+  "sequence": 14,
+  "topic": "RESTAURANT",
+  "title": "Kafede ve restoranda sorunlar",
+  "items": [
+    {"code": "a2-napiwek", "type": "WORD", "partOfSpeech": "NOUN", "polish": "napiwek", "turkish": "bahşiş", "english": "tip", "example": "W Polsce zwykle zostawia się dziesięć procent napiwku.", "exampleTranslation": "Polonya'da genellikle yüzde on bahşiş bırakılır.", "gender": "MASCULINE_INANIMATE", "plural": "napiwki"},
+    {"code": "a2-kawiarnia", "type": "WORD", "partOfSpeech": "NOUN", "polish": "kawiarnia", "turkish": "kafe", "english": "café", "example": "Spotkajmy się w kawiarni na rogu.", "exampleTranslation": "Köşedeki kafede buluşalım.", "gender": "FEMININE", "plural": "kawiarnie"},
+    {"code": "a2-porcja", "type": "WORD", "partOfSpeech": "NOUN", "polish": "porcja", "turkish": "porsiyon", "english": "portion", "example": "Ta porcja jest ogromna.", "exampleTranslation": "Bu porsiyon kocaman.", "gender": "FEMININE", "plural": "porcje"},
+    {"code": "a2-przystawka", "type": "WORD", "partOfSpeech": "NOUN", "polish": "przystawka", "turkish": "başlangıç yemeği, meze", "english": "starter", "example": "Na przystawkę zamówiliśmy sałatkę.", "exampleTranslation": "Başlangıç olarak salata söyledik.", "gender": "FEMININE", "plural": "przystawki"},
+    {"code": "a2-karta", "type": "WORD", "partOfSpeech": "NOUN", "polish": "karta", "turkish": "kart; menü", "english": "card; menu", "example": "Poproszę kartę win.", "exampleTranslation": "Şarap menüsünü alabilir miyim?", "usageNote": "Restoranda \"karta\" menü anlamına da gelir.", "gender": "FEMININE", "plural": "karty"},
+    {"code": "a2-obsluga", "type": "WORD", "partOfSpeech": "NOUN", "polish": "obsługa", "turkish": "servis, hizmet", "english": "service", "example": "Obsługa w tej restauracji jest bardzo szybka.", "exampleTranslation": "Bu restoranda servis çok hızlı.", "gender": "FEMININE"},
+    {"code": "a2-wliczony", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "wliczony", "turkish": "dahil", "english": "included", "example": "Czy napiwek jest wliczony w rachunek?", "exampleTranslation": "Bahşiş hesaba dahil mi?"},
+    {"code": "a2-osobno", "type": "WORD", "partOfSpeech": "ADVERB", "polish": "osobno", "turkish": "ayrı ayrı", "english": "separately", "example": "Czy możemy zapłacić osobno?", "exampleTranslation": "Ayrı ayrı ödeyebilir miyiz?"},
+    {"code": "a2-to-nie-jest-to-co-zamowilem", "type": "EXPRESSION", "polish": "To nie jest to, co zamówiłem.", "turkish": "Bu sipariş ettiğim şey değil.", "english": "This isn't what I ordered.", "example": "Przepraszam, to nie jest to, co zamówiłem. Prosiłem o rybę.", "exampleTranslation": "Affedersiniz, bu sipariş ettiğim şey değil. Balık istemiştim.", "usageNote": "Kadınlar \"zamówiłam\" der."},
+    {"code": "a2-zupa-jest-zimna", "type": "EXPRESSION", "polish": "Zupa jest zimna.", "turkish": "Çorba soğuk.", "english": "The soup is cold.", "example": "Przepraszam, zupa jest zimna. Czy można ją podgrzać?", "exampleTranslation": "Affedersiniz, çorba soğuk. Isıtılabilir mi?"},
+    {"code": "a2-dlugo-jeszcze", "type": "EXPRESSION", "polish": "Długo jeszcze?", "turkish": "Daha çok sürecek mi?", "english": "Will it be much longer?", "example": "Czekamy już pół godziny. Długo jeszcze?", "exampleTranslation": "Yarım saattir bekliyoruz. Daha çok sürecek mi?"},
+    {"code": "a2-wszystko-smakowalo", "type": "EXPRESSION", "polish": "Wszystko smakowało?", "turkish": "Her şeyi beğendiniz mi?", "english": "Did you enjoy everything?", "example": "Wszystko smakowało? – Tak, było pyszne.", "exampleTranslation": "Her şeyi beğendiniz mi? – Evet, nefisti.", "usageNote": "Garsonların masayı toplarken sorduğu sorudur."}
+  ]
+}

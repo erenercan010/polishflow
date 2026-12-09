@@ -1,0 +1,21 @@
+{
+  "code": "b2-92-medical-innovation",
+  "level": "B2",
+  "sequence": 92,
+  "topic": "TECHNOLOGY",
+  "title": "Tıpta yenilikler",
+  "items": [
+    {"code": "b2-biotechnologia", "type": "WORD", "partOfSpeech": "NOUN", "polish": "biotechnologia", "turkish": "biyoteknoloji", "english": "biotechnology", "example": "Biotechnologia rozwija się bardzo dynamicznie.", "exampleTranslation": "Biyoteknoloji çok hızlı gelişiyor.", "gender": "FEMININE"},
+    {"code": "b2-genetyka", "type": "WORD", "partOfSpeech": "NOUN", "polish": "genetyka", "turkish": "genetik", "english": "genetics", "example": "Genetyka tłumaczy wiele chorób.", "exampleTranslation": "Genetik birçok hastalığı açıklıyor.", "gender": "FEMININE"},
+    {"code": "b2-terapia-genowa", "type": "WORD", "partOfSpeech": "NOUN", "polish": "terapia genowa", "turkish": "gen tedavisi", "english": "gene therapy", "example": "Terapia genowa daje nadzieję chorym dzieciom.", "exampleTranslation": "Gen tedavisi hasta çocuklara umut veriyor.", "gender": "FEMININE", "plural": "terapie genowe"},
+    {"code": "b2-badania-kliniczne", "type": "WORD", "partOfSpeech": "NOUN", "polish": "badania kliniczne", "turkish": "klinik araştırmalar", "english": "clinical trials", "example": "Lek przechodzi badania kliniczne.", "exampleTranslation": "İlaç klinik araştırmalardan geçiyor.", "gender": "PLURAL_ONLY"},
+    {"code": "b2-telemedycyna", "type": "WORD", "partOfSpeech": "NOUN", "polish": "telemedycyna", "turkish": "tele-tıp", "english": "telemedicine", "example": "Telemedycyna ułatwia kontakt z lekarzem.", "exampleTranslation": "Tele-tıp doktorla iletişimi kolaylaştırıyor.", "gender": "FEMININE"},
+    {"code": "b2-e-recepta", "type": "WORD", "partOfSpeech": "NOUN", "polish": "e-recepta", "turkish": "e-reçete", "english": "e-prescription", "example": "Lekarz wystawił e-receptę.", "exampleTranslation": "Doktor e-reçete yazdı.", "gender": "FEMININE", "plural": "e-recepty"},
+    {"code": "b2-proteza", "type": "WORD", "partOfSpeech": "NOUN", "polish": "proteza", "turkish": "protez", "english": "prosthesis", "example": "Dzięki nowoczesnej protezie znów biega.", "exampleTranslation": "Modern bir protez sayesinde yeniden koşuyor.", "gender": "FEMININE", "plural": "protezy"},
+    {"code": "b2-klonowanie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "klonowanie", "turkish": "klonlama", "english": "cloning", "example": "Klonowanie ludzi budzi kontrowersje.", "exampleTranslation": "İnsan klonlama tartışmalara yol açıyor.", "gender": "NEUTER"},
+    {"code": "b2-przelom", "type": "WORD", "partOfSpeech": "NOUN", "polish": "przełom", "turkish": "dönüm noktası, çığır", "english": "breakthrough", "example": "To przełom w leczeniu raka.", "exampleTranslation": "Bu, kanser tedavisinde bir çığır.", "gender": "MASCULINE_INANIMATE", "plural": "przełomy"},
+    {"code": "b2-medycyna-spersonalizowana", "type": "EXPRESSION", "polish": "Medycyna spersonalizowana", "turkish": "kişiselleştirilmiş tıp", "english": "personalised medicine", "example": "Przyszłość należy do medycyny spersonalizowanej.", "exampleTranslation": "Gelecek kişiselleştirilmiş tıbbındır."},
+    {"code": "b2-teleporada", "type": "EXPRESSION", "polish": "Teleporada", "turkish": "uzaktan muayene", "english": "remote consultation", "example": "Umówiłem się na teleporadę z lekarzem.", "exampleTranslation": "Doktordan uzaktan muayene randevusu aldım."},
+    {"code": "b2-budzic-kontrowersje", "type": "EXPRESSION", "polish": "Budzić kontrowersje", "turkish": "tartışma yaratmak", "english": "to spark controversy", "example": "Nowe metody leczenia budzą kontrowersje.", "exampleTranslation": "Yeni tedavi yöntemleri tartışma yaratıyor."}
+  ]
+}

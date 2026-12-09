@@ -1,0 +1,21 @@
+{
+  "code": "b2-21-food-industry",
+  "level": "B2",
+  "sequence": 21,
+  "topic": "FOOD",
+  "title": "Gıda ve tüketim",
+  "items": [
+    {"code": "b2-produkt-regionalny", "type": "WORD", "partOfSpeech": "NOUN", "polish": "produkt regionalny", "turkish": "yöresel ürün", "english": "regional product", "example": "Oscypek to chroniony produkt regionalny.", "exampleTranslation": "Oscypek koruma altındaki bir yöresel üründür.", "gender": "MASCULINE_INANIMATE", "plural": "produkty regionalne"},
+    {"code": "b2-przetworzony", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "przetworzony", "turkish": "işlenmiş", "english": "processed", "example": "Unikam żywności przetworzonej.", "exampleTranslation": "İşlenmiş gıdalardan kaçınıyorum."},
+    {"code": "b2-konserwant", "type": "WORD", "partOfSpeech": "NOUN", "polish": "konserwant", "turkish": "koruyucu madde", "english": "preservative", "example": "Ten dżem nie zawiera konserwantów.", "exampleTranslation": "Bu reçel koruyucu madde içermiyor.", "gender": "MASCULINE_INANIMATE", "plural": "konserwanty"},
+    {"code": "b2-marnowanie-zywnosci", "type": "WORD", "partOfSpeech": "NOUN", "polish": "marnowanie żywności", "turkish": "gıda israfı", "english": "food waste", "example": "Marnowanie żywności to problem globalny.", "exampleTranslation": "Gıda israfı küresel bir sorundur.", "gender": "NEUTER"},
+    {"code": "b2-sezonowy", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "sezonowy", "turkish": "mevsimlik", "english": "seasonal", "example": "Kupuję warzywa sezonowe.", "exampleTranslation": "Mevsim sebzeleri alıyorum."},
+    {"code": "b2-rolnictwo", "type": "WORD", "partOfSpeech": "NOUN", "polish": "rolnictwo", "turkish": "tarım", "english": "agriculture", "example": "Rolnictwo ekologiczne się rozwija.", "exampleTranslation": "Organik tarım gelişiyor.", "gender": "NEUTER"},
+    {"code": "b2-smakosz", "type": "WORD", "partOfSpeech": "NOUN", "polish": "smakosz", "turkish": "gurme", "english": "gourmet", "example": "Mój mąż jest prawdziwym smakoszem.", "exampleTranslation": "Kocam gerçek bir gurme.", "gender": "MASCULINE_PERSONAL", "plural": "smakosze"},
+    {"code": "b2-kulinarny", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "kulinarny", "turkish": "mutfak (sanatı) ile ilgili", "english": "culinary", "example": "Kraków to stolica kulinarna Polski.", "exampleTranslation": "Krakow Polonya'nın mutfak başkentidir."},
+    {"code": "b2-sklad", "type": "WORD", "partOfSpeech": "NOUN", "polish": "skład", "turkish": "içindekiler; bileşim; depo", "english": "ingredients; composition; warehouse", "example": "Zawsze czytam skład na etykiecie.", "exampleTranslation": "Etiketteki içindekiler listesini her zaman okurum.", "gender": "MASCULINE_INANIMATE", "plural": "składy"},
+    {"code": "b2-prosto-od-rolnika", "type": "EXPRESSION", "polish": "Prosto od rolnika", "turkish": "doğrudan çiftçiden", "english": "straight from the farmer", "example": "Jajka kupujemy prosto od rolnika.", "exampleTranslation": "Yumurtaları doğrudan çiftçiden alıyoruz."},
+    {"code": "b2-data-przydatnosci-do-spozycia", "type": "EXPRESSION", "polish": "Data przydatności do spożycia", "turkish": "son tüketim tarihi", "english": "best-before date", "example": "Sprawdź datę przydatności do spożycia.", "exampleTranslation": "Son tüketim tarihini kontrol et."},
+    {"code": "b2-kuchnia-fusion", "type": "EXPRESSION", "polish": "Kuchnia fusion", "turkish": "füzyon mutfağı", "english": "fusion cuisine", "example": "Ta restauracja serwuje kuchnię fusion.", "exampleTranslation": "Bu restoran füzyon mutfağı sunuyor."}
+  ]
+}

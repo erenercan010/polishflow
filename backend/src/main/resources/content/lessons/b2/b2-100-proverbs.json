@@ -1,0 +1,21 @@
+{
+  "code": "b2-100-proverbs",
+  "level": "B2",
+  "sequence": 100,
+  "topic": "EVERYDAY_CONVERSATION",
+  "title": "Atasözleri",
+  "items": [
+    {"code": "b2-frazeologizm", "type": "WORD", "partOfSpeech": "NOUN", "polish": "frazeologizm", "turkish": "deyim", "english": "idiom", "example": "Frazeologizmy trudno przetłumaczyć dosłownie.", "exampleTranslation": "Deyimleri kelimesi kelimesine çevirmek zordur.", "gender": "MASCULINE_INANIMATE", "plural": "frazeologizmy"},
+    {"code": "b2-kontekst", "type": "WORD", "partOfSpeech": "NOUN", "polish": "kontekst", "turkish": "bağlam", "english": "context", "example": "Znaczenie zależy od kontekstu.", "exampleTranslation": "Anlam bağlama bağlıdır.", "gender": "MASCULINE_INANIMATE", "plural": "konteksty"},
+    {"code": "b2-rejestr", "type": "WORD", "partOfSpeech": "NOUN", "polish": "rejestr", "turkish": "dil düzeyi (resmî/gayriresmî); sicil", "english": "register", "example": "W mailu do szefa używaj formalnego rejestru.", "exampleTranslation": "Patrona e-postada resmî bir dil kullan.", "gender": "MASCULINE_INANIMATE", "plural": "rejestry"},
+    {"code": "b2-slang", "type": "WORD", "partOfSpeech": "NOUN", "polish": "slang", "turkish": "argo", "english": "slang", "example": "Młodzieżowy slang szybko się zmienia.", "exampleTranslation": "Gençlerin argosu hızla değişiyor.", "gender": "MASCULINE_INANIMATE"},
+    {"code": "b2-zargon", "type": "WORD", "partOfSpeech": "NOUN", "polish": "żargon", "turkish": "jargon, meslek dili", "english": "jargon", "example": "Prawniczy żargon jest niezrozumiały.", "exampleTranslation": "Hukuk jargonu anlaşılmaz.", "gender": "MASCULINE_INANIMATE", "plural": "żargony"},
+    {"code": "b2-neologizm", "type": "WORD", "partOfSpeech": "NOUN", "polish": "neologizm", "turkish": "yeni kelime", "english": "neologism", "example": "„Hejt” to stosunkowo nowy neologizm.", "exampleTranslation": "\"Hejt\" nispeten yeni bir kelime.", "gender": "MASCULINE_INANIMATE", "plural": "neologizmy"},
+    {"code": "b2-madrosc-ludowa", "type": "WORD", "partOfSpeech": "NOUN", "polish": "mądrość ludowa", "turkish": "halk bilgeliği", "english": "folk wisdom", "example": "Przysłowia to mądrość ludowa.", "exampleTranslation": "Atasözleri halk bilgeliğidir.", "gender": "FEMININE"},
+    {"code": "b2-nie-ma-rozy-bez-kolcow", "type": "EXPRESSION", "polish": "Nie ma róży bez kolców.", "turkish": "Gülü seven dikenine katlanır.", "english": "Every rose has its thorn.", "example": "Praca marzeń, ale z nadgodzinami – nie ma róży bez kolców.", "exampleTranslation": "Hayalimdeki iş ama fazla mesaili – gülü seven dikenine katlanır."},
+    {"code": "b2-gdzie-kucharek-szesc-tam-nie-ma-co-jesc", "type": "EXPRESSION", "polish": "Gdzie kucharek sześć, tam nie ma co jeść.", "turkish": "Bir gemide iki kaptan olmaz.", "english": "Too many cooks spoil the broth.", "example": "Każdy chce decydować, a gdzie kucharek sześć, tam nie ma co jeść.", "exampleTranslation": "Herkes karar vermek istiyor, ama bir gemide iki kaptan olmaz."},
+    {"code": "b2-prawda-w-oczy-kole", "type": "EXPRESSION", "polish": "Prawda w oczy kole.", "turkish": "Doğruyu söyleyeni dokuz köyden kovarlar.", "english": "The truth hurts.", "example": "Obraził się, bo prawda w oczy kole.", "exampleTranslation": "Alındı, çünkü gerçekler acıtır."},
+    {"code": "b2-kto-pyta-nie-bladzi", "type": "EXPRESSION", "polish": "Kto pyta, nie błądzi.", "turkish": "Sora sora Bağdat bulunur.", "english": "Ask and you won't get lost.", "example": "Nie wstydź się pytać, kto pyta, nie błądzi.", "exampleTranslation": "Sormaktan utanma, sora sora Bağdat bulunur."},
+    {"code": "b2-darowanemu-koniowi-nie-zaglada-sie-w-zeby", "type": "EXPRESSION", "polish": "Darowanemu koniowi nie zagląda się w zęby.", "turkish": "Bahşiş atın dişine bakılmaz.", "english": "Don't look a gift horse in the mouth.", "example": "Prezent ci się nie podoba? Darowanemu koniowi nie zagląda się w zęby.", "exampleTranslation": "Hediyeyi beğenmedin mi? Bahşiş atın dişine bakılmaz."}
+  ]
+}

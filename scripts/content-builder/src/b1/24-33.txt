@@ -1,0 +1,139 @@
+L 24 | OFFICIAL_MATTERS | Hukuk ve polis | law-and-police
+W NOUN | prawo | hukuk; kanun; hak | law; right | Nieznajomość prawa nie zwalnia z odpowiedzialności. | Kanunu bilmemek sorumluluktan kurtarmaz. | n:prawa | "prawo jazdy" ehliyet, "mieć prawo" hakkı olmak demektir.
+W NOUN | przestępstwo | suç | crime | Kradzież to przestępstwo. | Hırsızlık bir suçtur. | n:przestępstwa
+W NOUN | sąd | mahkeme | court | Sprawa trafiła do sądu. | Dava mahkemeye taşındı. | mi:sądy
+W NOUN | świadek | tanık | witness | Byłem świadkiem wypadku. | Kazaya tanık oldum. | mp:świadkowie
+W NOUN | kara | ceza | penalty, punishment | Za jazdę po alkoholu grozi wysoka kara. | Alkollü araç kullanmanın cezası ağırdır. | f:kary
+W NOUN | adwokat | avukat | barrister, defence lawyer | Nie powiem nic bez adwokata. | Avukatım olmadan hiçbir şey söylemem. | mp:adwokaci
+W VERB | aresztować | tutuklamak | to arrest | Policja aresztowała podejrzanego. | Polis şüpheliyi tutukladı. | bi::aresztuję,aresztujesz,aresztuje,aresztujemy,aresztujecie,aresztują:aresztował,aresztowała:aresztuj
+W ADJECTIVE | nielegalny | yasa dışı | illegal | Parkowanie tutaj jest nielegalne. | Buraya park etmek yasak. | -
+W NOUN | dowód | kanıt; kimlik | proof, evidence; ID | Policja nie ma żadnych dowodów. | Polisin hiçbir kanıtı yok. | mi:dowody
+E | Wezwę policję! | Polisi çağıracağım! | I'll call the police! | Proszę natychmiast wyjść, bo wezwę policję! | Lütfen hemen çıkın, yoksa polisi çağıracağım!
+E | Mam prawo do tłumacza. | Tercüman hakkım var. | I have the right to an interpreter. | Nie rozumiem dobrze po polsku, mam prawo do tłumacza. | Lehçeyi iyi anlamıyorum, tercüman hakkım var.
+E | Jestem niewinny. | Masumum. (erkek) | I'm innocent. | Nic nie zrobiłem, jestem niewinny! | Hiçbir şey yapmadım, masumum! | Kadınlar "Jestem niewinna" der.
+
+L 25 | MEDIA_SOCIETY | Toplum | society
+W NOUN | społeczeństwo | toplum | society | Polskie społeczeństwo się starzeje. | Polonya toplumu yaşlanıyor. | n:społeczeństwa
+W NOUN | mieszkaniec | sakin, oturan | resident, inhabitant | Warszawa ma prawie dwa miliony mieszkańców. | Varşova'nın yaklaşık iki milyon nüfusu var. | mp:mieszkańcy
+W NOUN | imigrant | göçmen | immigrant | W Polsce mieszka coraz więcej imigrantów. | Polonya'da giderek daha fazla göçmen yaşıyor. | mp:imigranci
+W NOUN | bezrobocie | işsizlik | unemployment | Bezrobocie w regionie spadło. | Bölgede işsizlik düştü. | n:
+W NOUN | ubóstwo | yoksulluk | poverty | Wiele rodzin żyje w ubóstwie. | Birçok aile yoksulluk içinde yaşıyor. | n:
+W NOUN | równość | eşitlik | equality | Walczymy o równość kobiet i mężczyzn. | Kadın ve erkek eşitliği için mücadele ediyoruz. | f:
+W NOUN | problem społeczny | toplumsal sorun | social problem | Samotność starszych ludzi to poważny problem społeczny. | Yaşlıların yalnızlığı ciddi bir toplumsal sorun. | mi:problemy społeczne
+W NOUN | wolontariusz | gönüllü | volunteer | Jako wolontariusz pomagam w schronisku dla zwierząt. | Gönüllü olarak hayvan barınağında yardım ediyorum. | mp:wolontariusze
+W ADJECTIVE | tolerancyjny | hoşgörülü | tolerant | Młodzi ludzie są bardziej tolerancyjni. | Gençler daha hoşgörülü. | -
+E | Coraz więcej ludzi | giderek daha fazla insan | more and more people | Coraz więcej ludzi pracuje z domu. | Giderek daha fazla insan evden çalışıyor.
+E | W dzisiejszych czasach | günümüzde | nowadays | W dzisiejszych czasach każdy ma smartfon. | Günümüzde herkesin akıllı telefonu var.
+E | To kwestia czasu. | Bu bir zaman meselesi. | It's a matter of time. | Zmiany na pewno przyjdą, to kwestia czasu. | Değişiklikler mutlaka gelecek, bu bir zaman meselesi.
+
+L 26 | EDUCATION | Eğitim sistemi | education-system
+W NOUN | szkoła podstawowa | ilkokul | primary school | Moja córka chodzi do szkoły podstawowej. | Kızım ilkokula gidiyor. | f:szkoły podstawowe
+W NOUN | liceum | lise | secondary school | Po liceum chcę studiować medycynę. | Liseden sonra tıp okumak istiyorum. | n:licea | Tekilde çekimde değişmez: w liceum, do liceum.
+W NOUN | matura | lise bitirme sınavı | secondary school leaving exam | W maju zdaję maturę. | Mayısta lise bitirme sınavına giriyorum. | f:matury
+W NOUN | przedszkole | anaokulu | kindergarten | Syn chodzi do przedszkola obok domu. | Oğlum evin yanındaki anaokuluna gidiyor. | n:przedszkola
+W NOUN | dyplom | diploma | diploma, degree | Mój dyplom jest uznawany w Polsce. | Diplomam Polonya'da tanınıyor. | mi:dyplomy
+W NOUN | kierunek | bölüm (üniversite); yön | field of study; direction | Na jakim kierunku studiujesz? | Hangi bölümde okuyorsun? | mi:kierunki
+W NOUN | absolwent | mezun | graduate | Jestem absolwentem politechniki. | Teknik üniversite mezunuyum. | mp:absolwenci
+W NOUN | nauczanie | öğretim, eğitim | teaching | Nauczanie zdalne było trudne dla wszystkich. | Uzaktan eğitim herkes için zordu. | n:
+W VERB | zapisać się | kaydolmak | to sign up | Zapisałem się na kurs tańca. | Dans kursuna kaydoldum. | pf:zapisywać się:zapiszę się,zapiszesz się,zapisze się,zapiszemy się,zapiszecie się,zapiszą się:zapisał się,zapisała się:zapisz się
+E | Uczę się do egzaminu. | Sınava çalışıyorum. | I'm studying for an exam. | Nie mogę wyjść, uczę się do egzaminu. | Dışarı çıkamam, sınava çalışıyorum.
+E | Oblałem egzamin. | Sınavdan kaldım. (erkek) | I failed the exam. | Oblałem egzamin z fizyki i muszę go poprawiać. | Fizik sınavından kaldım ve bütünlemeye girmem lazım. | Günlük dildir; kadınlar "Oblałam" der.
+E | Ściągać na egzaminie | sınavda kopya çekmek | to cheat in an exam | Nauczyciel złapał go na ściąganiu na egzaminie. | Öğretmen onu sınavda kopya çekerken yakaladı.
+
+L 27 | TECHNOLOGY | Akıllı telefonlar ve uygulamalar | smartphones
+W NOUN | smartfon | akıllı telefon | smartphone | Kupiłem nowy smartfon na raty. | Taksitle yeni bir akıllı telefon aldım. | mi:smartfony
+W NOUN | powiadomienie | bildirim | notification | Wyłączyłem powiadomienia na noc. | Gece için bildirimleri kapattım. | n:powiadomienia
+W NOUN | wiadomość głosowa | sesli mesaj | voice message | Zostawiłem ci wiadomość głosową. | Sana sesli mesaj bıraktım. | f:wiadomości głosowe
+W NOUN | zrzut ekranu | ekran görüntüsü | screenshot | Zrób zrzut ekranu i mi wyślij. | Ekran görüntüsü al ve bana gönder. | mi:zrzuty ekranu
+W NOUN | profil | profil | profile | Zaktualizuj swój profil w aplikacji. | Uygulamada profilini güncelle. | mi:profile
+W VERB | przewijać | kaydırmak; (video) ileri-geri sarmak | to scroll; to rewind | Godzinami przewijam media społecznościowe. | Saatlerce sosyal medyada kaydırıyorum. | ipf:przewinąć:przewijam,przewijasz,przewija,przewijamy,przewijacie,przewijają:przewijał,przewijała:przewijaj
+W VERB | wyciszyć | sessize almak | to mute | Wycisz telefon w kinie. | Sinemada telefonunu sessize al. | pf:wyciszać:wyciszę,wyciszysz,wyciszy,wyciszymy,wyciszycie,wyciszą:wyciszył,wyciszyła:wycisz
+W NOUN | prywatność | gizlilik | privacy | Dbaj o swoją prywatność w internecie. | İnternette gizliliğine dikkat et. | f:
+W ADJECTIVE | uzależniony | bağımlı | addicted | Jestem uzależniony od telefonu. | Telefona bağımlıyım. | -
+E | Wyślę ci lokalizację. | Sana konum göndereyim. | I'll send you my location. | Nie mogę znaleźć restauracji. – Wyślę ci lokalizację. | Restoranı bulamıyorum. – Sana konum göndereyim.
+E | Odezwę się później. | Sonra yazarım / ararım. | I'll get back to you later. | Teraz jestem zajęta, odezwę się później. | Şu an meşgulüm, sonra yazarım.
+E | Masz ładowarkę do iPhone'a? | iPhone şarj aletin var mı? | Have you got an iPhone charger? | Masz może ładowarkę do iPhone'a? Bateria mi siada. | iPhone şarj aletin var mı acaba? Şarjım bitiyor.
+
+L 28 | FOOD | Beslenme | nutrition
+W NOUN | białko | protein; yumurta akı | protein; egg white | Sportowcy potrzebują dużo białka. | Sporcuların çok proteine ihtiyacı var. | n:białka
+W NOUN | tłuszcz | yağ (besin) | fat | Ta potrawa ma za dużo tłuszczu. | Bu yemekte çok fazla yağ var. | mi:tłuszcze
+W NOUN | węglowodany | karbonhidratlar | carbohydrates | Wieczorem unikam węglowodanów. | Akşamları karbonhidrattan kaçınıyorum. | pt:
+W NOUN | kaloria | kalori | calorie | Ile kalorii ma ten batonik? | Bu çikolatanın kaç kalorisi var? | f:kalorie
+W ADJECTIVE | wegetariański | vejetaryen | vegetarian | Czy macie danie wegetariańskie? | Vejetaryen yemeğiniz var mı? | -
+W ADJECTIVE | wegański | vegan | vegan | W okolicy otworzono wegańską restaurację. | Civarda vegan bir restoran açıldı. | -
+W ADJECTIVE | pełnoziarnisty | tam tahıllı | wholegrain | Kupuję tylko pełnoziarnisty chleb. | Sadece tam tahıllı ekmek alıyorum. | -
+W NOUN | nietolerancja | intolerans | intolerance | Mam nietolerancję laktozy. | Laktoz intoleransım var. | f:nietolerancje
+W ADJECTIVE | bezglutenowy | glütensiz | gluten-free | Czy ten makaron jest bezglutenowy? | Bu makarna glütensiz mi? | -
+E | Nie jem mięsa. | Et yemiyorum. | I don't eat meat. | Dziękuję, nie jem mięsa, jestem wegetarianinem. | Teşekkürler, et yemiyorum, vejetaryenim.
+E | Zdrowe odżywianie | sağlıklı beslenme | healthy eating | Zdrowe odżywianie to podstawa dobrego samopoczucia. | Sağlıklı beslenme iyi hissetmenin temelidir.
+E | Na czczo | aç karnına | on an empty stomach | Te tabletki trzeba brać na czczo. | Bu tabletleri aç karnına almak gerekir.
+
+L 29 | CLOTHES | Moda ve stil | fashion
+W NOUN | moda | moda | fashion | Nie interesuję się modą. | Moda ile ilgilenmiyorum. | f:mody
+W NOUN | styl | tarz, stil | style | Ona ma świetny styl. | Onun harika bir tarzı var. | mi:style
+W ADJECTIVE | modny | moda olan | fashionable | W tym sezonie modne są szerokie spodnie. | Bu sezon bol pantolonlar moda. | -
+W ADJECTIVE | elegancki | şık | elegant | Na wesele założę elegancką sukienkę. | Düğüne şık bir elbise giyeceğim. | -
+W ADJECTIVE | wygodny | rahat | comfortable | Te buty są brzydkie, ale bardzo wygodne. | Bu ayakkabılar çirkin ama çok rahat. | -
+W NOUN | materiał | kumaş; malzeme | fabric; material | Z jakiego materiału jest ta koszula? | Bu gömlek hangi kumaştan? | mi:materiały
+W NOUN | wzór | desen; örnek; formül | pattern; model; formula | Podoba mi się ten wzór w kwiaty. | Bu çiçekli desen hoşuma gidiyor. | mi:wzory
+W NOUN | lumpeks | ikinci el giyim dükkânı | second-hand clothes shop | Ten płaszcz kupiłam w lumpeksie za grosze. | Bu paltoyu ikinci el dükkânından üç kuruşa aldım. | mi:lumpeksy | Günlük dildir; resmî adı "odzież używana"dır.
+W VERB | pasować | uymak, yakışmak | to fit, to suit | Ta torebka pasuje do butów. | Bu çanta ayakkabılara uyuyor. | ipf:dopasować:pasuję,pasujesz,pasuje,pasujemy,pasujecie,pasują:pasował,pasowała:pasuj
+E | Dobrze ci w tym kolorze. | Bu renk sana yakışıyor. | That colour suits you. | Dobrze ci w tym kolorze, kup tę sukienkę. | Bu renk sana yakışıyor, bu elbiseyi al.
+E | To nie w moim stylu. | Bu benim tarzım değil. | It's not my style. | Ładna, ale to nie w moim stylu. | Güzel ama benim tarzım değil.
+E | Ubierz się ciepło. | Kalın giyin. | Dress warmly. | Na dworze jest mróz, ubierz się ciepło. | Dışarıda ayaz var, kalın giyin.
+
+L 30 | WEATHER | Doğal afetler | natural-disasters
+W NOUN | powódź | sel | flood | Powódź zniszczyła setki domów. | Sel yüzlerce evi yıktı. | f:powodzie
+W NOUN | susza | kuraklık | drought | Latem była susza i rolnicy stracili zbiory. | Yazın kuraklık oldu ve çiftçiler hasadı kaybetti. | f:susze
+W NOUN | trzęsienie ziemi | deprem | earthquake | W Turcji często zdarzają się trzęsienia ziemi. | Türkiye'de sık sık deprem olur. | n:trzęsienia ziemi
+W NOUN | huragan | kasırga | hurricane | Huragan zerwał dachy z domów. | Kasırga evlerin çatılarını uçurdu. | mi:huragany
+W NOUN | ulewa | sağanak | downpour | Po ulewie ulice były zalane. | Sağanaktan sonra sokakları su bastı. | f:ulewy
+W NOUN | ofiara | kurban; mağdur | victim | Na szczęście nie było ofiar. | Neyse ki can kaybı olmadı. | f:ofiary
+W NOUN | ostrzeżenie | uyarı | warning | Wydano ostrzeżenie przed silnym wiatrem. | Şiddetli rüzgâr uyarısı yapıldı. | n:ostrzeżenia
+W VERB | ewakuować | tahliye etmek | to evacuate | Mieszkańców ewakuowano z zagrożonych terenów. | Sakinler tehlikeli bölgelerden tahliye edildi. | bi::ewakuuję,ewakuujesz,ewakuuje,ewakuujemy,ewakuujecie,ewakuują:ewakuował,ewakuowała:ewakuuj
+W VERB | zniszczyć | yok etmek, tahrip etmek | to destroy | Burza zniszczyła nam ogród. | Fırtına bahçemizi mahvetti. | pf:niszczyć:zniszczę,zniszczysz,zniszczy,zniszczymy,zniszczycie,zniszczą:zniszczył,zniszczyła:zniszcz
+E | Klęska żywiołowa | doğal afet | natural disaster | Rząd ogłosił stan klęski żywiołowej. | Hükümet doğal afet durumu ilan etti.
+E | Woda opadła. | Sular çekildi. | The water has receded. | Po trzech dniach woda w końcu opadła. | Üç gün sonra sular nihayet çekildi.
+E | Jak grom z jasnego nieba | durup dururken, beklenmedik şekilde | like a bolt from the blue | Ta wiadomość spadła na nas jak grom z jasnego nieba. | Bu haber başımıza bir yıldırım gibi düştü.
+
+L 31 | DIRECTIONS | Şehir hayatı | city-life
+W NOUN | blokowisko | apartman blokları semti | high-rise housing estate | Dorastałem na blokowisku w Łodzi. | Łódź'da apartman bloklarıyla dolu bir semtte büyüdüm. | n:blokowiska
+W NOUN | przedmieście | banliyö | suburb | Coraz więcej rodzin przeprowadza się na przedmieścia. | Giderek daha fazla aile banliyöye taşınıyor. | n:przedmieścia
+W NOUN | hałas | gürültü | noise | W centrum jest za dużo hałasu. | Merkezde çok fazla gürültü var. | mi:hałasy
+W NOUN | komunikacja miejska | toplu taşıma | public transport | Komunikacja miejska w Warszawie jest bardzo dobra. | Varşova'da toplu taşıma çok iyi. | f:
+W NOUN | infrastruktura | altyapı | infrastructure | Miasto inwestuje w infrastrukturę. | Şehir altyapıya yatırım yapıyor. | f:
+W NOUN | zieleń | yeşil alan; yeşillik | greenery | W naszej okolicy jest dużo zieleni. | Bizim civarda çok yeşil alan var. | f:
+W NOUN | deptak | yaya caddesi; gezinti yolu | promenade | Wieczorem spacerujemy po deptaku. | Akşamları yaya caddesinde yürüyüş yaparız. | mi:deptaki
+W ADJECTIVE | zatłoczony | kalabalık | crowded | Rano tramwaje są zatłoczone. | Sabahları tramvaylar kalabalık. | -
+W NOUN | korzyść | fayda | benefit | Mieszkanie w mieście ma wiele korzyści. | Şehirde yaşamanın birçok faydası var. | f:korzyści
+E | Wszędzie jest blisko. | Her yer yakın. | Everything is close by. | Lubię centrum, bo wszędzie jest blisko. | Merkezi seviyorum, çünkü her yer yakın.
+E | Wolę mieszkać na wsi. | Köyde yaşamayı tercih ederim. | I prefer living in the country. | Miasto mnie męczy, wolę mieszkać na wsi. | Şehir beni yoruyor, köyde yaşamayı tercih ederim.
+E | Życie toczy się szybko. | Hayat hızlı akıyor. | Life moves fast. | W stolicy życie toczy się szybko. | Başkentte hayat hızlı akıyor.
+
+L 32 | EVERYDAY_CONVERSATION | Rica ve teklifler | requests-and-offers
+W VERB | prosić | rica etmek, istemek | to ask, to request | Proszę o chwilę uwagi. | Biraz dikkatinizi rica ediyorum. | ipf:poprosić:proszę,prosisz,prosi,prosimy,prosicie,proszą:prosił,prosiła:proś
+W VERB | proponować | önermek, teklif etmek | to suggest, to offer | Proponuję, żebyśmy zrobili przerwę. | Mola vermemizi öneriyorum. | ipf:zaproponować:proponuję,proponujesz,proponuje,proponujemy,proponujecie,proponują:proponował,proponowała:proponuj
+W VERB | zgodzić się | kabul etmek, razı olmak | to agree | Szef zgodził się na mój urlop. | Patron iznime razı oldu. | pf:zgadzać się:zgodzę się,zgodzisz się,zgodzi się,zgodzimy się,zgodzicie się,zgodzą się:zgodził się,zgodziła się:zgódź się
+W VERB | odmówić | reddetmek | to refuse | Odmówiła mi pomocy. | Bana yardım etmeyi reddetti. | pf:odmawiać:odmówię,odmówisz,odmówi,odmówimy,odmówicie,odmówią:odmówił,odmówiła:odmów
+W NOUN | przysługa | iyilik, yardım | favour | Mogę cię prosić o przysługę? | Senden bir iyilik isteyebilir miyim? | f:przysługi
+W NOUN | propozycja | öneri, teklif | proposal, offer | Dziękuję za propozycję, ale muszę się zastanowić. | Teklifiniz için teşekkürler ama düşünmem lazım. | f:propozycje
+W ADVERB | chętnie | memnuniyetle, seve seve | gladly | Chętnie ci pomogę. | Sana memnuniyetle yardım ederim. | -
+W ADVERB | niestety | maalesef | unfortunately | Niestety nie mogę przyjść. | Maalesef gelemiyorum. | -
+E | Czy mógłbyś mi pomóc? | Bana yardım edebilir misin? (kibar, erkeğe) | Could you help me? | Czy mógłbyś mi pomóc przenieść szafę? | Dolabı taşımama yardım edebilir misin? | Kadına "Czy mogłabyś…?" denir.
+E | Nie ma problemu. | Sorun değil. | No problem. | Podwieziesz mnie? – Nie ma problemu. | Beni bırakır mısın? – Sorun değil.
+E | Może innym razem? | Belki başka bir zaman? | Maybe some other time? | Dziś nie dam rady. Może innym razem? | Bugün olmaz. Belki başka bir zaman?
+E | Jasne! | Tabii! | Sure! | Pożyczysz mi długopis? – Jasne! | Kalemini ödünç verir misin? – Tabii!
+
+L 33 | SOCIAL_LIFE | Davetler ve misafirlik | hosting-guests
+W NOUN | domownik | ev halkından biri | household member | Wszyscy domownicy już śpią. | Evdekilerin hepsi uyuyor. | mp:domownicy
+W NOUN | gospodarz | ev sahibi | host | Gospodarz przywitał nas w drzwiach. | Ev sahibi bizi kapıda karşıladı. | mp:gospodarze | Kadın ev sahibi "gospodyni"dir.
+W NOUN | parapetówka | ev hayırlısı partisi | housewarming party | W sobotę robimy parapetówkę. | Cumartesi ev hayırlısı partisi yapıyoruz. | f:parapetówki
+W VERB | ugościć | ağırlamak | to host, to entertain | Babcia ugościła nas obiadem. | Büyükannem bizi yemekle ağırladı. | pf:gościć:ugoszczę,ugościsz,ugości,ugościmy,ugościcie,ugoszczą:ugościł,ugościła:ugość
+W VERB | częstować | ikram etmek | to offer (food), to treat | Częstuję was ciastem, sama upiekłam. | Size pasta ikram ediyorum, kendim yaptım. | ipf:poczęstować:częstuję,częstujesz,częstuje,częstujemy,częstujecie,częstują:częstował,częstowała:częstuj
+W ADJECTIVE | gościnny | misafirperver | hospitable | Polacy są bardzo gościnni. | Polonyalılar çok misafirperverdir. | -
+W NOUN | poczęstunek | ikram | refreshments | Po spotkaniu był skromny poczęstunek. | Toplantıdan sonra mütevazı bir ikram vardı. | mi:poczęstunki
+W NOUN | kapcie | terlik (ev) | slippers | Proszę, tu są kapcie dla gości. | Buyurun, burada misafir terlikleri var. | pt:
+E | Rozgośćcie się! | Kendi evinizdeymiş gibi rahat olun! | Make yourselves at home! | Wchodźcie, rozgośćcie się! | Girin, kendi evinizdeymiş gibi rahat olun!
+E | Częstuj się! | Buyur, al! (ikramda) | Help yourself! | Na stole są ciastka, częstuj się! | Masada kurabiyeler var, buyur al!
+E | Co przynieść? | Ne getireyim? | What should I bring? | Przyjdę na pewno. Co przynieść? | Kesin geleceğim. Ne getireyim?
+E | Dziękujemy za gościnę. | Misafirperverliğiniz için teşekkürler. | Thank you for having us. | Było wspaniale, dziękujemy za gościnę! | Harikaydı, misafirperverliğiniz için teşekkürler!

@@ -1,0 +1,21 @@
+{
+  "code": "a2-36-frequency",
+  "level": "A2",
+  "sequence": 36,
+  "topic": "TIME",
+  "title": "Ne sıklıkla?",
+  "items": [
+    {"code": "a2-zawsze", "type": "WORD", "partOfSpeech": "ADVERB", "polish": "zawsze", "turkish": "her zaman", "english": "always", "example": "Zawsze piję kawę bez cukru.", "exampleTranslation": "Kahveyi hep şekersiz içerim."},
+    {"code": "a2-czesto", "type": "WORD", "partOfSpeech": "ADVERB", "polish": "często", "turkish": "sık sık", "english": "often", "example": "Często chodzimy do teatru.", "exampleTranslation": "Sık sık tiyatroya gideriz."},
+    {"code": "a2-czasem", "type": "WORD", "partOfSpeech": "ADVERB", "polish": "czasem", "turkish": "bazen", "english": "sometimes", "example": "Czasem pracuję w weekendy.", "exampleTranslation": "Bazen hafta sonları çalışırım.", "usageNote": "\"czasami\" biçimi de aynı anlamdadır."},
+    {"code": "a2-rzadko", "type": "WORD", "partOfSpeech": "ADVERB", "polish": "rzadko", "turkish": "nadiren", "english": "rarely", "example": "Rzadko oglądam telewizję.", "exampleTranslation": "Nadiren televizyon izlerim."},
+    {"code": "a2-nigdy", "type": "WORD", "partOfSpeech": "ADVERB", "polish": "nigdy", "turkish": "asla, hiç", "english": "never", "example": "Nigdy nie byłem w Gdańsku.", "exampleTranslation": "Gdańsk'a hiç gitmedim.", "usageNote": "Lehçede fiil de olumsuz olur: nigdy nie… (çifte olumsuzluk)."},
+    {"code": "a2-zwykle", "type": "WORD", "partOfSpeech": "ADVERB", "polish": "zwykle", "turkish": "genellikle", "english": "usually", "example": "W tygodniu zwykle jem obiad w pracy.", "exampleTranslation": "Hafta içi genellikle öğle yemeğini işte yerim."},
+    {"code": "a2-juz", "type": "WORD", "partOfSpeech": "ADVERB", "polish": "już", "turkish": "artık; çoktan", "english": "already; now", "example": "Już skończyłem pracę.", "exampleTranslation": "İşi çoktan bitirdim."},
+    {"code": "a2-jeszcze", "type": "WORD", "partOfSpeech": "ADVERB", "polish": "jeszcze", "turkish": "hâlâ; daha; henüz", "english": "still; yet; more", "example": "Jeszcze nie jadłem obiadu.", "exampleTranslation": "Henüz öğle yemeği yemedim."},
+    {"code": "a2-raz", "type": "WORD", "partOfSpeech": "NOUN", "polish": "raz", "turkish": "kez, defa", "english": "time (occasion)", "example": "Byłem w Polsce tylko raz.", "exampleTranslation": "Polonya'ya sadece bir kez geldim.", "gender": "MASCULINE_INANIMATE", "plural": "razy"},
+    {"code": "a2-od-czasu-do-czasu", "type": "EXPRESSION", "polish": "Od czasu do czasu.", "turkish": "Ara sıra.", "english": "From time to time.", "example": "Gotujesz? – Od czasu do czasu.", "exampleTranslation": "Yemek yapar mısın? – Ara sıra."},
+    {"code": "a2-jak-czesto", "type": "EXPRESSION", "polish": "Jak często?", "turkish": "Ne sıklıkla?", "english": "How often?", "example": "Jak często chodzisz na siłownię? – Dwa razy w tygodniu.", "exampleTranslation": "Ne sıklıkla spor salonuna gidersin? – Haftada iki kez."},
+    {"code": "a2-prawie-nigdy", "type": "EXPRESSION", "polish": "Prawie nigdy.", "turkish": "Neredeyse hiç.", "english": "Almost never.", "example": "Jesz fast food? – Prawie nigdy.", "exampleTranslation": "Fast food yer misin? – Neredeyse hiç."}
+  ]
+}

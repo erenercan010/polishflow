@@ -1,0 +1,21 @@
+{
+  "code": "b1-17-money",
+  "level": "B1",
+  "sequence": 17,
+  "topic": "MEDIA_SOCIETY",
+  "title": "Para ve bütçe",
+  "items": [
+    {"code": "b1-budzet", "type": "WORD", "partOfSpeech": "NOUN", "polish": "budżet", "turkish": "bütçe", "english": "budget", "example": "Mamy ograniczony budżet na wakacje.", "exampleTranslation": "Tatil için sınırlı bir bütçemiz var.", "gender": "MASCULINE_INANIMATE", "plural": "budżety"},
+    {"code": "b1-oszczednosci", "type": "WORD", "partOfSpeech": "NOUN", "polish": "oszczędności", "turkish": "birikim", "english": "savings", "example": "Wydałem wszystkie oszczędności na samochód.", "exampleTranslation": "Bütün birikimimi arabaya harcadım.", "gender": "PLURAL_ONLY"},
+    {"code": "b1-wydatki", "type": "WORD", "partOfSpeech": "NOUN", "polish": "wydatki", "turkish": "harcamalar", "english": "expenses", "example": "W tym miesiącu mieliśmy duże wydatki.", "exampleTranslation": "Bu ay büyük harcamalarımız oldu.", "gender": "PLURAL_ONLY"},
+    {"code": "b1-kredyt", "type": "WORD", "partOfSpeech": "NOUN", "polish": "kredyt", "turkish": "kredi", "english": "loan, credit", "example": "Wzięliśmy kredyt na mieszkanie.", "exampleTranslation": "Ev için kredi çektik.", "gender": "MASCULINE_INANIMATE", "plural": "kredyty"},
+    {"code": "b1-rata", "type": "WORD", "partOfSpeech": "NOUN", "polish": "rata", "turkish": "taksit", "english": "instalment", "example": "Kupiłem telewizor na raty.", "exampleTranslation": "Televizyonu taksitle aldım.", "gender": "FEMININE", "plural": "raty"},
+    {"code": "b1-dlug", "type": "WORD", "partOfSpeech": "NOUN", "polish": "dług", "turkish": "borç", "english": "debt", "example": "Spłaciłem już wszystkie długi.", "exampleTranslation": "Bütün borçlarımı ödedim.", "gender": "MASCULINE_INANIMATE", "plural": "długi"},
+    {"code": "b1-splacic", "type": "WORD", "partOfSpeech": "VERB", "polish": "spłacić", "turkish": "(borcu) ödemek, kapatmak", "english": "to pay off", "example": "Spłaciłem kredyt przed terminem.", "exampleTranslation": "Krediyi vadesinden önce kapattım.", "aspect": "PERFECTIVE", "aspectPair": "spłacać", "conjugation": {"tense": "FUTURE", "ja": "spłacę", "ty": "spłacisz", "onOna": "spłaci", "my": "spłacimy", "wy": "spłacicie", "oni": "spłacą", "pastMasculine": "spłacił", "pastFeminine": "spłaciła", "imperative": "spłać"}},
+    {"code": "b1-podatek", "type": "WORD", "partOfSpeech": "NOUN", "polish": "podatek", "turkish": "vergi", "english": "tax", "example": "Każdy musi płacić podatki.", "exampleTranslation": "Herkes vergi ödemek zorunda.", "gender": "MASCULINE_INANIMATE", "plural": "podatki"},
+    {"code": "b1-oplacalny", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "opłacalny", "turkish": "kârlı, değer", "english": "worthwhile, profitable", "example": "Ta inwestycja nie jest opłacalna.", "exampleTranslation": "Bu yatırım kârlı değil."},
+    {"code": "b1-nie-stac-mnie-na-to", "type": "EXPRESSION", "polish": "Nie stać mnie na to.", "turkish": "Buna gücüm yetmez.", "english": "I can't afford it.", "example": "Ten samochód jest piękny, ale nie stać mnie na to.", "exampleTranslation": "Bu araba çok güzel ama buna gücüm yetmez."},
+    {"code": "b1-jestem-splukany", "type": "EXPRESSION", "polish": "Jestem spłukany.", "turkish": "Meteliksizim. (erkek)", "english": "I'm broke.", "example": "Nie idę z wami, jestem spłukany do wypłaty.", "exampleTranslation": "Sizinle gelmiyorum, maaş gününe kadar meteliksizim.", "usageNote": "Günlük dildir; kadınlar \"spłukana\" der."},
+    {"code": "b1-odkladam-na-samochod", "type": "EXPRESSION", "polish": "Odkładam na samochód.", "turkish": "Araba için para biriktiriyorum.", "english": "I'm saving for a car.", "example": "Co miesiąc odkładam na samochód.", "exampleTranslation": "Her ay araba için para biriktiriyorum."}
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "code": "a2-49-opinions",
+  "level": "A2",
+  "sequence": 49,
+  "topic": "EVERYDAY_CONVERSATION",
+  "title": "Fikir belirtmek",
+  "items": [
+    {"code": "a2-myslec", "type": "WORD", "partOfSpeech": "VERB", "polish": "myśleć", "turkish": "düşünmek", "english": "to think", "example": "Myślę, że masz rację.", "exampleTranslation": "Bence haklısın.", "aspect": "IMPERFECTIVE", "aspectPair": "pomyśleć", "conjugation": {"tense": "PRESENT", "ja": "myślę", "ty": "myślisz", "onOna": "myśli", "my": "myślimy", "wy": "myślicie", "oni": "myślą", "pastMasculine": "myślał", "pastFeminine": "myślała", "imperative": "myśl"}},
+    {"code": "a2-uwazac", "type": "WORD", "partOfSpeech": "VERB", "polish": "uważać", "turkish": "kanısında olmak; dikkat etmek", "english": "to believe; to be careful", "example": "Uważam, że to dobry pomysł.", "exampleTranslation": "Bunun iyi bir fikir olduğunu düşünüyorum.", "usageNote": "\"Uważaj!\" dikkat et demektir.", "aspect": "IMPERFECTIVE", "conjugation": {"tense": "PRESENT", "ja": "uważam", "ty": "uważasz", "onOna": "uważa", "my": "uważamy", "wy": "uważacie", "oni": "uważają", "pastMasculine": "uważał", "pastFeminine": "uważała", "imperative": "uważaj"}},
+    {"code": "a2-wydawac-sie", "type": "WORD", "partOfSpeech": "VERB", "polish": "wydawać się", "turkish": "gibi görünmek, gibi gelmek", "english": "to seem", "example": "Wydaje mi się, że on kłamie.", "exampleTranslation": "Bana öyle geliyor ki o yalan söylüyor.", "usageNote": "En sık \"wydaje mi się, że…\" (bana öyle geliyor ki…) kalıbıyla kullanılır.", "aspect": "IMPERFECTIVE", "aspectPair": "wydać się", "conjugation": {"tense": "PRESENT", "ja": "wydaję się", "ty": "wydajesz się", "onOna": "wydaje się", "my": "wydajemy się", "wy": "wydajecie się", "oni": "wydają się", "pastMasculine": "wydawał się", "pastFeminine": "wydawała się"}},
+    {"code": "a2-chyba", "type": "WORD", "partOfSpeech": "ADVERB", "polish": "chyba", "turkish": "galiba, herhalde", "english": "probably, I guess", "example": "Chyba będzie padać.", "exampleTranslation": "Galiba yağmur yağacak."},
+    {"code": "a2-na-pewno", "type": "WORD", "partOfSpeech": "ADVERB", "polish": "na pewno", "turkish": "kesinlikle, mutlaka", "english": "for sure", "example": "Na pewno ci się spodoba.", "exampleTranslation": "Kesinlikle hoşuna gidecek."},
+    {"code": "a2-moze", "type": "WORD", "partOfSpeech": "ADVERB", "polish": "może", "turkish": "belki", "english": "maybe", "example": "Może pójdziemy do kina?", "exampleTranslation": "Belki sinemaya gideriz?", "usageNote": "Aynı zamanda \"móc\" fiilinin üçüncü tekil şahıs biçimidir: On może (O yapabilir)."},
+    {"code": "a2-oczywiscie", "type": "WORD", "partOfSpeech": "ADVERB", "polish": "oczywiście", "turkish": "tabii ki, elbette", "english": "of course", "example": "Oczywiście, że ci pomogę.", "exampleTranslation": "Tabii ki sana yardım edeceğim."},
+    {"code": "a2-pomysl", "type": "WORD", "partOfSpeech": "NOUN", "polish": "pomysł", "turkish": "fikir", "english": "idea", "example": "Mam świetny pomysł!", "exampleTranslation": "Harika bir fikrim var!", "gender": "MASCULINE_INANIMATE", "plural": "pomysły"},
+    {"code": "a2-zdanie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "zdanie", "turkish": "fikir, görüş; cümle", "english": "opinion; sentence", "example": "Zmieniłem zdanie, nie jadę.", "exampleTranslation": "Fikrimi değiştirdim, gitmiyorum.", "gender": "NEUTER", "plural": "zdania"},
+    {"code": "a2-moim-zdaniem", "type": "EXPRESSION", "polish": "Moim zdaniem", "turkish": "bence", "english": "in my opinion", "example": "Moim zdaniem ta kurtka jest za droga.", "exampleTranslation": "Bence bu mont çok pahalı."},
+    {"code": "a2-masz-racje", "type": "EXPRESSION", "polish": "Masz rację.", "turkish": "Haklısın.", "english": "You're right.", "example": "Masz rację, powinniśmy wyjść wcześniej.", "exampleTranslation": "Haklısın, daha erken çıkmalıydık."},
+    {"code": "a2-nie-zgadzam-sie", "type": "EXPRESSION", "polish": "Nie zgadzam się.", "turkish": "Katılmıyorum.", "english": "I don't agree.", "example": "Przepraszam, ale nie zgadzam się z tobą.", "exampleTranslation": "Kusura bakma ama sana katılmıyorum."},
+    {"code": "a2-co-o-tym-myslisz", "type": "EXPRESSION", "polish": "Co o tym myślisz?", "turkish": "Bu konuda ne düşünüyorsun?", "english": "What do you think about it?", "example": "Chcę zmienić pracę. Co o tym myślisz?", "exampleTranslation": "İş değiştirmek istiyorum. Bu konuda ne düşünüyorsun?"}
+  ]
+}

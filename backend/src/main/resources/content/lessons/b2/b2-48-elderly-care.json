@@ -1,0 +1,21 @@
+{
+  "code": "b2-48-elderly-care",
+  "level": "B2",
+  "sequence": 48,
+  "topic": "HEALTH",
+  "title": "Yaşlılık ve bakım",
+  "items": [
+    {"code": "b2-opiekunka", "type": "WORD", "partOfSpeech": "NOUN", "polish": "opiekunka", "turkish": "bakıcı (kadın)", "english": "carer", "example": "Opiekunka przychodzi do babci codziennie.", "exampleTranslation": "Bakıcı her gün büyükanneme geliyor.", "gender": "FEMININE", "plural": "opiekunki"},
+    {"code": "b2-dom-spokojnej-starosci", "type": "WORD", "partOfSpeech": "NOUN", "polish": "dom spokojnej starości", "turkish": "huzurevi", "english": "retirement home", "example": "Dziadek mieszka w domu spokojnej starości.", "exampleTranslation": "Dedem huzurevinde yaşıyor.", "gender": "MASCULINE_INANIMATE", "plural": "domy spokojnej starości"},
+    {"code": "b2-demencja", "type": "WORD", "partOfSpeech": "NOUN", "polish": "demencja", "turkish": "bunama", "english": "dementia", "example": "Demencja postępuje bardzo szybko.", "exampleTranslation": "Bunama çok hızlı ilerliyor.", "gender": "FEMININE"},
+    {"code": "b2-niepelnosprawnosc", "type": "WORD", "partOfSpeech": "NOUN", "polish": "niepełnosprawność", "turkish": "engellilik", "english": "disability", "example": "Budynek jest dostosowany do osób z niepełnosprawnością.", "exampleTranslation": "Bina engelli bireylere uygun hâle getirilmiş.", "gender": "FEMININE", "plural": "niepełnosprawności"},
+    {"code": "b2-wozek-inwalidzki", "type": "WORD", "partOfSpeech": "NOUN", "polish": "wózek inwalidzki", "turkish": "tekerlekli sandalye", "english": "wheelchair", "example": "Po wypadku porusza się na wózku inwalidzkim.", "exampleTranslation": "Kazadan sonra tekerlekli sandalyeyle hareket ediyor.", "gender": "MASCULINE_INANIMATE", "plural": "wózki inwalidzkie"},
+    {"code": "b2-hospicjum", "type": "WORD", "partOfSpeech": "NOUN", "polish": "hospicjum", "turkish": "darülaceze, hospis", "english": "hospice", "example": "Wolontariusze pomagają w hospicjum.", "exampleTranslation": "Gönüllüler hospiste yardım ediyor.", "usageNote": "Tekilde çekimde değişmez.", "gender": "NEUTER", "plural": "hospicja"},
+    {"code": "b2-niesamodzielny", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "niesamodzielny", "turkish": "bakıma muhtaç", "english": "dependent", "example": "Mama jest już niesamodzielna.", "exampleTranslation": "Annem artık bakıma muhtaç."},
+    {"code": "b2-pamiec", "type": "WORD", "partOfSpeech": "NOUN", "polish": "pamięć", "turkish": "hafıza, bellek", "english": "memory", "example": "Dziadek ma coraz gorszą pamięć.", "exampleTranslation": "Dedemin hafızası giderek zayıflıyor.", "gender": "FEMININE", "plural": "pamięci"},
+    {"code": "b2-opieka-dlugoterminowa", "type": "WORD", "partOfSpeech": "NOUN", "polish": "opieka długoterminowa", "turkish": "uzun süreli bakım", "english": "long-term care", "example": "Opieka długoterminowa jest bardzo kosztowna.", "exampleTranslation": "Uzun süreli bakım çok masraflı.", "gender": "FEMININE"},
+    {"code": "b2-zajmowac-sie-chorym", "type": "EXPRESSION", "polish": "Zajmować się chorym", "turkish": "hastayla ilgilenmek", "english": "to look after a sick person", "example": "Od lat zajmuje się chorym mężem.", "exampleTranslation": "Yıllardır hasta kocasına bakıyor."},
+    {"code": "b2-na-stare-lata", "type": "EXPRESSION", "polish": "Na stare lata", "turkish": "yaşlılığında", "english": "in one's old age", "example": "Na stare lata wrócił do rodzinnej wsi.", "exampleTranslation": "Yaşlılığında doğduğu köye döndü."},
+    {"code": "b2-bariery-architektoniczne", "type": "EXPRESSION", "polish": "Bariery architektoniczne", "turkish": "mimari engeller", "english": "architectural barriers", "example": "Stare kamienice pełne są barier architektonicznych.", "exampleTranslation": "Eski binalar mimari engellerle dolu."}
+  ]
+}

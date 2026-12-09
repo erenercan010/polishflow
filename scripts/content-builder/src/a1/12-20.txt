@@ -1,0 +1,129 @@
+L 12 | TIME | Aylar: ocaktan hazirana | months-1
+W NOUN | styczeń | ocak | January | W styczniu jest bardzo zimno. | Ocakta hava çok soğuk olur. | mi:styczenie | Aylarda "w" ile -u/-ym eki kullanılır: w styczniu (ocakta), w lutym (şubatta).
+W NOUN | luty | şubat | February | W lutym często pada śnieg. | Şubatta sık sık kar yağar. | mi:lute
+W NOUN | marzec | mart | March | W marcu zaczyna się wiosna. | Martta bahar başlar. | mi:marce
+W NOUN | kwiecień | nisan | April | W kwietniu mam urodziny. | Doğum günüm nisanda. | mi:kwietnie
+W NOUN | maj | mayıs | May | Maj to mój ulubiony miesiąc. | Mayıs en sevdiğim ay. | mi:maje
+W NOUN | czerwiec | haziran | June | W czerwcu kończy się rok szkolny. | Haziranda okul yılı biter. | mi:czerwce
+W NOUN | miesiąc | ay (takvim) | month | Płacę czynsz raz w miesiącu. | Kirayı ayda bir öderim. | mi:miesiące
+W NOUN | rok | yıl | year | Ten rok był dla mnie bardzo dobry. | Bu yıl benim için çok iyi geçti. | mi:lata | Çoğulu düzensizdir: dwa lata (iki yıl), pięć lat (beş yıl).
+E | Którego dzisiaj jest? | Bugün ayın kaçı? | What's the date today? | Którego dzisiaj jest? – Piętnastego maja. | Bugün ayın kaçı? – On beş mayıs.
+E | Urodziłem się w maju. | Mayısta doğdum. (erkek) | I was born in May. | Urodziłem się w maju, a moja siostra w lipcu. | Ben mayısta doğdum, kız kardeşim ise temmuzda. | Kadınlar "Urodziłam się…" der.
+E | na początku miesiąca | ayın başında | at the beginning of the month | Pensję dostaję na początku miesiąca. | Maaşımı ayın başında alıyorum. | Ayın sonunda: "pod koniec miesiąca".
+E | raz w roku | yılda bir | once a year | Jeżdżę do Turcji raz w roku. | Yılda bir kez Türkiye'ye giderim.
+
+L 13 | TIME | Aylar: temmuzdan aralığa ve mevsimler | months-2-seasons
+W NOUN | lipiec | temmuz | July | W lipcu jedziemy nad morze. | Temmuzda denize gidiyoruz. | mi:lipce
+W NOUN | sierpień | ağustos | August | Sierpień jest zwykle bardzo gorący. | Ağustos genellikle çok sıcak geçer. | mi:sierpnie
+W NOUN | wrzesień | eylül | September | We wrześniu dzieci wracają do szkoły. | Eylülde çocuklar okula döner. | mi:wrześnie
+W NOUN | październik | ekim | October | W październiku liście zmieniają kolor. | Ekimde yapraklar renk değiştirir. | mi:październiki
+W NOUN | listopad | kasım | November | Listopad jest często szary i deszczowy. | Kasım çoğu zaman gri ve yağmurludur. | mi:listopady
+W NOUN | grudzień | aralık | December | W grudniu wszyscy kupują prezenty. | Aralıkta herkes hediye alır. | mi:grudnie
+W NOUN | wiosna | ilkbahar | spring | Wiosną w parku jest dużo kwiatów. | İlkbaharda parkta bir sürü çiçek olur. | f:wiosny | Mevsimlerde "-ą" ekiyle zarf yapılır: wiosną (baharda), jesienią (sonbaharda), zimą (kışın); yaz için "latem".
+W NOUN | lato | yaz | summer | To lato było bardzo gorące. | Bu yaz çok sıcaktı. | n:lata
+W NOUN | jesień | sonbahar | autumn | Jesień w Polsce jest piękna, ale krótka. | Polonya'da sonbahar güzel ama kısadır. | f:jesienie
+W NOUN | zima | kış | winter | Zima w tym roku jest łagodna. | Bu yıl kış ılık geçiyor. | f:zimy
+E | Jaka jest twoja ulubiona pora roku? | En sevdiğin mevsim hangisi? | What's your favourite season? | Jaka jest twoja ulubiona pora roku? – Lato, bo lubię pływać. | En sevdiğin mevsim hangisi? – Yaz, çünkü yüzmeyi severim.
+E | Kiedy masz urodziny? | Doğum günün ne zaman? | When is your birthday? | Kiedy masz urodziny? – Dwudziestego lipca. | Doğum günün ne zaman? – Yirmi temmuzda.
+E | w tym roku | bu yıl | this year | W tym roku chcę zdać egzamin z polskiego. | Bu yıl Lehçe sınavını geçmek istiyorum. | Geçen yıl: "w zeszłym roku", gelecek yıl: "w przyszłym roku".
+
+L 14 | WEATHER | Hava durumu | weather
+W NOUN | pogoda | hava (durumu) | weather | Pogoda jest dziś bardzo zmienna. | Bugün hava çok değişken. | f:pogody
+W NOUN | deszcz | yağmur | rain | Deszcz pada od samego rana. | Sabahtan beri yağmur yağıyor. | mi:deszcze
+W NOUN | śnieg | kar | snow | Dzieci bawią się na śniegu. | Çocuklar karda oynuyor. | mi:śniegi
+W NOUN | słońce | güneş | sun | Słońce świeci cały dzień. | Güneş bütün gün parlıyor. | n:słońca
+W NOUN | wiatr | rüzgâr | wind | Dziś wieje bardzo silny wiatr. | Bugün çok sert bir rüzgâr esiyor. | mi:wiatry
+W ADJECTIVE | ciepły | ılık, sıcak | warm | Mam ciepły sweter na zimę. | Kış için sıcak tutan bir kazağım var. | - | Hava için zarf biçimi kullanılır: Jest ciepło (hava ılık).
+W ADJECTIVE | zimny | soğuk | cold | Wieje zimny wiatr z północy. | Kuzeyden soğuk bir rüzgâr esiyor. | - | Hava için: Jest zimno (hava soğuk). Kişi için: Zimno mi (üşüyorum).
+W ADJECTIVE | gorący | sıcak (çok) | hot | To był gorący dzień, ponad trzydzieści stopni. | Otuz dereceyi aşan sıcak bir gündü. | - | Hava için: Jest gorąco (hava sıcak).
+W VERB | padać | yağmak; düşmek | to fall; to rain, to snow | W listopadzie często pada. | Kasımda sık sık yağmur yağar. | ipf:upaść; spaść (yağmur, kar):padam,padasz,pada,padamy,padacie,padają:padał,padała:padaj | Hava için üçüncü tekil şahıs kullanılır: pada deszcz (yağmur yağıyor), pada śnieg (kar yağıyor).
+E | Jaka jest dzisiaj pogoda? | Bugün hava nasıl? | What's the weather like today? | Jaka jest dzisiaj pogoda? – Słonecznie, ale zimno. | Bugün hava nasıl? – Güneşli ama soğuk.
+E | Jest zimno. | Hava soğuk. | It's cold. | Zamknij okno, jest zimno. | Pencereyi kapat, hava soğuk. | Kendi hissinizi anlatmak için "Zimno mi" (üşüyorum) denir.
+E | Pada deszcz. | Yağmur yağıyor. | It's raining. | Weź parasol, pada deszcz. | Şemsiyeni al, yağmur yağıyor.
+E | Ile jest stopni? | Kaç derece? | What's the temperature? | Ile jest dziś stopni? – Minus pięć. | Bugün kaç derece? – Eksi beş.
+
+L 15 | HOME | Ev ve odalar | home-rooms
+W NOUN | dom | ev | house; home | Wracam do domu o szóstej. | Altıda eve dönüyorum. | mi:domy | "do domu" eve, "w domu" evde demektir.
+W NOUN | mieszkanie | daire, ev | flat, apartment | Nasze mieszkanie ma trzy pokoje. | Dairemiz üç odalı. | n:mieszkania
+W NOUN | pokój | oda; barış | room; peace | Mój pokój jest mały, ale jasny. | Odam küçük ama aydınlık. | mi:pokoje
+W NOUN | kuchnia | mutfak | kitchen | Mama jest w kuchni. | Annem mutfakta. | f:kuchnie | Bir ülkenin yemek kültürü için de kullanılır: kuchnia polska (Polonya mutfağı).
+W NOUN | łazienka | banyo | bathroom | W łazience jest wanna i prysznic. | Banyoda küvet ve duş var. | f:łazienki
+W NOUN | sypialnia | yatak odası | bedroom | W sypialni mamy duże okno. | Yatak odamızda büyük bir pencere var. | f:sypialnie
+W NOUN | balkon | balkon | balcony | Latem jemy śniadanie na balkonie. | Yazın kahvaltıyı balkonda yaparız. | mi:balkony
+W NOUN | piętro | kat | floor, storey | Mieszkam na trzecim piętrze w bloku bez windy. | Asansörsüz bir apartmanda üçüncü katta oturuyorum. | n:piętra | Zemin kat "parter"dir; "pierwsze piętro" Türkçedeki birinci kattır.
+W NOUN | okno | pencere | window | Proszę, otwórz okno. | Lütfen pencereyi aç. | n:okna
+W NOUN | drzwi | kapı | door | Zamknij drzwi na klucz. | Kapıyı kilitle. | pt: | Her zaman çoğul çekilir: Te drzwi są otwarte (Bu kapı açık).
+E | Gdzie jest łazienka? | Banyo nerede? | Where is the bathroom? | Przepraszam, gdzie jest łazienka? – Na końcu korytarza. | Affedersiniz, banyo nerede? – Koridorun sonunda.
+E | Czuj się jak u siebie w domu. | Kendi evindeymiş gibi rahat ol. | Make yourself at home. | Wejdź, czuj się jak u siebie w domu. | İçeri gel, kendi evindeymiş gibi rahat ol.
+E | Jestem w domu. | Evdeyim. | I'm at home. | Dzisiaj cały dzień jestem w domu. | Bugün bütün gün evdeyim.
+
+L 16 | HOME | Evdeki eşyalar | furniture
+W NOUN | stół | masa | table | Obiad już stoi na stole. | Yemek masada hazır. | mi:stoły | Kafe veya restorandaki küçük masa "stolik"tir.
+W NOUN | krzesło | sandalye | chair | Brakuje nam jednego krzesła. | Bir sandalyemiz eksik. | n:krzesła
+W NOUN | łóżko | yatak | bed | Idę do łóżka, jestem zmęczony. | Yatmaya gidiyorum, yorgunum. | n:łóżka
+W NOUN | szafa | dolap, gardırop | wardrobe | Ubrania są w szafie. | Giysiler dolapta. | f:szafy
+W NOUN | lodówka | buzdolabı | fridge | Lodówka jest pusta, musimy zrobić zakupy. | Buzdolabı boş, alışveriş yapmamız lazım. | f:lodówki
+W NOUN | lampa | lamba | lamp | Ta lampa daje za mało światła. | Bu lamba çok az ışık veriyor. | f:lampy
+W NOUN | klucz | anahtar | key | Nie mogę znaleźć kluczy. | Anahtarları bulamıyorum. | mi:klucze
+W NOUN | kanapa | kanepe | sofa | Tata śpi na kanapie przed telewizorem. | Babam televizyonun önünde kanepede uyuyor. | f:kanapy
+W NOUN | telewizor | televizyon (cihaz) | TV set | Telewizor stoi w salonie. | Televizyon salonda duruyor. | mi:telewizory | Yayın olarak televizyon "telewizja"dır: oglądać telewizję.
+E | Gdzie są klucze? | Anahtarlar nerede? | Where are the keys? | Gdzie są klucze? – Na stole w kuchni. | Anahtarlar nerede? – Mutfaktaki masanın üstünde.
+E | Włącz światło. | Işığı aç. | Turn on the light. | Włącz światło, nic nie widzę. | Işığı aç, hiçbir şey görmüyorum. | Kapatmak için: "Wyłącz światło."
+E | Muszę posprzątać mieszkanie. | Evi temizlemem lazım. | I have to clean the flat. | W sobotę muszę posprzątać mieszkanie. | Cumartesi evi temizlemem lazım.
+
+L 17 | HOME | Günlük rutin | daily-routine
+W VERB | wstawać | kalkmak (yataktan) | to get up | Wstaję codziennie o siódmej. | Her gün yedide kalkarım. | ipf:wstać:wstaję,wstajesz,wstaje,wstajemy,wstajecie,wstają:wstawał,wstawała:wstawaj
+W VERB | spać | uyumak | to sleep | W weekend śpię do dziesiątej. | Hafta sonu saat ona kadar uyurum. | ipf::śpię,śpisz,śpi,śpimy,śpicie,śpią:spał,spała:śpij | Uykuya dalmak için "zasnąć" kullanılır.
+W VERB | myć | yıkamak | to wash | Myję ręce przed jedzeniem. | Yemekten önce ellerimi yıkarım. | ipf:umyć:myję,myjesz,myje,myjemy,myjecie,myją:mył,myła:myj | Kendini yıkamak için "myć się" denir: myć się rano (sabah yıkanmak).
+W VERB | ubierać się | giyinmek | to get dressed | Szybko się ubieram i wychodzę. | Hızlıca giyinip çıkıyorum. | ipf:ubrać się:ubieram się,ubierasz się,ubiera się,ubieramy się,ubieracie się,ubierają się:ubierał się,ubierała się:ubieraj się
+W VERB | wracać | geri dönmek | to come back, to return | Wracam z pracy około piątej. | İşten saat beş civarında dönüyorum. | ipf:wrócić:wracam,wracasz,wraca,wracamy,wracacie,wracają:wracał,wracała:wracaj
+W NOUN | śniadanie | kahvaltı | breakfast | Śniadanie jest gotowe! | Kahvaltı hazır! | n:śniadania
+W NOUN | obiad | öğle yemeği, ana yemek | lunch; main meal | Obiad jemy zwykle o trzeciej. | Ana yemeği genellikle üçte yeriz. | mi:obiady | Polonya'da günün ana sıcak yemeğidir ve çoğu zaman öğleden sonra yenir.
+W NOUN | kolacja | akşam yemeği | supper, dinner | Na kolację zjemy kanapki. | Akşam yemeğinde sandviç yiyeceğiz. | f:kolacje
+W ADVERB | codziennie | her gün | every day | Codziennie chodzę na spacer. | Her gün yürüyüşe çıkarım. | -
+E | Idę spać. | Yatmaya gidiyorum. | I'm going to bed. | Jestem bardzo zmęczona, idę spać. | Çok yorgunum, yatmaya gidiyorum.
+E | Dobranoc! | İyi geceler! | Good night! | Dobranoc, do jutra! | İyi geceler, yarın görüşürüz!
+E | Muszę już iść. | Artık gitmem lazım. | I have to go now. | Przepraszam, muszę już iść, bo mam autobus. | Kusura bakma, artık gitmem lazım, otobüsüm var.
+
+L 18 | FOOD | Meyve ve sebze | fruit-vegetables
+W NOUN | jabłko | elma | apple | To jabłko jest bardzo słodkie. | Bu elma çok tatlı. | n:jabłka
+W NOUN | gruszka | armut | pear | Gruszki są teraz w promocji. | Armutlar şu anda indirimde. | f:gruszki
+W NOUN | banan | muz | banana | Banany leżą w koszyku na stole. | Muzlar masadaki sepette duruyor. | mi:banany
+W NOUN | pomidor | domates | tomato | Kup kilo pomidorów. | Bir kilo domates al. | mi:pomidory
+W NOUN | ogórek | salatalık | cucumber | Do kanapki dodaję ogórek. | Sandviçe salatalık eklerim. | mi:ogórki
+W NOUN | ziemniak | patates | potato | Na obiad są ziemniaki i ryba. | Yemekte patates ve balık var. | mi:ziemniaki
+W NOUN | cebula | soğan | onion | Pokrój cebulę bardzo drobno. | Soğanı çok ince doğra. | f:cebule
+W NOUN | owoc | meyve | fruit | Codziennie jem dużo owoców. | Her gün çok meyve yerim. | mi:owoce | Genel olarak "meyve" derken çoğu zaman çoğul kullanılır: owoce.
+W NOUN | warzywo | sebze | vegetable | Te warzywa są z naszego ogrodu. | Bu sebzeler bizim bahçemizden. | n:warzywa
+W ADJECTIVE | świeży | taze | fresh | Czy te truskawki są świeże? | Bu çilekler taze mi? | -
+E | Poproszę kilo jabłek. | Bir kilo elma lütfen. | A kilo of apples, please. | Dzień dobry, poproszę kilo jabłek i dwie cytryny. | İyi günler, bir kilo elma ve iki limon lütfen.
+E | Ile kosztuje kilo pomidorów? | Domatesin kilosu ne kadar? | How much is a kilo of tomatoes? | Ile kosztuje kilo pomidorów? – Dziewięć złotych. | Domatesin kilosu ne kadar? – Dokuz zloti.
+E | Jestem wegetarianinem. | Vejetaryenim. (erkek) | I'm a vegetarian. | Nie jem mięsa, jestem wegetarianinem. | Et yemem, vejetaryenim. | Kadınlar "Jestem wegetarianką" der.
+
+L 19 | FOOD | Kahvaltı ve temel yiyecekler | breakfast
+W NOUN | jajko | yumurta | egg | Ugotuję ci jajko na miękko. | Sana rafadan yumurta haşlayayım. | n:jajka
+W NOUN | ser | peynir | cheese | Ten ser jest bardzo słony. | Bu peynir çok tuzlu. | mi:sery | Beyaz peynire "twaróg", sarı peynire "ser żółty" denir.
+W NOUN | masło | tereyağı | butter | Posmaruj chleb masłem. | Ekmeğe tereyağı sür. | n:masła
+W NOUN | miód | bal | honey | Herbata z miodem pomaga na przeziębienie. | Ballı çay soğuk algınlığına iyi gelir. | mi:miody
+W NOUN | dżem | reçel | jam | Dzieci lubią chleb z dżemem. | Çocuklar reçelli ekmeği sever. | mi:dżemy
+W NOUN | bułka | küçük ekmek | bread roll | Rano kupuję świeże bułki. | Sabahları taze küçük ekmek alırım. | f:bułki
+W NOUN | cukier | şeker | sugar | Pijesz kawę z cukrem? | Kahveni şekerli mi içersin? | mi:cukry
+W NOUN | sól | tuz | salt | Podaj mi sól, proszę. | Tuzu uzatır mısın lütfen? | f:sole
+W NOUN | sok | meyve suyu | juice | Poproszę sok pomarańczowy. | Portakal suyu lütfen. | mi:soki
+E | Co jesz na śniadanie? | Kahvaltıda ne yersin? | What do you have for breakfast? | Co jesz na śniadanie? – Zwykle owsiankę z owocami. | Kahvaltıda ne yersin? – Genellikle meyveli yulaf lapası.
+E | Napijesz się czegoś? | Bir şey içer misin? | Would you like something to drink? | Napijesz się czegoś? – Chętnie, poproszę herbatę. | Bir şey içer misin? – Memnuniyetle, çay alayım.
+E | Jestem najedzony. | Doydum. (erkek) | I'm full. | Dziękuję, już jestem najedzony. | Teşekkürler, doydum artık. | Kadınlar "Jestem najedzona" der.
+
+L 20 | FOOD | Mutfakta | kitchen
+W VERB | gotować | yemek pişirmek; kaynatmak | to cook; to boil | Dziś gotuję zupę pomidorową. | Bugün domates çorbası pişiriyorum. | ipf:ugotować:gotuję,gotujesz,gotuje,gotujemy,gotujecie,gotują:gotował,gotowała:gotuj
+W NOUN | zupa | çorba | soup | Ta zupa jest za słona. | Bu çorba fazla tuzlu. | f:zupy
+W NOUN | mięso | et | meat | Mięso jest jeszcze surowe. | Et henüz çiğ. | n:mięsa
+W NOUN | kurczak | tavuk (yemeklik) | chicken | Na obiad jest kurczak z ryżem. | Yemekte pilavlı tavuk var. | ma:kurczaki
+W NOUN | ryba | balık | fish | W piątek często jemy rybę. | Cuma günleri sık sık balık yeriz. | f:ryby
+W NOUN | ryż | pirinç; pilav | rice | Ryż gotuje się dwadzieścia minut. | Pirinç yirmi dakikada pişer. | mi:
+W NOUN | makaron | makarna | pasta | Dzieci uwielbiają makaron z sosem. | Çocuklar soslu makarnaya bayılır. | mi:makarony
+W NOUN | nóż | bıçak | knife | Uważaj, ten nóż jest bardzo ostry. | Dikkat et, bu bıçak çok keskin. | mi:noże
+W NOUN | talerz | tabak | plate | Postaw talerze na stole. | Tabakları masaya koy. | mi:talerze
+E | Co dziś na obiad? | Bugün yemekte ne var? | What's for dinner today? | Co dziś na obiad? – Rosół i pierogi. | Bugün yemekte ne var? – Et suyu çorbası ve pierogi (Leh mantısı).
+E | Umiesz gotować? | Yemek yapmayı bilir misin? | Can you cook? | Umiesz gotować? – Tylko jajecznicę. | Yemek yapmayı bilir misin? – Sadece çırpılmış yumurta.
+E | Pięknie pachnie! | Çok güzel kokuyor! | It smells lovely! | Co gotujesz? Pięknie pachnie! | Ne pişiriyorsun? Çok güzel kokuyor!

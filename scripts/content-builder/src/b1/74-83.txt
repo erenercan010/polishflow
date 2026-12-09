@@ -1,0 +1,139 @@
+L 74 | WEATHER | İklim ve mevsimler | climate-and-seasons
+W NOUN | odwilż | buzların çözülmesi, ılıma | thaw | Po mrozach przyszła odwilż. | Ayazlardan sonra havalar ılıdı. | f:odwilże
+W NOUN | szron | kırağı | hoarfrost | Rano na trawie był szron. | Sabah çimlerin üstünde kırağı vardı. | mi:
+W NOUN | gołoledź | buzlanma (yolda) | black ice | Uważaj, na drogach jest gołoledź. | Dikkat et, yollarda buzlanma var. | f:
+W NOUN | wilgotność | nem | humidity | Latem wilgotność powietrza jest wysoka. | Yazın havanın nemi yüksek olur. | f:
+W NOUN | opady | yağış | precipitation | Jutro spodziewane są opady śniegu. | Yarın kar yağışı bekleniyor. | pt:
+W NOUN | zachmurzenie | bulutluluk | cloud cover | Przez cały dzień duże zachmurzenie. | Gün boyu çok bulutlu. | n:
+W ADJECTIVE | wietrzny | rüzgârlı | windy | Nad morzem jest wietrzna pogoda. | Deniz kenarında hava rüzgârlı. | -
+W ADJECTIVE | mroźny | ayazlı, dondurucu | frosty | Był mroźny, słoneczny poranek. | Ayazlı, güneşli bir sabahtı. | -
+W NOUN | przymrozek | hafif don | light frost | Majowe przymrozki zniszczyły kwiaty. | Mayıs donları çiçekleri mahvetti. | mi:przymrozki
+E | Złota polska jesień | altın Polonya sonbaharı | golden Polish autumn | Wrzesień był piękny, prawdziwa złota polska jesień. | Eylül çok güzeldi, gerçek bir altın Polonya sonbaharı.
+E | Pogoda pod psem | berbat hava | lousy weather | Dziś pogoda pod psem, zostańmy w domu. | Bugün hava berbat, evde kalalım.
+E | Kwiecień plecień, bo przeplata trochę zimy, trochę lata. | Nisan değişkendir, biraz kış biraz yaz karışır. | April weather is changeable. | Rano śnieg, po południu słońce – kwiecień plecień, bo przeplata trochę zimy, trochę lata. | Sabah kar, öğleden sonra güneş – nisan işte, biraz kış biraz yaz. | Polonya'da çok bilinen bir halk sözüdür.
+
+L 75 | HOBBIES | Edebiyat | literature
+W NOUN | wiersz | şiir; satır | poem; line | Szymborska pisała piękne wiersze. | Szymborska güzel şiirler yazardı. | mi:wiersze
+W NOUN | poeta | şair | poet | Adam Mickiewicz to największy polski poeta. | Adam Mickiewicz en büyük Polonyalı şairdir. | mp:poeci
+W NOUN | poezja | şiir (sanatı) | poetry | Nie rozumiem współczesnej poezji. | Çağdaş şiiri anlamıyorum. | f:
+W NOUN | opowiadanie | öykü, hikâye | short story | Ten zbiór opowiadań jest świetny. | Bu öykü kitabı harika. | n:opowiadania
+W NOUN | rozdział | bölüm (kitap) | chapter | Przeczytałem dopiero pierwszy rozdział. | Daha sadece ilk bölümü okudum. | mi:rozdziały
+W NOUN | wydawnictwo | yayınevi | publishing house | Wydawnictwo wydało nową serię kryminałów. | Yayınevi yeni bir polisiye dizisi çıkardı. | n:wydawnictwa
+W NOUN | czytelnik | okur | reader | Książka podbiła serca czytelników. | Kitap okurların kalbini fethetti. | mp:czytelnicy
+W NOUN | tłumaczenie | çeviri | translation | Czytam „Lalkę” w tureckim tłumaczeniu. | "Lalka"yı Türkçe çevirisinden okuyorum. | n:tłumaczenia
+W NOUN | literatura | edebiyat | literature | Studiuję literaturę polską. | Polonya edebiyatı okuyorum. | f:literatury
+E | Pochłonąć książkę | kitabı bir solukta okumak | to devour a book | Pochłonąłem tę książkę w jeden weekend. | Bu kitabı bir hafta sonunda bir solukta okudum.
+E | Mól książkowy | kitap kurdu | bookworm | Moja córka to prawdziwy mól książkowy. | Kızım gerçek bir kitap kurdu.
+E | Czytać między wierszami | satır arasını okumak | to read between the lines | Trzeba umieć czytać między wierszami. | Satır aralarını okumayı bilmek gerekir.
+
+L 76 | WORK | Kariyer | career
+W NOUN | kariera | kariyer | career | Zrobiła szybką karierę w banku. | Bankada hızlı kariyer yaptı. | f:kariery
+W VERB | przekwalifikować się | meslek değiştirmek (yeniden eğitimle) | to retrain | W wieku czterdziestu lat przekwalifikowałem się na programistę. | Kırk yaşında yazılımcı olmak için meslek değiştirdim. | pf:przekwalifikowywać się:przekwalifikuję się,przekwalifikujesz się,przekwalifikuje się,przekwalifikujemy się,przekwalifikujecie się,przekwalifikują się:przekwalifikował się,przekwalifikowała się:przekwalifikuj się
+W NOUN | doradca zawodowy | kariyer danışmanı | career adviser | Doradca zawodowy pomógł mi wybrać studia. | Kariyer danışmanı üniversite bölümü seçmeme yardım etti. | mp:doradcy zawodowi
+W NOUN | przedsiębiorca | girişimci, işletme sahibi | entrepreneur | Jako przedsiębiorca sam płacę składki. | Girişimci olarak primlerimi kendim ödüyorum. | mp:przedsiębiorcy
+W NOUN | freelancer | serbest çalışan | freelancer | Jako freelancer mam elastyczne godziny. | Serbest çalışan olarak esnek saatlerim var. | mp:freelancerzy
+W NOUN | umiejętności miękkie | sosyal beceriler | soft skills | Pracodawcy cenią umiejętności miękkie. | İşverenler sosyal becerilere değer veriyor. | pt:
+W NOUN | ścieżka kariery | kariyer yolu | career path | Firma oferuje jasną ścieżkę kariery. | Şirket net bir kariyer yolu sunuyor. | f:ścieżki kariery
+W NOUN | doświadczenie zawodowe | iş deneyimi | work experience | Mam pięć lat doświadczenia zawodowego. | Beş yıllık iş deneyimim var. | n:doświadczenia zawodowe
+W NOUN | branża IT | bilişim sektörü | IT industry | W branży IT są dobre zarobki. | Bilişim sektöründe kazançlar iyi. | f:
+E | Zaczynać od zera | sıfırdan başlamak (işte) | to start from the bottom | W nowej firmie zaczynałem od zera. | Yeni şirkette sıfırdan başladım.
+E | Piąć się po szczeblach kariery | kariyer basamaklarını tırmanmak | to climb the career ladder | Szybko pnie się po szczeblach kariery. | Kariyer basamaklarını hızla tırmanıyor.
+E | Praca marzeń | hayalindeki iş | dream job | Wreszcie dostałam pracę marzeń! | Sonunda hayalimdeki işi buldum!
+
+L 77 | MEDIA_SOCIETY | Din ve inanç | religion
+W NOUN | religia | din | religion | W szkole jest lekcja religii. | Okulda din dersi var. | f:religie
+W NOUN | wiara | inanç, iman | faith | Wiara daje mu siłę. | İnanç ona güç veriyor. | f:
+W NOUN | meczet | cami | mosque | W Warszawie jest kilka meczetów. | Varşova'da birkaç cami var. | mi:meczety
+W VERB | modlić się | dua etmek | to pray | Babcia modli się co wieczór. | Büyükannem her akşam dua eder. | ipf:pomodlić się:modlę się,modlisz się,modli się,modlimy się,modlicie się,modlą się:modlił się,modliła się:módl się
+W ADJECTIVE | wierzący | inançlı, dindar | believing, religious | Jestem wierzący, ale nie praktykujący. | İnançlıyım ama ibadetlerimi yerine getirmiyorum. | -
+W NOUN | ateista | ateist | atheist | Mój brat jest ateistą. | Kardeşim ateist. | mp:ateiści
+W NOUN | ramadan | Ramazan | Ramadan | W czasie ramadanu muzułmanie poszczą od świtu do zmierzchu. | Ramazan'da Müslümanlar şafaktan gün batımına kadar oruç tutar. | mi:ramadany
+W NOUN | ksiądz | (Katolik) rahip | priest | Ksiądz udzielił im ślubu. | Rahip onların nikâhını kıydı. | mp:księża
+W NOUN | pielgrzymka | hac, kutsal yolculuk | pilgrimage | Co roku tysiące ludzi idą na pielgrzymkę do Częstochowy. | Her yıl binlerce kişi Częstochowa'ya hacca gider. | f:pielgrzymki
+E | Bóg zapłać. | Allah razı olsun. | God bless you (thank you). | Dziękuję za pomoc, Bóg zapłać. | Yardımın için teşekkürler, Allah razı olsun. | Özellikle yaşlı kuşak arasında kullanılır.
+E | Iść do kościoła | kiliseye gitmek | to go to church | W niedzielę babcia idzie do kościoła. | Pazar günü büyükannem kiliseye gider.
+E | Szanuję twoje przekonania. | İnançlarına saygı duyuyorum. | I respect your beliefs. | Nie zgadzam się, ale szanuję twoje przekonania. | Katılmıyorum ama inançlarına saygı duyuyorum.
+
+L 78 | EVERYDAY_CONVERSATION | Şikâyet etmek ve sızlanmak | complaining
+W VERB | narzekać | şikâyet etmek, söylenmek | to complain, to moan | Ciągle narzekasz na pogodę. | Sürekli havadan şikâyet ediyorsun. | ipf:ponarzekać:narzekam,narzekasz,narzeka,narzekamy,narzekacie,narzekają:narzekał,narzekała:narzekaj
+W ADJECTIVE | irytujący | sinir bozucu | irritating | Ten dźwięk jest bardzo irytujący. | Bu ses çok sinir bozucu. | -
+W VERB | wkurzać | sinirlendirmek (günlük dil) | to annoy, to piss off | Wkurza mnie, kiedy ktoś się spóźnia. | Birinin geç kalması beni sinirlendiriyor. | ipf:wkurzyć:wkurzam,wkurzasz,wkurza,wkurzamy,wkurzacie,wkurzają:wkurzał,wkurzała:wkurzaj | Argoya yakın günlük dildir.
+W ADJECTIVE | męczący | yorucu | tiring | To był bardzo męczący dzień. | Çok yorucu bir gündü. | -
+W ADJECTIVE | absurdalny | saçma | absurd | To absurdalny pomysł! | Bu saçma bir fikir! | -
+W ADJECTIVE | beznadziejny | berbat, umutsuz | hopeless, awful | Film był beznadziejny. | Film berbattı. | -
+W ADJECTIVE | niesprawiedliwy | adaletsiz | unfair | To niesprawiedliwe, że on dostał premię, a ja nie. | Onun ikramiye alıp benim almamam adaletsiz. | -
+W NOUN | maruda | mızmız, sızlanan kişi | moaner | Nie bądź taki maruda! | Bu kadar mızmız olma! | f:marudy | Hem kadın hem erkek için kullanılır.
+W VERB | zrzędzić | söylenip durmak, homurdanmak | to grumble | Dziadek ciągle zrzędzi, że wszystko drożeje. | Dedem her şeyin pahalandığına dair sürekli söylenip duruyor. | ipf::zrzędzę,zrzędzisz,zrzędzi,zrzędzimy,zrzędzicie,zrzędzą:zrzędził,zrzędziła:zrzędź
+E | To jest nie do zniesienia! | Bu çekilmez! | This is unbearable! | Ten upał jest nie do zniesienia! | Bu sıcak çekilmez!
+E | Co za pech! | Ne şanssızlık! | What bad luck! | Zgubiłem klucze i portfel. Co za pech! | Anahtarlarımı ve cüzdanımı kaybettim. Ne şanssızlık!
+E | Szlag mnie trafia! | Çıldıracağım! | It drives me mad! | Szlag mnie trafia, jak widzę te korki! | Bu trafiği görünce çıldırıyorum! | Kaba sayılabilecek günlük bir ifadedir.
+
+L 79 | CLOTHES | Giysi bakımı | clothes-care
+W NOUN | plama | leke | stain | Na koszuli jest plama z wina. | Gömlekte şarap lekesi var. | f:plamy
+W VERB | skurczyć się | çekmek (kumaş) | to shrink | Sweter skurczył się w praniu. | Kazak yıkanınca çekti. | pf:kurczyć się:skurczę się,skurczysz się,skurczy się,skurczymy się,skurczycie się,skurczą się:skurczył się,skurczyła się:skurcz się
+W ADJECTIVE | rozdarty | yırtık | torn | Mam rozdarte spodnie. | Pantolonum yırtık. | -
+W VERB | zaszyć | dikmek (yırtığı) | to sew up | Babcia zaszyła mi dziurę w kurtce. | Büyükannem montumdaki deliği dikti. | pf:zaszywać:zaszyję,zaszyjesz,zaszyje,zaszyjemy,zaszyjecie,zaszyją:zaszył,zaszyła:zaszyj
+W NOUN | krawiec | terzi | tailor | Oddałem spodnie do krawca do skrócenia. | Pantolonu kısaltmak için terziye verdim. | mp:krawcy
+W NOUN | guzik | düğme | button | Odpadł mi guzik od płaszcza. | Paltomun düğmesi koptu. | mi:guziki
+W NOUN | metka | etiket (giysi) | label, tag | Sprawdź na metce, w jakiej temperaturze prać. | Kaç derecede yıkanacağına etiketten bak. | f:metki
+W NOUN | proszek do prania | çamaşır deterjanı | washing powder | Skończył się proszek do prania. | Çamaşır deterjanı bitti. | mi:proszki do prania
+W VERB | wyprać | yıkamak (çamaşır) | to wash (clothes) | Wypiorę ci koszulę na jutro. | Gömleğini yarın için yıkarım. | pf:prać:wypiorę,wypierzesz,wypierze,wypierzemy,wypierzecie,wypiorą:wyprał,wyprała:wypierz
+E | Kolor się sprał. | Rengi soldu. | The colour has faded. | Ta bluzka jest stara, kolor się sprał. | Bu bluz eski, rengi soldu.
+E | Prać ręcznie | elde yıkamak | to hand wash | Tę sukienkę trzeba prać ręcznie. | Bu elbiseyi elde yıkamak gerekir.
+E | Puściło oczko. | Çorap kaçtı. | My tights have laddered. | Cholera, puściło mi oczko w rajstopach! | Kahretsin, külotlu çorabım kaçtı!
+
+L 80 | HOME | Tamir ve aletler | diy-and-tools
+W NOUN | narzędzie | alet | tool | Gdzie trzymasz narzędzia? | Aletleri nerede tutuyorsun? | n:narzędzia
+W NOUN | młotek | çekiç | hammer | Podaj mi młotek. | Bana çekici uzat. | mi:młotki
+W NOUN | śrubokręt | tornavida | screwdriver | Potrzebuję małego śrubokrętu. | Küçük bir tornavidaya ihtiyacım var. | mi:śrubokręty
+W NOUN | wiertarka | matkap | drill | Sąsiad od rana wierci wiertarką. | Komşu sabahtan beri matkapla delik açıyor. | f:wiertarki
+W NOUN | gwóźdź | çivi | nail | Wbij gwóźdź w ścianę. | Duvara çivi çak. | mi:gwoździe
+W NOUN | śruba | vida | screw | Brakuje jednej śruby do szafy. | Dolap için bir vida eksik. | f:śruby
+W VERB | majsterkować | tamirat yapmak, kendin-yap işleri yapmak | to do DIY | Tata lubi majsterkować w garażu. | Babam garajda tamirat işleri yapmayı sever. | ipf::majsterkuję,majsterkujesz,majsterkuje,majsterkujemy,majsterkujecie,majsterkują:majsterkował,majsterkowała:majsterkuj
+W VERB | wkręcić | vidalamak; (ampul) takmak | to screw in | Wkręć nową żarówkę. | Yeni ampulü tak. | pf:wkręcać:wkręcę,wkręcisz,wkręci,wkręcimy,wkręcicie,wkręcą:wkręcił,wkręciła:wkręć
+W NOUN | żarówka | ampul | light bulb | Przepaliła się żarówka w kuchni. | Mutfaktaki ampul yandı. | f:żarówki
+E | Złota rączka | her işi yapan usta, eli her işe yatkın kişi | handyman | Mój mąż to złota rączka, wszystko naprawi. | Kocamın eli her işe yatkındır, her şeyi tamir eder.
+E | Zrób to sam | kendin yap | do it yourself | W sklepie „zrób to sam” kupiłem farbę. | "Kendin yap" mağazasından boya aldım.
+E | Powiesić półkę | raf asmak | to put up a shelf | Pomożesz mi powiesić półkę? | Raf asmama yardım eder misin?
+
+L 81 | SOCIAL_LIFE | Gönüllülük ve yardım | charity
+W NOUN | organizacja charytatywna | hayır kurumu | charity | Wspieram organizację charytatywną dla dzieci. | Çocuklar için bir hayır kurumunu destekliyorum. | f:organizacje charytatywne
+W NOUN | zbiórka | bağış toplama; toplanma | fundraiser; collection | Zorganizowaliśmy zbiórkę na leczenie kolegi. | Arkadaşımızın tedavisi için bağış topladık. | f:zbiórki
+W NOUN | darowizna | bağış | donation | Każda darowizna się liczy. | Her bağış önemlidir. | f:darowizny
+W ADJECTIVE | potrzebujący | muhtaç, ihtiyaç sahibi | needy | Zbieramy ubrania dla potrzebujących. | İhtiyaç sahipleri için giysi topluyoruz. | -
+W NOUN | fundacja | vakıf | foundation | Fundacja pomaga bezdomnym zwierzętom. | Vakıf sokak hayvanlarına yardım ediyor. | f:fundacje
+W VERB | wesprzeć | desteklemek | to support | Wesprzyj naszą akcję! | Kampanyamızı destekle! | pf:wspierać:wesprę,wesprzesz,wesprze,wesprzemy,wesprzecie,wesprą:wsparł,wsparła:wesprzyj
+W ADJECTIVE | bezdomny | evsiz | homeless | Zimą bezdomni śpią na dworcach. | Kışın evsizler istasyonlarda uyuyor. | -
+W NOUN | akcja | kampanya; eylem; aksiyon | campaign; action | Szkoła prowadzi akcję zbierania makulatury. | Okul atık kâğıt toplama kampanyası yürütüyor. | f:akcje
+W NOUN | dobroczynność | hayırseverlik | charity, philanthropy | Przeznacza część zarobków na dobroczynność. | Kazancının bir kısmını hayır işlerine ayırıyor. | f:
+E | Każdy grosz się liczy. | Her kuruş önemli. | Every penny counts. | Wrzuć coś do puszki, każdy grosz się liczy. | Kutuya bir şey at, her kuruş önemli.
+E | Wielka Orkiestra Świątecznej Pomocy | Büyük Noel Yardım Orkestrası | the Great Orchestra of Christmas Charity | W styczniu gra Wielka Orkiestra Świątecznej Pomocy. | Ocakta Büyük Noel Yardım Orkestrası düzenleniyor. | Polonya'nın her yıl ocak ayında yapılan en büyük yardım kampanyasıdır.
+E | Oddać krew | kan bağışlamak | to give blood | Co pół roku oddaję krew. | Altı ayda bir kan bağışlıyorum.
+
+L 82 | TECHNOLOGY | İnternet güvenliği | online-safety
+W NOUN | oszustwo | dolandırıcılık | fraud, scam | To wygląda na oszustwo. | Bu dolandırıcılığa benziyor. | n:oszustwa
+W NOUN | oszust | dolandırıcı | fraudster | Oszuści podszywają się pod bank. | Dolandırıcılar kendilerini banka olarak tanıtıyor. | mp:oszuści
+W NOUN | haker | bilgisayar korsanı | hacker | Hakerzy włamali się na moje konto. | Korsanlar hesabıma girdi. | mp:hakerzy
+W NOUN | dane osobowe | kişisel veriler | personal data | Nie podawaj nikomu danych osobowych. | Kişisel verilerini kimseye verme. | pt:
+W VERB | zabezpieczyć | korumak, güvenceye almak | to secure | Zabezpiecz telefon kodem PIN. | Telefonunu PIN koduyla koru. | pf:zabezpieczać:zabezpieczę,zabezpieczysz,zabezpieczy,zabezpieczymy,zabezpieczycie,zabezpieczą:zabezpieczył,zabezpieczyła:zabezpiecz
+W ADJECTIVE | podejrzany | şüpheli | suspicious | Nie klikaj w podejrzane linki. | Şüpheli bağlantılara tıklama. | -
+W NOUN | weryfikacja | doğrulama | verification | Bank wymaga dwustopniowej weryfikacji. | Banka iki aşamalı doğrulama istiyor. | f:weryfikacje
+W VERB | włamać się | (zorla) girmek; hacklemek | to break in; to hack | Ktoś włamał się do naszego samochodu. | Biri arabamıza zorla girdi. | pf:włamywać się:włamię się,włamiesz się,włamie się,włamiemy się,włamiecie się,włamią się:włamał się,włamała się:włam się
+W NOUN | bezpieczeństwo | güvenlik | safety, security | Dbaj o bezpieczeństwo w sieci. | İnternette güvenliğine dikkat et. | n:
+E | Nie daj się nabrać! | Kanma! | Don't get fooled! | To fałszywy SMS, nie daj się nabrać! | Bu sahte bir SMS, kanma!
+E | Zmień hasło. | Şifreni değiştir. | Change your password. | Ktoś znał twoje hasło? Zmień hasło natychmiast! | Biri şifreni mi biliyordu? Şifreni hemen değiştir!
+E | Metoda „na wnuczka” | "torun" dolandırıcılığı | the grandchild scam | Oszuści metodą „na wnuczka” okradają starszych ludzi. | Dolandırıcılar "torun" yöntemiyle yaşlıları soyuyor. | Dolandırıcı, telefonda kendini yaşlı birinin torunu gibi tanıtıp para ister.
+
+L 83 | TIME | Hayaller ve hedefler | dreams-and-goals
+W NOUN | marzenie | hayal | dream, wish | Moim marzeniem jest podróż dookoła świata. | Hayalim dünyayı dolaşmak. | n:marzenia
+W NOUN | cel | hedef, amaç | goal, aim | Mój cel to zdać egzamin B2. | Hedefim B2 sınavını geçmek. | mi:cele
+W VERB | osiągnąć | ulaşmak, elde etmek | to achieve | Osiągnęła wszystko ciężką pracą. | Her şeyi sıkı çalışarak elde etti. | pf:osiągać:osiągnę,osiągniesz,osiągnie,osiągniemy,osiągniecie,osiągną:osiągnął,osiągnęła:osiągnij
+W VERB | spełnić | yerine getirmek, gerçekleştirmek | to fulfil | Spełniłem swoje marzenie i skoczyłem ze spadochronem. | Hayalimi gerçekleştirip paraşütle atladım. | pf:spełniać:spełnię,spełnisz,spełni,spełnimy,spełnicie,spełnią:spełnił,spełniła:spełnij
+W NOUN | postanowienie | karar; azim | resolution | Moje noworoczne postanowienie to rzucić palenie. | Yeni yıl kararım sigarayı bırakmak. | n:postanowienia
+W VERB | zamierzać | niyetinde olmak | to intend | Zamierzam zmienić pracę w przyszłym roku. | Gelecek yıl iş değiştirmeyi düşünüyorum. | ipf::zamierzam,zamierzasz,zamierza,zamierzamy,zamierzacie,zamierzają:zamierzał,zamierzała:
+W NOUN | ambicja | hırs, tutku | ambition | Ma wielkie ambicje. | Büyük hırsları var. | f:ambicje
+W NOUN | sukces | başarı | success | Gratuluję sukcesu! | Başarını tebrik ederim! | mi:sukcesy
+W NOUN | motywacja | motivasyon | motivation | Brakuje mi motywacji do nauki. | Ders çalışmak için motivasyonum eksik. | f:
+E | Marzenia się spełniają. | Hayaller gerçek olur. | Dreams come true. | Nie poddawaj się, marzenia się spełniają! | Pes etme, hayaller gerçek olur!
+E | Krok po kroku | adım adım | step by step | Krok po kroku zbliżam się do celu. | Adım adım hedefime yaklaşıyorum.
+E | Chcieć to móc. | İsteyen her şeyi yapar. | Where there's a will, there's a way. | Mówisz, że nie dasz rady? Chcieć to móc! | Başaramayacağını mı söylüyorsun? İsteyen her şeyi yapar!

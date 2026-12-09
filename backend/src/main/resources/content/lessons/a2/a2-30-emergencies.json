@@ -1,0 +1,21 @@
+{
+  "code": "a2-30-emergencies",
+  "level": "A2",
+  "sequence": 30,
+  "topic": "HEALTH",
+  "title": "Acil durumlar",
+  "items": [
+    {"code": "a2-karetka", "type": "WORD", "partOfSpeech": "NOUN", "polish": "karetka", "turkish": "ambulans", "english": "ambulance", "example": "Wezwij karetkę, szybko!", "exampleTranslation": "Hemen ambulans çağır!", "gender": "FEMININE", "plural": "karetki"},
+    {"code": "a2-pogotowie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "pogotowie", "turkish": "acil yardım servisi", "english": "emergency service", "example": "Pogotowie przyjechało po dziesięciu minutach.", "exampleTranslation": "Acil yardım on dakika sonra geldi.", "gender": "NEUTER", "plural": "pogotowia"},
+    {"code": "a2-ranny", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "ranny", "turkish": "yaralı", "english": "injured", "example": "W wypadku dwie osoby zostały ranne.", "exampleTranslation": "Kazada iki kişi yaralandı."},
+    {"code": "a2-krew", "type": "WORD", "partOfSpeech": "NOUN", "polish": "krew", "turkish": "kan", "english": "blood", "example": "Z nosa leci mu krew.", "exampleTranslation": "Burnu kanıyor.", "gender": "FEMININE"},
+    {"code": "a2-zlamac", "type": "WORD", "partOfSpeech": "VERB", "polish": "złamać", "turkish": "kırmak", "english": "to break", "example": "Złamałam rękę na lodowisku.", "exampleTranslation": "Buz pistinde kolumu kırdım.", "aspect": "PERFECTIVE", "aspectPair": "łamać", "conjugation": {"tense": "FUTURE", "ja": "złamię", "ty": "złamiesz", "onOna": "złamie", "my": "złamiemy", "wy": "złamiecie", "oni": "złamią", "pastMasculine": "złamał", "pastFeminine": "złamała", "imperative": "złam"}},
+    {"code": "a2-pozar", "type": "WORD", "partOfSpeech": "NOUN", "polish": "pożar", "turkish": "yangın", "english": "fire", "example": "W bloku obok wybuchł pożar.", "exampleTranslation": "Yandaki apartmanda yangın çıktı.", "gender": "MASCULINE_INANIMATE", "plural": "pożary"},
+    {"code": "a2-straz-pozarna", "type": "WORD", "partOfSpeech": "NOUN", "polish": "straż pożarna", "turkish": "itfaiye", "english": "fire brigade", "example": "Straż pożarna przyjechała bardzo szybko.", "exampleTranslation": "İtfaiye çok hızlı geldi.", "gender": "FEMININE", "plural": "straże pożarne"},
+    {"code": "a2-niebezpieczny", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "niebezpieczny", "turkish": "tehlikeli", "english": "dangerous", "example": "Ta droga jest niebezpieczna zimą.", "exampleTranslation": "Bu yol kışın tehlikelidir."},
+    {"code": "a2-pomocy", "type": "EXPRESSION", "polish": "Pomocy!", "turkish": "İmdat!", "english": "Help!", "example": "Pomocy! Ktoś wpadł do wody!", "exampleTranslation": "İmdat! Biri suya düştü!"},
+    {"code": "a2-prosze-dzwonic-pod-numer-112", "type": "EXPRESSION", "polish": "Proszę dzwonić pod numer 112.", "turkish": "Lütfen 112'yi arayın.", "english": "Please call 112.", "example": "W razie wypadku proszę dzwonić pod numer 112.", "exampleTranslation": "Kaza durumunda lütfen 112'yi arayın.", "usageNote": "112 Avrupa'nın ortak acil durum numarasıdır."},
+    {"code": "a2-nic-ci-nie-jest", "type": "EXPRESSION", "polish": "Nic ci nie jest?", "turkish": "Bir şeyin yok ya?", "english": "Are you all right?", "example": "Przewróciłeś się! Nic ci nie jest?", "exampleTranslation": "Düştün! Bir şeyin yok ya?"},
+    {"code": "a2-uwaga", "type": "EXPRESSION", "polish": "Uwaga!", "turkish": "Dikkat!", "english": "Watch out!", "example": "Uwaga! Samochód jedzie!", "exampleTranslation": "Dikkat! Araba geliyor!"}
+  ]
+}

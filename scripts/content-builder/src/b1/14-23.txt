@@ -1,0 +1,139 @@
+L 14 | MEDIA_SOCIETY | Çevre ve ekoloji | environment
+W NOUN | środowisko | çevre; ortam | environment | Musimy chronić środowisko naturalne. | Doğal çevreyi korumamız gerekiyor. | n:środowiska
+W NOUN | zanieczyszczenie | kirlilik | pollution | Zanieczyszczenie powietrza to duży problem w Krakowie. | Hava kirliliği Krakow'da büyük bir sorun. | n:zanieczyszczenia
+W NOUN | odpady | atık | waste | Odpady trzeba segregować. | Atıkları ayrıştırmak gerekir. | pt:
+W VERB | segregować | ayrıştırmak (çöp) | to sort (rubbish) | Segregujemy śmieci na pięć rodzajów. | Çöpleri beş türe ayırıyoruz. | ipf:posegregować:segreguję,segregujesz,segreguje,segregujemy,segregujecie,segregują:segregował,segregowała:segreguj
+W NOUN | klimat | iklim | climate | Klimat się zmienia, zimy są coraz cieplejsze. | İklim değişiyor, kışlar giderek ısınıyor. | mi:klimaty
+W NOUN | energia | enerji | energy | Coraz więcej energii pochodzi ze słońca i wiatru. | Giderek daha fazla enerji güneşten ve rüzgârdan geliyor. | f:energie
+W ADJECTIVE | ekologiczny | ekolojik, çevre dostu | ecological, eco-friendly | Kupujemy ekologiczne warzywa. | Organik sebze alıyoruz. | -
+W NOUN | plastik | plastik | plastic | W oceanach pływają tony plastiku. | Okyanuslarda tonlarca plastik yüzüyor. | mi:
+W VERB | marnować | israf etmek | to waste | Nie marnuj jedzenia! | Yemeği israf etme! | ipf:zmarnować:marnuję,marnujesz,marnuje,marnujemy,marnujecie,marnują:marnował,marnowała:marnuj
+E | Zgaś światło. | Işığı kapat. | Turn off the light. | Wychodzisz z pokoju? Zgaś światło. | Odadan çıkıyor musun? Işığı kapat.
+E | Do którego kosza to wyrzucić? | Bunu hangi kutuya atayım? | Which bin does this go in? | Do którego kosza to wyrzucić? – Szkło do zielonego. | Bunu hangi kutuya atayım? – Cam yeşil kutuya.
+E | Globalne ocieplenie | küresel ısınma | global warming | Globalne ocieplenie zagraża wielu gatunkom. | Küresel ısınma birçok türü tehdit ediyor.
+
+L 15 | SOCIAL_LIFE | Bayramlar ve gelenekler | traditions
+W NOUN | Wigilia | Noel arifesi | Christmas Eve | W Wigilię cała rodzina siada do stołu. | Noel arifesinde bütün aile sofraya oturur. | f:Wigilie | Polonya'da en önemli aile akşamıdır; sofrada et yenmez.
+W NOUN | Wielkanoc | Paskalya | Easter | Na Wielkanoc malujemy jajka. | Paskalya'da yumurta boyarız. | f:Wielkanoce
+W NOUN | tradycja | gelenek | tradition | To stara polska tradycja. | Bu eski bir Polonya geleneği. | f:tradycje
+W VERB | obchodzić | kutlamak; ilgilendirmek | to celebrate; to concern | Jak obchodzicie Nowy Rok w Turcji? | Türkiye'de yılbaşını nasıl kutluyorsunuz? | ipf::obchodzę,obchodzisz,obchodzi,obchodzimy,obchodzicie,obchodzą:obchodził,obchodziła:obchodź | "To mnie nie obchodzi" (beni ilgilendirmez) da çok kullanılır.
+W NOUN | imieniny | isim günü | name day | Dziś są imieniny mojej babci. | Bugün büyükannemin isim günü. | pt: | Polonya'da isim günü, doğum günü kadar önemlidir.
+W NOUN | opłatek | Noel gofreti | Christmas wafer | Przed kolacją wigilijną dzielimy się opłatkiem. | Noel arifesi yemeğinden önce gofreti bölüşürüz. | mi:opłatki
+W NOUN | pisanka | boyalı Paskalya yumurtası | Easter egg | Dzieci zrobiły kolorowe pisanki. | Çocuklar renkli Paskalya yumurtaları yaptı. | f:pisanki
+W NOUN | zwyczaj | âdet | custom | W Polsce jest zwyczaj zostawiania wolnego miejsca przy stole. | Polonya'da sofrada boş bir yer bırakma âdeti vardır. | mi:zwyczaje
+W NOUN | uroczystość | tören; kutlama | ceremony, celebration | Uroczystość odbyła się w ratuszu. | Tören belediye binasında yapıldı. | f:uroczystości
+E | Dzielić się opłatkiem | gofreti bölüşmek (iyi dileklerle) | to share the Christmas wafer | Przy wigilijnym stole dzielimy się opłatkiem i składamy sobie życzenia. | Noel arifesi sofrasında gofreti bölüşür ve birbirimize iyi dileklerde bulunuruz.
+E | Wszystkiego najlepszego z okazji imienin! | İsim günün kutlu olsun! | Happy name day! | Kasiu, wszystkiego najlepszego z okazji imienin! | Kasia, isim günün kutlu olsun!
+E | Smacznego jajka! | İyi Paskalyalar! | Happy Easter! | Smacznego jajka i mokrego dyngusa! | İyi Paskalyalar ve bol sulu bir Paskalya pazartesisi! | Paskalya tebriğidir; "lany poniedziałek"te insanlar birbirine su atar.
+
+L 16 | HOBBIES | Kitaplar ve filmler | books-and-films
+W NOUN | powieść | roman | novel | Czytam nową powieść Olgi Tokarczuk. | Olga Tokarczuk'un yeni romanını okuyorum. | f:powieści
+W NOUN | autor | yazar | author | Autor podpisywał książki w księgarni. | Yazar kitapçıda kitap imzalıyordu. | mp:autorzy
+W NOUN | bohater | kahraman | hero; main character | Główny bohater filmu to młody lekarz. | Filmin ana kahramanı genç bir doktor. | mp:bohaterowie
+W NOUN | fabuła | olay örgüsü | plot | Fabuła jest prosta, ale wciągająca. | Olay örgüsü basit ama sürükleyici. | f:fabuły
+W NOUN | reżyser | yönetmen | director | Ten reżyser zdobył Oscara. | Bu yönetmen Oscar kazandı. | mp:reżyserzy
+W NOUN | ekranizacja | (kitaptan) film uyarlaması | screen adaptation | Ekranizacja jest gorsza od książki. | Film uyarlaması kitaptan daha kötü. | f:ekranizacje
+W NOUN | recenzja | eleştiri yazısı | review | Film dostał świetne recenzje. | Film harika eleştiriler aldı. | f:recenzje
+W NOUN | kryminał | polisiye (roman, film) | crime novel; crime film | Wieczorem lubię czytać kryminały. | Akşamları polisiye okumayı severim. | mi:kryminały
+W VERB | polecać | tavsiye etmek | to recommend | Polecam ten film, jest świetny. | Bu filmi tavsiye ederim, harika. | ipf:polecić:polecam,polecasz,poleca,polecamy,polecacie,polecają:polecał,polecała:polecaj
+E | O czym jest ta książka? | Bu kitap ne hakkında? | What is this book about? | O czym jest ta książka? – O wojnie i miłości. | Bu kitap ne hakkında? – Savaş ve aşk hakkında.
+E | Nie zdradzaj zakończenia! | Sonunu söyleme! | No spoilers! | Nie zdradzaj zakończenia, jeszcze nie oglądałem! | Sonunu söyleme, daha izlemedim!
+E | Film oparty na faktach | gerçek olaylara dayanan film | a film based on true events | To film oparty na faktach z czasów wojny. | Bu, savaş dönemindeki gerçek olaylara dayanan bir film.
+
+L 17 | MEDIA_SOCIETY | Para ve bütçe | money
+W NOUN | budżet | bütçe | budget | Mamy ograniczony budżet na wakacje. | Tatil için sınırlı bir bütçemiz var. | mi:budżety
+W NOUN | oszczędności | birikim | savings | Wydałem wszystkie oszczędności na samochód. | Bütün birikimimi arabaya harcadım. | pt:
+W NOUN | wydatki | harcamalar | expenses | W tym miesiącu mieliśmy duże wydatki. | Bu ay büyük harcamalarımız oldu. | pt:
+W NOUN | kredyt | kredi | loan, credit | Wzięliśmy kredyt na mieszkanie. | Ev için kredi çektik. | mi:kredyty
+W NOUN | rata | taksit | instalment | Kupiłem telewizor na raty. | Televizyonu taksitle aldım. | f:raty
+W NOUN | dług | borç | debt | Spłaciłem już wszystkie długi. | Bütün borçlarımı ödedim. | mi:długi
+W VERB | spłacić | (borcu) ödemek, kapatmak | to pay off | Spłaciłem kredyt przed terminem. | Krediyi vadesinden önce kapattım. | pf:spłacać:spłacę,spłacisz,spłaci,spłacimy,spłacicie,spłacą:spłacił,spłaciła:spłać
+W NOUN | podatek | vergi | tax | Każdy musi płacić podatki. | Herkes vergi ödemek zorunda. | mi:podatki
+W ADJECTIVE | opłacalny | kârlı, değer | worthwhile, profitable | Ta inwestycja nie jest opłacalna. | Bu yatırım kârlı değil. | -
+E | Nie stać mnie na to. | Buna gücüm yetmez. | I can't afford it. | Ten samochód jest piękny, ale nie stać mnie na to. | Bu araba çok güzel ama buna gücüm yetmez.
+E | Jestem spłukany. | Meteliksizim. (erkek) | I'm broke. | Nie idę z wami, jestem spłukany do wypłaty. | Sizinle gelmiyorum, maaş gününe kadar meteliksizim. | Günlük dildir; kadınlar "spłukana" der.
+E | Odkładam na samochód. | Araba için para biriktiriyorum. | I'm saving for a car. | Co miesiąc odkładam na samochód. | Her ay araba için para biriktiriyorum.
+
+L 18 | TECHNOLOGY | Teknik sorunlar | tech-problems
+W NOUN | aktualizacja | güncelleme | update | Telefon pobiera aktualizację. | Telefon güncelleme indiriyor. | f:aktualizacje
+W NOUN | wirus | virüs | virus | Na komputerze jest wirus. | Bilgisayarda virüs var. | mi:wirusy
+W NOUN | kopia zapasowa | yedek | backup | Zawsze rób kopię zapasową zdjęć. | Fotoğrafların her zaman yedeğini al. | f:kopie zapasowe
+W VERB | usunąć | silmek, kaldırmak | to delete, to remove | Przez pomyłkę usunąłem ważny plik. | Yanlışlıkla önemli bir dosyayı sildim. | pf:usuwać:usunę,usuniesz,usunie,usuniemy,usuniecie,usuną:usunął,usunęła:usuń
+W VERB | zapisać | kaydetmek; yazmak; kaydettirmek | to save; to write down; to enrol | Zapisz dokument, zanim zamkniesz program. | Programı kapatmadan önce belgeyi kaydet. | pf:zapisywać:zapiszę,zapiszesz,zapisze,zapiszemy,zapiszecie,zapiszą:zapisał,zapisała:zapisz
+W VERB | naładować | şarj etmek | to charge | Muszę naładować telefon. | Telefonu şarj etmem lazım. | pf:ładować:naładuję,naładujesz,naładuje,naładujemy,naładujecie,naładują:naładował,naładowała:naładuj
+W NOUN | połączenie | bağlantı; (telefon) arama; aktarma | connection; call | Połączenie z internetem jest bardzo słabe. | İnternet bağlantısı çok zayıf. | n:połączenia
+W NOUN | sieć | ağ; zincir (mağaza) | network; chain | Nie mogę połączyć się z siecią. | Ağa bağlanamıyorum. | f:sieci
+W NOUN | ustawienia | ayarlar | settings | Zmień język w ustawieniach. | Ayarlardan dili değiştir. | pt:
+E | Nic się nie dzieje. | Hiçbir şey olmuyor. | Nothing's happening. | Klikam i klikam, ale nic się nie dzieje. | Tıklıyorum da tıklıyorum, ama hiçbir şey olmuyor.
+E | Spróbuj wyłączyć i włączyć. | Kapatıp açmayı dene. | Try turning it off and on again. | Drukarka nie działa? Spróbuj wyłączyć i włączyć. | Yazıcı çalışmıyor mu? Kapatıp açmayı dene.
+E | Strona się nie ładuje. | Sayfa açılmıyor. | The page won't load. | Strona się nie ładuje, chyba nie ma internetu. | Sayfa açılmıyor, galiba internet yok.
+
+L 19 | EMOTIONS | Tutumlar ve davranışlar | attitudes
+W NOUN | szacunek | saygı | respect | Trzeba traktować innych z szacunkiem. | Başkalarına saygıyla davranmak gerekir. | mi:
+W ADJECTIVE | wdzięczny | minnettar | grateful | Jestem ci bardzo wdzięczny za pomoc. | Yardımın için sana çok minnettarım. | -
+W ADJECTIVE | obrażony | küskün, alınmış | offended | Ona jest na mnie obrażona. | O bana küs. | -
+W NOUN | cierpliwość | sabır | patience | Straciłem już cierpliwość. | Artık sabrım tükendi. | f:
+W NOUN | złość | öfke | anger | Ze złości trzasnął drzwiami. | Öfkeden kapıyı çarptı. | f:
+W ADJECTIVE | dumny | gururlu | proud | Jestem dumny z mojej córki. | Kızımla gurur duyuyorum. | -
+W VERB | żałować | pişman olmak; acımak | to regret; to feel sorry | Nie żałuję tej decyzji. | Bu karardan pişman değilim. | ipf:pożałować:żałuję,żałujesz,żałuje,żałujemy,żałujecie,żałują:żałował,żałowała:żałuj
+W VERB | obrazić się | gücenmek, küsmek | to take offence | Obraziła się, bo nie zadzwoniłem. | Aramadığım için bana küstü. | pf:obrażać się:obrażę się,obrazisz się,obrazi się,obrazimy się,obrazicie się,obrażą się:obraził się,obraziła się:obraź się
+W ADJECTIVE | zawstydzony | utanmış, mahcup | embarrassed | Był zawstydzony swoim zachowaniem. | Davranışından dolayı mahcuptu. | -
+E | Nie mam ci tego za złe. | Sana bunun için kızgın değilim. | I don't hold it against you. | Spokojnie, nie mam ci tego za złe. | Merak etme, bunun için sana kızgın değilim.
+E | Nie przejmuj się. | Kafana takma. | Don't worry about it. | Nie przejmuj się tym, co mówią inni. | Başkalarının ne dediğini kafana takma.
+E | Jest mi przykro. | Üzgünüm. | I'm sorry. | Jest mi przykro, że tak wyszło. | İşlerin böyle gelişmesine üzgünüm.
+
+L 20 | WORK | İş sözleşmesi | employment
+W NOUN | umowa o pracę | iş sözleşmesi | employment contract | Dostałem umowę o pracę na czas nieokreślony. | Belirsiz süreli iş sözleşmesi aldım. | f:umowy o pracę
+W NOUN | okres próbny | deneme süresi | probation period | Okres próbny trwa trzy miesiące. | Deneme süresi üç ay sürüyor. | mi:okresy próbne
+W NOUN | pracodawca | işveren | employer | Pracodawca musi opłacać ubezpieczenie. | İşveren sigortayı ödemek zorunda. | mp:pracodawcy
+W VERB | zwolnić | işten çıkarmak; yavaşlamak | to dismiss; to slow down | Firma zwolniła dwudziestu pracowników. | Şirket yirmi çalışanı işten çıkardı. | pf:zwalniać:zwolnię,zwolnisz,zwolni,zwolnimy,zwolnicie,zwolnią:zwolnił,zwolniła:zwolnij
+W NOUN | premia | prim, ikramiye | bonus | Na koniec roku dostaliśmy premię. | Yıl sonunda ikramiye aldık. | f:premie
+W NOUN | staż | staj; kıdem | internship; seniority | Po studiach zrobiłam staż w banku. | Üniversiteden sonra bankada staj yaptım. | mi:staże
+W ADJECTIVE | bezrobotny | işsiz | unemployed | Od trzech miesięcy jestem bezrobotny. | Üç aydır işsizim. | -
+W NOUN | związek zawodowy | sendika | trade union | Związek zawodowy negocjuje podwyżki. | Sendika zam görüşmeleri yapıyor. | mi:związki zawodowe
+W NOUN | zatrudnienie | istihdam, iş | employment | Szukam zatrudnienia w branży IT. | Bilişim sektöründe iş arıyorum. | n:
+E | Na czarno | kayıt dışı | off the books | Nie chcę pracować na czarno, chcę mieć umowę. | Kayıt dışı çalışmak istemiyorum, sözleşmem olsun istiyorum. | Günlük dildir.
+E | Złożyłem wypowiedzenie. | İstifa ettim. (erkek) | I've handed in my notice. | Złożyłem wypowiedzenie, od maja mam nową pracę. | İstifa ettim, mayıstan itibaren yeni işim var. | Kadınlar "Złożyłam wypowiedzenie" der.
+E | Pracuję na zlecenie. | Serbest sözleşmeyle çalışıyorum. | I work on a freelance contract. | Nie mam etatu, pracuję na zlecenie. | Kadrom yok, serbest sözleşmeyle çalışıyorum. | "umowa zlecenie" Polonya'da yaygın bir hizmet sözleşmesi türüdür.
+
+L 21 | HOBBIES | Spor ve form | fitness
+W NOUN | kondycja | kondisyon, form | fitness | Muszę poprawić kondycję przed maratonem. | Maratondan önce kondisyonumu artırmam lazım. | f:
+W NOUN | mięsień | kas | muscle | Bolą mnie wszystkie mięśnie po treningu. | Antrenmandan sonra bütün kaslarım ağrıyor. | mi:mięśnie
+W VERB | rozciągać się | esneme yapmak | to stretch | Przed bieganiem zawsze się rozciągam. | Koşudan önce hep esneme yaparım. | ipf:rozciągnąć się:rozciągam się,rozciągasz się,rozciąga się,rozciągamy się,rozciągacie się,rozciągają się:rozciągał się,rozciągała się:rozciągaj się
+W NOUN | trener | antrenör | coach, trainer | Trener personalny ułożył mi plan ćwiczeń. | Kişisel antrenörüm bana egzersiz planı hazırladı. | mp:trenerzy
+W NOUN | maraton | maraton | marathon | W tym roku przebiegłem pierwszy maraton. | Bu yıl ilk maratonumu koştum. | mi:maratony
+W NOUN | kontuzja | sakatlık | injury | Przez kontuzję kolana nie gram od miesiąca. | Diz sakatlığı yüzünden bir aydır oynamıyorum. | f:kontuzje
+W NOUN | wysiłek | çaba, efor | effort, exertion | Po wysiłku trzeba pić dużo wody. | Eforun ardından bol su içmek gerekir. | mi:wysiłki
+W NOUN | karnet | (spor salonu vb.) abonman kartı | pass, membership card | Kupiłem karnet na siłownię na pół roku. | Spor salonu için altı aylık üyelik kartı aldım. | mi:karnety
+W ADJECTIVE | wysportowany | sportif, formda | athletic, fit | Twój brat jest bardzo wysportowany. | Ağabeyin çok sportif. | -
+E | Nie mam formy. | Formda değilim. | I'm out of shape. | Po zimie zupełnie nie mam formy. | Kıştan sonra hiç formda değilim.
+E | Dam radę! | Başarabilirim! | I can do it! | Jeszcze tylko kilometr, dam radę! | Sadece bir kilometre kaldı, başarabilirim!
+E | Mam zakwasy. | Kas ağrım var. | My muscles are sore. | Po wczorajszym treningu mam straszne zakwasy. | Dünkü antrenmandan sonra korkunç kas ağrım var.
+
+L 22 | TRAVEL | Yolculukta sorunlar | travel-problems
+W ADJECTIVE | opóźniony | rötarlı, gecikmiş | delayed | Nasz pociąg jest opóźniony o godzinę. | Trenimiz bir saat rötarlı. | -
+W ADJECTIVE | odwołany | iptal edilmiş | cancelled | Nasz lot jest odwołany. | Uçuşumuz iptal edildi. | -
+W NOUN | odszkodowanie | tazminat | compensation | Za opóźniony lot należy się odszkodowanie. | Rötarlı uçuş için tazminat hakkı vardır. | n:odszkodowania
+W NOUN | ambasada | büyükelçilik | embassy | Musiałem pójść do ambasady po nowy paszport. | Yeni pasaport için büyükelçiliğe gitmek zorunda kaldım. | f:ambasady
+W NOUN | konsulat | konsolosluk | consulate | Konsulat jest czynny od poniedziałku do piątku. | Konsolosluk pazartesiden cumaya açık. | mi:konsulaty
+W VERB | zaginąć | kaybolmak | to go missing | Mój bagaż zaginął podczas przesiadki. | Bavulum aktarma sırasında kayboldu. | pf:ginąć:zaginę,zaginiesz,zaginie,zaginiemy,zaginiecie,zaginą:zaginął,zaginęła:zagiń
+W NOUN | strajk | grev | strike | Z powodu strajku pociągi nie jeżdżą. | Grev yüzünden trenler çalışmıyor. | mi:strajki
+W NOUN | kieszonkowiec | yankesici | pickpocket | Uważaj na kieszonkowców w tramwaju. | Tramvayda yankesicilere dikkat et. | mp:kieszonkowcy
+W NOUN | zmiana planów | plan değişikliği | change of plans | Mamy zmianę planów, nocujemy w Poznaniu. | Plan değişikliği var, geceyi Poznań'da geçiriyoruz. | f:zmiany planów
+E | Spóźniłem się na pociąg. | Treni kaçırdım. (erkek) | I missed the train. | Spóźniłem się na pociąg i musiałem czekać godzinę. | Treni kaçırdım ve bir saat beklemek zorunda kaldım. | Kadınlar "Spóźniłam się" der.
+E | Co mam teraz zrobić? | Şimdi ne yapmalıyım? | What should I do now? | Mój lot jest odwołany. Co mam teraz zrobić? | Uçuşum iptal edildi. Şimdi ne yapmalıyım?
+E | Czy ktoś mówi po angielsku? | İngilizce konuşan biri var mı? | Does anyone speak English? | Przepraszam, czy ktoś tu mówi po angielsku? | Affedersiniz, burada İngilizce konuşan biri var mı?
+
+L 23 | HOUSING | Ev satın almak | buying-a-flat
+W NOUN | kredyt hipoteczny | konut kredisi | mortgage | Spłacamy kredyt hipoteczny od dziesięciu lat. | On yıldır konut kredisi ödüyoruz. | mi:kredyty hipoteczne
+W NOUN | nieruchomość | gayrimenkul | property, real estate | Ceny nieruchomości ciągle rosną. | Gayrimenkul fiyatları sürekli artıyor. | f:nieruchomości
+W NOUN | pośrednik | aracı, emlakçı | agent | Pośrednik pokazał nam trzy mieszkania. | Emlakçı bize üç daire gösterdi. | mp:pośrednicy
+W NOUN | metraż | metrekare (alan) | floor area | Jaki jest metraż tego mieszkania? | Bu dairenin metrekaresi ne kadar? | mi:metraże
+W NOUN | lokal | mekân; (bağımsız) bölüm | premises; unit | Na parterze bloku jest lokal usługowy. | Binanın zemin katında bir dükkân bölümü var. | mi:lokale
+W NOUN | deweloper | müteahhit, konut geliştirici | developer | Deweloper buduje tu nowe bloki. | Müteahhit burada yeni bloklar inşa ediyor. | mp:deweloperzy
+W NOUN | kupno | satın alma | purchase | Kupno mieszkania to wielka decyzja. | Ev satın almak büyük bir karar. | n:
+W NOUN | wkład własny | peşinat | down payment | Bank wymaga dwudziestu procent wkładu własnego. | Banka yüzde yirmi peşinat istiyor. | mi:wkłady własne
+W ADJECTIVE | słoneczny | güneşli, güneş alan | sunny | Mieszkanie jest jasne i słoneczne. | Daire aydınlık ve güneş alıyor. | -
+E | Mieszkanie do remontu | tadilat gerektiren daire | a flat in need of renovation | Kupiliśmy tanio mieszkanie do remontu. | Ucuza tadilat gerektiren bir daire aldık.
+E | Na którym piętrze? | Kaçıncı katta? | On which floor? | Na którym piętrze jest mieszkanie? – Na trzecim, z windą. | Daire kaçıncı katta? – Üçüncü katta, asansörlü.
+E | Czy jest miejsce parkingowe? | Otopark yeri var mı? | Is there a parking space? | Czy do mieszkania jest miejsce parkingowe? | Dairenin otopark yeri var mı?

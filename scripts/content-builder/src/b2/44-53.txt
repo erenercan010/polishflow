@@ -1,0 +1,139 @@
+L 44 | WORK | Girişimcilik | entrepreneurship
+W NOUN | startup | girişim şirketi, start-up | start-up | Założyliśmy startup w branży medycznej. | Sağlık sektöründe bir girişim şirketi kurduk. | mi:startupy
+W NOUN | inwestor | yatırımcı | investor | Szukamy inwestora dla naszego projektu. | Projemiz için yatırımcı arıyoruz. | mp:inwestorzy
+W NOUN | biznesplan | iş planı | business plan | Bank poprosił o szczegółowy biznesplan. | Banka ayrıntılı bir iş planı istedi. | mi:biznesplany
+W NOUN | rentowność | kârlılık | profitability | Rentowność firmy spadła. | Şirketin kârlılığı düştü. | f:
+W NOUN | płynność finansowa | finansal likidite | liquidity | Firma straciła płynność finansową. | Şirket finansal likiditesini kaybetti. | f:
+W NOUN | przychód | gelir, hasılat | revenue | Przychody wzrosły o połowę. | Gelirler yarı yarıya arttı. | mi:przychody
+W NOUN | koszty stałe | sabit giderler | fixed costs | Musimy obniżyć koszty stałe. | Sabit giderleri düşürmemiz gerekiyor. | pt:
+W NOUN | franczyza | franchise, bayilik | franchise | Otworzył kawiarnię w ramach franczyzy. | Franchise kapsamında bir kafe açtı. | f:franczyzy
+W NOUN | upadłość | iflas | bankruptcy | Spółka ogłosiła upadłość. | Şirket iflasını açıkladı. | f:upadłości
+E | Rozkręcić biznes | iş kurup büyütmek | to get a business off the ground | Rozkręcenie biznesu zajęło mi trzy lata. | İşi büyütmem üç yıl sürdü.
+E | Wyjść na zero | başa baş gelmek | to break even | W pierwszym roku ledwo wyszliśmy na zero. | İlk yıl ancak başa baş geldik.
+E | Ryzyko się opłaciło. | Risk almaya değdi. | The risk paid off. | Zainwestowałem wszystko i ryzyko się opłaciło. | Her şeyimi yatırdım ve risk almaya değdi.
+
+L 45 | MEDIA_SOCIETY | Uluslararası ilişkiler | international-relations
+W NOUN | dyplomacja | diplomasi | diplomacy | Konflikt trzeba rozwiązać drogą dyplomacji. | Çatışmanın diplomasi yoluyla çözülmesi gerekir. | f:
+W NOUN | sojusz | ittifak | alliance | Polska należy do sojuszu NATO. | Polonya NATO ittifakına üyedir. | mi:sojusze
+W NOUN | sankcje | yaptırımlar | sanctions | Unia nałożyła nowe sankcje. | AB yeni yaptırımlar uyguladı. | pt:
+W NOUN | ambasador | büyükelçi | ambassador | Ambasador Turcji spotkał się z ministrem. | Türkiye büyükelçisi bakanla görüştü. | mp:ambasadorowie
+W NOUN | konflikt zbrojny | silahlı çatışma | armed conflict | Konflikt zbrojny trwa już trzeci rok. | Silahlı çatışma üçüncü yılına girdi. | mi:konflikty zbrojne
+W NOUN | suwerenność | egemenlik | sovereignty | Każde państwo broni swojej suwerenności. | Her devlet egemenliğini korur. | f:
+W NOUN | państwo członkowskie | üye devlet | member state | Unia liczy dwadzieścia siedem państw członkowskich. | AB yirmi yedi üye devletten oluşuyor. | n:państwa członkowskie
+W NOUN | embargo | ambargo | embargo | Wprowadzono embargo na import ropy. | Petrol ithalatına ambargo getirildi. | n:embarga
+W NOUN | stosunki dyplomatyczne | diplomatik ilişkiler | diplomatic relations | Oba kraje zerwały stosunki dyplomatyczne. | İki ülke diplomatik ilişkilerini kesti. | pt:
+E | Na arenie międzynarodowej | uluslararası arenada | on the international stage | Polska odgrywa coraz większą rolę na arenie międzynarodowej. | Polonya uluslararası arenada giderek daha büyük bir rol oynuyor.
+E | Zawieszenie broni | ateşkes | ceasefire | Strony uzgodniły zawieszenie broni. | Taraflar ateşkes konusunda anlaştı.
+E | Prowadzić rozmowy | görüşmeler yürütmek | to hold talks | Ministrowie prowadzą rozmowy w sprawie handlu. | Bakanlar ticaret konusunda görüşmeler yürütüyor.
+
+L 46 | EMOTIONS | Değerler ve etik | values
+W NOUN | wartość | değer | value | Rodzina to dla mnie najważniejsza wartość. | Aile benim için en önemli değerdir. | f:wartości
+W NOUN | uczciwość | dürüstlük | honesty | Cenię uczciwość ponad wszystko. | Dürüstlüğe her şeyden çok değer veririm. | f:
+W NOUN | sumienie | vicdan | conscience | Mam czyste sumienie. | Vicdanım rahat. | n:sumienia
+W NOUN | moralność | ahlak | morality | Polityka i moralność rzadko idą w parze. | Siyaset ve ahlak nadiren yan yana gider. | f:
+W NOUN | lojalność | sadakat | loyalty | Firma ceni lojalność pracowników. | Şirket çalışanlarının sadakatine değer veriyor. | f:
+W NOUN | zasada | ilke, kural | principle, rule | Mam swoje zasady i ich nie zmienię. | Kendi ilkelerim var ve onları değiştirmem. | f:zasady
+W NOUN | kłamstwo | yalan | lie | Kłamstwo ma krótkie nogi. | Yalancının mumu yatsıya kadar yanar. | n:kłamstwa
+W NOUN | hipokryzja | ikiyüzlülük | hypocrisy | To czysta hipokryzja! | Bu düpedüz ikiyüzlülük! | f:
+W NOUN | godność | onur, haysiyet | dignity | Każdy człowiek zasługuje na godność. | Her insan onurlu bir muameleyi hak eder. | f:
+E | Mieć coś na sumieniu | vicdanında yük olmak | to have something on one's conscience | Chyba masz coś na sumieniu, skoro tak się tłumaczysz. | Bu kadar açıklama yaptığına göre vicdanında bir yük var galiba.
+E | Iść na kompromis z samym sobą | kendinden ödün vermek | to compromise one's principles | Nie pójdę na kompromis z samym sobą. | Kendimden ödün vermeyeceğim.
+E | Cel uświęca środki | amaca giden her yol mubahtır | the end justifies the means | Nie wierzę, że cel uświęca środki. | Amaca giden her yolun mubah olduğuna inanmıyorum.
+
+L 47 | EDUCATION | Dil bilimi | linguistics
+W NOUN | dialekt | lehçe, ağız | dialect | Na Śląsku mówi się dialektem śląskim. | Silezya'da Silezya ağzı konuşulur. | mi:dialekty
+W NOUN | gwara | yerel ağız | local dialect | Dziadek mówi gwarą góralską. | Dedem dağlı ağzıyla konuşuyor. | f:gwary
+W NOUN | akcent | aksan; vurgu | accent; stress | W polskim akcent pada na przedostatnią sylabę. | Lehçede vurgu sondan bir önceki heceye düşer. | mi:akcenty
+W NOUN | zapożyczenie | alıntı kelime | loanword | Słowo „komputer” to zapożyczenie z angielskiego. | "Komputer" kelimesi İngilizceden alıntıdır. | n:zapożyczenia
+W NOUN | ortografia | yazım kuralları | spelling | Polska ortografia jest trudna. | Lehçe yazım kuralları zordur. | f:
+W NOUN | interpunkcja | noktalama | punctuation | Zwracaj uwagę na interpunkcję. | Noktalamaya dikkat et. | f:
+W NOUN | przypadek | hâl (dilbilgisi); tesadüf | case; coincidence | Język polski ma siedem przypadków. | Lehçede yedi hâl vardır. | mi:przypadki
+W NOUN | odmiana | çekim; çeşit | inflection; variety | Odmiana czasowników sprawia mi trudność. | Fiil çekimi bana zor geliyor. | f:odmiany
+W NOUN | język ojczysty | ana dil | mother tongue | Moim językiem ojczystym jest turecki. | Ana dilim Türkçe. | mi:języki ojczyste
+E | Mówić z akcentem | aksanla konuşmak | to speak with an accent | Mówisz z lekkim akcentem, ale bardzo poprawnie. | Hafif bir aksanla ama çok doğru konuşuyorsun.
+E | Przejęzyczyć się | dil sürçmek | to make a slip of the tongue | Przepraszam, przejęzyczyłem się. | Özür dilerim, dilim sürçtü.
+E | Łamaniec językowy | tekerleme | tongue twister | „W Szczebrzeszynie chrząszcz brzmi w trzcinie” to znany łamaniec językowy. | "W Szczebrzeszynie chrząszcz brzmi w trzcinie" ünlü bir tekerlemedir.
+
+L 48 | HEALTH | Yaşlılık ve bakım | elderly-care
+W NOUN | opiekunka | bakıcı (kadın) | carer | Opiekunka przychodzi do babci codziennie. | Bakıcı her gün büyükanneme geliyor. | f:opiekunki
+W NOUN | dom spokojnej starości | huzurevi | retirement home | Dziadek mieszka w domu spokojnej starości. | Dedem huzurevinde yaşıyor. | mi:domy spokojnej starości
+W NOUN | demencja | bunama | dementia | Demencja postępuje bardzo szybko. | Bunama çok hızlı ilerliyor. | f:
+W NOUN | niepełnosprawność | engellilik | disability | Budynek jest dostosowany do osób z niepełnosprawnością. | Bina engelli bireylere uygun hâle getirilmiş. | f:niepełnosprawności
+W NOUN | wózek inwalidzki | tekerlekli sandalye | wheelchair | Po wypadku porusza się na wózku inwalidzkim. | Kazadan sonra tekerlekli sandalyeyle hareket ediyor. | mi:wózki inwalidzkie
+W NOUN | hospicjum | darülaceze, hospis | hospice | Wolontariusze pomagają w hospicjum. | Gönüllüler hospiste yardım ediyor. | n:hospicja | Tekilde çekimde değişmez.
+W ADJECTIVE | niesamodzielny | bakıma muhtaç | dependent | Mama jest już niesamodzielna. | Annem artık bakıma muhtaç. | -
+W NOUN | pamięć | hafıza, bellek | memory | Dziadek ma coraz gorszą pamięć. | Dedemin hafızası giderek zayıflıyor. | f:pamięci
+W NOUN | opieka długoterminowa | uzun süreli bakım | long-term care | Opieka długoterminowa jest bardzo kosztowna. | Uzun süreli bakım çok masraflı. | f:
+E | Zajmować się chorym | hastayla ilgilenmek | to look after a sick person | Od lat zajmuje się chorym mężem. | Yıllardır hasta kocasına bakıyor.
+E | Na stare lata | yaşlılığında | in one's old age | Na stare lata wrócił do rodzinnej wsi. | Yaşlılığında doğduğu köye döndü.
+E | Bariery architektoniczne | mimari engeller | architectural barriers | Stare kamienice pełne są barier architektonicznych. | Eski binalar mimari engellerle dolu.
+
+L 49 | HOBBIES | Sinema ve tiyatro dünyası | film-industry
+W NOUN | scenariusz | senaryo | screenplay, script | Scenariusz napisał znany pisarz. | Senaryoyu ünlü bir yazar yazdı. | mi:scenariusze
+W NOUN | obsada | oyuncu kadrosu | cast | Film ma świetną obsadę. | Filmin harika bir oyuncu kadrosu var. | f:obsady
+W NOUN | premiera | gala, ilk gösterim | premiere | Premiera filmu odbędzie się w Gdyni. | Filmin galası Gdynia'da yapılacak. | f:premiery
+W NOUN | scenografia | sahne tasarımı | set design | Scenografia była skromna, ale pomysłowa. | Sahne tasarımı sade ama yaratıcıydı. | f:scenografie
+W NOUN | dubbing | dublaj | dubbing | Wolę filmy z napisami niż z dubbingiem. | Dublajlı filmlerden çok altyazılıları tercih ederim. | mi:
+W NOUN | napisy | altyazı | subtitles | Oglądam polskie seriale z napisami. | Polonya dizilerini altyazılı izliyorum. | pt:
+W NOUN | krytyk | eleştirmen | critic | Krytycy byli zachwyceni spektaklem. | Eleştirmenler oyuna hayran kaldı. | mp:krytycy
+W NOUN | spektakl | oyun, gösteri (sahne) | performance, show | Spektakl trwał trzy godziny bez przerwy. | Oyun aralıksız üç saat sürdü. | mi:spektakle
+W NOUN | ekranizacja powieści | roman uyarlaması | film adaptation of a novel | „Wiedźmin” to ekranizacja powieści Sapkowskiego. | "Witcher", Sapkowski'nin romanlarının uyarlamasıdır. | f:ekranizacje powieści
+E | Sukces kasowy | gişe başarısı | box-office hit | Film okazał się sukcesem kasowym. | Film gişe başarısı oldu.
+E | Grać pierwsze skrzypce | başrolde olmak, belirleyici olmak | to play first fiddle | W tym filmie pierwsze skrzypce gra muzyka. | Bu filmde başrolü müzik oynuyor.
+E | Na podstawie prawdziwej historii | gerçek bir hikâyeden uyarlanmış | based on a true story | Serial powstał na podstawie prawdziwej historii. | Dizi gerçek bir hikâyeden uyarlandı.
+
+L 50 | HOUSING | Evde enerji verimliliği | energy-efficiency
+W NOUN | ocieplenie | yalıtım (dış cephe); ısınma | insulation; warming | Ocieplenie budynku obniżyło rachunki. | Binanın yalıtımı faturaları düşürdü. | n:ocieplenia
+W NOUN | pompa ciepła | ısı pompası | heat pump | Zamontowaliśmy pompę ciepła. | Isı pompası taktırdık. | f:pompy ciepła
+W NOUN | izolacja | izolasyon, yalıtım | insulation, isolation | Stary dom ma słabą izolację. | Eski evin yalıtımı zayıf. | f:izolacje
+W NOUN | fotowoltaika | fotovoltaik sistem | photovoltaics | Fotowoltaika na dachu produkuje prąd. | Çatıdaki fotovoltaik sistem elektrik üretiyor. | f:
+W NOUN | kocioł gazowy | kombi | gas boiler | Kocioł gazowy wymaga corocznego przeglądu. | Kombinin her yıl bakımdan geçmesi gerekir. | mi:kotły gazowe
+W NOUN | wentylacja | havalandırma | ventilation | W łazience brakuje wentylacji. | Banyoda havalandırma yok. | f:
+W NOUN | zużycie | tüketim; aşınma | consumption; wear | Zużycie prądu spadło o jedną trzecią. | Elektrik tüketimi üçte bir azaldı. | n:
+W NOUN | dofinansowanie | (devlet) destek, hibe | subsidy | Dostaliśmy dofinansowanie na wymianę okien. | Pencere değişimi için hibe aldık. | n:dofinansowania
+W ADJECTIVE | energooszczędny | enerji tasarruflu | energy-efficient | Kupujemy tylko energooszczędne urządzenia. | Sadece enerji tasarruflu cihazlar alıyoruz. | -
+E | Termomodernizacja budynku | binanın ısı yalıtımıyla yenilenmesi | thermal retrofit | Termomodernizacja budynku trwała całe lato. | Binanın ısı yalıtımı yenilemesi bütün yaz sürdü.
+E | Rachunki idą w górę. | Faturalar artıyor. | Bills are going up. | Zimą rachunki idą w górę. | Kışın faturalar artıyor.
+E | Klasa energetyczna | enerji sınıfı | energy rating | Ta lodówka ma najwyższą klasę energetyczną. | Bu buzdolabı en yüksek enerji sınıfına sahip.
+
+L 51 | SOCIAL_LIFE | Modern ilişkiler | modern-dating
+W NOUN | aplikacja randkowa | flört uygulaması | dating app | Poznali się przez aplikację randkową. | Bir flört uygulamasında tanıştılar. | f:aplikacje randkowe
+W NOUN | singiel | bekâr (erkek) | single man | Jest singlem od dwóch lat. | İki yıldır bekâr. | mp:single | Bekâr kadın "singielka"dır.
+W NOUN | związek partnerski | birlikte yaşama ilişkisi, partnerlik | civil partnership | Żyją w związku partnerskim bez ślubu. | Evlenmeden birlikte yaşıyorlar. | mi:związki partnerskie
+W NOUN | flirt | flört | flirt | To był niewinny flirt. | Masum bir flörttü. | mi:flirty
+W VERB | randkować | flört etmek, çıkmak | to date | Od miesiąca randkuję z kolegą z pracy. | Bir aydır bir iş arkadaşımla çıkıyorum. | ipf::randkuję,randkujesz,randkuje,randkujemy,randkujecie,randkują:randkował,randkowała:randkuj
+W VERB | zaręczyć się | nişanlanmak | to get engaged | Zaręczyli się na wakacjach. | Tatilde nişanlandılar. | pf:zaręczać się:zaręczę się,zaręczysz się,zaręczy się,zaręczymy się,zaręczycie się,zaręczą się:zaręczył się,zaręczyła się:zaręcz się
+W NOUN | rozstanie | ayrılık | break-up | Po rozstaniu długo dochodziła do siebie. | Ayrılıktan sonra uzun süre kendine gelemedi. | n:rozstania
+W VERB | ghostować | aniden ortadan kaybolmak (iletişimi kesmek) | to ghost | Po trzech randkach zaczął mnie ghostować. | Üç buluşmadan sonra beni görmezden gelip ortadan kayboldu. | ipf::ghostuję,ghostujesz,ghostuje,ghostujemy,ghostujecie,ghostują:ghostował,ghostowała:ghostuj
+W NOUN | druga połówka | hayat arkadaşı | other half | Przyjdź ze swoją drugą połówką. | Hayat arkadaşınla gel. | f:drugie połówki
+E | Ułożyć sobie życie | hayatını düzene sokmak | to settle down | Po rozwodzie ułożyła sobie życie na nowo. | Boşandıktan sonra hayatını yeniden düzene soktu.
+E | Coś między nami zaiskrzyło. | Aramızda bir kıvılcım çaktı. | There was a spark between us. | Od pierwszej rozmowy coś między nami zaiskrzyło. | İlk konuşmadan itibaren aramızda bir kıvılcım çaktı.
+E | Chodzić ze sobą | çıkmak (sevgili olmak) | to be going out | Chodzą ze sobą od liceum. | Liseden beri çıkıyorlar.
+
+L 52 | EVERYDAY_CONVERSATION | Aktarma fiilleri | reporting-verbs
+W VERB | twierdzić | iddia etmek, ileri sürmek | to claim | Twierdzi, że nic nie widział. | Hiçbir şey görmediğini iddia ediyor. | ipf::twierdzę,twierdzisz,twierdzi,twierdzimy,twierdzicie,twierdzą:twierdził,twierdziła:twierdź
+W VERB | zaprzeczyć | inkâr etmek, yalanlamak | to deny | Rzecznik zaprzeczył tym informacjom. | Sözcü bu haberleri yalanladı. | pf:zaprzeczać:zaprzeczę,zaprzeczysz,zaprzeczy,zaprzeczymy,zaprzeczycie,zaprzeczą:zaprzeczył,zaprzeczyła:zaprzecz
+W VERB | wspomnieć | değinmek; anmak | to mention | Wspomniał, że chce zmienić pracę. | İş değiştirmek istediğinden bahsetti. | pf:wspominać:wspomnę,wspomnisz,wspomni,wspomnimy,wspomnicie,wspomną:wspomniał,wspomniała:wspomnij
+W VERB | podkreślić | vurgulamak; altını çizmek | to emphasise | Minister podkreślił wagę reformy. | Bakan reformun önemini vurguladı. | pf:podkreślać:podkreślę,podkreślisz,podkreśli,podkreślimy,podkreślicie,podkreślą:podkreślił,podkreśliła:podkreśl
+W VERB | zauważyć | fark etmek; belirtmek | to notice; to remark | Zauważyła, że brakuje jednej osoby. | Bir kişinin eksik olduğunu fark etti. | pf:zauważać:zauważę,zauważysz,zauważy,zauważymy,zauważycie,zauważą:zauważył,zauważyła:zauważ
+W VERB | oznajmić | bildirmek, ilan etmek | to announce | Szef oznajmił, że odchodzi na emeryturę. | Patron emekli olacağını bildirdi. | pf:oznajmiać:oznajmię,oznajmisz,oznajmi,oznajmimy,oznajmicie,oznajmią:oznajmił,oznajmiła:oznajmij
+W VERB | sugerować | ima etmek; önermek | to suggest, to imply | Co sugerujesz? | Ne ima ediyorsun? | ipf:zasugerować:sugeruję,sugerujesz,sugeruje,sugerujemy,sugerujecie,sugerują:sugerował,sugerowała:sugeruj
+W VERB | zapewnić | temin etmek, garanti etmek; sağlamak | to assure; to provide | Zapewnił mnie, że wszystko będzie gotowe. | Her şeyin hazır olacağına dair bana güvence verdi. | pf:zapewniać:zapewnię,zapewnisz,zapewni,zapewnimy,zapewnicie,zapewnią:zapewnił,zapewniła:zapewnij
+W VERB | ostrzec | uyarmak | to warn | Ostrzegałem cię, że tak będzie. | Böyle olacağı konusunda seni uyarmıştım. | pf:ostrzegać:ostrzegę,ostrzeżesz,ostrzeże,ostrzeżemy,ostrzeżecie,ostrzegą:ostrzegł,ostrzegła:ostrzeż
+E | Jak to ujął… | …'in dediği gibi | as … put it | Jak to ujął mój dziadek, praca nie zając, nie ucieknie. | Dedemin dediği gibi, iş tavşan değil, kaçmaz.
+E | Mówiąc między nami | aramızda kalsın | between you and me | Mówiąc między nami, ten projekt nie ma szans. | Aramızda kalsın, bu projenin hiç şansı yok.
+E | Słowo w słowo | kelimesi kelimesine | word for word | Powtórz mi słowo w słowo, co powiedział. | Ne dediğini bana kelimesi kelimesine tekrarla.
+
+L 53 | WEATHER | İklim değişikliği | climate-change
+W NOUN | lodowiec | buzul | glacier | Lodowce topnieją w zastraszającym tempie. | Buzullar endişe verici bir hızla eriyor. | mi:lodowce
+W NOUN | efekt cieplarniany | sera etkisi | greenhouse effect | Efekt cieplarniany podnosi temperaturę Ziemi. | Sera etkisi Dünya'nın sıcaklığını artırıyor. | mi:
+W NOUN | gaz cieplarniany | sera gazı | greenhouse gas | Rolnictwo też emituje gazy cieplarniane. | Tarım da sera gazı salıyor. | mi:gazy cieplarniane
+W NOUN | bioróżnorodność | biyoçeşitlilik | biodiversity | Bioróżnorodność gwałtownie maleje. | Biyoçeşitlilik hızla azalıyor. | f:
+W NOUN | wylesianie | ormansızlaşma | deforestation | Wylesianie Amazonii to katastrofa. | Amazon'un ormansızlaşması bir felaket. | n:
+W NOUN | fala upałów | sıcak hava dalgası | heatwave | Przez Europę przechodzi fala upałów. | Avrupa'dan bir sıcak hava dalgası geçiyor. | f:fale upałów
+W NOUN | gatunek | tür; cins | species; genre | Wiele gatunków jest zagrożonych wyginięciem. | Birçok tür yok olma tehlikesiyle karşı karşıya. | mi:gatunki
+W NOUN | poziom morza | deniz seviyesi | sea level | Poziom morza podnosi się każdego roku. | Deniz seviyesi her yıl yükseliyor. | mi:
+W NOUN | ekstremalne zjawiska pogodowe | aşırı hava olayları | extreme weather events | Ekstremalne zjawiska pogodowe są coraz częstsze. | Aşırı hava olayları giderek sıklaşıyor. | pt:
+E | Zagrożony wyginięciem | nesli tükenmekte olan | endangered | Żubr był kiedyś gatunkiem zagrożonym wyginięciem. | Avrupa bizonu bir zamanlar nesli tükenmekte olan bir türdü.
+E | Punkt bez powrotu | dönüşü olmayan nokta | point of no return | Naukowcy ostrzegają, że zbliżamy się do punktu bez powrotu. | Bilim insanları dönüşü olmayan bir noktaya yaklaştığımızı söylüyor.
+E | Działać lokalnie, myśleć globalnie | yerel davran, küresel düşün | think globally, act locally | Ekolodzy powtarzają: działaj lokalnie, myśl globalnie. | Çevreciler tekrarlıyor: yerel davran, küresel düşün.

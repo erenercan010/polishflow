@@ -1,0 +1,20 @@
+{
+  "code": "a1-34-sport",
+  "level": "A1",
+  "sequence": 34,
+  "topic": "HOBBIES",
+  "title": "Spor",
+  "items": [
+    {"code": "a1-sport", "type": "WORD", "partOfSpeech": "NOUN", "polish": "sport", "turkish": "spor", "english": "sport", "pronunciation": "sport", "example": "Uprawiam sport trzy razy w tygodniu.", "exampleTranslation": "Haftada üç kez spor yaparım.", "usageNote": "\"Spor yapmak\" Lehçede \"uprawiać sport\" olarak söylenir.", "gender": "MASCULINE_INANIMATE", "plural": "sporty"},
+    {"code": "a1-pilka", "type": "WORD", "partOfSpeech": "NOUN", "polish": "piłka", "turkish": "top", "english": "ball", "pronunciation": "piwka", "example": "Dzieci grają w piłkę na podwórku.", "exampleTranslation": "Çocuklar avluda top oynuyor.", "usageNote": "\"piłka nożna\" futbol demektir.", "gender": "FEMININE", "plural": "piłki"},
+    {"code": "a1-plywac", "type": "WORD", "partOfSpeech": "VERB", "polish": "pływać", "turkish": "yüzmek", "english": "to swim", "pronunciation": "pwıvaç", "example": "W każdą środę pływam na basenie.", "exampleTranslation": "Her çarşamba havuzda yüzerim.", "aspect": "IMPERFECTIVE", "conjugation": {"tense": "PRESENT", "ja": "pływam", "ty": "pływasz", "onOna": "pływa", "my": "pływamy", "wy": "pływacie", "oni": "pływają", "pastMasculine": "pływał", "pastFeminine": "pływała", "imperative": "pływaj"}},
+    {"code": "a1-biegac", "type": "WORD", "partOfSpeech": "VERB", "polish": "biegać", "turkish": "koşmak", "english": "to run, to jog", "pronunciation": "byegaç", "example": "Rano biegam w parku.", "exampleTranslation": "Sabahları parkta koşarım.", "aspect": "IMPERFECTIVE", "conjugation": {"tense": "PRESENT", "ja": "biegam", "ty": "biegasz", "onOna": "biega", "my": "biegamy", "wy": "biegacie", "oni": "biegają", "pastMasculine": "biegał", "pastFeminine": "biegała", "imperative": "biegaj"}},
+    {"code": "a1-basen", "type": "WORD", "partOfSpeech": "NOUN", "polish": "basen", "turkish": "yüzme havuzu", "english": "swimming pool", "pronunciation": "basen", "example": "Basen jest otwarty od szóstej rano.", "exampleTranslation": "Havuz sabah altıdan itibaren açık.", "gender": "MASCULINE_INANIMATE", "plural": "baseny"},
+    {"code": "a1-silownia", "type": "WORD", "partOfSpeech": "NOUN", "polish": "siłownia", "turkish": "spor salonu", "english": "gym", "pronunciation": "şiwovnya", "example": "Po pracy chodzę na siłownię.", "exampleTranslation": "İşten sonra spor salonuna giderim.", "usageNote": "\"na\" ile kullanılır: na siłownię (spor salonuna), na siłowni (spor salonunda).", "gender": "FEMININE", "plural": "siłownie"},
+    {"code": "a1-mecz", "type": "WORD", "partOfSpeech": "NOUN", "polish": "mecz", "turkish": "maç", "english": "match", "pronunciation": "meç", "example": "Wieczorem oglądamy mecz w barze.", "exampleTranslation": "Akşam barda maç izliyoruz.", "gender": "MASCULINE_INANIMATE", "plural": "mecze"},
+    {"code": "a1-druzyna", "type": "WORD", "partOfSpeech": "NOUN", "polish": "drużyna", "turkish": "takım", "english": "team", "pronunciation": "drujına", "example": "Nasza drużyna wygrała dwa do zera.", "exampleTranslation": "Takımımız iki sıfır kazandı.", "gender": "FEMININE", "plural": "drużyny"},
+    {"code": "a1-kto-wygral", "type": "EXPRESSION", "polish": "Kto wygrał?", "turkish": "Kim kazandı?", "english": "Who won?", "pronunciation": "kto vıgraw", "example": "Kto wygrał wczorajszy mecz? – Legia, trzy do jednego.", "exampleTranslation": "Dünkü maçı kim kazandı? – Legia, üçe bir."},
+    {"code": "a1-uprawiasz-jakis-sport", "type": "EXPRESSION", "polish": "Uprawiasz jakiś sport?", "turkish": "Bir spor yapıyor musun?", "english": "Do you do any sport?", "pronunciation": "upravyaş yakiş sport", "example": "Uprawiasz jakiś sport? – Tak, gram w tenisa.", "exampleTranslation": "Bir spor yapıyor musun? – Evet, tenis oynuyorum."},
+    {"code": "a1-jestem-w-formie", "type": "EXPRESSION", "polish": "Jestem w formie.", "turkish": "Formdayım.", "english": "I'm in good shape.", "pronunciation": "yestem f formye", "example": "Biegam codziennie, więc jestem w formie.", "exampleTranslation": "Her gün koşuyorum, bu yüzden formdayım."}
+  ]
+}

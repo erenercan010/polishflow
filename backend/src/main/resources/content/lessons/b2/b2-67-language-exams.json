@@ -1,0 +1,21 @@
+{
+  "code": "b2-67-language-exams",
+  "level": "B2",
+  "sequence": 67,
+  "topic": "EDUCATION",
+  "title": "Dil sınavları",
+  "items": [
+    {"code": "b2-certyfikat", "type": "WORD", "partOfSpeech": "NOUN", "polish": "certyfikat", "turkish": "sertifika", "english": "certificate", "example": "Zdałem egzamin i dostałem certyfikat B2.", "exampleTranslation": "Sınavı geçtim ve B2 sertifikası aldım.", "gender": "MASCULINE_INANIMATE", "plural": "certyfikaty"},
+    {"code": "b2-egzaminator", "type": "WORD", "partOfSpeech": "NOUN", "polish": "egzaminator", "turkish": "sınav görevlisi", "english": "examiner", "example": "Egzaminator zadał mi trudne pytanie.", "exampleTranslation": "Sınav görevlisi bana zor bir soru sordu.", "gender": "MASCULINE_PERSONAL", "plural": "egzaminatorzy"},
+    {"code": "b2-rozumienie-ze-sluchu", "type": "WORD", "partOfSpeech": "NOUN", "polish": "rozumienie ze słuchu", "turkish": "dinlediğini anlama", "english": "listening comprehension", "example": "Rozumienie ze słuchu jest dla mnie najtrudniejsze.", "exampleTranslation": "Dinlediğini anlama benim için en zor bölüm.", "gender": "NEUTER"},
+    {"code": "b2-czesc-ustna", "type": "WORD", "partOfSpeech": "NOUN", "polish": "część ustna", "turkish": "sözlü bölüm", "english": "speaking part", "example": "Na części ustnej trzeba opisać obrazek.", "exampleTranslation": "Sözlü bölümde bir resmi betimlemek gerekiyor.", "gender": "FEMININE", "plural": "części ustne"},
+    {"code": "b2-wypowiedz-pisemna", "type": "WORD", "partOfSpeech": "NOUN", "polish": "wypowiedź pisemna", "turkish": "yazılı anlatım", "english": "written task", "example": "Wypowiedź pisemna powinna mieć dwieście słów.", "exampleTranslation": "Yazılı anlatım iki yüz kelime olmalı.", "gender": "FEMININE", "plural": "wypowiedzi pisemne"},
+    {"code": "b2-poziom-zaawansowania", "type": "WORD", "partOfSpeech": "NOUN", "polish": "poziom zaawansowania", "turkish": "dil seviyesi", "english": "proficiency level", "example": "Na jakim poziomie zaawansowania jesteś?", "exampleTranslation": "Hangi dil seviyesindesin?", "gender": "MASCULINE_INANIMATE", "plural": "poziomy zaawansowania"},
+    {"code": "b2-prog-zaliczenia", "type": "WORD", "partOfSpeech": "NOUN", "polish": "próg zaliczenia", "turkish": "geçme sınırı", "english": "pass mark", "example": "Próg zaliczenia wynosi sześćdziesiąt procent.", "exampleTranslation": "Geçme sınırı yüzde altmış.", "gender": "MASCULINE_INANIMATE", "plural": "progi zaliczenia"},
+    {"code": "b2-slownictwo", "type": "WORD", "partOfSpeech": "NOUN", "polish": "słownictwo", "turkish": "kelime hazinesi", "english": "vocabulary", "example": "Muszę poszerzyć słownictwo.", "exampleTranslation": "Kelime hazinemi genişletmem lazım.", "gender": "NEUTER"},
+    {"code": "b2-poprawnosc", "type": "WORD", "partOfSpeech": "NOUN", "polish": "poprawność", "turkish": "doğruluk (dilbilgisel)", "english": "accuracy", "example": "Oceniana jest poprawność gramatyczna.", "exampleTranslation": "Dilbilgisel doğruluk değerlendiriliyor.", "gender": "FEMININE"},
+    {"code": "b2-zdac-z-wyroznieniem", "type": "EXPRESSION", "polish": "Zdać z wyróżnieniem", "turkish": "dereceyle geçmek", "english": "to pass with distinction", "example": "Zdała egzamin z wyróżnieniem.", "exampleTranslation": "Sınavı dereceyle geçti."},
+    {"code": "b2-podejsc-do-egzaminu", "type": "EXPRESSION", "polish": "Podejść do egzaminu", "turkish": "sınava girmek", "english": "to sit an exam", "example": "W czerwcu podchodzę do egzaminu państwowego.", "exampleTranslation": "Haziranda devlet sınavına giriyorum."},
+    {"code": "b2-miec-pustke-w-glowie", "type": "EXPRESSION", "polish": "Mieć pustkę w głowie", "turkish": "kafası bomboş olmak", "english": "to go blank", "example": "Na egzaminie ustnym miałem pustkę w głowie.", "exampleTranslation": "Sözlü sınavda kafam bomboş oldu."}
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "code": "b2-87-vocational-training",
+  "level": "B2",
+  "sequence": 87,
+  "topic": "EDUCATION",
+  "title": "Mesleki eğitim",
+  "items": [
+    {"code": "b2-technikum", "type": "WORD", "partOfSpeech": "NOUN", "polish": "technikum", "turkish": "meslek lisesi", "english": "technical secondary school", "example": "Syn kończy technikum informatyczne.", "exampleTranslation": "Oğlum bilişim meslek lisesini bitiriyor.", "usageNote": "Tekilde çekimde değişmez: w technikum.", "gender": "NEUTER", "plural": "technika"},
+    {"code": "b2-szkola-branzowa", "type": "WORD", "partOfSpeech": "NOUN", "polish": "szkoła branżowa", "turkish": "mesleki okul", "english": "vocational school", "example": "W szkole branżowej uczy się na mechanika.", "exampleTranslation": "Mesleki okulda tamircilik okuyor.", "gender": "FEMININE", "plural": "szkoły branżowe"},
+    {"code": "b2-praktyki", "type": "WORD", "partOfSpeech": "NOUN", "polish": "praktyki", "turkish": "staj (öğrenci)", "english": "work placement", "example": "Praktyki odbyłem w warsztacie samochodowym.", "exampleTranslation": "Stajımı bir oto tamirhanesinde yaptım.", "gender": "PLURAL_ONLY"},
+    {"code": "b2-mistrz", "type": "WORD", "partOfSpeech": "NOUN", "polish": "mistrz", "turkish": "usta; şampiyon", "english": "master; champion", "example": "Uczyłem się zawodu u mistrza stolarskiego.", "exampleTranslation": "Mesleği bir marangoz ustasından öğrendim.", "gender": "MASCULINE_PERSONAL", "plural": "mistrzowie"},
+    {"code": "b2-czeladnik", "type": "WORD", "partOfSpeech": "NOUN", "polish": "czeladnik", "turkish": "kalfa", "english": "journeyman", "example": "Po trzech latach zdał egzamin czeladniczy i został czeladnikiem.", "exampleTranslation": "Üç yıl sonra kalfalık sınavını geçip kalfa oldu.", "gender": "MASCULINE_PERSONAL", "plural": "czeladnicy"},
+    {"code": "b2-kurs-zawodowy", "type": "WORD", "partOfSpeech": "NOUN", "polish": "kurs zawodowy", "turkish": "meslek kursu", "english": "vocational course", "example": "Zrobiłem kurs zawodowy na spawacza.", "exampleTranslation": "Kaynakçılık meslek kursuna gittim.", "gender": "MASCULINE_INANIMATE", "plural": "kursy zawodowe"},
+    {"code": "b2-przekwalifikowanie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "przekwalifikowanie", "turkish": "yeniden meslek edinme", "english": "retraining", "example": "Urząd pracy finansuje przekwalifikowanie.", "exampleTranslation": "İş kurumu yeniden meslek edinmeyi finanse ediyor.", "gender": "NEUTER"},
+    {"code": "b2-zawod-deficytowy", "type": "WORD", "partOfSpeech": "NOUN", "polish": "zawód deficytowy", "turkish": "açığı olan meslek", "english": "occupation in short supply", "example": "Elektryk to dziś zawód deficytowy.", "exampleTranslation": "Elektrikçilik bugün açığı olan bir meslek.", "gender": "MASCULINE_INANIMATE", "plural": "zawody deficytowe"},
+    {"code": "b2-wykwalifikowany", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "wykwalifikowany", "turkish": "kalifiye, nitelikli", "english": "qualified, skilled", "example": "Brakuje wykwalifikowanych pracowników.", "exampleTranslation": "Kalifiye çalışan eksikliği var."},
+    {"code": "b2-fach-w-reku", "type": "EXPRESSION", "polish": "Fach w ręku", "turkish": "elinde bir meslek", "english": "a trade at one's fingertips", "example": "Z fachem w ręku zawsze znajdziesz pracę.", "exampleTranslation": "Elinde bir meslek varsa her zaman iş bulursun."},
+    {"code": "b2-uczyc-sie-na-bledach", "type": "EXPRESSION", "polish": "Uczyć się na błędach", "turkish": "hatalarından ders almak", "english": "to learn from one's mistakes", "example": "Każdy uczy się na błędach.", "exampleTranslation": "Herkes hatalarından ders alır."},
+    {"code": "b2-nabrac-doswiadczenia", "type": "EXPRESSION", "polish": "Nabrać doświadczenia", "turkish": "deneyim kazanmak", "english": "to gain experience", "example": "Na praktykach nabrałem doświadczenia.", "exampleTranslation": "Stajda deneyim kazandım."}
+  ]
+}

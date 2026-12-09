@@ -1,0 +1,139 @@
+L 84 | WORK | Ticaret ve lojistik | trade-and-logistics
+W NOUN | logistyka | lojistik | logistics | Pracuję w logistyce od dziesięciu lat. | On yıldır lojistik sektöründe çalışıyorum. | f:
+W NOUN | łańcuch dostaw | tedarik zinciri | supply chain | Pandemia przerwała łańcuchy dostaw. | Pandemi tedarik zincirlerini kesintiye uğrattı. | mi:łańcuchy dostaw
+W NOUN | magazyn | depo; dergi | warehouse; magazine | Towar leży w magazynie pod Łodzią. | Mallar Łódź yakınlarındaki depoda. | mi:magazyny
+W NOUN | cło | gümrük vergisi | customs duty | Za towary spoza Unii trzeba zapłacić cło. | AB dışından gelen mallar için gümrük vergisi ödemek gerekir. | n:cła
+W NOUN | import | ithalat | import | Import z Chin wciąż rośnie. | Çin'den ithalat artmaya devam ediyor. | mi:
+W NOUN | dostawca | tedarikçi | supplier | Zmieniliśmy dostawcę na tańszego. | Tedarikçiyi daha ucuz biriyle değiştirdik. | mp:dostawcy
+W NOUN | hurtownia | toptancı | wholesaler | Restauracja zaopatruje się w hurtowni. | Restoran ihtiyacını toptancıdan karşılıyor. | f:hurtownie
+W NOUN | spedycja | nakliye, sevkiyat | freight forwarding | Firma spedycyjna zajmie się transportem. | Nakliye firması taşımayla ilgilenecek. | f:spedycje
+W NOUN | partia towaru | mal partisi | batch of goods | Kolejna partia towaru dotrze w piątek. | Bir sonraki mal partisi cuma günü ulaşacak. | f:partie towaru
+E | Na czas i w całości | zamanında ve eksiksiz | on time and in full | Przesyłka dotarła na czas i w całości. | Gönderi zamanında ve eksiksiz ulaştı.
+E | Wąskie gardło | darboğaz | bottleneck | Port stał się wąskim gardłem całego systemu. | Liman bütün sistemin darboğazı hâline geldi.
+E | Odprawa celna | gümrük işlemleri | customs clearance | Odprawa celna trwała dwa dni. | Gümrük işlemleri iki gün sürdü.
+
+L 85 | MEDIA_SOCIETY | Konut sorunu | housing-crisis
+W NOUN | mieszkalnictwo | konut politikası/sektörü | housing | Rząd przygotował nowy program mieszkalnictwa. | Hükümet yeni bir konut programı hazırladı. | n:
+W NOUN | mieszkanie komunalne | belediye konutu | council flat | Czeka na mieszkanie komunalne od lat. | Yıllardır belediye konutu bekliyor. | n:mieszkania komunalne
+W NOUN | bezdomność | evsizlik | homelessness | Bezdomność to rosnący problem w miastach. | Evsizlik şehirlerde büyüyen bir sorun. | f:
+W NOUN | najem krótkoterminowy | kısa süreli kiralama | short-term rental | Najem krótkoterminowy podnosi czynsze w centrum. | Kısa süreli kiralama merkezdeki kiraları artırıyor. | mi:
+W NOUN | spekulacja | spekülasyon | speculation | Spekulacja nieruchomościami napędza ceny. | Gayrimenkul spekülasyonu fiyatları artırıyor. | f:spekulacje
+W NOUN | zdolność kredytowa | kredi notu, kredi alma gücü | creditworthiness | Bez umowy o pracę nie mam zdolności kredytowej. | İş sözleşmem olmadan kredi alamam. | f:
+W NOUN | dostępność mieszkań | konut erişilebilirliği | housing affordability | Dostępność mieszkań dla młodych spada. | Gençler için konut erişilebilirliği düşüyor. | f:
+W NOUN | kawalerka | stüdyo daire | studio flat | Wynajmuję małą kawalerkę na Mokotowie. | Mokotów'da küçük bir stüdyo daire kiralıyorum. | f:kawalerki
+W NOUN | czynszówka | kiralık apartman | rental building | Przed wojną w tej dzielnicy stały czynszówki. | Savaştan önce bu semtte kiralık apartmanlar vardı. | f:czynszówki
+E | Mieszkać kątem u kogoś | birinin yanında sığıntı gibi yaşamak | to lodge with someone | Po studiach mieszkałem kątem u ciotki. | Üniversiteden sonra teyzemin yanında sığıntı gibi yaşadım.
+E | Pokolenie najemców | kiracı kuşağı | generation rent | Młodzi to pokolenie najemców. | Gençler kiracı kuşağı.
+E | Ceny poszybowały w górę. | Fiyatlar uçtu. | Prices have skyrocketed. | W ciągu roku ceny mieszkań poszybowały w górę. | Bir yıl içinde konut fiyatları uçtu.
+
+L 86 | EMOTIONS | İletişim tarzları | communication-styles
+W NOUN | asertywność | atılganlık, kendini ifade edebilme | assertiveness | Na szkoleniu uczyliśmy się asertywności. | Eğitimde kendimizi ifade etmeyi öğrendik. | f:
+W ADJECTIVE | asertywny | kendini ifade edebilen | assertive | Bądź asertywny i powiedz „nie”. | Kendini ifade et ve "hayır" de. | -
+W NOUN | takt | incelik, nezaket | tact | Powiedział to z dużym taktem. | Bunu büyük bir incelikle söyledi. | mi:
+W ADJECTIVE | dyplomatyczny | diplomatik | diplomatic | Odpowiedziała w bardzo dyplomatyczny sposób. | Çok diplomatik bir şekilde cevap verdi. | -
+W NOUN | informacja zwrotna | geri bildirim | feedback | Dziękuję za informację zwrotną. | Geri bildirimin için teşekkürler. | f:informacje zwrotne
+W NOUN | szczerość | samimiyet, açık sözlülük | sincerity, frankness | Doceniam twoją szczerość. | Açık sözlülüğünü takdir ediyorum. | f:
+W NOUN | pasywna agresja | pasif agresiflik | passive aggression | Jego uwagi to czysta pasywna agresja. | Onun yorumları düpedüz pasif agresiflik. | f:
+W NOUN | ton | ton, ses tonu | tone | Nie podoba mi się twój ton. | Ses tonun hoşuma gitmiyor. | mi:tony
+W NOUN | mowa ciała | beden dili | body language | Mowa ciała zdradza nasze emocje. | Beden dili duygularımızı ele verir. | f:
+E | Konstruktywna krytyka | yapıcı eleştiri | constructive criticism | Jestem otwarty na konstruktywną krytykę. | Yapıcı eleştiriye açığım.
+E | Owijać w bawełnę | lafı dolandırmak | to beat about the bush | Nie owijaj w bawełnę, powiedz wprost. | Lafı dolandırma, doğrudan söyle.
+E | Mówić prosto z mostu | dobra konuşmak | to speak bluntly | Mówię prosto z mostu: to zły plan. | Açık konuşuyorum: bu kötü bir plan.
+
+L 87 | EDUCATION | Mesleki eğitim | vocational-training
+W NOUN | technikum | meslek lisesi | technical secondary school | Syn kończy technikum informatyczne. | Oğlum bilişim meslek lisesini bitiriyor. | n:technika | Tekilde çekimde değişmez: w technikum.
+W NOUN | szkoła branżowa | mesleki okul | vocational school | W szkole branżowej uczy się na mechanika. | Mesleki okulda tamircilik okuyor. | f:szkoły branżowe
+W NOUN | praktyki | staj (öğrenci) | work placement | Praktyki odbyłem w warsztacie samochodowym. | Stajımı bir oto tamirhanesinde yaptım. | pt:
+W NOUN | mistrz | usta; şampiyon | master; champion | Uczyłem się zawodu u mistrza stolarskiego. | Mesleği bir marangoz ustasından öğrendim. | mp:mistrzowie
+W NOUN | czeladnik | kalfa | journeyman | Po trzech latach zdał egzamin czeladniczy i został czeladnikiem. | Üç yıl sonra kalfalık sınavını geçip kalfa oldu. | mp:czeladnicy
+W NOUN | kurs zawodowy | meslek kursu | vocational course | Zrobiłem kurs zawodowy na spawacza. | Kaynakçılık meslek kursuna gittim. | mi:kursy zawodowe
+W NOUN | przekwalifikowanie | yeniden meslek edinme | retraining | Urząd pracy finansuje przekwalifikowanie. | İş kurumu yeniden meslek edinmeyi finanse ediyor. | n:
+W NOUN | zawód deficytowy | açığı olan meslek | occupation in short supply | Elektryk to dziś zawód deficytowy. | Elektrikçilik bugün açığı olan bir meslek. | mi:zawody deficytowe
+W ADJECTIVE | wykwalifikowany | kalifiye, nitelikli | qualified, skilled | Brakuje wykwalifikowanych pracowników. | Kalifiye çalışan eksikliği var. | -
+E | Fach w ręku | elinde bir meslek | a trade at one's fingertips | Z fachem w ręku zawsze znajdziesz pracę. | Elinde bir meslek varsa her zaman iş bulursun.
+E | Uczyć się na błędach | hatalarından ders almak | to learn from one's mistakes | Każdy uczy się na błędach. | Herkes hatalarından ders alır.
+E | Nabrać doświadczenia | deneyim kazanmak | to gain experience | Na praktykach nabrałem doświadczenia. | Stajda deneyim kazandım.
+
+L 88 | HEALTH | İlk yardım | first-aid
+W NOUN | resuscytacja | yeniden canlandırma | resuscitation, CPR | Ratownicy prowadzili resuscytację przez pół godziny. | Sağlık ekibi yarım saat boyunca kalp masajı yaptı. | f:
+W NOUN | defibrylator | defibrilatör | defibrillator | Defibrylator wisi przy wejściu do galerii. | Defibrilatör alışveriş merkezinin girişinde asılı. | mi:defibrylatory
+W NOUN | uraz | yaralanma; travma | injury; trauma | Doznał urazu głowy. | Kafa travması geçirdi. | mi:urazy
+W NOUN | wstrząs | şok; sarsıntı | shock; tremor | Poszkodowany jest w stanie wstrząsu. | Yaralı şok hâlinde. | mi:wstrząsy
+W NOUN | krwotok | kanama (şiddetli) | haemorrhage | Trzeba zatamować krwotok. | Kanamayı durdurmak gerekiyor. | mi:krwotoki
+W NOUN | oparzenie | yanık | burn | Oparzenie schłodź zimną wodą. | Yanığı soğuk suyla soğut. | n:oparzenia
+W NOUN | omdlenie | bayılma | fainting | W upale doszło do omdlenia. | Sıcakta bayılma yaşandı. | n:omdlenia
+W NOUN | opatrunek | pansuman | dressing | Zmieniaj opatrunek codziennie. | Pansumanı her gün değiştir. | mi:opatrunki
+W NOUN | poszkodowany | yaralı, mağdur | casualty, victim | Poszkodowanego przewieziono do szpitala. | Yaralı hastaneye kaldırıldı. | mp:poszkodowani
+E | Pozycja boczna ustalona | koma pozisyonu | recovery position | Ułóż nieprzytomnego w pozycji bocznej ustalonej. | Bilinci kapalı kişiyi koma pozisyonuna yatır.
+E | Udzielić pierwszej pomocy | ilk yardımda bulunmak | to give first aid | Każdy powinien umieć udzielić pierwszej pomocy. | Herkes ilk yardımda bulunmayı bilmeli.
+E | Stracić przytomność | bilincini kaybetmek | to lose consciousness | Uderzył się i stracił przytomność. | Çarptı ve bilincini kaybetti.
+
+L 89 | HOBBIES | Kahve ve şarap kültürü | coffee-and-wine
+W NOUN | palarnia kawy | kahve kavurma evi | coffee roastery | W naszej palarni kawy pachnie wspaniale. | Kahve kavurma evimiz harika kokuyor. | f:palarnie kawy
+W NOUN | barista | barista | barista | Barista zrobił mi piękne latte art. | Barista bana güzel bir latte art yaptı. | mp:bariści
+W NOUN | ziarno | tane; çekirdek | grain; bean | Kupuję kawę w ziarnach. | Kahveyi çekirdek olarak alıyorum. | n:ziarna
+W NOUN | winnica | bağ | vineyard | Na Podkarpaciu jest coraz więcej winnic. | Podkarpacie'de giderek daha fazla bağ var. | f:winnice
+W NOUN | sommelier | şarap uzmanı | sommelier | Sommelier polecił nam białe wino. | Şarap uzmanı bize beyaz şarap önerdi. | mp:sommelierzy
+W NOUN | rocznik | rekolte yılı; sınıf (mezun) | vintage; year group | To wino z dobrego rocznika. | Bu iyi bir rekolte yılının şarabı. | mi:roczniki
+W NOUN | aromat | aroma | aroma | Ta kawa ma aromat czekolady. | Bu kahvede çikolata aroması var. | mi:aromaty
+W ADJECTIVE | wytrawny | sek (şarap) | dry (of wine) | Wolę wino wytrawne niż słodkie. | Tatlı şaraptan çok sek şarabı tercih ederim. | -
+W NOUN | parzenie | demleme | brewing | Parzenie kawy w dripie to cała ceremonia. | Kahveyi drip ile demlemek bir ritüeldir. | n:
+E | Wino z zakąską | mezeli şarap | wine with nibbles | Wieczorem wino z zakąską na balkonie. | Akşam balkonda mezeli şarap.
+E | Mała czarna | sade kahve (küçük) | a small black coffee | Poproszę małą czarną. | Küçük bir sade kahve lütfen.
+E | Rozsmakować się w czymś | bir şeyin tadına varmak | to develop a taste for something | Rozsmakowałem się w polskich nalewkach. | Polonya likörlerinin tadına vardım.
+
+L 90 | TRAVEL | Sırt çantalı gezginlik | backpacking
+W NOUN | autostop | otostop | hitchhiking | Przejechałem autostopem całą Europę. | Bütün Avrupa'yı otostopla gezdim. | mi:
+W NOUN | przygoda | macera | adventure | To była przygoda życia. | Hayatımın macerasıydı. | f:przygody
+W NOUN | wędrówka | yürüyüş (uzun), gezi | hike, trek | Po całodniowej wędrówce rozbiliśmy obóz. | Bütün gün süren yürüyüşten sonra kamp kurduk. | f:wędrówki
+W NOUN | bezdroża | ıssız yerler, yolsuz araziler | wilderness, back roads | Lubimy podróżować po bezdrożach. | Issız yerlerde seyahat etmeyi severiz. | pt:
+W NOUN | plecakowicz | sırt çantalı gezgin | backpacker | Hostel był pełen plecakowiczów. | Hostel sırt çantalı gezginlerle doluydu. | mp:plecakowicze
+W NOUN | włóczęga | serseri; amaçsız gezinti | vagabond; wandering | Lata włóczęgi po Azji wiele mnie nauczyły. | Asya'da geçen gezgin yıllarım bana çok şey öğretti. | f:włóczęgi
+W NOUN | budżet podróży | seyahat bütçesi | travel budget | Budżet podróży to dwadzieścia euro dziennie. | Seyahat bütçesi günde yirmi avro. | mi:budżety podróży
+W NOUN | hostel | hostel | hostel | Nocowaliśmy w tanich hostelach. | Ucuz hostellerde kaldık. | mi:hostele
+W NOUN | trasa | güzergâh, rota | route | Trasa prowadzi przez trzy kraje. | Güzergâh üç ülkeden geçiyor. | f:trasy
+E | Złapać stopa | otostop çekmek | to hitch a ride | Na granicy złapaliśmy stopa do Wilna. | Sınırda Vilnius'a otostop çektik.
+E | Podróż dookoła świata | dünya turu | round-the-world trip | Po studiach wybieram się w podróż dookoła świata. | Üniversiteden sonra dünya turuna çıkıyorum.
+E | Żyć na walizkach | sürekli yolda olmak | to live out of a suitcase | Od roku żyję na walizkach. | Bir yıldır sürekli yoldayım.
+
+L 91 | SOCIAL_LIFE | Eşitlik ve çeşitlilik | diversity
+W NOUN | różnorodność | çeşitlilik | diversity | Firma promuje różnorodność w zespołach. | Şirket ekiplerde çeşitliliği teşvik ediyor. | f:
+W NOUN | równouprawnienie | eşit haklar | equal rights | Kobiety walczyły o równouprawnienie. | Kadınlar eşit haklar için mücadele etti. | n:
+W NOUN | stereotyp | kalıp yargı, stereotip | stereotype | To krzywdzący stereotyp. | Bu incitici bir kalıp yargı. | mi:stereotypy
+W NOUN | uprzedzenie | ön yargı | prejudice | Musimy walczyć z uprzedzeniami. | Ön yargılarla mücadele etmeliyiz. | n:uprzedzenia
+W NOUN | mniejszość | azınlık | minority | Mniejszości narodowe mają swoje szkoły. | Ulusal azınlıkların kendi okulları var. | f:mniejszości
+W NOUN | tolerancja | hoşgörü | tolerance | Uczymy dzieci tolerancji. | Çocuklara hoşgörüyü öğretiyoruz. | f:
+W NOUN | włączenie społeczne | sosyal içerme | social inclusion | Projekt wspiera włączenie społeczne osób z niepełnosprawnościami. | Proje engellilerin sosyal içermesini destekliyor. | n:
+W NOUN | parytet | kota (eşit temsil) | quota, parity | Na listach wyborczych obowiązuje parytet płci. | Seçim listelerinde cinsiyet kotası uygulanıyor. | mi:parytety
+W NOUN | luka płacowa | ücret uçurumu | pay gap | Luka płacowa między kobietami a mężczyznami wciąż istnieje. | Kadınlarla erkekler arasındaki ücret uçurumu hâlâ var. | f:luki płacowe
+E | Szklany sufit | cam tavan | glass ceiling | Wiele kobiet wciąż natrafia na szklany sufit. | Birçok kadın hâlâ cam tavana takılıyor.
+E | Wrzucać wszystkich do jednego worka | herkesi aynı kefeye koymak | to lump everyone together | Nie wrzucaj wszystkich do jednego worka. | Herkesi aynı kefeye koyma.
+E | Równe szanse | fırsat eşitliği | equal opportunities | Wszyscy powinni mieć równe szanse. | Herkesin eşit fırsatlara sahip olması gerekir.
+
+L 92 | TECHNOLOGY | Tıpta yenilikler | medical-innovation
+W NOUN | biotechnologia | biyoteknoloji | biotechnology | Biotechnologia rozwija się bardzo dynamicznie. | Biyoteknoloji çok hızlı gelişiyor. | f:
+W NOUN | genetyka | genetik | genetics | Genetyka tłumaczy wiele chorób. | Genetik birçok hastalığı açıklıyor. | f:
+W NOUN | terapia genowa | gen tedavisi | gene therapy | Terapia genowa daje nadzieję chorym dzieciom. | Gen tedavisi hasta çocuklara umut veriyor. | f:terapie genowe
+W NOUN | badania kliniczne | klinik araştırmalar | clinical trials | Lek przechodzi badania kliniczne. | İlaç klinik araştırmalardan geçiyor. | pt:
+W NOUN | telemedycyna | tele-tıp | telemedicine | Telemedycyna ułatwia kontakt z lekarzem. | Tele-tıp doktorla iletişimi kolaylaştırıyor. | f:
+W NOUN | e-recepta | e-reçete | e-prescription | Lekarz wystawił e-receptę. | Doktor e-reçete yazdı. | f:e-recepty
+W NOUN | proteza | protez | prosthesis | Dzięki nowoczesnej protezie znów biega. | Modern bir protez sayesinde yeniden koşuyor. | f:protezy
+W NOUN | klonowanie | klonlama | cloning | Klonowanie ludzi budzi kontrowersje. | İnsan klonlama tartışmalara yol açıyor. | n:
+W NOUN | przełom | dönüm noktası, çığır | breakthrough | To przełom w leczeniu raka. | Bu, kanser tedavisinde bir çığır. | mi:przełomy
+E | Medycyna spersonalizowana | kişiselleştirilmiş tıp | personalised medicine | Przyszłość należy do medycyny spersonalizowanej. | Gelecek kişiselleştirilmiş tıbbındır.
+E | Teleporada | uzaktan muayene | remote consultation | Umówiłem się na teleporadę z lekarzem. | Doktordan uzaktan muayene randevusu aldım.
+E | Budzić kontrowersje | tartışma yaratmak | to spark controversy | Nowe metody leczenia budzą kontrowersje. | Yeni tedavi yöntemleri tartışma yaratıyor.
+
+L 93 | EVERYDAY_CONVERSATION | Resmî bağlaçlar | formal-connectors
+W ADVERB | ponadto | bunun yanı sıra | moreover | Ponadto firma oferuje szkolenia. | Bunun yanı sıra şirket eğitimler sunuyor. | -
+W CONJUNCTION | zatem | dolayısıyla | therefore | Nie ma pytań, zatem kończymy. | Soru yok, dolayısıyla bitiriyoruz. | -
+W CONJUNCTION | aczkolwiek | gerçi, her ne kadar | albeit, although | Plan jest dobry, aczkolwiek kosztowny. | Plan iyi, gerçi masraflı. | -
+W CONJUNCTION | mimo że | -e rağmen | even though | Mimo że padało, poszliśmy na spacer. | Yağmur yağmasına rağmen yürüyüşe çıktık. | -
+W ADVERB | tym samym | böylece, bu sayede | thereby | Podpisał umowę, tym samym zgodził się na warunki. | Sözleşmeyi imzaladı, böylece şartları kabul etmiş oldu. | -
+W ADVERB | wobec tego | bu durumda | in that case | Wobec tego musimy zmienić plany. | Bu durumda planlarımızı değiştirmeliyiz. | -
+W ADVERB | jednakże | ancak, bununla beraber | however | Projekt jest ciekawy, jednakże zbyt drogi. | Proje ilginç, ancak fazla pahalı. | -
+W ADVERB | notabene | bu arada, aklıma gelmişken | incidentally | Notabene, on też tam był. | Bu arada o da oradaydı. | -
+W CONJUNCTION | bowiem | çünkü (yazı dili) | for, since | Nie przyszedł, był bowiem chory. | Gelmedi, çünkü hastaydı. | - | Cümlenin başında değil, ikinci sırada kullanılır.
+E | Niemniej jednak | bununla birlikte | nevertheless | Było trudno, niemniej jednak się udało. | Zordu, bununla birlikte başardık.
+E | W rezultacie | sonuç olarak | as a result | W rezultacie firma straciła klientów. | Sonuç olarak şirket müşterilerini kaybetti.
+E | Co więcej | dahası | what's more | Hotel był drogi, co więcej, brudny. | Otel pahalıydı, dahası kirliydi.

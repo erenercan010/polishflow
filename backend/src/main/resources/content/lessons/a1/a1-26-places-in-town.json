@@ -1,0 +1,21 @@
+{
+  "code": "a1-26-places-in-town",
+  "level": "A1",
+  "sequence": 26,
+  "topic": "DIRECTIONS",
+  "title": "Şehirdeki yerler",
+  "items": [
+    {"code": "a1-miasto", "type": "WORD", "partOfSpeech": "NOUN", "polish": "miasto", "turkish": "şehir", "english": "city, town", "pronunciation": "myasto", "example": "Kraków to piękne, stare miasto.", "exampleTranslation": "Krakow güzel, eski bir şehir.", "gender": "NEUTER", "plural": "miasta"},
+    {"code": "a1-centrum", "type": "WORD", "partOfSpeech": "NOUN", "polish": "centrum", "turkish": "merkez", "english": "centre", "pronunciation": "tsentrum", "example": "Mieszkamy blisko centrum.", "exampleTranslation": "Merkeze yakın oturuyoruz.", "usageNote": "Tekilde çekilmez: w centrum (merkezde), do centrum (merkeze).", "gender": "NEUTER", "plural": "centra"},
+    {"code": "a1-bank", "type": "WORD", "partOfSpeech": "NOUN", "polish": "bank", "turkish": "banka", "english": "bank", "pronunciation": "bank", "example": "Bank jest otwarty do siedemnastej.", "exampleTranslation": "Banka saat on yediye kadar açık.", "gender": "MASCULINE_INANIMATE", "plural": "banki"},
+    {"code": "a1-poczta", "type": "WORD", "partOfSpeech": "NOUN", "polish": "poczta", "turkish": "postane", "english": "post office", "pronunciation": "poçta", "example": "Muszę iść na pocztę po paczkę.", "exampleTranslation": "Paketimi almak için postaneye gitmem lazım.", "usageNote": "\"na pocztę\" (postaneye), \"na poczcie\" (postanede) şeklinde \"na\" ile kullanılır.", "gender": "FEMININE", "plural": "poczty"},
+    {"code": "a1-kosciol", "type": "WORD", "partOfSpeech": "NOUN", "polish": "kościół", "turkish": "kilise", "english": "church", "pronunciation": "koşçuw", "example": "Obok rynku jest stary kościół.", "exampleTranslation": "Meydanın yanında eski bir kilise var.", "gender": "MASCULINE_INANIMATE", "plural": "kościoły"},
+    {"code": "a1-park", "type": "WORD", "partOfSpeech": "NOUN", "polish": "park", "turkish": "park", "english": "park", "pronunciation": "park", "example": "W niedzielę idziemy do parku.", "exampleTranslation": "Pazar günü parka gidiyoruz.", "gender": "MASCULINE_INANIMATE", "plural": "parki"},
+    {"code": "a1-szpital", "type": "WORD", "partOfSpeech": "NOUN", "polish": "szpital", "turkish": "hastane", "english": "hospital", "pronunciation": "şpital", "example": "Mój dziadek leży w szpitalu.", "exampleTranslation": "Dedem hastanede yatıyor.", "gender": "MASCULINE_INANIMATE", "plural": "szpitale"},
+    {"code": "a1-muzeum", "type": "WORD", "partOfSpeech": "NOUN", "polish": "muzeum", "turkish": "müze", "english": "museum", "pronunciation": "muzeum", "example": "W muzeum jest nowa wystawa.", "exampleTranslation": "Müzede yeni bir sergi var.", "usageNote": "Tekilde çekilmez: w muzeum, do muzeum.", "gender": "NEUTER", "plural": "muzea"},
+    {"code": "a1-rynek", "type": "WORD", "partOfSpeech": "NOUN", "polish": "rynek", "turkish": "çarşı meydanı; piyasa", "english": "market square; market", "pronunciation": "rınek", "example": "Na rynku jest dużo kawiarni.", "exampleTranslation": "Meydanda bir sürü kafe var.", "usageNote": "Polonya şehirlerinde eski şehrin merkez meydanına \"Rynek\" denir.", "gender": "MASCULINE_INANIMATE", "plural": "rynki"},
+    {"code": "a1-gdzie-jest-najblizszy-bankomat", "type": "EXPRESSION", "polish": "Gdzie jest najbliższy bankomat?", "turkish": "En yakın ATM nerede?", "english": "Where is the nearest cash machine?", "pronunciation": "gce yest nayblişşı bankomat", "example": "Przepraszam, gdzie jest najbliższy bankomat? – Za rogiem.", "exampleTranslation": "Affedersiniz, en yakın ATM nerede? – Köşeyi dönünce."},
+    {"code": "a1-jak-tam-dojsc", "type": "EXPRESSION", "polish": "Jak tam dojść?", "turkish": "Oraya nasıl gidilir? (yürüyerek)", "english": "How do I get there?", "pronunciation": "yak tam doyşç", "example": "Ten park wygląda pięknie. Jak tam dojść?", "exampleTranslation": "Bu park çok güzel görünüyor. Oraya yürüyerek nasıl gidilir?"},
+    {"code": "a1-jestem-tu-pierwszy-raz", "type": "EXPRESSION", "polish": "Jestem tu pierwszy raz.", "turkish": "Buraya ilk kez geliyorum.", "english": "I'm here for the first time.", "pronunciation": "yestem tu pyerfşı ras", "example": "Przepraszam, nie znam miasta, jestem tu pierwszy raz.", "exampleTranslation": "Kusura bakmayın, şehri bilmiyorum, buraya ilk kez geliyorum."}
+  ]
+}

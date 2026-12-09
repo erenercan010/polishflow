@@ -1,0 +1,22 @@
+{
+  "code": "a1-18-fruit-vegetables",
+  "level": "A1",
+  "sequence": 18,
+  "topic": "FOOD",
+  "title": "Meyve ve sebze",
+  "items": [
+    {"code": "a1-jablko", "type": "WORD", "partOfSpeech": "NOUN", "polish": "jabłko", "turkish": "elma", "english": "apple", "pronunciation": "yabwko", "example": "To jabłko jest bardzo słodkie.", "exampleTranslation": "Bu elma çok tatlı.", "gender": "NEUTER", "plural": "jabłka"},
+    {"code": "a1-gruszka", "type": "WORD", "partOfSpeech": "NOUN", "polish": "gruszka", "turkish": "armut", "english": "pear", "pronunciation": "gruşka", "example": "Gruszki są teraz w promocji.", "exampleTranslation": "Armutlar şu anda indirimde.", "gender": "FEMININE", "plural": "gruszki"},
+    {"code": "a1-banan", "type": "WORD", "partOfSpeech": "NOUN", "polish": "banan", "turkish": "muz", "english": "banana", "pronunciation": "banan", "example": "Banany leżą w koszyku na stole.", "exampleTranslation": "Muzlar masadaki sepette duruyor.", "gender": "MASCULINE_INANIMATE", "plural": "banany"},
+    {"code": "a1-pomidor", "type": "WORD", "partOfSpeech": "NOUN", "polish": "pomidor", "turkish": "domates", "english": "tomato", "pronunciation": "pomidor", "example": "Kup kilo pomidorów.", "exampleTranslation": "Bir kilo domates al.", "gender": "MASCULINE_INANIMATE", "plural": "pomidory"},
+    {"code": "a1-ogorek", "type": "WORD", "partOfSpeech": "NOUN", "polish": "ogórek", "turkish": "salatalık", "english": "cucumber", "pronunciation": "ogurek", "example": "Do kanapki dodaję ogórek.", "exampleTranslation": "Sandviçe salatalık eklerim.", "gender": "MASCULINE_INANIMATE", "plural": "ogórki"},
+    {"code": "a1-ziemniak", "type": "WORD", "partOfSpeech": "NOUN", "polish": "ziemniak", "turkish": "patates", "english": "potato", "pronunciation": "jemnyak", "example": "Na obiad są ziemniaki i ryba.", "exampleTranslation": "Yemekte patates ve balık var.", "gender": "MASCULINE_INANIMATE", "plural": "ziemniaki"},
+    {"code": "a1-cebula", "type": "WORD", "partOfSpeech": "NOUN", "polish": "cebula", "turkish": "soğan", "english": "onion", "pronunciation": "tsebula", "example": "Pokrój cebulę bardzo drobno.", "exampleTranslation": "Soğanı çok ince doğra.", "gender": "FEMININE", "plural": "cebule"},
+    {"code": "a1-owoc", "type": "WORD", "partOfSpeech": "NOUN", "polish": "owoc", "turkish": "meyve", "english": "fruit", "pronunciation": "ovots", "example": "Codziennie jem dużo owoców.", "exampleTranslation": "Her gün çok meyve yerim.", "usageNote": "Genel olarak \"meyve\" derken çoğu zaman çoğul kullanılır: owoce.", "gender": "MASCULINE_INANIMATE", "plural": "owoce"},
+    {"code": "a1-warzywo", "type": "WORD", "partOfSpeech": "NOUN", "polish": "warzywo", "turkish": "sebze", "english": "vegetable", "pronunciation": "vajıvo", "example": "Te warzywa są z naszego ogrodu.", "exampleTranslation": "Bu sebzeler bizim bahçemizden.", "gender": "NEUTER", "plural": "warzywa"},
+    {"code": "a1-swiezy", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "świeży", "turkish": "taze", "english": "fresh", "pronunciation": "şfyejı", "example": "Czy te truskawki są świeże?", "exampleTranslation": "Bu çilekler taze mi?"},
+    {"code": "a1-poprosze-kilo-jablek", "type": "EXPRESSION", "polish": "Poproszę kilo jabłek.", "turkish": "Bir kilo elma lütfen.", "english": "A kilo of apples, please.", "pronunciation": "poproşe kilo yabwek", "example": "Dzień dobry, poproszę kilo jabłek i dwie cytryny.", "exampleTranslation": "İyi günler, bir kilo elma ve iki limon lütfen."},
+    {"code": "a1-ile-kosztuje-kilo-pomidorow", "type": "EXPRESSION", "polish": "Ile kosztuje kilo pomidorów?", "turkish": "Domatesin kilosu ne kadar?", "english": "How much is a kilo of tomatoes?", "pronunciation": "ile koştuye kilo pomidoruf", "example": "Ile kosztuje kilo pomidorów? – Dziewięć złotych.", "exampleTranslation": "Domatesin kilosu ne kadar? – Dokuz zloti."},
+    {"code": "a1-jestem-wegetarianinem", "type": "EXPRESSION", "polish": "Jestem wegetarianinem.", "turkish": "Vejetaryenim. (erkek)", "english": "I'm a vegetarian.", "pronunciation": "yestem vegetarianinem", "example": "Nie jem mięsa, jestem wegetarianinem.", "exampleTranslation": "Et yemem, vejetaryenim.", "usageNote": "Kadınlar \"Jestem wegetarianką\" der."}
+  ]
+}

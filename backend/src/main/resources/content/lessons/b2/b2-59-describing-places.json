@@ -1,0 +1,21 @@
+{
+  "code": "b2-59-describing-places",
+  "level": "B2",
+  "sequence": 59,
+  "topic": "TRAVEL",
+  "title": "Yerleri betimlemek",
+  "items": [
+    {"code": "b2-zachwycajacy", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "zachwycający", "turkish": "büyüleyici", "english": "stunning", "example": "Widok z wieży był zachwycający.", "exampleTranslation": "Kuleden manzara büyüleyiciydi."},
+    {"code": "b2-urokliwy", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "urokliwy", "turkish": "sevimli, şirin", "english": "charming", "example": "Kazimierz Dolny to urokliwe miasteczko.", "exampleTranslation": "Kazimierz Dolny şirin bir kasabadır."},
+    {"code": "b2-tetniacy-zyciem", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "tętniący życiem", "turkish": "hareketli, canlı", "english": "bustling, vibrant", "example": "Wrocław to miasto tętniące życiem.", "exampleTranslation": "Wrocław hareketli bir şehirdir."},
+    {"code": "b2-senny", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "senny", "turkish": "uykulu, sakin", "english": "sleepy", "example": "Poza sezonem to senne miasteczko.", "exampleTranslation": "Sezon dışında burası sakin bir kasabadır."},
+    {"code": "b2-klimatyczny", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "klimatyczny", "turkish": "atmosferi olan, havalı; iklimsel", "english": "atmospheric; climatic", "example": "Znam bardzo klimatyczną kawiarnię na Kazimierzu.", "exampleTranslation": "Kazimierz'de çok atmosferi olan bir kafe biliyorum."},
+    {"code": "b2-sielski", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "sielski", "turkish": "pastoral, huzurlu kırsal", "english": "idyllic", "example": "Spędziliśmy tydzień w sielskiej wsi.", "exampleTranslation": "Huzurlu bir köyde bir hafta geçirdik."},
+    {"code": "b2-okolica", "type": "WORD", "partOfSpeech": "NOUN", "polish": "okolica", "turkish": "çevre, civar", "english": "area, surroundings", "example": "Okolica jest piękna i spokojna.", "exampleTranslation": "Çevresi güzel ve sakin.", "gender": "FEMININE", "plural": "okolice"},
+    {"code": "b2-zaniedbany", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "zaniedbany", "turkish": "bakımsız", "english": "neglected", "example": "Park jest niestety zaniedbany.", "exampleTranslation": "Park maalesef bakımsız."},
+    {"code": "b2-zapomniany", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "zapomniany", "turkish": "unutulmuş", "english": "forgotten", "example": "Odwiedziliśmy zapomnianą przez turystów wieś.", "exampleTranslation": "Turistlerin unuttuğu bir köyü ziyaret ettik."},
+    {"code": "b2-zapierac-dech-w-piersiach", "type": "EXPRESSION", "polish": "Zapierać dech w piersiach", "turkish": "nefes kesmek", "english": "to take one's breath away", "example": "Widok z Rysów zapiera dech w piersiach.", "exampleTranslation": "Rysy'den manzara nefes kesiyor."},
+    {"code": "b2-na-koncu-swiata", "type": "EXPRESSION", "polish": "Na końcu świata", "turkish": "dünyanın öbür ucunda", "english": "at the back of beyond", "example": "Mieszkają na końcu świata, bez zasięgu.", "exampleTranslation": "Dünyanın öbür ucunda, telefon çekmeyen bir yerde yaşıyorlar."},
+    {"code": "b2-rzut-beretem", "type": "EXPRESSION", "polish": "Rzut beretem", "turkish": "bir taş atımı (çok yakın)", "english": "a stone's throw", "example": "Hotel jest rzut beretem od plaży.", "exampleTranslation": "Otel plaja bir taş atımı mesafede."}
+  ]
+}

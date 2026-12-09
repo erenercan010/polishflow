@@ -1,0 +1,21 @@
+{
+  "code": "b2-14-management",
+  "level": "B2",
+  "sequence": 14,
+  "topic": "WORK",
+  "title": "Yönetim ve liderlik",
+  "items": [
+    {"code": "b2-zarzadzanie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "zarządzanie", "turkish": "yönetim", "english": "management", "example": "Studiowałem zarządzanie w Poznaniu.", "exampleTranslation": "Poznań'da işletme yönetimi okudum.", "gender": "NEUTER"},
+    {"code": "b2-kierownictwo", "type": "WORD", "partOfSpeech": "NOUN", "polish": "kierownictwo", "turkish": "yönetim kadrosu", "english": "management, leadership", "example": "Kierownictwo nie zgodziło się na podwyżki.", "exampleTranslation": "Yönetim zamlara onay vermedi.", "gender": "NEUTER"},
+    {"code": "b2-delegowac", "type": "WORD", "partOfSpeech": "VERB", "polish": "delegować", "turkish": "devretmek, görevlendirmek", "english": "to delegate", "example": "Dobry szef umie delegować zadania.", "exampleTranslation": "İyi bir patron görev devretmeyi bilir.", "aspect": "BIASPECTUAL", "conjugation": {"tense": "PRESENT", "ja": "deleguję", "ty": "delegujesz", "onOna": "deleguje", "my": "delegujemy", "wy": "delegujecie", "oni": "delegują", "pastMasculine": "delegował", "pastFeminine": "delegowała", "imperative": "deleguj"}},
+    {"code": "b2-strategia", "type": "WORD", "partOfSpeech": "NOUN", "polish": "strategia", "turkish": "strateji", "english": "strategy", "example": "Zarząd przyjął nową strategię rozwoju.", "exampleTranslation": "Yönetim kurulu yeni bir büyüme stratejisi benimsedi.", "gender": "FEMININE", "plural": "strategie"},
+    {"code": "b2-wydajnosc", "type": "WORD", "partOfSpeech": "NOUN", "polish": "wydajność", "turkish": "verimlilik", "english": "productivity, efficiency", "example": "Wydajność zespołu wzrosła o dwadzieścia procent.", "exampleTranslation": "Ekibin verimliliği yüzde yirmi arttı.", "gender": "FEMININE"},
+    {"code": "b2-motywowac", "type": "WORD", "partOfSpeech": "VERB", "polish": "motywować", "turkish": "motive etmek", "english": "to motivate", "example": "Szefowa potrafi motywować ludzi.", "exampleTranslation": "Patron insanları motive etmeyi biliyor.", "aspect": "IMPERFECTIVE", "aspectPair": "zmotywować", "conjugation": {"tense": "PRESENT", "ja": "motywuję", "ty": "motywujesz", "onOna": "motywuje", "my": "motywujemy", "wy": "motywujecie", "oni": "motywują", "pastMasculine": "motywował", "pastFeminine": "motywowała", "imperative": "motywuj"}},
+    {"code": "b2-podwladny", "type": "WORD", "partOfSpeech": "NOUN", "polish": "podwładny", "turkish": "ast, emrindeki çalışan", "english": "subordinate", "example": "Traktuje podwładnych z szacunkiem.", "exampleTranslation": "Astlarına saygıyla davranıyor.", "gender": "MASCULINE_PERSONAL", "plural": "podwładni"},
+    {"code": "b2-przelozony", "type": "WORD", "partOfSpeech": "NOUN", "polish": "przełożony", "turkish": "amir", "english": "superior, boss", "example": "Muszę to uzgodnić z przełożonym.", "exampleTranslation": "Bunu amirimle görüşmem lazım.", "gender": "MASCULINE_PERSONAL", "plural": "przełożeni"},
+    {"code": "b2-zasoby-ludzkie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "zasoby ludzkie", "turkish": "insan kaynakları", "english": "human resources", "example": "Pracuję w dziale zasobów ludzkich.", "exampleTranslation": "İnsan kaynakları departmanında çalışıyorum.", "gender": "PLURAL_ONLY"},
+    {"code": "b2-brac-odpowiedzialnosc-za", "type": "EXPRESSION", "polish": "Brać odpowiedzialność za", "turkish": "sorumluluk almak", "english": "to take responsibility for", "example": "Lider musi brać odpowiedzialność za decyzje.", "exampleTranslation": "Lider kararların sorumluluğunu almalı."},
+    {"code": "b2-trzymac-reke-na-pulsie", "type": "EXPRESSION", "polish": "Trzymać rękę na pulsie", "turkish": "durumu yakından takip etmek", "english": "to keep one's finger on the pulse", "example": "Szef trzyma rękę na pulsie i wie o wszystkim.", "exampleTranslation": "Patron durumu yakından takip ediyor ve her şeyden haberdar."},
+    {"code": "b2-mikrozarzadzanie", "type": "EXPRESSION", "polish": "Mikrozarządzanie", "turkish": "mikro yönetim", "english": "micromanagement", "example": "Mikrozarządzanie demotywuje pracowników.", "exampleTranslation": "Mikro yönetim çalışanların motivasyonunu düşürür."}
+  ]
+}

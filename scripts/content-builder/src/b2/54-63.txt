@@ -1,0 +1,139 @@
+L 54 | WORK | Pazarlama ve satış | marketing
+W NOUN | marketing | pazarlama | marketing | Pracuję w dziale marketingu. | Pazarlama departmanında çalışıyorum. | mi:
+W NOUN | kampania reklamowa | reklam kampanyası | advertising campaign | Kampania reklamowa przyniosła świetne wyniki. | Reklam kampanyası harika sonuçlar verdi. | f:kampanie reklamowe
+W NOUN | grupa docelowa | hedef kitle | target group | Naszą grupą docelową są studenci. | Hedef kitlemiz öğrenciler. | f:grupy docelowe
+W NOUN | marka | marka | brand | To znana polska marka kosmetyków. | Bu tanınmış bir Polonya kozmetik markası. | f:marki
+W NOUN | wizerunek | imaj | image | Afera zaszkodziła wizerunkowi firmy. | Skandal şirketin imajına zarar verdi. | mi:wizerunki
+W NOUN | sprzedaż | satış | sales | Sprzedaż wzrosła przed świętami. | Bayramdan önce satışlar arttı. | f:
+W VERB | promować | tanıtmak | to promote | Promujemy produkt w mediach społecznościowych. | Ürünü sosyal medyada tanıtıyoruz. | ipf:wypromować:promuję,promujesz,promuje,promujemy,promujecie,promują:promował,promowała:promuj
+W NOUN | badanie rynku | pazar araştırması | market research | Badanie rynku pokazało duże zainteresowanie. | Pazar araştırması büyük ilgi gösterdi. | n:badania rynku
+W NOUN | konsument | tüketici | consumer | Konsumenci są coraz bardziej świadomi. | Tüketiciler giderek daha bilinçli. | mp:konsumenci
+E | Strzał w dziesiątkę | tam isabet | spot on | Ta reklama to strzał w dziesiątkę. | Bu reklam tam isabet.
+E | Dotrzeć do klienta | müşteriye ulaşmak | to reach customers | Przez internet łatwiej dotrzeć do młodego klienta. | İnternet üzerinden genç müşteriye ulaşmak daha kolay.
+E | Sprzedawać się jak ciepłe bułeczki | kapış kapış satılmak | to sell like hot cakes | Nowe telefony sprzedają się jak ciepłe bułeczki. | Yeni telefonlar kapış kapış satılıyor.
+
+L 55 | OFFICIAL_MATTERS | Suç ve güvenlik | crime
+W NOUN | przestępczość | suç oranı, suçluluk | crime (rate) | Przestępczość w mieście spadła. | Şehirde suç oranı düştü. | f:
+W NOUN | włamanie | hırsızlık (zorla girme) | burglary | Podczas urlopu było u nas włamanie. | Tatildeyken evimize hırsız girdi. | n:włamania
+W NOUN | napad | soygun, saldırı | robbery, assault | Doszło do napadu na bank. | Bir banka soygunu yaşandı. | mi:napady
+W NOUN | monitoring | güvenlik kamerası sistemi | CCTV | Sprawcę nagrał monitoring. | Faili güvenlik kameraları kaydetti. | mi:
+W NOUN | sprawca | fail | perpetrator | Policja szuka sprawcy wypadku. | Polis kazanın failini arıyor. | mp:sprawcy
+W NOUN | ochrona | koruma; güvenlik görevlisi | protection; security | Wezwij ochronę! | Güvenliği çağır! | f:
+W NOUN | porwanie | kaçırma | kidnapping | Porwanie dziecka wstrząsnęło miastem. | Çocuğun kaçırılması şehri sarstı. | n:porwania
+W NOUN | świadek koronny | itirafçı tanık | crown witness | Świadek koronny zeznawał przeciwko gangowi. | İtirafçı tanık çeteye karşı ifade verdi. | mp:świadkowie koronni
+W VERB | zatrzymać | gözaltına almak; durdurmak | to detain; to stop | Policja zatrzymała dwóch mężczyzn. | Polis iki erkeği gözaltına aldı. | pf:zatrzymywać:zatrzymam,zatrzymasz,zatrzyma,zatrzymamy,zatrzymacie,zatrzymają:zatrzymał,zatrzymała:zatrzymaj
+E | Na gorącym uczynku | suçüstü | red-handed | Złodzieja złapano na gorącym uczynku. | Hırsız suçüstü yakalandı.
+E | Wszcząć śledztwo | soruşturma başlatmak | to launch an investigation | Prokuratura wszczęła śledztwo. | Savcılık soruşturma başlattı.
+E | Ślad zaginął. | İz kayboldu. | The trail went cold. | Po złodziejach ślad zaginął. | Hırsızların izi kayboldu.
+
+L 56 | EMOTIONS | Karar vermek | decision-making
+W VERB | wahać się | tereddüt etmek | to hesitate | Długo się wahałem, zanim się zgodziłem. | Kabul etmeden önce uzun süre tereddüt ettim. | ipf:zawahać się:waham się,wahasz się,waha się,wahamy się,wahacie się,wahają się:wahał się,wahała się:wahaj się
+W NOUN | dylemat | ikilem | dilemma | Stoję przed trudnym dylematem. | Zor bir ikilemle karşı karşıyayım. | mi:dylematy
+W NOUN | rozterka | kararsızlık, iç çatışma | quandary | Jestem w rozterce, nie wiem, co wybrać. | Kararsızım, ne seçeceğimi bilmiyorum. | f:rozterki
+W ADJECTIVE | zdecydowany | kararlı | determined, decisive | Jestem zdecydowany wyjechać. | Gitmeye kararlıyım. | -
+W ADJECTIVE | impulsywny | dürtüsel, aceleci | impulsive | To była impulsywna decyzja. | Bu dürtüsel bir karardı. | -
+W VERB | przemyśleć | iyice düşünmek | to think over | Muszę to jeszcze przemyśleć. | Bunu bir daha iyice düşünmem lazım. | pf:przemyśliwać:przemyślę,przemyślisz,przemyśli,przemyślimy,przemyślicie,przemyślą:przemyślał,przemyślała:przemyśl
+W NOUN | konsekwencja | sonuç; tutarlılık | consequence; consistency | Musisz ponieść konsekwencje. | Sonuçlarına katlanmak zorundasın. | f:konsekwencje
+W NOUN | wybór | seçim, tercih | choice | To był trudny wybór. | Zor bir seçimdi. | mi:wybory
+W NOUN | intuicja | sezgi | intuition | Zaufaj swojej intuicji. | Sezgilerine güven. | f:
+E | Rzucić monetą | yazı tura atmak | to toss a coin | Nie mogliśmy się zdecydować, więc rzuciliśmy monetą. | Karar veremedik, o yüzden yazı tura attık.
+E | Prześpij się z tym. | Bir gece üzerinde düşün. | Sleep on it. | Nie decyduj teraz, prześpij się z tym. | Şimdi karar verme, bir gece üzerinde düşün.
+E | Mleko się rozlało. | Olan oldu. | What's done is done. | Nie ma co płakać, mleko się rozlało. | Ağlamanın anlamı yok, olan oldu.
+
+L 57 | EDUCATION | Eleştirel düşünme | critical-thinking
+W NOUN | analiza | analiz | analysis | Przeprowadziliśmy dokładną analizę danych. | Verilerin ayrıntılı analizini yaptık. | f:analizy
+W NOUN | hipoteza | hipotez | hypothesis | Badanie potwierdziło naszą hipotezę. | Araştırma hipotezimizi doğruladı. | f:hipotezy
+W NOUN | wiarygodność | güvenilirlik | credibility | Podważono wiarygodność świadka. | Tanığın güvenilirliği sorgulandı. | f:
+W NOUN | interpretacja | yorum | interpretation | To kwestia interpretacji. | Bu bir yorum meselesi. | f:interpretacje
+W NOUN | porównanie | karşılaştırma | comparison | W porównaniu z zeszłym rokiem jest lepiej. | Geçen yılla karşılaştırıldığında daha iyi. | n:porównania
+W ADJECTIVE | obiektywny | nesnel | objective | Staram się być obiektywny. | Nesnel olmaya çalışıyorum. | -
+W ADJECTIVE | subiektywny | öznel | subjective | To moja subiektywna opinia. | Bu benim öznel görüşüm. | -
+W NOUN | uogólnienie | genelleme | generalisation | To krzywdzące uogólnienie. | Bu haksız bir genelleme. | n:uogólnienia
+W VERB | wyciągnąć | çıkarmak (sonuç); çekip çıkarmak | to draw (a conclusion); to pull out | Jakie wnioski wyciągnąłeś z tej sytuacji? | Bu durumdan hangi sonuçları çıkardın? | pf:wyciągać:wyciągnę,wyciągniesz,wyciągnie,wyciągniemy,wyciągniecie,wyciągną:wyciągnął,wyciągnęła:wyciągnij
+E | Krytyczne myślenie | eleştirel düşünme | critical thinking | Szkoła powinna uczyć krytycznego myślenia. | Okul eleştirel düşünmeyi öğretmeli.
+E | Związek przyczynowo-skutkowy | neden-sonuç ilişkisi | cause-and-effect relationship | Nie ma tu związku przyczynowo-skutkowego. | Burada bir neden-sonuç ilişkisi yok.
+E | Wyciągać pochopne wnioski | aceleci sonuçlar çıkarmak | to jump to conclusions | Nie wyciągaj pochopnych wniosków. | Aceleyle sonuç çıkarma.
+
+L 58 | HEALTH | Uyku | sleep
+W NOUN | rytm dobowy | biyolojik saat, günlük ritim | circadian rhythm | Praca zmianowa zaburza rytm dobowy. | Vardiyalı çalışma biyolojik saati bozar. | mi:rytmy dobowe
+W NOUN | drzemka | şekerleme, kısa uyku | nap | Po obiedzie uciąłem sobie drzemkę. | Öğle yemeğinden sonra kısa bir şekerleme yaptım. | f:drzemki
+W VERB | chrapać | horlamak | to snore | Mój mąż strasznie chrapie. | Kocam korkunç horluyor. | ipf::chrapię,chrapiesz,chrapie,chrapiemy,chrapiecie,chrapią:chrapał,chrapała:chrap
+W NOUN | koszmar | kâbus | nightmare | Śnił mi się okropny koszmar. | Korkunç bir kâbus gördüm. | mi:koszmary
+W NOUN | senność | uyku hâli | drowsiness | Ten lek może powodować senność. | Bu ilaç uyku hâli yapabilir. | f:
+W ADJECTIVE | niewyspany | uykusunu alamamış | sleep-deprived | Jestem dziś niewyspany i rozkojarzony. | Bugün uykumu alamadım ve dalgınım. | -
+W VERB | zasypiać | uykuya dalmak | to fall asleep | Zasypiam przy telewizorze. | Televizyon karşısında uyuyakalıyorum. | ipf:zasnąć:zasypiam,zasypiasz,zasypia,zasypiamy,zasypiacie,zasypiają:zasypiał,zasypiała:zasypiaj
+W NOUN | bezdech senny | uyku apnesi | sleep apnoea | Chrapanie może być objawem bezdechu sennego. | Horlama uyku apnesinin belirtisi olabilir. | mi:
+W NOUN | głęboki sen | derin uyku | deep sleep | Po całym dniu na nartach zapadłem w głęboki sen. | Bütün gün kayak yaptıktan sonra derin bir uykuya daldım. | mi:
+E | Spać jak zabity | ölü gibi uyumak | to sleep like a log | Po wędrówce spałem jak zabity. | Yürüyüşten sonra ölü gibi uyudum.
+E | Nie zmrużyć oka | gözünü kırpmamak (hiç uyumamak) | not to sleep a wink | Przez hałas nie zmrużyłem oka. | Gürültü yüzünden gözümü bile kırpmadım.
+E | Wstać lewą nogą | ters tarafından kalkmak | to get out of bed on the wrong side | Co z tobą? Wstałeś lewą nogą? | Neyin var? Ters tarafından mı kalktın?
+
+L 59 | TRAVEL | Yerleri betimlemek | describing-places
+W ADJECTIVE | zachwycający | büyüleyici | stunning | Widok z wieży był zachwycający. | Kuleden manzara büyüleyiciydi. | -
+W ADJECTIVE | urokliwy | sevimli, şirin | charming | Kazimierz Dolny to urokliwe miasteczko. | Kazimierz Dolny şirin bir kasabadır. | -
+W ADJECTIVE | tętniący życiem | hareketli, canlı | bustling, vibrant | Wrocław to miasto tętniące życiem. | Wrocław hareketli bir şehirdir. | -
+W ADJECTIVE | senny | uykulu, sakin | sleepy | Poza sezonem to senne miasteczko. | Sezon dışında burası sakin bir kasabadır. | -
+W ADJECTIVE | klimatyczny | atmosferi olan, havalı; iklimsel | atmospheric; climatic | Znam bardzo klimatyczną kawiarnię na Kazimierzu. | Kazimierz'de çok atmosferi olan bir kafe biliyorum. | -
+W ADJECTIVE | sielski | pastoral, huzurlu kırsal | idyllic | Spędziliśmy tydzień w sielskiej wsi. | Huzurlu bir köyde bir hafta geçirdik. | -
+W NOUN | okolica | çevre, civar | area, surroundings | Okolica jest piękna i spokojna. | Çevresi güzel ve sakin. | f:okolice
+W ADJECTIVE | zaniedbany | bakımsız | neglected | Park jest niestety zaniedbany. | Park maalesef bakımsız. | -
+W ADJECTIVE | zapomniany | unutulmuş | forgotten | Odwiedziliśmy zapomnianą przez turystów wieś. | Turistlerin unuttuğu bir köyü ziyaret ettik. | -
+E | Zapierać dech w piersiach | nefes kesmek | to take one's breath away | Widok z Rysów zapiera dech w piersiach. | Rysy'den manzara nefes kesiyor.
+E | Na końcu świata | dünyanın öbür ucunda | at the back of beyond | Mieszkają na końcu świata, bez zasięgu. | Dünyanın öbür ucunda, telefon çekmeyen bir yerde yaşıyorlar.
+E | Rzut beretem | bir taş atımı (çok yakın) | a stone's throw | Hotel jest rzut beretem od plaży. | Otel plaja bir taş atımı mesafede.
+
+L 60 | SOCIAL_LIFE | Topluluk önünde konuşma | public-speaking
+W NOUN | wystąpienie | konuşma, sunum | speech, appearance | Jego wystąpienie zrobiło na wszystkich wrażenie. | Konuşması herkesi etkiledi. | n:wystąpienia
+W NOUN | mówca | konuşmacı | speaker | Mówca zaczął od żartu. | Konuşmacı bir espriyle başladı. | mp:mówcy
+W NOUN | slajd | slayt | slide | Na następnym slajdzie widzicie wykres. | Bir sonraki slaytta grafiği görüyorsunuz. | mi:slajdy
+W NOUN | trema | sahne korkusu | stage fright | Przed wystąpieniem zawsze mam tremę. | Konuşmadan önce hep sahne korkusu yaşarım. | f:
+W NOUN | przemówienie | nutuk, konuşma | speech | Prezydent wygłosił przemówienie. | Cumhurbaşkanı bir konuşma yaptı. | n:przemówienia
+W NOUN | retoryka | hitabet, retorik | rhetoric | Zna wszystkie triki retoryki. | Retoriğin bütün inceliklerini biliyor. | f:
+W NOUN | perswazja | ikna | persuasion | Sztuka perswazji przydaje się w biznesie. | İkna sanatı iş hayatında işe yarar. | f:
+W ADJECTIVE | przekonujący | ikna edici | convincing | Jej argumenty były przekonujące. | Argümanları ikna ediciydi. | -
+W VERB | wygłosić | (konuşma) yapmak, sunmak | to deliver (a speech) | Wygłosiłem referat po polsku. | Bildirimi Lehçe sundum. | pf:wygłaszać:wygłoszę,wygłosisz,wygłosi,wygłosimy,wygłosicie,wygłoszą:wygłosił,wygłosiła:wygłoś
+E | Mówić z kartki | kâğıttan okumak | to read from notes | Nie mów z kartki, mów naturalnie. | Kâğıttan okuma, doğal konuş.
+E | Złapać kontakt z publicznością | dinleyicilerle bağ kurmak | to connect with the audience | Dobry mówca szybko łapie kontakt z publicznością. | İyi bir konuşmacı dinleyicilerle hızla bağ kurar.
+E | Dziękuję za uwagę. | Dinlediğiniz için teşekkürler. | Thank you for your attention. | To wszystko, dziękuję za uwagę. | Hepsi bu, dinlediğiniz için teşekkürler.
+
+L 61 | TECHNOLOGY | Oyun ve yayıncılık | gaming-and-streaming
+W NOUN | gra komputerowa | bilgisayar oyunu | computer game | Polskie gry komputerowe są znane na całym świecie. | Polonya bilgisayar oyunları dünya çapında tanınıyor. | f:gry komputerowe
+W NOUN | gracz | oyuncu | player, gamer | Gracze czekają na nową część gry. | Oyuncular oyunun yeni bölümünü bekliyor. | mp:gracze
+W NOUN | konsola | oyun konsolu | console | Na urodziny dostał konsolę. | Doğum gününde oyun konsolu aldı. | f:konsole
+W NOUN | e-sport | e-spor | esports | E-sport przyciąga miliony widzów. | E-spor milyonlarca izleyiciyi çekiyor. | mi:
+W NOUN | transmisja na żywo | canlı yayın | live stream | Oglądam transmisję na żywo z turnieju. | Turnuvanın canlı yayınını izliyorum. | f:transmisje na żywo
+W NOUN | twórca internetowy | içerik üreticisi | content creator | Twórcy internetowi zarabiają na reklamach. | İçerik üreticileri reklamlardan para kazanıyor. | mp:twórcy internetowi
+W NOUN | widz | izleyici | viewer | Program obejrzało milion widzów. | Programı bir milyon izleyici izledi. | mp:widzowie
+W NOUN | poziom trudności | zorluk seviyesi | difficulty level | Wybierz poziom trudności. | Zorluk seviyesini seç. | mi:poziomy trudności
+W VERB | streamować | canlı yayın yapmak | to stream | Codziennie wieczorem streamuje swoje rozgrywki. | Her akşam oyunlarını canlı yayınlıyor. | ipf::streamuję,streamujesz,streamuje,streamujemy,streamujecie,streamują:streamował,streamowała:streamuj
+E | Przejść grę | oyunu bitirmek | to finish a game | Przeszedłem tę grę w weekend. | Bu oyunu hafta sonunda bitirdim.
+E | Wciągać jak bagno | bataklık gibi içine çekmek (bağımlılık yapmak) | to be addictive | Ta gra wciąga jak bagno. | Bu oyun insanı bataklık gibi içine çekiyor.
+E | Zostaw suba! | Abone ol! | Subscribe! | Jeśli podoba ci się film, zostaw suba! | Videoyu beğendiysen abone ol! | İnternet argosudur.
+
+L 62 | HOME | İç mimari | interior-design
+W NOUN | wystrój wnętrz | iç dekorasyon | interior decor | Wystrój wnętrz zaprojektowała architektka. | İç dekorasyonu bir mimar tasarladı. | mi:wystroje wnętrz
+W NOUN | aranżacja | düzenleme, tasarım | arrangement, design | Podoba mi się aranżacja salonu. | Salonun düzenlemesi hoşuma gidiyor. | f:aranżacje
+W NOUN | oświetlenie | aydınlatma | lighting | Ciepłe oświetlenie tworzy nastrój. | Sıcak aydınlatma hoş bir atmosfer yaratır. | n:
+W NOUN | zasłony | perdeler (kalın) | curtains | Zasłony są za długie. | Perdeler çok uzun. | pt:
+W NOUN | tapeta | duvar kâğıdı | wallpaper | W sypialni położyliśmy tapetę w kwiaty. | Yatak odasına çiçekli duvar kâğıdı yapıştırdık. | f:tapety
+W ADJECTIVE | minimalistyczny | minimalist | minimalist | Lubię minimalistyczne wnętrza. | Minimalist iç mekânları severim. | -
+W ADJECTIVE | przytulny | rahat, sıcacık | cosy | Mieszkanie jest małe, ale przytulne. | Daire küçük ama sıcacık. | -
+W NOUN | dodatki | aksesuarlar (dekorasyon) | accessories | Dodatki ożywiają każde wnętrze. | Aksesuarlar her mekânı canlandırır. | pt:
+W NOUN | parkiet | parke | parquet floor | W salonie jest dębowy parkiet. | Salonda meşe parke var. | mi:parkiety
+E | Odświeżyć wnętrze | iç mekânı yenilemek | to refresh the interior | Nowe zasłony wystarczą, żeby odświeżyć wnętrze. | Mekânı yenilemek için yeni perdeler yeterli.
+E | Styl skandynawski | İskandinav tarzı | Scandinavian style | Urządziliśmy mieszkanie w stylu skandynawskim. | Daireyi İskandinav tarzında döşedik.
+E | Gra światła i cienia | ışık gölge oyunu | interplay of light and shadow | Architekt wykorzystał grę światła i cienia. | Mimar ışık gölge oyunundan yararlandı.
+
+L 63 | EVERYDAY_CONVERSATION | İkna etmek | persuading
+W VERB | namówić | ikna etmek, kandırmak (bir şey yaptırmak için) | to talk into | Namówiłem go na wspólny wyjazd. | Onu birlikte yolculuğa çıkmaya ikna ettim. | pf:namawiać:namówię,namówisz,namówi,namówimy,namówicie,namówią:namówił,namówiła:namów
+W VERB | skusić | cezbetmek | to tempt | Skusiłam się na kawałek tortu. | Bir dilim pastaya dayanamadım. | pf:kusić:skuszę,skusisz,skusi,skusimy,skusicie,skuszą:skusił,skusiła:skuś
+W VERB | odradzać | vazgeçirmeye çalışmak, tavsiye etmemek | to advise against | Lekarz odradza mi tę dietę. | Doktor bu diyeti bana tavsiye etmiyor. | ipf:odradzić:odradzam,odradzasz,odradza,odradzamy,odradzacie,odradzają:odradzał,odradzała:odradzaj
+W VERB | zachęcać | teşvik etmek | to encourage | Zachęcam wszystkich do udziału. | Herkesi katılmaya teşvik ediyorum. | ipf:zachęcić:zachęcam,zachęcasz,zachęca,zachęcamy,zachęcacie,zachęcają:zachęcał,zachęcała:zachęcaj
+W VERB | nalegać | ısrar etmek | to insist | Nalegał, żebym został na kolacji. | Akşam yemeğine kalmam için ısrar etti. | ipf::nalegam,nalegasz,nalega,nalegamy,nalegacie,nalegają:nalegał,nalegała:nalegaj
+W VERB | upierać się | inat etmek, diretmek | to insist stubbornly | Upiera się, że ma rację. | Haklı olduğunda diretiyor. | ipf:uprzeć się:upieram się,upierasz się,upiera się,upieramy się,upieracie się,upierają się:upierał się,upierała się:upieraj się
+W VERB | ustąpić | geri adım atmak; yer vermek | to give in; to give up (a seat) | W końcu ustąpiłem, żeby nie było kłótni. | Kavga çıkmasın diye sonunda geri adım attım. | pf:ustępować:ustąpię,ustąpisz,ustąpi,ustąpimy,ustąpicie,ustąpią:ustąpił,ustąpiła:ustąp
+W NOUN | zachęta | teşvik | incentive, encouragement | Premia to dobra zachęta do pracy. | İkramiye çalışmak için iyi bir teşviktir. | f:zachęty
+W ADJECTIVE | nieugięty | boyun eğmez | unyielding | Był nieugięty i nie zmienił zdania. | Boyun eğmedi ve fikrini değiştirmedi. | -
+E | Daj się namówić! | Hadi kır beni! | Go on, let me persuade you! | Chodź z nami na koncert, daj się namówić! | Bizimle konsere gel, hadi kırma beni!
+E | Nie ma mowy! | Söz konusu bile olamaz! | No way! | Pożyczyć ci samochód? Nie ma mowy! | Sana arabamı ödünç mü vereyim? Söz konusu bile olamaz!
+E | Co ci szkodzi? | Ne kaybedersin? | What have you got to lose? | Spróbuj, co ci szkodzi? | Bir dene, ne kaybedersin?

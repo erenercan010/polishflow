@@ -1,0 +1,150 @@
+L 31 | WORK | Meslekler | jobs
+W NOUN | praca | iş; çalışma | work, job | Moja praca jest ciekawa, ale męcząca. | İşim ilginç ama yorucu. | f:prace | "w pracy" işte, "do pracy" işe demektir.
+W VERB | pracować | çalışmak | to work | Pracuję od poniedziałku do piątku. | Pazartesiden cumaya çalışıyorum. | ipf::pracuję,pracujesz,pracuje,pracujemy,pracujecie,pracują:pracował,pracowała:pracuj | Ders çalışmak için "uczyć się" kullanılır.
+W NOUN | kucharz | aşçı | cook | Mój brat jest kucharzem w hotelu. | Ağabeyim bir otelde aşçı. | mp:kucharze
+W NOUN | kierowca | şoför, sürücü | driver | Kierowca autobusu był bardzo miły. | Otobüs şoförü çok kibardı. | mp:kierowcy | "-a" ile bittiği hâlde eril bir isimdir.
+W NOUN | sprzedawca | satıcı, tezgâhtar | shop assistant | Sprzedawca pomógł mi wybrać buty. | Satıcı ayakkabı seçmeme yardım etti. | mp:sprzedawcy | Kadın satıcı "sprzedawczyni"dir.
+W NOUN | pielęgniarka | hemşire | nurse | Pielęgniarka zmierzyła mi temperaturę. | Hemşire ateşimi ölçtü. | f:pielęgniarki
+W NOUN | informatyk | bilişimci, bilgisayar uzmanı | IT specialist | Informatycy w Polsce dobrze zarabiają. | Polonya'da bilişimciler iyi kazanır. | mp:informatycy
+W NOUN | policjant | polis memuru | police officer | Policjant pokazał nam drogę. | Polis bize yolu gösterdi. | mp:policjanci | Kadın polis "policjantka"dır.
+E | Gdzie pracujesz? | Nerede çalışıyorsun? | Where do you work? | Gdzie pracujesz? – W szpitalu, jestem pielęgniarką. | Nerede çalışıyorsun? – Hastanede, hemşireyim.
+E | Czym się zajmujesz? | Ne iş yapıyorsun? | What do you do? | Czym się zajmujesz? – Jestem informatykiem. | Ne iş yapıyorsun? – Bilişimciyim. | Resmî biçimi: "Czym się pan zajmuje?" / "Czym się pani zajmuje?"
+E | Jestem bezrobotny. | İşsizim. (erkek) | I'm unemployed. | Od miesiąca jestem bezrobotny i szukam pracy. | Bir aydır işsizim ve iş arıyorum. | Kadınlar "Jestem bezrobotna" der.
+
+L 32 | WORK | İş yerinde | at-work
+W NOUN | biuro | ofis, büro | office | Nasze biuro jest na piątym piętrze. | Ofisimiz beşinci katta. | n:biura
+W NOUN | szef | patron, şef | boss | Mój szef jest dziś na urlopie. | Patronum bugün izinde. | mp:szefowie | Kadın yönetici "szefowa"dır.
+W NOUN | kolega | arkadaş; iş arkadaşı | friend; colleague | Kolega z pracy zaprosił mnie na kawę. | İş arkadaşım beni kahveye davet etti. | mp:koledzy | Kadın için "koleżanka" kullanılır. "-a" ile bittiği hâlde eril bir isimdir.
+W NOUN | komputer | bilgisayar | computer | Mój komputer jest bardzo wolny. | Bilgisayarım çok yavaş. | mi:komputery
+W NOUN | spotkanie | toplantı; buluşma | meeting | Spotkanie zaczyna się o dziesiątej. | Toplantı saat onda başlıyor. | n:spotkania
+W NOUN | firma | şirket, firma | company | Pracuję w małej firmie. | Küçük bir şirkette çalışıyorum. | f:firmy
+W NOUN | przerwa | mola, ara | break | Mamy pół godziny przerwy na lunch. | Öğle yemeği için yarım saat molamız var. | f:przerwy
+E | Mam dużo pracy. | Çok işim var. | I have a lot of work. | Nie mogę dziś wyjść, mam dużo pracy. | Bugün dışarı çıkamam, çok işim var.
+E | Jestem w pracy. | İşteyim. | I'm at work. | Zadzwonię później, teraz jestem w pracy. | Sonra ararım, şu an işteyim.
+E | Do zobaczenia jutro! | Yarın görüşürüz! | See you tomorrow! | Kończę na dziś. Do zobaczenia jutro! | Bugünlük bu kadar. Yarın görüşürüz! | Kısaca "Do jutra!" da denir.
+
+L 33 | HOBBIES | Boş zaman | free-time
+W VERB | lubić | sevmek, hoşlanmak | to like | Lubię długie spacery po lesie. | Ormanda uzun yürüyüşleri severim. | ipf:polubić:lubię,lubisz,lubi,lubimy,lubicie,lubią:lubił,lubiła: | Mastarla da kullanılır: Lubię gotować (Yemek yapmayı severim).
+W VERB | grać | oynamak; çalmak (çalgı) | to play | Gram na gitarze od dziecka. | Çocukluğumdan beri gitar çalarım. | ipf:zagrać:gram,grasz,gra,gramy,gracie,grają:grał,grała:graj | Oyun ve spor için "grać w": grać w piłkę. Çalgı için "grać na": grać na gitarze.
+W VERB | słuchać | dinlemek | to listen | W samochodzie zawsze słucham radia. | Arabada hep radyo dinlerim. | ipf:posłuchać:słucham,słuchasz,słucha,słuchamy,słuchacie,słuchają:słuchał,słuchała:słuchaj | Dinlenen şey -i/-a ekiyle (genitif) gelir: słuchać muzyki, słuchać radia.
+W VERB | oglądać | izlemek, seyretmek | to watch | Wieczorem oglądamy serial. | Akşamları dizi izleriz. | ipf:obejrzeć:oglądam,oglądasz,ogląda,oglądamy,oglądacie,oglądają:oglądał,oglądała:oglądaj
+W NOUN | muzyka | müzik | music | Jakiej muzyki słuchasz? | Ne tür müzik dinlersin? | f:
+W NOUN | film | film | film | Ten film był bardzo nudny. | Bu film çok sıkıcıydı. | mi:filmy
+W NOUN | kino | sinema | cinema | Kino jest obok centrum handlowego. | Sinema alışveriş merkezinin yanında. | n:kina
+W NOUN | spacer | yürüyüş, gezinti | walk | Chodźmy na spacer do parku. | Parka yürüyüşe çıkalım. | mi:spacery
+E | Co lubisz robić w wolnym czasie? | Boş zamanında ne yapmayı seversin? | What do you like doing in your free time? | Co lubisz robić w wolnym czasie? – Czytam i gram na gitarze. | Boş zamanında ne yapmayı seversin? – Kitap okurum ve gitar çalarım.
+E | Idziemy do kina? | Sinemaya gidelim mi? | Shall we go to the cinema? | Idziemy do kina w sobotę? – Chętnie! | Cumartesi sinemaya gidelim mi? – Memnuniyetle!
+E | Nudzę się. | Canım sıkılıyor. | I'm bored. | Pada deszcz i nudzę się w domu. | Yağmur yağıyor ve evde canım sıkılıyor.
+
+L 34 | HOBBIES | Spor | sport
+W NOUN | sport | spor | sport | Uprawiam sport trzy razy w tygodniu. | Haftada üç kez spor yaparım. | mi:sporty | "Spor yapmak" Lehçede "uprawiać sport" olarak söylenir.
+W NOUN | piłka | top | ball | Dzieci grają w piłkę na podwórku. | Çocuklar avluda top oynuyor. | f:piłki | "piłka nożna" futbol demektir.
+W VERB | pływać | yüzmek | to swim | W każdą środę pływam na basenie. | Her çarşamba havuzda yüzerim. | ipf::pływam,pływasz,pływa,pływamy,pływacie,pływają:pływał,pływała:pływaj
+W VERB | biegać | koşmak | to run, to jog | Rano biegam w parku. | Sabahları parkta koşarım. | ipf::biegam,biegasz,biega,biegamy,biegacie,biegają:biegał,biegała:biegaj
+W NOUN | basen | yüzme havuzu | swimming pool | Basen jest otwarty od szóstej rano. | Havuz sabah altıdan itibaren açık. | mi:baseny
+W NOUN | siłownia | spor salonu | gym | Po pracy chodzę na siłownię. | İşten sonra spor salonuna giderim. | f:siłownie | "na" ile kullanılır: na siłownię (spor salonuna), na siłowni (spor salonunda).
+W NOUN | mecz | maç | match | Wieczorem oglądamy mecz w barze. | Akşam barda maç izliyoruz. | mi:mecze
+W NOUN | drużyna | takım | team | Nasza drużyna wygrała dwa do zera. | Takımımız iki sıfır kazandı. | f:drużyny
+E | Kto wygrał? | Kim kazandı? | Who won? | Kto wygrał wczorajszy mecz? – Legia, trzy do jednego. | Dünkü maçı kim kazandı? – Legia, üçe bir.
+E | Uprawiasz jakiś sport? | Bir spor yapıyor musun? | Do you do any sport? | Uprawiasz jakiś sport? – Tak, gram w tenisa. | Bir spor yapıyor musun? – Evet, tenis oynuyorum.
+E | Jestem w formie. | Formdayım. | I'm in good shape. | Biegam codziennie, więc jestem w formie. | Her gün koşuyorum, bu yüzden formdayım.
+
+L 35 | EMOTIONS | Duygular | feelings
+W ADJECTIVE | szczęśliwy | mutlu | happy | Jestem bardzo szczęśliwy, że cię widzę. | Seni gördüğüme çok mutluyum. | -
+W ADJECTIVE | smutny | üzgün | sad | Dlaczego jesteś dziś taki smutny? | Bugün neden bu kadar üzgünsün? | -
+W ADJECTIVE | zły | kızgın; kötü | angry; bad | Mama jest na mnie zła. | Annem bana kızgın. | - | "zły na kogoś" birine kızgın olmak demektir; "zła pogoda" ise kötü hava.
+W ADJECTIVE | zadowolony | memnun | pleased | Szef jest zadowolony z mojej pracy. | Patron işimden memnun. | -
+W ADJECTIVE | zdenerwowany | gergin; sinirli | nervous; annoyed | Przed egzaminem zawsze jestem zdenerwowany. | Sınavdan önce hep gergin olurum. | -
+W VERB | bać się | korkmak | to be afraid | Mój syn boi się psów. | Oğlum köpeklerden korkar. | ipf::boję się,boisz się,boi się,boimy się,boicie się,boją się:bał się,bała się:bój się | Korkulan şey -ów/-a gibi eklerle (genitif) gelir. "Nie bój się!" korkma demektir.
+W VERB | cieszyć się | sevinmek | to be glad | Cieszę się, że przyjechałeś. | Geldiğine sevindim. | ipf:ucieszyć się:cieszę się,cieszysz się,cieszy się,cieszymy się,cieszycie się,cieszą się:cieszył się,cieszyła się:ciesz się
+W NOUN | miłość | aşk, sevgi | love | To była miłość od pierwszego wejrzenia. | İlk görüşte aşktı. | f:miłości
+E | Co się stało? | Ne oldu? | What happened? | Płaczesz? Co się stało? | Ağlıyor musun? Ne oldu?
+E | Nie martw się. | Merak etme; üzülme. | Don't worry. | Nie martw się, wszystko będzie dobrze. | Merak etme, her şey yoluna girecek.
+E | Kocham cię. | Seni seviyorum. | I love you. | Kocham cię i zawsze będę cię kochać. | Seni seviyorum ve hep seveceğim. | Aşk ve aile için kullanılır. "Lubię cię" ise "senden hoşlanıyorum" demektir.
+
+L 36 | EMOTIONS | İnsanları tanımlama | describing-people
+W ADJECTIVE | wysoki | uzun (boylu); yüksek | tall; high | Mój brat jest bardzo wysoki. | Ağabeyim çok uzun boylu. | -
+W ADJECTIVE | niski | kısa (boylu); alçak | short; low | Ona jest niska i ma krótkie włosy. | O kısa boylu ve kısa saçlı. | -
+W ADJECTIVE | młody | genç | young | Nasz nauczyciel jest jeszcze młody. | Öğretmenimiz daha genç. | -
+W ADJECTIVE | stary | yaşlı; eski | old | Mieszkamy w starym bloku. | Eski bir apartmanda oturuyoruz. | - | İnsan için "yaşlı", eşya için "eski" anlamına gelir.
+W ADJECTIVE | miły | nazik, hoş | nice, kind | Twoja sąsiadka jest bardzo miła. | Komşun çok nazik. | -
+W ADJECTIVE | ładny | güzel, hoş | pretty, nice | Masz ładny uśmiech. | Güzel bir gülüşün var. | -
+W NOUN | włosy | saç | hair | Ona ma długie, ciemne włosy. | Onun uzun, koyu renk saçları var. | pt: | Saç anlamında çoğul kullanılır; tekil "włos" tek bir tel saçtır.
+E | Jak on wygląda? | O nasıl biri? (görünüş olarak) | What does he look like? | Jak on wygląda? – Jest wysoki i ma brodę. | Görünüşü nasıl? – Uzun boylu ve sakallı.
+E | Jest bardzo sympatyczny. | Çok sempatik biri. | He's very likeable. | Poznałem twojego kolegę, jest bardzo sympatyczny. | Arkadaşınla tanıştım, çok sempatik biri. | Bir kadın için "Jest bardzo sympatyczna" denir.
+E | Wyglądasz świetnie! | Harika görünüyorsun! | You look great! | Wyglądasz świetnie! Nowa fryzura? | Harika görünüyorsun! Yeni saç modeli mi?
+
+L 37 | TECHNOLOGY | Telefon ve internet | phone-internet
+W NOUN | telefon | telefon | phone | Mój telefon się rozładował. | Telefonumun şarjı bitti. | mi:telefony
+W NOUN | komórka | cep telefonu | mobile phone | Zadzwoń na moją komórkę. | Cep telefonumu ara. | f:komórki | Günlük dilde cep telefonuna "komórka" denir.
+W NOUN | internet | internet | internet | W hotelu jest darmowy internet. | Otelde ücretsiz internet var. | mi: | "w internecie" internette demektir.
+W NOUN | wiadomość | mesaj; haber | message; news | Wyślę ci wiadomość wieczorem. | Akşam sana mesaj atarım. | f:wiadomości | Çoğulu "wiadomości" aynı zamanda haber bülteni demektir.
+W NOUN | hasło | şifre, parola | password | Zapomniałem hasła do poczty. | E-posta şifremi unuttum. | n:hasła
+W NOUN | zdjęcie | fotoğraf | photo | Zrobiłem dużo zdjęć w Krakowie. | Krakow'da çok fotoğraf çektim. | n:zdjęcia | Fotoğraf çekmek "robić zdjęcia" olarak söylenir.
+W VERB | dzwonić | (telefonla) aramak; çalmak | to call; to ring | Dzwonię do mamy co niedzielę. | Her pazar annemi ararım. | ipf:zadzwonić:dzwonię,dzwonisz,dzwoni,dzwonimy,dzwonicie,dzwonią:dzwonił,dzwoniła:dzwoń | Aranan kişi "do" ile söylenir: dzwonić do kogoś.
+W VERB | pisać | yazmak | to write | Piszę e-mail do szefa. | Patrona e-posta yazıyorum. | ipf:napisać:piszę,piszesz,pisze,piszemy,piszecie,piszą:pisał,pisała:pisz
+E | Jakie jest hasło do Wi-Fi? | Wi-Fi şifresi ne? | What's the Wi-Fi password? | Przepraszam, jakie jest hasło do Wi-Fi? – Jest na paragonie. | Affedersiniz, Wi-Fi şifresi ne? – Fişin üstünde yazıyor.
+E | Zadzwonię później. | Sonra ararım. | I'll call later. | Jestem teraz w sklepie, zadzwonię później. | Şimdi marketteyim, sonra ararım.
+E | Halo? | Alo? | Hello? (on the phone) | Halo? Słyszysz mnie? | Alo? Beni duyuyor musun? | Telefonu açarken söylenir. Resmî ortamda telefon "Słucham?" diye de açılır.
+
+L 38 | SOCIAL_LIFE | Arkadaşlarla buluşma | meeting-friends
+W NOUN | przyjaciel | (yakın) arkadaş, dost | (close) friend | Mój najlepszy przyjaciel mieszka w Izmirze. | En yakın arkadaşım İzmir'de yaşıyor. | mp:przyjaciele | Kadın için "przyjaciółka" kullanılır. Daha az yakın arkadaşa "kolega" denir.
+W VERB | spotykać się | buluşmak, görüşmek | to meet up | Spotykamy się co piątek w kawiarni. | Her cuma kafede buluşuruz. | ipf:spotkać się:spotykam się,spotykasz się,spotyka się,spotykamy się,spotykacie się,spotykają się:spotykał się,spotykała się:spotykaj się
+W VERB | zapraszać | davet etmek | to invite | Zapraszam cię na kolację w sobotę. | Seni cumartesi akşam yemeğine davet ediyorum. | ipf:zaprosić:zapraszam,zapraszasz,zaprasza,zapraszamy,zapraszacie,zapraszają:zapraszał,zapraszała:zapraszaj
+W NOUN | impreza | parti, eğlence | party | Impreza u Marka była świetna. | Marek'teki parti harikaydı. | f:imprezy
+W NOUN | gość | misafir, konuk | guest | Dziś wieczorem mamy gości. | Bu akşam misafirimiz var. | mp:goście
+W NOUN | sąsiad | komşu | neighbour | Nasz sąsiad ma dużego psa. | Komşumuzun büyük bir köpeği var. | mp:sąsiedzi | Kadın komşu "sąsiadka"dır.
+W ADVERB | razem | birlikte | together | Pojedźmy razem na wakacje. | Tatile birlikte gidelim. | -
+E | Masz czas w sobotę? | Cumartesi vaktin var mı? | Are you free on Saturday? | Masz czas w sobotę? Może pójdziemy na kawę? | Cumartesi vaktin var mı? Belki kahve içmeye gideriz?
+E | Chętnie! | Memnuniyetle! Seve seve! | Gladly! | Pójdziesz z nami do kina? – Chętnie! | Bizimle sinemaya gelir misin? – Seve seve!
+E | Niestety nie mogę. | Maalesef gelemem. | Unfortunately I can't. | Dziękuję za zaproszenie, ale niestety nie mogę. | Davetin için teşekkürler ama maalesef gelemem.
+
+L 39 | SOCIAL_LIFE | Kutlamalar | celebrations
+W NOUN | urodziny | doğum günü | birthday | Jutro są moje urodziny. | Yarın benim doğum günüm. | pt: | Her zaman çoğuldur, bu yüzden fiil de çoğul olur: są moje urodziny.
+W NOUN | prezent | hediye | present | Co kupimy mu na prezent? | Ona hediye olarak ne alalım? | mi:prezenty
+W NOUN | święto | bayram; resmî tatil | holiday, festival | Trzeci maja to polskie święto narodowe. | Üç Mayıs Polonya'nın ulusal bayramıdır. | n:święta | Çoğulu "Święta" genellikle Noel veya Paskalya tatilini anlatır.
+W NOUN | wesele | düğün | wedding (party) | Na weselu tańczyliśmy do rana. | Düğünde sabaha kadar dans ettik. | n:wesela
+W NOUN | tort | pasta (doğum günü pastası) | layer cake | Mama upiekła tort czekoladowy. | Annem çikolatalı pasta yaptı. | mi:torty | Daha sade kek ve turtalara "ciasto" denir.
+W NOUN | kwiat | çiçek | flower | Kupiłem mamie kwiaty na imieniny. | Anneme isim günü için çiçek aldım. | mi:kwiaty | Polonya'da isim günü (imieniny) de doğum günü gibi kutlanır.
+W VERB | świętować | kutlamak | to celebrate | Jak świętujecie Nowy Rok w Turcji? | Türkiye'de yılbaşını nasıl kutluyorsunuz? | ipf::świętuję,świętujesz,świętuje,świętujemy,świętujecie,świętują:świętował,świętowała:świętuj
+E | Wszystkiego najlepszego! | Her şey gönlünce olsun! (kutlama) | All the best! | Wszystkiego najlepszego z okazji urodzin! | Doğum günün kutlu olsun! | Doğum günü, isim günü ve bayramlarda söylenen genel bir kutlama sözüdür.
+E | Sto lat! | Nice yıllara! | Happy birthday! (lit. a hundred years) | Dziś twoje urodziny? Sto lat! | Bugün doğum günün mü? Nice yıllara! | Doğum günlerinde söylenen geleneksel şarkının da adıdır.
+E | Wesołych Świąt! | Mutlu bayramlar! (Noel, Paskalya) | Merry Christmas! Happy Easter! | Wesołych Świąt i szczęśliwego Nowego Roku! | Mutlu Noeller ve mutlu yıllar!
+
+L 40 | TRAVEL | Tatil | holidays
+W NOUN | wakacje | tatil (yaz tatili) | holidays | Na wakacje jedziemy do Turcji. | Tatile Türkiye'ye gidiyoruz. | pt: | Her zaman çoğuldur. Çalışanların yıllık izni ise "urlop"tur.
+W NOUN | hotel | otel | hotel | Hotel jest tuż przy plaży. | Otel plajın hemen yanında. | mi:hotele
+W NOUN | morze | deniz | sea | Morze było dziś bardzo zimne. | Deniz bugün çok soğuktu. | n:morza | "nad morze" denize (tatile), "nad morzem" deniz kenarında demektir.
+W NOUN | góra | dağ | mountain | Zimą jeździmy w góry na narty. | Kışın kayak yapmak için dağlara gideriz. | f:góry
+W NOUN | plaża | plaj | beach | Cały dzień leżeliśmy na plaży. | Bütün gün plajda uzandık. | f:plaże
+W NOUN | walizka | bavul | suitcase | Moja walizka jest za ciężka. | Bavulum çok ağır. | f:walizki
+W NOUN | paszport | pasaport | passport | Nie zapomnij paszportu! | Pasaportunu unutma! | mi:paszporty
+W NOUN | podróż | yolculuk, seyahat | journey, trip | Podróż trwała dziesięć godzin. | Yolculuk on saat sürdü. | f:podróże
+E | Szczęśliwej podróży! | İyi yolculuklar! | Have a good trip! | Do zobaczenia za tydzień. Szczęśliwej podróży! | Bir hafta sonra görüşürüz. İyi yolculuklar!
+E | Mam rezerwację. | Rezervasyonum var. | I have a reservation. | Dzień dobry, mam rezerwację na nazwisko Demir. | İyi günler, Demir adına rezervasyonum var.
+E | Gdzie byłeś na wakacjach? | Tatilde neredeydin? | Where were you on holiday? | Gdzie byłeś na wakacjach? – W Grecji. | Tatilde neredeydin? – Yunanistan'da. | Bir kadına "Gdzie byłaś na wakacjach?" diye sorulur.
+
+L 41 | EVERYDAY_CONVERSATION | Soru kelimeleri | question-words
+W PRONOUN | co | ne | what | Co robisz wieczorem? | Akşam ne yapıyorsun? | -
+W PRONOUN | kto | kim | who | Kto dzisiaj gotuje obiad? | Bugün yemeği kim pişiriyor? | -
+W ADVERB | gdzie | nerede, nereye | where | Gdzie są moje okulary? | Gözlüğüm nerede? | - | Nereye gidildiğini sormak için "dokąd" da kullanılır.
+W ADVERB | kiedy | ne zaman | when | Kiedy wracasz z Turcji? | Türkiye'den ne zaman dönüyorsun? | -
+W ADVERB | dlaczego | neden, niçin | why | Dlaczego nie przyszedłeś na lekcję? | Neden derse gelmedin? | - | Cevap genellikle "bo" (çünkü) ile başlar.
+W ADVERB | jak | nasıl | how | Jak minął ci dzień? | Günün nasıl geçti? | -
+W PRONOUN | ile | ne kadar, kaç | how much, how many | Ile osób przyjdzie na imprezę? | Partiye kaç kişi gelecek? | -
+W PRONOUN | który | hangi, hangisi | which | Który autobus jedzie do centrum? | Hangi otobüs merkeze gidiyor? | - | Sıfat gibi çekilir: który, która, które.
+E | Kto to jest? | Bu kim? | Who is that? | Kto to jest na tym zdjęciu? – Mój dziadek. | Bu fotoğraftaki kim? – Dedem.
+E | Co to jest? | Bu ne? | What is this? | Co to jest? – To polski deser, sernik. | Bu ne? – Bir Polonya tatlısı, sernik.
+E | Dlaczego nie? | Neden olmasın? | Why not? | Pójdziemy jutro na basen? – Dlaczego nie? | Yarın havuza gidelim mi? – Neden olmasın?
+
+L 42 | EVERYDAY_CONVERSATION | Temel fiiller | basic-verbs
+W VERB | chcieć | istemek | to want | Chcę dobrze nauczyć się polskiego. | Lehçeyi iyi öğrenmek istiyorum. | ipf::chcę,chcesz,chce,chcemy,chcecie,chcą:chciał,chciała: | Kibarca bir şey isterken "chciałbym" (erkek) / "chciałabym" (kadın) kullanılır.
+W VERB | móc | -ebilmek | can, to be able to | Możesz mi pomóc? | Bana yardım edebilir misin? | ipf::mogę,możesz,może,możemy,możecie,mogą:mógł,mogła:
+W VERB | wiedzieć | bilmek (bilgi olarak) | to know (a fact) | Wiesz, gdzie jest Ania? | Ania'nın nerede olduğunu biliyor musun? | ipf::wiem,wiesz,wie,wiemy,wiecie,wiedzą:wiedział,wiedziała:wiedz | Bir kişiyi ya da yeri tanımak için "znać" kullanılır.
+W VERB | znać | tanımak; bilmek | to know (someone, something) | Znasz moją siostrę? | Kız kardeşimi tanıyor musun? | ipf::znam,znasz,zna,znamy,znacie,znają:znał,znała:
+W VERB | robić | yapmak | to do, to make | W sobotę robię zakupy. | Cumartesi alışveriş yaparım. | ipf:zrobić:robię,robisz,robi,robimy,robicie,robią:robił,robiła:rób
+W VERB | dawać | vermek | to give | Babcia zawsze daje nam słodycze. | Büyükannem bize hep tatlı verir. | ipf:dać:daję,dajesz,daje,dajemy,dajecie,dają:dawał,dawała:dawaj
+W VERB | widzieć | görmek | to see | Bez okularów nic nie widzę. | Gözlüksüz hiçbir şey göremiyorum. | ipf:zobaczyć:widzę,widzisz,widzi,widzimy,widzicie,widzą:widział,widziała:
+E | Nie wiem. | Bilmiyorum. | I don't know. | Gdzie jest dworzec? – Przepraszam, nie wiem. | Gar nerede? – Kusura bakmayın, bilmiyorum.
+E | Czy mogę? | İzin verir misiniz? | May I? | Czy mogę? – Proszę bardzo. | İzin verir misiniz? – Buyurun.
+E | Chciałbym kawę. | Bir kahve istiyorum. (kibar, erkek) | I'd like a coffee. | Dzień dobry, chciałbym kawę z mlekiem. | İyi günler, sütlü bir kahve istiyorum. | Kadınlar "Chciałabym kawę" der. "Chcę"den daha kibardır.

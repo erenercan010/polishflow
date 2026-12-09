@@ -1,0 +1,21 @@
+{
+  "code": "b2-32-finance",
+  "level": "B2",
+  "sequence": 32,
+  "topic": "MEDIA_SOCIETY",
+  "title": "Yatırım ve finans",
+  "items": [
+    {"code": "b2-gielda", "type": "WORD", "partOfSpeech": "NOUN", "polish": "giełda", "turkish": "borsa", "english": "stock exchange", "example": "Giełda w Warszawie jest największa w regionie.", "exampleTranslation": "Varşova borsası bölgedeki en büyük borsa.", "gender": "FEMININE", "plural": "giełdy"},
+    {"code": "b2-akcje", "type": "WORD", "partOfSpeech": "NOUN", "polish": "akcje", "turkish": "hisse senetleri", "english": "shares", "example": "Kurs akcji spadł o dziesięć procent.", "exampleTranslation": "Hisse fiyatı yüzde on düştü.", "gender": "PLURAL_ONLY"},
+    {"code": "b2-obligacje", "type": "WORD", "partOfSpeech": "NOUN", "polish": "obligacje", "turkish": "tahviller", "english": "bonds", "example": "Obligacje skarbowe są uważane za bezpieczne.", "exampleTranslation": "Devlet tahvilleri güvenli kabul edilir.", "gender": "PLURAL_ONLY"},
+    {"code": "b2-dywidenda", "type": "WORD", "partOfSpeech": "NOUN", "polish": "dywidenda", "turkish": "temettü", "english": "dividend", "example": "Spółka wypłaci dywidendę w czerwcu.", "exampleTranslation": "Şirket haziranda temettü dağıtacak.", "gender": "FEMININE", "plural": "dywidendy"},
+    {"code": "b2-ryzyko", "type": "WORD", "partOfSpeech": "NOUN", "polish": "ryzyko", "turkish": "risk", "english": "risk", "example": "Każda inwestycja wiąże się z ryzykiem.", "exampleTranslation": "Her yatırım risk içerir.", "gender": "NEUTER", "plural": "ryzyka"},
+    {"code": "b2-oprocentowanie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "oprocentowanie", "turkish": "faiz oranı", "english": "interest rate", "example": "Oprocentowanie lokaty wynosi pięć procent.", "exampleTranslation": "Mevduat faiz oranı yüzde beş.", "gender": "NEUTER", "plural": "oprocentowania"},
+    {"code": "b2-fundusz-inwestycyjny", "type": "WORD", "partOfSpeech": "NOUN", "polish": "fundusz inwestycyjny", "turkish": "yatırım fonu", "english": "investment fund", "example": "Część oszczędności trzyma w funduszu inwestycyjnym.", "exampleTranslation": "Birikimlerinin bir kısmını yatırım fonunda tutuyor.", "gender": "MASCULINE_INANIMATE", "plural": "fundusze inwestycyjne"},
+    {"code": "b2-spolka", "type": "WORD", "partOfSpeech": "NOUN", "polish": "spółka", "turkish": "şirket, ortaklık", "english": "company", "example": "Spółka weszła na giełdę w zeszłym roku.", "exampleTranslation": "Şirket geçen yıl halka arz edildi.", "gender": "FEMININE", "plural": "spółki"},
+    {"code": "b2-kapital", "type": "WORD", "partOfSpeech": "NOUN", "polish": "kapitał", "turkish": "sermaye", "english": "capital", "example": "Na start potrzebujemy kapitału.", "exampleTranslation": "Başlangıç için sermayeye ihtiyacımız var.", "gender": "MASCULINE_INANIMATE", "plural": "kapitały"},
+    {"code": "b2-nie-wkladac-wszystkich-jajek-do-jednego-koszyka", "type": "EXPRESSION", "polish": "Nie wkładać wszystkich jajek do jednego koszyka", "turkish": "bütün yumurtaları aynı sepete koymamak", "english": "not to put all one's eggs in one basket", "example": "W inwestowaniu nie wkłada się wszystkich jajek do jednego koszyka.", "exampleTranslation": "Yatırımda bütün yumurtalar aynı sepete konmaz."},
+    {"code": "b2-hossa-i-bessa", "type": "EXPRESSION", "polish": "Hossa i bessa", "turkish": "yükseliş ve düşüş piyasası", "english": "bull and bear market", "example": "Na giełdzie po hossie przychodzi bessa.", "exampleTranslation": "Borsada yükselişin ardından düşüş gelir."},
+    {"code": "b2-grac-na-gieldzie", "type": "EXPRESSION", "polish": "Grać na giełdzie", "turkish": "borsada işlem yapmak", "english": "to play the stock market", "example": "Mój wujek gra na giełdzie od lat.", "exampleTranslation": "Amcam yıllardır borsada işlem yapıyor."}
+  ]
+}

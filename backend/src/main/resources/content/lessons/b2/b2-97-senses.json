@@ -1,0 +1,21 @@
+{
+  "code": "b2-97-senses",
+  "level": "B2",
+  "sequence": 97,
+  "topic": "HEALTH",
+  "title": "Duyular ve algı",
+  "items": [
+    {"code": "b2-zmysl", "type": "WORD", "partOfSpeech": "NOUN", "polish": "zmysł", "turkish": "duyu", "english": "sense", "example": "Człowiek ma pięć zmysłów.", "exampleTranslation": "İnsanın beş duyusu vardır.", "gender": "MASCULINE_INANIMATE", "plural": "zmysły"},
+    {"code": "b2-dotyk", "type": "WORD", "partOfSpeech": "NOUN", "polish": "dotyk", "turkish": "dokunma, dokunuş", "english": "touch", "example": "Niewidomi czytają za pomocą dotyku.", "exampleTranslation": "Görme engelliler dokunarak okur.", "gender": "MASCULINE_INANIMATE"},
+    {"code": "b2-wech", "type": "WORD", "partOfSpeech": "NOUN", "polish": "węch", "turkish": "koku alma duyusu", "english": "sense of smell", "example": "Psy mają doskonały węch.", "exampleTranslation": "Köpeklerin koku alma duyusu mükemmeldir.", "gender": "MASCULINE_INANIMATE"},
+    {"code": "b2-postrzegac", "type": "WORD", "partOfSpeech": "VERB", "polish": "postrzegać", "turkish": "algılamak", "english": "to perceive", "example": "Każdy postrzega świat inaczej.", "exampleTranslation": "Herkes dünyayı farklı algılar.", "aspect": "IMPERFECTIVE", "aspectPair": "postrzec", "conjugation": {"tense": "PRESENT", "ja": "postrzegam", "ty": "postrzegasz", "onOna": "postrzega", "my": "postrzegamy", "wy": "postrzegacie", "oni": "postrzegają", "pastMasculine": "postrzegał", "pastFeminine": "postrzegała", "imperative": "postrzegaj"}},
+    {"code": "b2-bodziec", "type": "WORD", "partOfSpeech": "NOUN", "polish": "bodziec", "turkish": "uyarıcı", "english": "stimulus", "example": "Dziecko reaguje na bodźce dźwiękowe.", "exampleTranslation": "Bebek sesli uyarıcılara tepki veriyor.", "gender": "MASCULINE_INANIMATE", "plural": "bodźce"},
+    {"code": "b2-odczuwac", "type": "WORD", "partOfSpeech": "VERB", "polish": "odczuwać", "turkish": "hissetmek, duymak", "english": "to feel, to experience", "example": "Odczuwam ból w kolanie.", "exampleTranslation": "Dizimde ağrı hissediyorum.", "aspect": "IMPERFECTIVE", "aspectPair": "odczuć", "conjugation": {"tense": "PRESENT", "ja": "odczuwam", "ty": "odczuwasz", "onOna": "odczuwa", "my": "odczuwamy", "wy": "odczuwacie", "oni": "odczuwają", "pastMasculine": "odczuwał", "pastFeminine": "odczuwała", "imperative": "odczuwaj"}},
+    {"code": "b2-wrazliwosc", "type": "WORD", "partOfSpeech": "NOUN", "polish": "wrażliwość", "turkish": "hassasiyet, duyarlılık", "english": "sensitivity", "example": "Mam dużą wrażliwość na hałas.", "exampleTranslation": "Gürültüye karşı çok hassasım.", "gender": "FEMININE"},
+    {"code": "b2-percepcja", "type": "WORD", "partOfSpeech": "NOUN", "polish": "percepcja", "turkish": "algı", "english": "perception", "example": "Zmęczenie wpływa na percepcję.", "exampleTranslation": "Yorgunluk algıyı etkiler.", "gender": "FEMININE"},
+    {"code": "b2-zludzenie-optyczne", "type": "WORD", "partOfSpeech": "NOUN", "polish": "złudzenie optyczne", "turkish": "göz yanılması", "english": "optical illusion", "example": "To tylko złudzenie optyczne.", "exampleTranslation": "Bu sadece bir göz yanılması.", "gender": "NEUTER", "plural": "złudzenia optyczne"},
+    {"code": "b2-szosty-zmysl", "type": "EXPRESSION", "polish": "Szósty zmysł", "turkish": "altıncı his", "english": "sixth sense", "example": "Mam szósty zmysł do ludzi.", "exampleTranslation": "İnsanlar konusunda altıncı hissim var."},
+    {"code": "b2-na-pierwszy-rzut-oka", "type": "EXPRESSION", "polish": "Na pierwszy rzut oka", "turkish": "ilk bakışta", "english": "at first glance", "example": "Na pierwszy rzut oka wszystko wydawało się w porządku.", "exampleTranslation": "İlk bakışta her şey yolunda görünüyordu."},
+    {"code": "b2-nie-wierzyc-wlasnym-oczom", "type": "EXPRESSION", "polish": "Nie wierzyć własnym oczom", "turkish": "gözlerine inanamamak", "english": "not to believe one's eyes", "example": "Nie wierzyłem własnym oczom, kiedy go zobaczyłem.", "exampleTranslation": "Onu gördüğümde gözlerime inanamadım."}
+  ]
+}

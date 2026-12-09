@@ -1,0 +1,21 @@
+{
+  "code": "b2-28-medical-procedures",
+  "level": "B2",
+  "sequence": 28,
+  "topic": "HEALTH",
+  "title": "Tıbbi işlemler",
+  "items": [
+    {"code": "b2-zabieg", "type": "WORD", "partOfSpeech": "NOUN", "polish": "zabieg", "turkish": "tıbbi işlem, küçük ameliyat", "english": "procedure", "example": "Zabieg trwa tylko pół godziny.", "exampleTranslation": "İşlem sadece yarım saat sürüyor.", "gender": "MASCULINE_INANIMATE", "plural": "zabiegi"},
+    {"code": "b2-narkoza", "type": "WORD", "partOfSpeech": "NOUN", "polish": "narkoza", "turkish": "narkoz, genel anestezi", "english": "general anaesthetic", "example": "Operacja odbyła się pod narkozą.", "exampleTranslation": "Ameliyat genel anestezi altında yapıldı.", "gender": "FEMININE", "plural": "narkozy"},
+    {"code": "b2-blizna", "type": "WORD", "partOfSpeech": "NOUN", "polish": "blizna", "turkish": "yara izi", "english": "scar", "example": "Po operacji została mi blizna.", "exampleTranslation": "Ameliyattan sonra yara izim kaldı.", "gender": "FEMININE", "plural": "blizny"},
+    {"code": "b2-przeszczep", "type": "WORD", "partOfSpeech": "NOUN", "polish": "przeszczep", "turkish": "nakil", "english": "transplant", "example": "Czeka na przeszczep nerki.", "exampleTranslation": "Böbrek nakli bekliyor.", "gender": "MASCULINE_INANIMATE", "plural": "przeszczepy"},
+    {"code": "b2-dawca", "type": "WORD", "partOfSpeech": "NOUN", "polish": "dawca", "turkish": "bağışçı, verici", "english": "donor", "example": "Jestem zarejestrowanym dawcą szpiku.", "exampleTranslation": "Kayıtlı kemik iliği bağışçısıyım.", "gender": "MASCULINE_PERSONAL", "plural": "dawcy"},
+    {"code": "b2-przeswietlenie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "prześwietlenie", "turkish": "röntgen", "english": "X-ray", "example": "Prześwietlenie wykazało złamanie.", "exampleTranslation": "Röntgen kırık gösterdi.", "gender": "NEUTER", "plural": "prześwietlenia"},
+    {"code": "b2-rezonans-magnetyczny", "type": "WORD", "partOfSpeech": "NOUN", "polish": "rezonans magnetyczny", "turkish": "MR", "english": "MRI scan", "example": "Na rezonans magnetyczny czeka się miesiącami.", "exampleTranslation": "MR için aylarca bekleniyor.", "gender": "MASCULINE_INANIMATE", "plural": "rezonanse magnetyczne"},
+    {"code": "b2-szew", "type": "WORD", "partOfSpeech": "NOUN", "polish": "szew", "turkish": "dikiş", "english": "stitch", "example": "Szwy zdejmą mi za tydzień.", "exampleTranslation": "Dikişlerimi bir hafta sonra alacaklar.", "gender": "MASCULINE_INANIMATE", "plural": "szwy"},
+    {"code": "b2-powiklanie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "powikłanie", "turkish": "komplikasyon", "english": "complication", "example": "Po zabiegu wystąpiły powikłania.", "exampleTranslation": "İşlemden sonra komplikasyonlar ortaya çıktı.", "gender": "NEUTER", "plural": "powikłania"},
+    {"code": "b2-byc-na-czczo", "type": "EXPRESSION", "polish": "Być na czczo", "turkish": "aç olmak (tahlil öncesi)", "english": "to have fasted", "example": "Na badanie krwi trzeba przyjść na czczo.", "exampleTranslation": "Kan tahliline aç karnına gelmek gerekir."},
+    {"code": "b2-zgoda-na-zabieg", "type": "EXPRESSION", "polish": "Zgoda na zabieg", "turkish": "işlem için onam", "english": "consent to a procedure", "example": "Przed operacją podpisałem zgodę na zabieg.", "exampleTranslation": "Ameliyattan önce onam formunu imzaladım."},
+    {"code": "b2-wrocic-do-pelni-sil", "type": "EXPRESSION", "polish": "Wrócić do pełni sił", "turkish": "tamamen iyileşmek", "english": "to make a full recovery", "example": "Po pół roku wróciła do pełni sił.", "exampleTranslation": "Altı ay sonra tamamen iyileşti."}
+  ]
+}

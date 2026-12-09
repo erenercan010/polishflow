@@ -1,0 +1,19 @@
+{
+  "code": "a1-36-describing-people",
+  "level": "A1",
+  "sequence": 36,
+  "topic": "EMOTIONS",
+  "title": "İnsanları tanımlama",
+  "items": [
+    {"code": "a1-wysoki", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "wysoki", "turkish": "uzun (boylu); yüksek", "english": "tall; high", "pronunciation": "vısoki", "example": "Mój brat jest bardzo wysoki.", "exampleTranslation": "Ağabeyim çok uzun boylu."},
+    {"code": "a1-niski", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "niski", "turkish": "kısa (boylu); alçak", "english": "short; low", "pronunciation": "niski", "example": "Ona jest niska i ma krótkie włosy.", "exampleTranslation": "O kısa boylu ve kısa saçlı."},
+    {"code": "a1-mlody", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "młody", "turkish": "genç", "english": "young", "pronunciation": "mwodı", "example": "Nasz nauczyciel jest jeszcze młody.", "exampleTranslation": "Öğretmenimiz daha genç."},
+    {"code": "a1-stary", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "stary", "turkish": "yaşlı; eski", "english": "old", "pronunciation": "starı", "example": "Mieszkamy w starym bloku.", "exampleTranslation": "Eski bir apartmanda oturuyoruz.", "usageNote": "İnsan için \"yaşlı\", eşya için \"eski\" anlamına gelir."},
+    {"code": "a1-mily", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "miły", "turkish": "nazik, hoş", "english": "nice, kind", "pronunciation": "miwı", "example": "Twoja sąsiadka jest bardzo miła.", "exampleTranslation": "Komşun çok nazik."},
+    {"code": "a1-ladny", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "ładny", "turkish": "güzel, hoş", "english": "pretty, nice", "pronunciation": "wadnı", "example": "Masz ładny uśmiech.", "exampleTranslation": "Güzel bir gülüşün var."},
+    {"code": "a1-wlosy", "type": "WORD", "partOfSpeech": "NOUN", "polish": "włosy", "turkish": "saç", "english": "hair", "pronunciation": "vwosı", "example": "Ona ma długie, ciemne włosy.", "exampleTranslation": "Onun uzun, koyu renk saçları var.", "usageNote": "Saç anlamında çoğul kullanılır; tekil \"włos\" tek bir tel saçtır.", "gender": "PLURAL_ONLY"},
+    {"code": "a1-jak-on-wyglada", "type": "EXPRESSION", "polish": "Jak on wygląda?", "turkish": "O nasıl biri? (görünüş olarak)", "english": "What does he look like?", "pronunciation": "yak on vıglonda", "example": "Jak on wygląda? – Jest wysoki i ma brodę.", "exampleTranslation": "Görünüşü nasıl? – Uzun boylu ve sakallı."},
+    {"code": "a1-jest-bardzo-sympatyczny", "type": "EXPRESSION", "polish": "Jest bardzo sympatyczny.", "turkish": "Çok sempatik biri.", "english": "He's very likeable.", "pronunciation": "yest bardzo sımpatıçnı", "example": "Poznałem twojego kolegę, jest bardzo sympatyczny.", "exampleTranslation": "Arkadaşınla tanıştım, çok sempatik biri.", "usageNote": "Bir kadın için \"Jest bardzo sympatyczna\" denir."},
+    {"code": "a1-wygladasz-swietnie", "type": "EXPRESSION", "polish": "Wyglądasz świetnie!", "turkish": "Harika görünüyorsun!", "english": "You look great!", "pronunciation": "vıglondaş şfyetnye", "example": "Wyglądasz świetnie! Nowa fryzura?", "exampleTranslation": "Harika görünüyorsun! Yeni saç modeli mi?"}
+  ]
+}

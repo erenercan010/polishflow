@@ -1,0 +1,21 @@
+{
+  "code": "b1-55-ai-and-future",
+  "level": "B1",
+  "sequence": 55,
+  "topic": "TECHNOLOGY",
+  "title": "Yapay zekâ ve gelecek",
+  "items": [
+    {"code": "b1-sztuczna-inteligencja", "type": "WORD", "partOfSpeech": "NOUN", "polish": "sztuczna inteligencja", "turkish": "yapay zekâ", "english": "artificial intelligence", "example": "Sztuczna inteligencja zmienia rynek pracy.", "exampleTranslation": "Yapay zekâ iş piyasasını değiştiriyor.", "gender": "FEMININE"},
+    {"code": "b1-robot", "type": "WORD", "partOfSpeech": "NOUN", "polish": "robot", "turkish": "robot", "english": "robot", "example": "W fabryce pracują roboty.", "exampleTranslation": "Fabrikada robotlar çalışıyor.", "gender": "MASCULINE_INANIMATE", "plural": "roboty"},
+    {"code": "b1-automatyzacja", "type": "WORD", "partOfSpeech": "NOUN", "polish": "automatyzacja", "turkish": "otomasyon", "english": "automation", "example": "Automatyzacja zastąpi wiele zawodów.", "exampleTranslation": "Otomasyon birçok mesleğin yerini alacak.", "gender": "FEMININE"},
+    {"code": "b1-dane", "type": "WORD", "partOfSpeech": "NOUN", "polish": "dane", "turkish": "veri", "english": "data", "example": "Firma zbiera dane o klientach.", "exampleTranslation": "Şirket müşteriler hakkında veri topluyor.", "gender": "PLURAL_ONLY"},
+    {"code": "b1-algorytm", "type": "WORD", "partOfSpeech": "NOUN", "polish": "algorytm", "turkish": "algoritma", "english": "algorithm", "example": "Algorytm podpowiada mi filmy.", "exampleTranslation": "Algoritma bana film öneriyor.", "gender": "MASCULINE_INANIMATE", "plural": "algorytmy"},
+    {"code": "b1-innowacja", "type": "WORD", "partOfSpeech": "NOUN", "polish": "innowacja", "turkish": "yenilik, inovasyon", "english": "innovation", "example": "Ta firma stawia na innowacje.", "exampleTranslation": "Bu şirket yeniliğe önem veriyor.", "gender": "FEMININE", "plural": "innowacje"},
+    {"code": "b1-wynalazek", "type": "WORD", "partOfSpeech": "NOUN", "polish": "wynalazek", "turkish": "icat", "english": "invention", "example": "Internet to największy wynalazek naszych czasów.", "exampleTranslation": "İnternet çağımızın en büyük icadıdır.", "gender": "MASCULINE_INANIMATE", "plural": "wynalazki"},
+    {"code": "b1-cyfrowy", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "cyfrowy", "turkish": "dijital", "english": "digital", "example": "Żyjemy w świecie cyfrowym.", "exampleTranslation": "Dijital bir dünyada yaşıyoruz."},
+    {"code": "b1-przyszlosc", "type": "WORD", "partOfSpeech": "NOUN", "polish": "przyszłość", "turkish": "gelecek", "english": "future", "example": "Nikt nie wie, co przyniesie przyszłość.", "exampleTranslation": "Geleceğin ne getireceğini kimse bilmiyor.", "gender": "FEMININE"},
+    {"code": "b1-za-kilka-lat", "type": "EXPRESSION", "polish": "Za kilka lat", "turkish": "birkaç yıl içinde", "english": "in a few years", "example": "Za kilka lat samochody będą jeździć same.", "exampleTranslation": "Birkaç yıl içinde arabalar kendi kendine gidecek."},
+    {"code": "b1-isc-z-duchem-czasu", "type": "EXPRESSION", "polish": "Iść z duchem czasu", "turkish": "zamana ayak uydurmak", "english": "to keep up with the times", "example": "Firma musi iść z duchem czasu.", "exampleTranslation": "Şirket zamana ayak uydurmak zorunda."},
+    {"code": "b1-miec-obawy", "type": "EXPRESSION", "polish": "Mieć obawy", "turkish": "endişeleri olmak", "english": "to have concerns", "example": "Mam obawy, że stracę pracę przez AI.", "exampleTranslation": "Yapay zekâ yüzünden işimi kaybetmekten endişeliyim."}
+  ]
+}

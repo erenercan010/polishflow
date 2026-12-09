@@ -1,0 +1,21 @@
+{
+  "code": "b1-07-treatment",
+  "level": "B1",
+  "sequence": 7,
+  "topic": "HEALTH",
+  "title": "Hastalık ve tedavi",
+  "items": [
+    {"code": "b1-objaw", "type": "WORD", "partOfSpeech": "NOUN", "polish": "objaw", "turkish": "belirti", "english": "symptom", "example": "Jakie ma pan objawy?", "exampleTranslation": "Belirtileriniz neler?", "gender": "MASCULINE_INANIMATE", "plural": "objawy"},
+    {"code": "b1-leczenie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "leczenie", "turkish": "tedavi", "english": "treatment", "example": "Leczenie potrwa dwa tygodnie.", "exampleTranslation": "Tedavi iki hafta sürecek.", "gender": "NEUTER", "plural": "leczenia"},
+    {"code": "b1-zastrzyk", "type": "WORD", "partOfSpeech": "NOUN", "polish": "zastrzyk", "turkish": "iğne, enjeksiyon", "english": "injection", "example": "Pielęgniarka zrobiła mi zastrzyk.", "exampleTranslation": "Hemşire bana iğne yaptı.", "gender": "MASCULINE_INANIMATE", "plural": "zastrzyki"},
+    {"code": "b1-operacja", "type": "WORD", "partOfSpeech": "NOUN", "polish": "operacja", "turkish": "ameliyat; işlem", "english": "operation, surgery", "example": "Operacja przebiegła bez komplikacji.", "exampleTranslation": "Ameliyat sorunsuz geçti.", "gender": "FEMININE", "plural": "operacje"},
+    {"code": "b1-zapalenie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "zapalenie", "turkish": "iltihap", "english": "inflammation", "example": "Lekarz stwierdził zapalenie płuc.", "exampleTranslation": "Doktor zatürre teşhisi koydu.", "usageNote": "\"zapalenie płuc\" zatürre, \"zapalenie gardła\" boğaz iltihabıdır.", "gender": "NEUTER", "plural": "zapalenia"},
+    {"code": "b1-antybiotyk", "type": "WORD", "partOfSpeech": "NOUN", "polish": "antybiotyk", "turkish": "antibiyotik", "english": "antibiotic", "example": "Musisz brać antybiotyk przez tydzień.", "exampleTranslation": "Bir hafta antibiyotik kullanman gerekiyor.", "gender": "MASCULINE_INANIMATE", "plural": "antybiotyki"},
+    {"code": "b1-wyzdrowiec", "type": "WORD", "partOfSpeech": "VERB", "polish": "wyzdrowieć", "turkish": "iyileşmek", "english": "to recover", "example": "Mam nadzieję, że szybko wyzdrowiejesz.", "exampleTranslation": "Umarım çabuk iyileşirsin.", "aspect": "PERFECTIVE", "aspectPair": "zdrowieć", "conjugation": {"tense": "FUTURE", "ja": "wyzdrowieję", "ty": "wyzdrowiejesz", "onOna": "wyzdrowieje", "my": "wyzdrowiejemy", "wy": "wyzdrowiejecie", "oni": "wyzdrowieją", "pastMasculine": "wyzdrowiał", "pastFeminine": "wyzdrowiała", "imperative": "wyzdrowiej"}},
+    {"code": "b1-skierowanie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "skierowanie", "turkish": "sevk", "english": "referral", "example": "Do specjalisty potrzebne jest skierowanie.", "exampleTranslation": "Uzmana gitmek için sevk gerekli.", "gender": "NEUTER", "plural": "skierowania"},
+    {"code": "b1-specjalista", "type": "WORD", "partOfSpeech": "NOUN", "polish": "specjalista", "turkish": "uzman", "english": "specialist", "example": "Czekam pół roku na wizytę u specjalisty.", "exampleTranslation": "Uzman randevusu için altı ay bekliyorum.", "gender": "MASCULINE_PERSONAL", "plural": "specjaliści"},
+    {"code": "b1-szybkiego-powrotu-do-zdrowia", "type": "EXPRESSION", "polish": "Szybkiego powrotu do zdrowia!", "turkish": "Geçmiş olsun!", "english": "Get well soon!", "example": "Słyszałem, że jesteś chory. Szybkiego powrotu do zdrowia!", "exampleTranslation": "Hasta olduğunu duydum. Geçmiş olsun!"},
+    {"code": "b1-czuje-sie-juz-lepiej", "type": "EXPRESSION", "polish": "Czuję się już lepiej.", "turkish": "Artık daha iyi hissediyorum.", "english": "I feel better now.", "example": "Dziękuję, czuję się już lepiej.", "exampleTranslation": "Teşekkürler, artık daha iyi hissediyorum."},
+    {"code": "b1-mam-wysoka-goraczke", "type": "EXPRESSION", "polish": "Mam wysoką gorączkę.", "turkish": "Ateşim yüksek.", "english": "I have a high temperature.", "example": "Od wczoraj mam wysoką gorączkę i dreszcze.", "exampleTranslation": "Dünden beri ateşim yüksek ve titriyorum."}
+  ]
+}

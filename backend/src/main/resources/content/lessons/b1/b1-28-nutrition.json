@@ -1,0 +1,21 @@
+{
+  "code": "b1-28-nutrition",
+  "level": "B1",
+  "sequence": 28,
+  "topic": "FOOD",
+  "title": "Beslenme",
+  "items": [
+    {"code": "b1-bialko", "type": "WORD", "partOfSpeech": "NOUN", "polish": "białko", "turkish": "protein; yumurta akı", "english": "protein; egg white", "example": "Sportowcy potrzebują dużo białka.", "exampleTranslation": "Sporcuların çok proteine ihtiyacı var.", "gender": "NEUTER", "plural": "białka"},
+    {"code": "b1-tluszcz", "type": "WORD", "partOfSpeech": "NOUN", "polish": "tłuszcz", "turkish": "yağ (besin)", "english": "fat", "example": "Ta potrawa ma za dużo tłuszczu.", "exampleTranslation": "Bu yemekte çok fazla yağ var.", "gender": "MASCULINE_INANIMATE", "plural": "tłuszcze"},
+    {"code": "b1-weglowodany", "type": "WORD", "partOfSpeech": "NOUN", "polish": "węglowodany", "turkish": "karbonhidratlar", "english": "carbohydrates", "example": "Wieczorem unikam węglowodanów.", "exampleTranslation": "Akşamları karbonhidrattan kaçınıyorum.", "gender": "PLURAL_ONLY"},
+    {"code": "b1-kaloria", "type": "WORD", "partOfSpeech": "NOUN", "polish": "kaloria", "turkish": "kalori", "english": "calorie", "example": "Ile kalorii ma ten batonik?", "exampleTranslation": "Bu çikolatanın kaç kalorisi var?", "gender": "FEMININE", "plural": "kalorie"},
+    {"code": "b1-wegetarianski", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "wegetariański", "turkish": "vejetaryen", "english": "vegetarian", "example": "Czy macie danie wegetariańskie?", "exampleTranslation": "Vejetaryen yemeğiniz var mı?"},
+    {"code": "b1-weganski", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "wegański", "turkish": "vegan", "english": "vegan", "example": "W okolicy otworzono wegańską restaurację.", "exampleTranslation": "Civarda vegan bir restoran açıldı."},
+    {"code": "b1-pelnoziarnisty", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "pełnoziarnisty", "turkish": "tam tahıllı", "english": "wholegrain", "example": "Kupuję tylko pełnoziarnisty chleb.", "exampleTranslation": "Sadece tam tahıllı ekmek alıyorum."},
+    {"code": "b1-nietolerancja", "type": "WORD", "partOfSpeech": "NOUN", "polish": "nietolerancja", "turkish": "intolerans", "english": "intolerance", "example": "Mam nietolerancję laktozy.", "exampleTranslation": "Laktoz intoleransım var.", "gender": "FEMININE", "plural": "nietolerancje"},
+    {"code": "b1-bezglutenowy", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "bezglutenowy", "turkish": "glütensiz", "english": "gluten-free", "example": "Czy ten makaron jest bezglutenowy?", "exampleTranslation": "Bu makarna glütensiz mi?"},
+    {"code": "b1-nie-jem-miesa", "type": "EXPRESSION", "polish": "Nie jem mięsa.", "turkish": "Et yemiyorum.", "english": "I don't eat meat.", "example": "Dziękuję, nie jem mięsa, jestem wegetarianinem.", "exampleTranslation": "Teşekkürler, et yemiyorum, vejetaryenim."},
+    {"code": "b1-zdrowe-odzywianie", "type": "EXPRESSION", "polish": "Zdrowe odżywianie", "turkish": "sağlıklı beslenme", "english": "healthy eating", "example": "Zdrowe odżywianie to podstawa dobrego samopoczucia.", "exampleTranslation": "Sağlıklı beslenme iyi hissetmenin temelidir."},
+    {"code": "b1-na-czczo", "type": "EXPRESSION", "polish": "Na czczo", "turkish": "aç karnına", "english": "on an empty stomach", "example": "Te tabletki trzeba brać na czczo.", "exampleTranslation": "Bu tabletleri aç karnına almak gerekir."}
+  ]
+}

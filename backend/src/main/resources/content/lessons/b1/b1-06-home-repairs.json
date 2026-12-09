@@ -1,0 +1,21 @@
+{
+  "code": "b1-06-home-repairs",
+  "level": "B1",
+  "sequence": 6,
+  "topic": "HOUSING",
+  "title": "Evdeki arızalar",
+  "items": [
+    {"code": "b1-awaria", "type": "WORD", "partOfSpeech": "NOUN", "polish": "awaria", "turkish": "arıza", "english": "breakdown, failure", "example": "Z powodu awarii nie ma wody.", "exampleTranslation": "Arıza yüzünden su yok.", "gender": "FEMININE", "plural": "awarie"},
+    {"code": "b1-hydraulik", "type": "WORD", "partOfSpeech": "NOUN", "polish": "hydraulik", "turkish": "tesisatçı", "english": "plumber", "example": "Hydraulik przyjdzie jutro rano.", "exampleTranslation": "Tesisatçı yarın sabah gelecek.", "gender": "MASCULINE_PERSONAL", "plural": "hydraulicy"},
+    {"code": "b1-elektryk", "type": "WORD", "partOfSpeech": "NOUN", "polish": "elektryk", "turkish": "elektrikçi", "english": "electrician", "example": "Trzeba wezwać elektryka.", "exampleTranslation": "Elektrikçi çağırmak lazım.", "gender": "MASCULINE_PERSONAL", "plural": "elektrycy"},
+    {"code": "b1-cieknac", "type": "WORD", "partOfSpeech": "VERB", "polish": "cieknąć", "turkish": "damlamak, sızdırmak", "english": "to leak, to drip", "example": "Z kranu cieknie woda.", "exampleTranslation": "Musluktan su damlıyor.", "aspect": "IMPERFECTIVE", "conjugation": {"tense": "PRESENT", "ja": "cieknę", "ty": "ciekniesz", "onOna": "cieknie", "my": "ciekniemy", "wy": "ciekniecie", "oni": "ciekną", "pastMasculine": "ciekł", "pastFeminine": "ciekła"}},
+    {"code": "b1-usterka", "type": "WORD", "partOfSpeech": "NOUN", "polish": "usterka", "turkish": "arıza, kusur", "english": "fault, defect", "example": "Proszę zgłosić usterkę administratorowi.", "exampleTranslation": "Lütfen arızayı yöneticiye bildirin.", "gender": "FEMININE", "plural": "usterki"},
+    {"code": "b1-ogrzewanie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "ogrzewanie", "turkish": "ısıtma, kalorifer", "english": "heating", "example": "Ogrzewanie nie działa od wczoraj.", "exampleTranslation": "Kalorifer dünden beri çalışmıyor.", "gender": "NEUTER"},
+    {"code": "b1-administracja", "type": "WORD", "partOfSpeech": "NOUN", "polish": "administracja", "turkish": "(bina) yönetim; idare", "english": "building management; administration", "example": "Zadzwoń do administracji budynku.", "exampleTranslation": "Bina yönetimini ara.", "gender": "FEMININE", "plural": "administracje"},
+    {"code": "b1-gniazdko", "type": "WORD", "partOfSpeech": "NOUN", "polish": "gniazdko", "turkish": "priz", "english": "socket", "example": "Gniazdko w kuchni iskrzy.", "exampleTranslation": "Mutfaktaki priz kıvılcım çıkarıyor.", "gender": "NEUTER", "plural": "gniazdka"},
+    {"code": "b1-rura", "type": "WORD", "partOfSpeech": "NOUN", "polish": "rura", "turkish": "boru", "english": "pipe", "example": "W nocy pękła rura w łazience.", "exampleTranslation": "Gece banyoda boru patladı.", "gender": "FEMININE", "plural": "rury"},
+    {"code": "b1-cos-sie-zepsulo", "type": "EXPRESSION", "polish": "Coś się zepsuło.", "turkish": "Bir şey bozuldu.", "english": "Something has broken.", "example": "Coś się zepsuło w lodówce, w ogóle nie chłodzi.", "exampleTranslation": "Buzdolabında bir şey bozuldu, hiç soğutmuyor."},
+    {"code": "b1-sasiad-nas-zalal", "type": "EXPRESSION", "polish": "Sąsiad nas zalał.", "turkish": "Komşu evimizi su bastırdı.", "english": "The neighbour flooded our flat.", "example": "Sąsiad nas zalał, cały sufit jest mokry.", "exampleTranslation": "Üst komşu evimizi su bastırdı, bütün tavan ıslak."},
+    {"code": "b1-wywalilo-korki", "type": "EXPRESSION", "polish": "Wywaliło korki.", "turkish": "Sigortalar attı.", "english": "The fuses have blown.", "example": "Włączyłem czajnik i wywaliło korki.", "exampleTranslation": "Su ısıtıcısını açtım ve sigortalar attı.", "usageNote": "Günlük konuşma dilidir."}
+  ]
+}

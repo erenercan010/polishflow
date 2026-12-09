@@ -1,0 +1,21 @@
+{
+  "code": "b2-04-negotiations",
+  "level": "B2",
+  "sequence": 4,
+  "topic": "WORK",
+  "title": "Müzakereler",
+  "items": [
+    {"code": "b2-negocjacje", "type": "WORD", "partOfSpeech": "NOUN", "polish": "negocjacje", "turkish": "müzakereler", "english": "negotiations", "example": "Negocjacje trwały kilka tygodni.", "exampleTranslation": "Müzakereler birkaç hafta sürdü.", "gender": "PLURAL_ONLY"},
+    {"code": "b2-oferta", "type": "WORD", "partOfSpeech": "NOUN", "polish": "oferta", "turkish": "teklif", "english": "offer", "example": "Przyjęliśmy ofertę konkurencji.", "exampleTranslation": "Rakibin teklifini kabul ettik.", "gender": "FEMININE", "plural": "oferty"},
+    {"code": "b2-warunki", "type": "WORD", "partOfSpeech": "NOUN", "polish": "warunki", "turkish": "koşullar, şartlar", "english": "terms, conditions", "example": "Warunki umowy są dla nas niekorzystne.", "exampleTranslation": "Sözleşme şartları bizim için dezavantajlı.", "gender": "PLURAL_ONLY"},
+    {"code": "b2-ustepstwo", "type": "WORD", "partOfSpeech": "NOUN", "polish": "ustępstwo", "turkish": "taviz", "english": "concession", "example": "Obie strony musiały pójść na ustępstwa.", "exampleTranslation": "Her iki taraf da taviz vermek zorunda kaldı.", "gender": "NEUTER", "plural": "ustępstwa"},
+    {"code": "b2-porozumienie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "porozumienie", "turkish": "anlaşma, mutabakat", "english": "agreement", "example": "Wreszcie osiągnęliśmy porozumienie.", "exampleTranslation": "Sonunda anlaşmaya vardık.", "gender": "NEUTER", "plural": "porozumienia"},
+    {"code": "b2-kontrahent", "type": "WORD", "partOfSpeech": "NOUN", "polish": "kontrahent", "turkish": "iş ortağı, karşı taraf", "english": "business partner, contractor", "example": "Nasz kontrahent spóźnia się z płatnością.", "exampleTranslation": "İş ortağımız ödemeyi geciktiriyor.", "gender": "MASCULINE_PERSONAL", "plural": "kontrahenci"},
+    {"code": "b2-stawka", "type": "WORD", "partOfSpeech": "NOUN", "polish": "stawka", "turkish": "ücret tarifesi; bahis", "english": "rate; stake", "example": "Jaka jest pani stawka godzinowa?", "exampleTranslation": "Saatlik ücretiniz nedir?", "gender": "FEMININE", "plural": "stawki"},
+    {"code": "b2-przetarg", "type": "WORD", "partOfSpeech": "NOUN", "polish": "przetarg", "turkish": "ihale", "english": "tender", "example": "Firma wygrała przetarg na budowę mostu.", "exampleTranslation": "Şirket köprü inşaatı ihalesini kazandı.", "gender": "MASCULINE_INANIMATE", "plural": "przetargi"},
+    {"code": "b2-korzystny", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "korzystny", "turkish": "avantajlı, elverişli", "english": "favourable", "example": "To bardzo korzystna oferta.", "exampleTranslation": "Bu çok avantajlı bir teklif."},
+    {"code": "b2-dojsc-do-porozumienia", "type": "EXPRESSION", "polish": "Dojść do porozumienia", "turkish": "anlaşmaya varmak", "english": "to reach an agreement", "example": "Po długiej dyskusji doszliśmy do porozumienia.", "exampleTranslation": "Uzun bir tartışmadan sonra anlaşmaya vardık."},
+    {"code": "b2-to-nasza-ostateczna-oferta", "type": "EXPRESSION", "polish": "To nasza ostateczna oferta.", "turkish": "Bu son teklifimiz.", "english": "This is our final offer.", "example": "Niżej nie zejdziemy, to nasza ostateczna oferta.", "exampleTranslation": "Daha aşağı inmeyiz, bu son teklifimiz."},
+    {"code": "b2-grac-w-otwarte-karty", "type": "EXPRESSION", "polish": "Grać w otwarte karty", "turkish": "açık oynamak", "english": "to put one's cards on the table", "example": "Zagrajmy w otwarte karty: ile możecie zapłacić?", "exampleTranslation": "Açık oynayalım: ne kadar ödeyebilirsiniz?"}
+  ]
+}

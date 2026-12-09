@@ -1,0 +1,19 @@
+{
+  "code": "a1-32-at-work",
+  "level": "A1",
+  "sequence": 32,
+  "topic": "WORK",
+  "title": "İş yerinde",
+  "items": [
+    {"code": "a1-biuro", "type": "WORD", "partOfSpeech": "NOUN", "polish": "biuro", "turkish": "ofis, büro", "english": "office", "pronunciation": "byuro", "example": "Nasze biuro jest na piątym piętrze.", "exampleTranslation": "Ofisimiz beşinci katta.", "gender": "NEUTER", "plural": "biura"},
+    {"code": "a1-szef", "type": "WORD", "partOfSpeech": "NOUN", "polish": "szef", "turkish": "patron, şef", "english": "boss", "pronunciation": "şef", "example": "Mój szef jest dziś na urlopie.", "exampleTranslation": "Patronum bugün izinde.", "usageNote": "Kadın yönetici \"szefowa\"dır.", "gender": "MASCULINE_PERSONAL", "plural": "szefowie"},
+    {"code": "a1-kolega", "type": "WORD", "partOfSpeech": "NOUN", "polish": "kolega", "turkish": "arkadaş; iş arkadaşı", "english": "friend; colleague", "pronunciation": "kolega", "example": "Kolega z pracy zaprosił mnie na kawę.", "exampleTranslation": "İş arkadaşım beni kahveye davet etti.", "usageNote": "Kadın için \"koleżanka\" kullanılır. \"-a\" ile bittiği hâlde eril bir isimdir.", "gender": "MASCULINE_PERSONAL", "plural": "koledzy"},
+    {"code": "a1-komputer", "type": "WORD", "partOfSpeech": "NOUN", "polish": "komputer", "turkish": "bilgisayar", "english": "computer", "pronunciation": "komputer", "example": "Mój komputer jest bardzo wolny.", "exampleTranslation": "Bilgisayarım çok yavaş.", "gender": "MASCULINE_INANIMATE", "plural": "komputery"},
+    {"code": "a1-spotkanie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "spotkanie", "turkish": "toplantı; buluşma", "english": "meeting", "pronunciation": "spotkanye", "example": "Spotkanie zaczyna się o dziesiątej.", "exampleTranslation": "Toplantı saat onda başlıyor.", "gender": "NEUTER", "plural": "spotkania"},
+    {"code": "a1-firma", "type": "WORD", "partOfSpeech": "NOUN", "polish": "firma", "turkish": "şirket, firma", "english": "company", "pronunciation": "firma", "example": "Pracuję w małej firmie.", "exampleTranslation": "Küçük bir şirkette çalışıyorum.", "gender": "FEMININE", "plural": "firmy"},
+    {"code": "a1-przerwa", "type": "WORD", "partOfSpeech": "NOUN", "polish": "przerwa", "turkish": "mola, ara", "english": "break", "pronunciation": "pşerva", "example": "Mamy pół godziny przerwy na lunch.", "exampleTranslation": "Öğle yemeği için yarım saat molamız var.", "gender": "FEMININE", "plural": "przerwy"},
+    {"code": "a1-mam-duzo-pracy", "type": "EXPRESSION", "polish": "Mam dużo pracy.", "turkish": "Çok işim var.", "english": "I have a lot of work.", "pronunciation": "mam dujo pratsı", "example": "Nie mogę dziś wyjść, mam dużo pracy.", "exampleTranslation": "Bugün dışarı çıkamam, çok işim var."},
+    {"code": "a1-jestem-w-pracy", "type": "EXPRESSION", "polish": "Jestem w pracy.", "turkish": "İşteyim.", "english": "I'm at work.", "pronunciation": "yestem f pratsı", "example": "Zadzwonię później, teraz jestem w pracy.", "exampleTranslation": "Sonra ararım, şu an işteyim."},
+    {"code": "a1-do-zobaczenia-jutro", "type": "EXPRESSION", "polish": "Do zobaczenia jutro!", "turkish": "Yarın görüşürüz!", "english": "See you tomorrow!", "pronunciation": "do zobaçenya yutro", "example": "Kończę na dziś. Do zobaczenia jutro!", "exampleTranslation": "Bugünlük bu kadar. Yarın görüşürüz!", "usageNote": "Kısaca \"Do jutra!\" da denir."}
+  ]
+}

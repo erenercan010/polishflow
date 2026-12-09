@@ -1,0 +1,21 @@
+{
+  "code": "b2-44-entrepreneurship",
+  "level": "B2",
+  "sequence": 44,
+  "topic": "WORK",
+  "title": "Girişimcilik",
+  "items": [
+    {"code": "b2-startup", "type": "WORD", "partOfSpeech": "NOUN", "polish": "startup", "turkish": "girişim şirketi, start-up", "english": "start-up", "example": "Założyliśmy startup w branży medycznej.", "exampleTranslation": "Sağlık sektöründe bir girişim şirketi kurduk.", "gender": "MASCULINE_INANIMATE", "plural": "startupy"},
+    {"code": "b2-inwestor", "type": "WORD", "partOfSpeech": "NOUN", "polish": "inwestor", "turkish": "yatırımcı", "english": "investor", "example": "Szukamy inwestora dla naszego projektu.", "exampleTranslation": "Projemiz için yatırımcı arıyoruz.", "gender": "MASCULINE_PERSONAL", "plural": "inwestorzy"},
+    {"code": "b2-biznesplan", "type": "WORD", "partOfSpeech": "NOUN", "polish": "biznesplan", "turkish": "iş planı", "english": "business plan", "example": "Bank poprosił o szczegółowy biznesplan.", "exampleTranslation": "Banka ayrıntılı bir iş planı istedi.", "gender": "MASCULINE_INANIMATE", "plural": "biznesplany"},
+    {"code": "b2-rentownosc", "type": "WORD", "partOfSpeech": "NOUN", "polish": "rentowność", "turkish": "kârlılık", "english": "profitability", "example": "Rentowność firmy spadła.", "exampleTranslation": "Şirketin kârlılığı düştü.", "gender": "FEMININE"},
+    {"code": "b2-plynnosc-finansowa", "type": "WORD", "partOfSpeech": "NOUN", "polish": "płynność finansowa", "turkish": "finansal likidite", "english": "liquidity", "example": "Firma straciła płynność finansową.", "exampleTranslation": "Şirket finansal likiditesini kaybetti.", "gender": "FEMININE"},
+    {"code": "b2-przychod", "type": "WORD", "partOfSpeech": "NOUN", "polish": "przychód", "turkish": "gelir, hasılat", "english": "revenue", "example": "Przychody wzrosły o połowę.", "exampleTranslation": "Gelirler yarı yarıya arttı.", "gender": "MASCULINE_INANIMATE", "plural": "przychody"},
+    {"code": "b2-koszty-stale", "type": "WORD", "partOfSpeech": "NOUN", "polish": "koszty stałe", "turkish": "sabit giderler", "english": "fixed costs", "example": "Musimy obniżyć koszty stałe.", "exampleTranslation": "Sabit giderleri düşürmemiz gerekiyor.", "gender": "PLURAL_ONLY"},
+    {"code": "b2-franczyza", "type": "WORD", "partOfSpeech": "NOUN", "polish": "franczyza", "turkish": "franchise, bayilik", "english": "franchise", "example": "Otworzył kawiarnię w ramach franczyzy.", "exampleTranslation": "Franchise kapsamında bir kafe açtı.", "gender": "FEMININE", "plural": "franczyzy"},
+    {"code": "b2-upadlosc", "type": "WORD", "partOfSpeech": "NOUN", "polish": "upadłość", "turkish": "iflas", "english": "bankruptcy", "example": "Spółka ogłosiła upadłość.", "exampleTranslation": "Şirket iflasını açıkladı.", "gender": "FEMININE", "plural": "upadłości"},
+    {"code": "b2-rozkrecic-biznes", "type": "EXPRESSION", "polish": "Rozkręcić biznes", "turkish": "iş kurup büyütmek", "english": "to get a business off the ground", "example": "Rozkręcenie biznesu zajęło mi trzy lata.", "exampleTranslation": "İşi büyütmem üç yıl sürdü."},
+    {"code": "b2-wyjsc-na-zero", "type": "EXPRESSION", "polish": "Wyjść na zero", "turkish": "başa baş gelmek", "english": "to break even", "example": "W pierwszym roku ledwo wyszliśmy na zero.", "exampleTranslation": "İlk yıl ancak başa baş geldik."},
+    {"code": "b2-ryzyko-sie-oplacilo", "type": "EXPRESSION", "polish": "Ryzyko się opłaciło.", "turkish": "Risk almaya değdi.", "english": "The risk paid off.", "example": "Zainwestowałem wszystko i ryzyko się opłaciło.", "exampleTranslation": "Her şeyimi yatırdım ve risk almaya değdi."}
+  ]
+}

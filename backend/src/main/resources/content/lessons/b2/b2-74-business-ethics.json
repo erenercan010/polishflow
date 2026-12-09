@@ -1,0 +1,21 @@
+{
+  "code": "b2-74-business-ethics",
+  "level": "B2",
+  "sequence": 74,
+  "topic": "WORK",
+  "title": "İş etiği",
+  "items": [
+    {"code": "b2-korupcja", "type": "WORD", "partOfSpeech": "NOUN", "polish": "korupcja", "turkish": "yolsuzluk", "english": "corruption", "example": "Walka z korupcją to priorytet rządu.", "exampleTranslation": "Yolsuzlukla mücadele hükümetin önceliği.", "gender": "FEMININE"},
+    {"code": "b2-lapowka", "type": "WORD", "partOfSpeech": "NOUN", "polish": "łapówka", "turkish": "rüşvet", "english": "bribe", "example": "Urzędnik przyjął łapówkę.", "exampleTranslation": "Memur rüşvet aldı.", "gender": "FEMININE", "plural": "łapówki"},
+    {"code": "b2-konflikt-interesow", "type": "WORD", "partOfSpeech": "NOUN", "polish": "konflikt interesów", "turkish": "çıkar çatışması", "english": "conflict of interest", "example": "W tej sprawie zachodzi konflikt interesów.", "exampleTranslation": "Bu konuda çıkar çatışması var.", "gender": "MASCULINE_INANIMATE", "plural": "konflikty interesów"},
+    {"code": "b2-przejrzystosc", "type": "WORD", "partOfSpeech": "NOUN", "polish": "przejrzystość", "turkish": "şeffaflık", "english": "transparency", "example": "Klienci oczekują przejrzystości.", "exampleTranslation": "Müşteriler şeffaflık bekliyor.", "gender": "FEMININE"},
+    {"code": "b2-sygnalista", "type": "WORD", "partOfSpeech": "NOUN", "polish": "sygnalista", "turkish": "muhbir (kurum içi)", "english": "whistle-blower", "example": "Sygnalista ujawnił nieprawidłowości w firmie.", "exampleTranslation": "Muhbir şirketteki usulsüzlükleri ortaya çıkardı.", "gender": "MASCULINE_PERSONAL", "plural": "sygnaliści"},
+    {"code": "b2-naduzycie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "nadużycie", "turkish": "suiistimal", "english": "abuse, misuse", "example": "Doszło do nadużycia władzy.", "exampleTranslation": "Görevi kötüye kullanma yaşandı.", "gender": "NEUTER", "plural": "nadużycia"},
+    {"code": "b2-etyka-zawodowa", "type": "WORD", "partOfSpeech": "NOUN", "polish": "etyka zawodowa", "turkish": "meslek etiği", "english": "professional ethics", "example": "Lekarza obowiązuje etyka zawodowa.", "exampleTranslation": "Doktor meslek etiğine bağlıdır.", "gender": "FEMININE"},
+    {"code": "b2-defraudacja", "type": "WORD", "partOfSpeech": "NOUN", "polish": "defraudacja", "turkish": "zimmete para geçirme", "english": "embezzlement", "example": "Księgowa została oskarżona o defraudację.", "exampleTranslation": "Muhasebeci zimmete para geçirmekle suçlandı.", "gender": "FEMININE", "plural": "defraudacje"},
+    {"code": "b2-nieprawidlowosc", "type": "WORD", "partOfSpeech": "NOUN", "polish": "nieprawidłowość", "turkish": "usulsüzlük", "english": "irregularity", "example": "Kontrola wykazała nieprawidłowości.", "exampleTranslation": "Denetim usulsüzlükler ortaya çıkardı.", "gender": "FEMININE", "plural": "nieprawidłowości"},
+    {"code": "b2-spoleczna-odpowiedzialnosc-biznesu", "type": "EXPRESSION", "polish": "Społeczna odpowiedzialność biznesu", "turkish": "kurumsal sosyal sorumluluk", "english": "corporate social responsibility", "example": "Firma inwestuje w społeczną odpowiedzialność biznesu.", "exampleTranslation": "Şirket kurumsal sosyal sorumluluğa yatırım yapıyor."},
+    {"code": "b2-zalatwic-cos-po-znajomosci", "type": "EXPRESSION", "polish": "Załatwić coś po znajomości", "turkish": "bir işi torpille halletmek", "english": "to pull strings", "example": "W tym kraju wszystko załatwia się po znajomości.", "exampleTranslation": "Bu ülkede her iş torpille halledilir."},
+    {"code": "b2-miec-czyste-rece", "type": "EXPRESSION", "polish": "Mieć czyste ręce", "turkish": "elleri temiz olmak", "english": "to have clean hands", "example": "Prezes twierdzi, że ma czyste ręce.", "exampleTranslation": "Genel müdür ellerinin temiz olduğunu iddia ediyor."}
+  ]
+}

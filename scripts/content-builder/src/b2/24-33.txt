@@ -1,0 +1,139 @@
+L 24 | MEDIA_SOCIETY | Göç ve toplum | migration
+W NOUN | migracja | göç | migration | Migracja zmienia strukturę społeczeństwa. | Göç toplumun yapısını değiştiriyor. | f:migracje
+W NOUN | uchodźca | mülteci | refugee | Polska przyjęła miliony uchodźców z Ukrainy. | Polonya Ukrayna'dan milyonlarca mülteci kabul etti. | mp:uchodźcy
+W NOUN | azyl | sığınma | asylum | Złożył wniosek o azyl. | Sığınma başvurusunda bulundu. | mi:azyle
+W NOUN | ksenofobia | yabancı düşmanlığı | xenophobia | Ksenofobia rośnie w czasach kryzysu. | Kriz dönemlerinde yabancı düşmanlığı artar. | f:
+W NOUN | dyskryminacja | ayrımcılık | discrimination | Dyskryminacja w pracy jest zakazana. | İşyerinde ayrımcılık yasaktır. | f:
+W NOUN | wielokulturowość | çok kültürlülük | multiculturalism | Wielokulturowość wzbogaca miasto. | Çok kültürlülük şehri zenginleştiriyor. | f:
+W NOUN | asymilacja | asimilasyon | assimilation | Asymilacja drugiego pokolenia przebiega szybciej. | İkinci kuşağın asimilasyonu daha hızlı gerçekleşiyor. | f:
+W NOUN | pochodzenie | köken | origin, descent | Jest z pochodzenia Wietnamką. | Kökeni Vietnamlı. | n:
+W NOUN | tożsamość | kimlik | identity | Szuka swojej tożsamości między dwiema kulturami. | İki kültür arasında kimliğini arıyor. | f:tożsamości
+E | Drenaż mózgów | beyin göçü | brain drain | Drenaż mózgów to problem wielu krajów. | Beyin göçü birçok ülkenin sorunu.
+E | Za chlebem | ekmek parası için (göç) | in search of work | Wielu Polaków wyjechało za chlebem do Anglii. | Birçok Polonyalı ekmek parası için İngiltere'ye gitti.
+E | Czuć się obco | kendini yabancı hissetmek | to feel like an outsider | Na początku czułem się tu obco. | Başta burada kendimi yabancı hissettim.
+
+L 25 | WORK | İş hukuku | labour-law
+W NOUN | kodeks pracy | iş kanunu | Labour Code | Kodeks pracy reguluje czas pracy. | İş kanunu çalışma süresini düzenler. | mi:kodeksy pracy
+W NOUN | urlop macierzyński | doğum izni | maternity leave | Jestem na urlopie macierzyńskim. | Doğum iznindeyim. | mi:urlopy macierzyńskie
+W NOUN | świadectwo pracy | çalışma belgesi | certificate of employment | Po zwolnieniu dostałem świadectwo pracy. | İşten ayrıldıktan sonra çalışma belgemi aldım. | n:świadectwa pracy
+W NOUN | urlop wychowawczy | çocuk bakım izni | parental leave | Po macierzyńskim wzięła urlop wychowawczy. | Doğum izninden sonra çocuk bakım izni aldı. | mi:urlopy wychowawcze
+W NOUN | umowa na czas określony | belirli süreli sözleşme | fixed-term contract | Mam umowę na czas określony do grudnia. | Aralık ayına kadar belirli süreli sözleşmem var. | f:umowy na czas określony
+W NOUN | zwolnienie dyscyplinarne | disiplin nedeniyle işten çıkarma | dismissal for misconduct | Za kradzież grozi zwolnienie dyscyplinarne. | Hırsızlığın cezası disiplin nedeniyle işten çıkarmadır. | n:zwolnienia dyscyplinarne
+W NOUN | inspekcja pracy | iş müfettişliği | labour inspectorate | Zgłosiłem sprawę do inspekcji pracy. | Durumu iş müfettişliğine bildirdim. | f:
+W NOUN | składka | prim; aidat | contribution | Pracodawca odprowadza składki emerytalne. | İşveren emeklilik primlerini yatırıyor. | f:składki
+W NOUN | wynagrodzenie minimalne | asgari ücret | minimum wage | Wynagrodzenie minimalne wzrosło od stycznia. | Asgari ücret ocaktan itibaren arttı. | n:
+E | Na pełen etat | tam zamanlı | full-time | Pracuję na pełen etat od pięciu lat. | Beş yıldır tam zamanlı çalışıyorum.
+E | Umowa śmieciowa | güvencesiz sözleşme | junk contract | Młodzi ludzie często pracują na umowach śmieciowych. | Gençler sıklıkla güvencesiz sözleşmelerle çalışıyor. | Sosyal güvencesi zayıf sözleşmeler için kullanılan eleştirel bir ifadedir.
+E | Ze skutkiem natychmiastowym | derhal geçerli olmak üzere | with immediate effect | Został zwolniony ze skutkiem natychmiastowym. | Derhal geçerli olmak üzere işten çıkarıldı.
+
+L 26 | TECHNOLOGY | Dijital toplum | digital-society
+W NOUN | cyfryzacja | dijitalleşme | digitalisation | Cyfryzacja urzędów ułatwia życie. | Dairelerin dijitalleşmesi hayatı kolaylaştırıyor. | f:
+W NOUN | profil zaufany | e-devlet kimliği (Polonya) | trusted profile (e-ID) | Wniosek podpisałem profilem zaufanym. | Başvuruyu e-devlet kimliğimle imzaladım. | mi:profile zaufane
+W NOUN | inwigilacja | gözetim, fişleme | surveillance | Obywatele boją się inwigilacji. | Vatandaşlar gözetlenmekten korkuyor. | f:
+W NOUN | wykluczenie cyfrowe | dijital dışlanma | digital exclusion | Wielu seniorów dotyka wykluczenie cyfrowe. | Birçok yaşlı dijital dışlanma yaşıyor. | n:
+W NOUN | regulacja | düzenleme | regulation | Unia przygotowuje regulacje dotyczące AI. | AB yapay zekâyla ilgili düzenlemeler hazırlıyor. | f:regulacje
+W NOUN | dezinformator | dezenformasyon yayan kişi | spreader of disinformation | Platformy blokują konta dezinformatorów. | Platformlar dezenformasyon yayanların hesaplarını engelliyor. | mp:dezinformatorzy
+W ADJECTIVE | anonimowy | anonim | anonymous | W sieci nikt nie jest naprawdę anonimowy. | İnternette kimse gerçekten anonim değildir. | -
+W NOUN | ślad cyfrowy | dijital ayak izi | digital footprint | Każdy z nas zostawia ślad cyfrowy. | Her birimiz dijital ayak izi bırakıyoruz. | mi:ślady cyfrowe
+W NOUN | e-administracja | e-devlet | e-government | E-administracja w Polsce działa coraz lepiej. | Polonya'da e-devlet giderek daha iyi çalışıyor. | f:
+E | Załatwić sprawę online | işi internetten halletmek | to deal with something online | Dziś większość spraw załatwisz online. | Bugün işlerin çoğunu internetten halledebilirsin.
+E | Higiena cyfrowa | dijital hijyen | digital hygiene | Higiena cyfrowa to m.in. odpoczynek od ekranu. | Dijital hijyen, diğer şeylerin yanı sıra ekrandan uzak durmaktır.
+E | Być non stop online | sürekli çevrimiçi olmak | to be online all the time | Nastolatki są non stop online. | Ergenler sürekli çevrimiçi.
+
+L 27 | EMOTIONS | Karakter özellikleri | character-traits
+W ADJECTIVE | bezczelny | küstah | cheeky, insolent | Ten chłopak jest bezczelny wobec nauczycieli. | Bu çocuk öğretmenlere karşı küstah. | -
+W ADJECTIVE | wyrozumiały | anlayışlı | understanding | Szef był wyrozumiały, kiedy chorowało mi dziecko. | Çocuğum hastayken patron anlayışlı davrandı. | -
+W ADJECTIVE | małostkowy | küçük hesaplar peşinde, dar kafalı | petty | Nie bądź małostkowy, to tylko dwa złote. | Küçük hesap yapma, sadece iki zloti. | -
+W ADJECTIVE | porywczy | fevri, çabuk parlayan | hot-tempered | Jest porywczy, ale szybko się uspokaja. | Çabuk parlar ama çabuk da sakinleşir. | -
+W ADJECTIVE | zrównoważony | dengeli | balanced, level-headed | To spokojny i zrównoważony człowiek. | Sakin ve dengeli bir insandır. | -
+W ADJECTIVE | roztrzepany | dalgın, dağınık | scatterbrained | Jestem roztrzepana, ciągle coś gubię. | Dalgın biriyim, sürekli bir şey kaybediyorum. | -
+W ADJECTIVE | skrupulatny | titiz | meticulous | Księgowa jest bardzo skrupulatna. | Muhasebeci çok titiz. | -
+W ADJECTIVE | przebiegły | kurnaz | cunning | Lis w bajkach jest zawsze przebiegły. | Masallarda tilki hep kurnazdır. | -
+W ADJECTIVE | naiwny | saf | naive | Byłem naiwny, że mu uwierzyłem. | Ona inanmakla saflık ettim. | -
+E | Mieć tupet | yüzsüzlük etmek | to have a nerve | Ale ma tupet, żeby prosić o kolejną pożyczkę! | Bir borç daha istemeye yüzü var, ne yüzsüzlük!
+E | Mieć gołębie serce | yufka yürekli olmak | to be soft-hearted | Babcia ma gołębie serce, nikomu nie odmówi. | Büyükannem yufka yüreklidir, kimseyi geri çevirmez.
+E | Być w gorącej wodzie kąpanym | aceleci olmak | to be hot-headed | On jest w gorącej wodzie kąpany, nie umie czekać. | O çok aceleci, beklemeyi bilmez.
+
+L 28 | HEALTH | Tıbbi işlemler | medical-procedures
+W NOUN | zabieg | tıbbi işlem, küçük ameliyat | procedure | Zabieg trwa tylko pół godziny. | İşlem sadece yarım saat sürüyor. | mi:zabiegi
+W NOUN | narkoza | narkoz, genel anestezi | general anaesthetic | Operacja odbyła się pod narkozą. | Ameliyat genel anestezi altında yapıldı. | f:narkozy
+W NOUN | blizna | yara izi | scar | Po operacji została mi blizna. | Ameliyattan sonra yara izim kaldı. | f:blizny
+W NOUN | przeszczep | nakil | transplant | Czeka na przeszczep nerki. | Böbrek nakli bekliyor. | mi:przeszczepy
+W NOUN | dawca | bağışçı, verici | donor | Jestem zarejestrowanym dawcą szpiku. | Kayıtlı kemik iliği bağışçısıyım. | mp:dawcy
+W NOUN | prześwietlenie | röntgen | X-ray | Prześwietlenie wykazało złamanie. | Röntgen kırık gösterdi. | n:prześwietlenia
+W NOUN | rezonans magnetyczny | MR | MRI scan | Na rezonans magnetyczny czeka się miesiącami. | MR için aylarca bekleniyor. | mi:rezonanse magnetyczne
+W NOUN | szew | dikiş | stitch | Szwy zdejmą mi za tydzień. | Dikişlerimi bir hafta sonra alacaklar. | mi:szwy
+W NOUN | powikłanie | komplikasyon | complication | Po zabiegu wystąpiły powikłania. | İşlemden sonra komplikasyonlar ortaya çıktı. | n:powikłania
+E | Być na czczo | aç olmak (tahlil öncesi) | to have fasted | Na badanie krwi trzeba przyjść na czczo. | Kan tahliline aç karnına gelmek gerekir.
+E | Zgoda na zabieg | işlem için onam | consent to a procedure | Przed operacją podpisałem zgodę na zabieg. | Ameliyattan önce onam formunu imzaladım.
+E | Wrócić do pełni sił | tamamen iyileşmek | to make a full recovery | Po pół roku wróciła do pełni sił. | Altı ay sonra tamamen iyileşti.
+
+L 29 | MEDIA_SOCIETY | Protesto ve sivil toplum | civil-society
+W NOUN | protest | protesto | protest | Przed Sejmem odbył się protest. | Meclisin önünde bir protesto düzenlendi. | mi:protesty
+W NOUN | demonstracja | gösteri; tanıtım | demonstration | Na demonstrację przyszło sto tysięcy osób. | Gösteriye yüz bin kişi geldi. | f:demonstracje
+W NOUN | petycja | dilekçe, imza kampanyası | petition | Podpisałem petycję w obronie lasu. | Ormanı korumak için imza kampanyasını imzaladım. | f:petycje
+W NOUN | sprzeciw | itiraz, karşı çıkma | objection, opposition | Mieszkańcy wyrazili sprzeciw wobec budowy. | Sakinler inşaata karşı çıktı. | mi:sprzeciwy
+W NOUN | postulat | talep | demand | Związkowcy przedstawili swoje postulaty. | Sendikacılar taleplerini sundu. | mi:postulaty
+W NOUN | aktywista | aktivist | activist | Aktywiści przykuli się do drzew. | Aktivistler kendilerini ağaçlara zincirledi. | mp:aktywiści
+W NOUN | referendum | referandum | referendum | W referendum Polacy zdecydowali o wejściu do Unii. | Polonyalılar referandumda AB'ye girmeye karar verdi. | n:referenda | Tekilde çekimde değişmez.
+W NOUN | społeczeństwo obywatelskie | sivil toplum | civil society | Silne społeczeństwo obywatelskie to podstawa demokracji. | Güçlü bir sivil toplum demokrasinin temelidir. | n:
+W NOUN | organizacja pozarządowa | sivil toplum kuruluşu | NGO | Pracuję w organizacji pozarządowej. | Bir sivil toplum kuruluşunda çalışıyorum. | f:organizacje pozarządowe
+E | Wyjść na ulice | sokaklara dökülmek | to take to the streets | Tysiące ludzi wyszły na ulice. | Binlerce kişi sokaklara döküldü.
+E | Zabrać głos | söz almak | to take the floor | Na zebraniu zabrała głos przedstawicielka mieszkańców. | Toplantıda sakinlerin temsilcisi söz aldı.
+E | Inicjatywa oddolna | taban girişimi | grassroots initiative | Ogród społeczny to inicjatywa oddolna mieszkańców. | Toplum bahçesi, sakinlerin taban girişimi.
+
+L 30 | HOUSING | Şehir planlaması | urban-planning
+W NOUN | urbanistyka | şehircilik | urban planning | Studiuje architekturę i urbanistykę. | Mimarlık ve şehircilik okuyor. | f:
+W NOUN | zabudowa | yapılaşma | development, buildings | Gęsta zabudowa zabiera tereny zielone. | Yoğun yapılaşma yeşil alanları yok ediyor. | f:zabudowy
+W NOUN | rewitalizacja | kentsel yenileme | regeneration | Rewitalizacja dzielnicy trwała dziesięć lat. | Semtin kentsel yenilemesi on yıl sürdü. | f:rewitalizacje
+W NOUN | gentryfikacja | soylulaştırma | gentrification | Gentryfikacja wypycha starych mieszkańców. | Soylulaştırma eski sakinleri dışarı itiyor. | f:
+W NOUN | teren zielony | yeşil alan | green area | Miasto potrzebuje więcej terenów zielonych. | Şehrin daha fazla yeşil alana ihtiyacı var. | mi:tereny zielone
+W NOUN | ścieżka rowerowa | bisiklet yolu | cycle path | Wzdłuż rzeki powstała nowa ścieżka rowerowa. | Nehir boyunca yeni bir bisiklet yolu yapıldı. | f:ścieżki rowerowe
+W NOUN | pustostan | boş bina/daire | vacant property | W centrum stoi wiele pustostanów. | Merkezde birçok boş bina var. | mi:pustostany
+W NOUN | kamienica | eski apartman (tarihî) | tenement house | Mieszkamy w przedwojennej kamienicy. | Savaş öncesinden kalma eski bir apartmanda oturuyoruz. | f:kamienice
+W NOUN | samorząd | yerel yönetim | local government | Samorząd sfinansował budowę parku. | Yerel yönetim parkın yapımını finanse etti. | mi:samorządy
+E | Plan zagospodarowania przestrzennego | imar planı | zoning plan | Według planu zagospodarowania przestrzennego tu ma być park. | İmar planına göre burada park olacak.
+E | Betonoza | betonlaşma | concretisation | Mieszkańcy protestują przeciwko betonozie rynków. | Sakinler meydanların betonlaşmasına karşı protesto ediyor. | Meydanların ağaçsız beton alanlara dönüştürülmesini eleştiren güncel bir sözcüktür.
+E | Miasto piętnastominutowe | on beş dakikalık şehir | fifteen-minute city | Idea miasta piętnastominutowego zyskuje popularność. | On beş dakikalık şehir fikri popülerlik kazanıyor.
+
+L 31 | EVERYDAY_CONVERSATION | Kibar ve temkinli ifadeler | hedging
+W ADVERB | prawdopodobnie | muhtemelen | probably | Prawdopodobnie spóźnię się kwadrans. | Muhtemelen çeyrek saat gecikeceğim. | -
+W ADVERB | rzekomo | iddiaya göre | allegedly | Rzekomo wiedział o wszystkim. | İddiaya göre her şeyden haberi varmış. | -
+W ADVERB | poniekąd | bir bakıma | in a way | Poniekąd masz rację. | Bir bakıma haklısın. | -
+W ADVERB | bynajmniej | hiç de (değil) | by no means | Nie jestem bynajmniej przeciwny. | Hiç de karşı değilim. | - | Yaygın bir hatayla "en azından" anlamında kullanılır; doğru anlamı "hiç de"dir.
+W OTHER | owszem | evet, elbette (resmî) | indeed, yes | Czy pan to podpisał? – Owszem. | Bunu siz mi imzaladınız? – Evet, öyle. | -
+W ADVERB | skądinąd | aslında, öte yandan | incidentally, otherwise | To skądinąd bardzo miły człowiek. | Aslında çok iyi bir insandır. | -
+W ADVERB | ewidentnie | açıkça | evidently | Ewidentnie ktoś tu popełnił błąd. | Açıkça burada biri hata yapmış. | -
+W ADVERB | stosunkowo | nispeten | relatively | Mieszkanie jest stosunkowo tanie. | Daire nispeten ucuz. | -
+W ADVERB | zasadniczo | esasen | basically, in principle | Zasadniczo się zgadzam, ale mam jedną uwagę. | Esasen katılıyorum ama bir notum var. | -
+E | Jeśli mogę coś dodać | bir şey ekleyebilirsem | if I may add something | Jeśli mogę coś dodać, warto też pomyśleć o kosztach. | Bir şey ekleyebilirsem, maliyetleri de düşünmekte fayda var.
+E | Nie chcę się wtrącać, ale… | Karışmak istemem ama… | I don't want to interfere, but… | Nie chcę się wtrącać, ale to chyba zły pomysł. | Karışmak istemem ama bu galiba kötü bir fikir.
+E | O ile się nie mylę | yanılmıyorsam | if I'm not mistaken | O ile się nie mylę, spotkanie jest jutro. | Yanılmıyorsam toplantı yarın.
+
+L 32 | MEDIA_SOCIETY | Yatırım ve finans | finance
+W NOUN | giełda | borsa | stock exchange | Giełda w Warszawie jest największa w regionie. | Varşova borsası bölgedeki en büyük borsa. | f:giełdy
+W NOUN | akcje | hisse senetleri | shares | Kurs akcji spadł o dziesięć procent. | Hisse fiyatı yüzde on düştü. | pt:
+W NOUN | obligacje | tahviller | bonds | Obligacje skarbowe są uważane za bezpieczne. | Devlet tahvilleri güvenli kabul edilir. | pt:
+W NOUN | dywidenda | temettü | dividend | Spółka wypłaci dywidendę w czerwcu. | Şirket haziranda temettü dağıtacak. | f:dywidendy
+W NOUN | ryzyko | risk | risk | Każda inwestycja wiąże się z ryzykiem. | Her yatırım risk içerir. | n:ryzyka
+W NOUN | oprocentowanie | faiz oranı | interest rate | Oprocentowanie lokaty wynosi pięć procent. | Mevduat faiz oranı yüzde beş. | n:oprocentowania
+W NOUN | fundusz inwestycyjny | yatırım fonu | investment fund | Część oszczędności trzyma w funduszu inwestycyjnym. | Birikimlerinin bir kısmını yatırım fonunda tutuyor. | mi:fundusze inwestycyjne
+W NOUN | spółka | şirket, ortaklık | company | Spółka weszła na giełdę w zeszłym roku. | Şirket geçen yıl halka arz edildi. | f:spółki
+W NOUN | kapitał | sermaye | capital | Na start potrzebujemy kapitału. | Başlangıç için sermayeye ihtiyacımız var. | mi:kapitały
+E | Nie wkładać wszystkich jajek do jednego koszyka | bütün yumurtaları aynı sepete koymamak | not to put all one's eggs in one basket | W inwestowaniu nie wkłada się wszystkich jajek do jednego koszyka. | Yatırımda bütün yumurtalar aynı sepete konmaz.
+E | Hossa i bessa | yükseliş ve düşüş piyasası | bull and bear market | Na giełdzie po hossie przychodzi bessa. | Borsada yükselişin ardından düşüş gelir.
+E | Grać na giełdzie | borsada işlem yapmak | to play the stock market | Mój wujek gra na giełdzie od lat. | Amcam yıllardır borsada işlem yapıyor.
+
+L 33 | CLOTHES | Moda sektörü | fashion-industry
+W NOUN | odzież | giyim | clothing | Sklep sprzedaje odzież sportową. | Mağaza spor giyim satıyor. | f:
+W NOUN | projektant | tasarımcı | designer | Ten projektant mody pracował w Paryżu. | Bu moda tasarımcısı Paris'te çalıştı. | mp:projektanci
+W NOUN | kolekcja | koleksiyon | collection | Wiosenna kolekcja jest już w sklepach. | İlkbahar koleksiyonu şimdiden mağazalarda. | f:kolekcje
+W NOUN | trend | trend, eğilim | trend | Ten trend szybko minie. | Bu trend çabuk geçecek. | mi:trendy
+W NOUN | krój | kesim (giysi) | cut | Podoba mi się krój tej marynarki. | Bu ceketin kesimi hoşuma gidiyor. | mi:kroje
+W NOUN | tkanina | kumaş | fabric | Sukienka jest uszyta z naturalnej tkaniny. | Elbise doğal kumaştan dikilmiş. | f:tkaniny
+W NOUN | szafa kapsułowa | kapsül gardırop | capsule wardrobe | Stworzyłam szafę kapsułową z trzydziestu rzeczy. | Otuz parçadan bir kapsül gardırop oluşturdum. | f:szafy kapsułowe
+W NOUN | szmateks | ikinci el giyim dükkânı (günlük dil) | second-hand shop | Najfajniejsze rzeczy znajduję w szmateksie. | En güzel şeyleri ikinci el dükkânında buluyorum. | mi:szmateksy
+W NOUN | pokaz mody | defile | fashion show | Na pokaz mody przyszły gwiazdy. | Defileye ünlüler geldi. | mi:pokazy mody
+E | Szybka moda | hızlı moda | fast fashion | Szybka moda szkodzi środowisku. | Hızlı moda çevreye zarar veriyor.
+E | Być na czasie | moda ile uyumlu olmak, güncel olmak | to be trendy | Zawsze chce być na czasie. | Her zaman modayı takip etmek istiyor.
+E | Krzyk mody | son moda | the latest fashion | Te buty to ostatni krzyk mody. | Bu ayakkabılar son moda.

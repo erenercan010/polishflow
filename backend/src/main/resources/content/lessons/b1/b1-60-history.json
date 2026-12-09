@@ -1,0 +1,21 @@
+{
+  "code": "b1-60-history",
+  "level": "B1",
+  "sequence": 60,
+  "topic": "MEDIA_SOCIETY",
+  "title": "Tarih",
+  "items": [
+    {"code": "b1-wojna", "type": "WORD", "partOfSpeech": "NOUN", "polish": "wojna", "turkish": "savaş", "english": "war", "example": "Dziadek pamięta wojnę.", "exampleTranslation": "Dedem savaşı hatırlıyor.", "gender": "FEMININE", "plural": "wojny"},
+    {"code": "b1-traktat", "type": "WORD", "partOfSpeech": "NOUN", "polish": "traktat", "turkish": "antlaşma", "english": "treaty", "example": "Po wojnie podpisano traktat pokojowy.", "exampleTranslation": "Savaştan sonra barış antlaşması imzalandı.", "gender": "MASCULINE_INANIMATE", "plural": "traktaty"},
+    {"code": "b1-powstanie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "powstanie", "turkish": "ayaklanma; ortaya çıkış", "english": "uprising; emergence", "example": "Powstanie Warszawskie wybuchło w 1944 roku.", "exampleTranslation": "Varşova Ayaklanması 1944'te başladı.", "gender": "NEUTER", "plural": "powstania"},
+    {"code": "b1-niepodleglosc", "type": "WORD", "partOfSpeech": "NOUN", "polish": "niepodległość", "turkish": "bağımsızlık", "english": "independence", "example": "Polska odzyskała niepodległość w 1918 roku.", "exampleTranslation": "Polonya bağımsızlığını 1918'de yeniden kazandı.", "gender": "FEMININE"},
+    {"code": "b1-rocznica", "type": "WORD", "partOfSpeech": "NOUN", "polish": "rocznica", "turkish": "yıl dönümü", "english": "anniversary", "example": "Dziś jest rocznica naszego ślubu.", "exampleTranslation": "Bugün evlilik yıl dönümümüz.", "gender": "FEMININE", "plural": "rocznice"},
+    {"code": "b1-pomnik", "type": "WORD", "partOfSpeech": "NOUN", "polish": "pomnik", "turkish": "anıt, heykel", "english": "monument", "example": "Pomnik Kopernika stoi w centrum Warszawy.", "exampleTranslation": "Kopernik anıtı Varşova'nın merkezinde duruyor.", "gender": "MASCULINE_INANIMATE", "plural": "pomniki"},
+    {"code": "b1-krol", "type": "WORD", "partOfSpeech": "NOUN", "polish": "król", "turkish": "kral", "english": "king", "example": "Król Kazimierz Wielki zbudował wiele zamków.", "exampleTranslation": "Büyük Kral Kazimierz birçok kale inşa etti.", "gender": "MASCULINE_PERSONAL", "plural": "królowie"},
+    {"code": "b1-wiek-sredni", "type": "WORD", "partOfSpeech": "NOUN", "polish": "wiek średni", "turkish": "Orta Çağ", "english": "Middle Ages", "example": "Ten zamek pochodzi z wieków średnich.", "exampleTranslation": "Bu kale Orta Çağ'dan kalma.", "usageNote": "Genellikle çoğul kullanılır: w wiekach średnich, średniowiecze.", "gender": "PLURAL_ONLY"},
+    {"code": "b1-epoka", "type": "WORD", "partOfSpeech": "NOUN", "polish": "epoka", "turkish": "çağ, devir", "english": "era, epoch", "example": "To była epoka wielkich odkryć.", "exampleTranslation": "O, büyük keşifler çağıydı.", "gender": "FEMININE", "plural": "epoki"},
+    {"code": "b1-przed-nasza-era", "type": "EXPRESSION", "polish": "Przed naszą erą", "turkish": "milattan önce", "english": "BC", "example": "Miasto założono w III wieku przed naszą erą.", "exampleTranslation": "Şehir milattan önce III. yüzyılda kuruldu.", "usageNote": "Kısaltması \"p.n.e.\"dir."},
+    {"code": "b1-za-czasow-komunizmu", "type": "EXPRESSION", "polish": "Za czasów komunizmu", "turkish": "komünizm döneminde", "english": "under communism", "example": "Za czasów komunizmu brakowało wszystkiego.", "exampleTranslation": "Komünizm döneminde her şey kıttı."},
+    {"code": "b1-historia-lubi-sie-powtarzac", "type": "EXPRESSION", "polish": "Historia lubi się powtarzać.", "turkish": "Tarih tekerrür eder.", "english": "History repeats itself.", "example": "Uważaj, historia lubi się powtarzać.", "exampleTranslation": "Dikkat et, tarih tekerrür eder."}
+  ]
+}

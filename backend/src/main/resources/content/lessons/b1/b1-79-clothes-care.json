@@ -1,0 +1,21 @@
+{
+  "code": "b1-79-clothes-care",
+  "level": "B1",
+  "sequence": 79,
+  "topic": "CLOTHES",
+  "title": "Giysi bakımı",
+  "items": [
+    {"code": "b1-plama", "type": "WORD", "partOfSpeech": "NOUN", "polish": "plama", "turkish": "leke", "english": "stain", "example": "Na koszuli jest plama z wina.", "exampleTranslation": "Gömlekte şarap lekesi var.", "gender": "FEMININE", "plural": "plamy"},
+    {"code": "b1-skurczyc-sie", "type": "WORD", "partOfSpeech": "VERB", "polish": "skurczyć się", "turkish": "çekmek (kumaş)", "english": "to shrink", "example": "Sweter skurczył się w praniu.", "exampleTranslation": "Kazak yıkanınca çekti.", "aspect": "PERFECTIVE", "aspectPair": "kurczyć się", "conjugation": {"tense": "FUTURE", "ja": "skurczę się", "ty": "skurczysz się", "onOna": "skurczy się", "my": "skurczymy się", "wy": "skurczycie się", "oni": "skurczą się", "pastMasculine": "skurczył się", "pastFeminine": "skurczyła się", "imperative": "skurcz się"}},
+    {"code": "b1-rozdarty", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "rozdarty", "turkish": "yırtık", "english": "torn", "example": "Mam rozdarte spodnie.", "exampleTranslation": "Pantolonum yırtık."},
+    {"code": "b1-zaszyc", "type": "WORD", "partOfSpeech": "VERB", "polish": "zaszyć", "turkish": "dikmek (yırtığı)", "english": "to sew up", "example": "Babcia zaszyła mi dziurę w kurtce.", "exampleTranslation": "Büyükannem montumdaki deliği dikti.", "aspect": "PERFECTIVE", "aspectPair": "zaszywać", "conjugation": {"tense": "FUTURE", "ja": "zaszyję", "ty": "zaszyjesz", "onOna": "zaszyje", "my": "zaszyjemy", "wy": "zaszyjecie", "oni": "zaszyją", "pastMasculine": "zaszył", "pastFeminine": "zaszyła", "imperative": "zaszyj"}},
+    {"code": "b1-krawiec", "type": "WORD", "partOfSpeech": "NOUN", "polish": "krawiec", "turkish": "terzi", "english": "tailor", "example": "Oddałem spodnie do krawca do skrócenia.", "exampleTranslation": "Pantolonu kısaltmak için terziye verdim.", "gender": "MASCULINE_PERSONAL", "plural": "krawcy"},
+    {"code": "b1-guzik", "type": "WORD", "partOfSpeech": "NOUN", "polish": "guzik", "turkish": "düğme", "english": "button", "example": "Odpadł mi guzik od płaszcza.", "exampleTranslation": "Paltomun düğmesi koptu.", "gender": "MASCULINE_INANIMATE", "plural": "guziki"},
+    {"code": "b1-metka", "type": "WORD", "partOfSpeech": "NOUN", "polish": "metka", "turkish": "etiket (giysi)", "english": "label, tag", "example": "Sprawdź na metce, w jakiej temperaturze prać.", "exampleTranslation": "Kaç derecede yıkanacağına etiketten bak.", "gender": "FEMININE", "plural": "metki"},
+    {"code": "b1-proszek-do-prania", "type": "WORD", "partOfSpeech": "NOUN", "polish": "proszek do prania", "turkish": "çamaşır deterjanı", "english": "washing powder", "example": "Skończył się proszek do prania.", "exampleTranslation": "Çamaşır deterjanı bitti.", "gender": "MASCULINE_INANIMATE", "plural": "proszki do prania"},
+    {"code": "b1-wyprac", "type": "WORD", "partOfSpeech": "VERB", "polish": "wyprać", "turkish": "yıkamak (çamaşır)", "english": "to wash (clothes)", "example": "Wypiorę ci koszulę na jutro.", "exampleTranslation": "Gömleğini yarın için yıkarım.", "aspect": "PERFECTIVE", "aspectPair": "prać", "conjugation": {"tense": "FUTURE", "ja": "wypiorę", "ty": "wypierzesz", "onOna": "wypierze", "my": "wypierzemy", "wy": "wypierzecie", "oni": "wypiorą", "pastMasculine": "wyprał", "pastFeminine": "wyprała", "imperative": "wypierz"}},
+    {"code": "b1-kolor-sie-spral", "type": "EXPRESSION", "polish": "Kolor się sprał.", "turkish": "Rengi soldu.", "english": "The colour has faded.", "example": "Ta bluzka jest stara, kolor się sprał.", "exampleTranslation": "Bu bluz eski, rengi soldu."},
+    {"code": "b1-prac-recznie", "type": "EXPRESSION", "polish": "Prać ręcznie", "turkish": "elde yıkamak", "english": "to hand wash", "example": "Tę sukienkę trzeba prać ręcznie.", "exampleTranslation": "Bu elbiseyi elde yıkamak gerekir."},
+    {"code": "b1-puscilo-oczko", "type": "EXPRESSION", "polish": "Puściło oczko.", "turkish": "Çorap kaçtı.", "english": "My tights have laddered.", "example": "Cholera, puściło mi oczko w rajstopach!", "exampleTranslation": "Kahretsin, külotlu çorabım kaçtı!"}
+  ]
+}

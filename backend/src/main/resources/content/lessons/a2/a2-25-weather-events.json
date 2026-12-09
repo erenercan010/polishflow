@@ -1,0 +1,21 @@
+{
+  "code": "a2-25-weather-events",
+  "level": "A2",
+  "sequence": 25,
+  "topic": "WEATHER",
+  "title": "Hava olayları",
+  "items": [
+    {"code": "a2-burza", "type": "WORD", "partOfSpeech": "NOUN", "polish": "burza", "turkish": "(gök gürültülü) fırtına", "english": "thunderstorm", "example": "W nocy była straszna burza.", "exampleTranslation": "Gece korkunç bir fırtına vardı.", "gender": "FEMININE", "plural": "burze"},
+    {"code": "a2-mgla", "type": "WORD", "partOfSpeech": "NOUN", "polish": "mgła", "turkish": "sis", "english": "fog", "example": "Rano była gęsta mgła.", "exampleTranslation": "Sabah yoğun sis vardı.", "gender": "FEMININE", "plural": "mgły"},
+    {"code": "a2-chmura", "type": "WORD", "partOfSpeech": "NOUN", "polish": "chmura", "turkish": "bulut", "english": "cloud", "example": "Niebo jest pełne ciemnych chmur.", "exampleTranslation": "Gökyüzü kara bulutlarla dolu.", "gender": "FEMININE", "plural": "chmury"},
+    {"code": "a2-upal", "type": "WORD", "partOfSpeech": "NOUN", "polish": "upał", "turkish": "bunaltıcı sıcak", "english": "heatwave, scorching heat", "example": "W lipcu był straszny upał.", "exampleTranslation": "Temmuzda korkunç bir sıcak vardı.", "gender": "MASCULINE_INANIMATE", "plural": "upały"},
+    {"code": "a2-mroz", "type": "WORD", "partOfSpeech": "NOUN", "polish": "mróz", "turkish": "ayaz, don", "english": "frost", "example": "W nocy jest mróz, uważaj na drodze.", "exampleTranslation": "Gece ayaz var, yolda dikkatli ol.", "gender": "MASCULINE_INANIMATE", "plural": "mrozy"},
+    {"code": "a2-prognoza-pogody", "type": "WORD", "partOfSpeech": "NOUN", "polish": "prognoza pogody", "turkish": "hava durumu tahmini", "english": "weather forecast", "example": "Według prognozy pogody jutro będzie padać.", "exampleTranslation": "Hava tahminine göre yarın yağmur yağacak.", "gender": "FEMININE", "plural": "prognozy pogody"},
+    {"code": "a2-slonecznie", "type": "WORD", "partOfSpeech": "ADVERB", "polish": "słonecznie", "turkish": "güneşli", "english": "sunny", "example": "Dziś jest słonecznie i ciepło.", "exampleTranslation": "Bugün hava güneşli ve ılık."},
+    {"code": "a2-pochmurno", "type": "WORD", "partOfSpeech": "ADVERB", "polish": "pochmurno", "turkish": "bulutlu", "english": "cloudy", "example": "Od rana jest pochmurno.", "exampleTranslation": "Sabahtan beri hava bulutlu."},
+    {"code": "a2-stopien", "type": "WORD", "partOfSpeech": "NOUN", "polish": "stopień", "turkish": "derece; basamak", "english": "degree; step", "example": "Na zewnątrz jest minus dziesięć stopni.", "exampleTranslation": "Dışarıda eksi on derece var.", "gender": "MASCULINE_INANIMATE", "plural": "stopnie"},
+    {"code": "a2-ale-leje", "type": "EXPRESSION", "polish": "Ale leje!", "turkish": "Bardaktan boşanırcasına yağıyor!", "english": "It's pouring!", "example": "Ale leje! Nie wychodź bez parasola.", "exampleTranslation": "Bardaktan boşanırcasına yağıyor! Şemsiyesiz çıkma."},
+    {"code": "a2-zanosi-sie-na-deszcz", "type": "EXPRESSION", "polish": "Zanosi się na deszcz.", "turkish": "Yağmur yağacak gibi.", "english": "It looks like rain.", "example": "Weź kurtkę, zanosi się na deszcz.", "exampleTranslation": "Montunu al, yağmur yağacak gibi."},
+    {"code": "a2-jest-duszno", "type": "EXPRESSION", "polish": "Jest duszno.", "turkish": "Hava boğucu.", "english": "It's stuffy.", "example": "Otwórz okno, jest strasznie duszno.", "exampleTranslation": "Pencereyi aç, hava çok boğucu."}
+  ]
+}

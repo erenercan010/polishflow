@@ -1,0 +1,21 @@
+{
+  "code": "b2-65-welfare",
+  "level": "B2",
+  "sequence": 65,
+  "topic": "MEDIA_SOCIETY",
+  "title": "Sosyal yardımlar",
+  "items": [
+    {"code": "b2-swiadczenie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "świadczenie", "turkish": "(sosyal) yardım, ödenek", "english": "benefit", "example": "Rodzice dostają świadczenie na każde dziecko.", "exampleTranslation": "Ebeveynler her çocuk için yardım alıyor.", "gender": "NEUTER", "plural": "świadczenia"},
+    {"code": "b2-zasilek", "type": "WORD", "partOfSpeech": "NOUN", "polish": "zasiłek", "turkish": "(işsizlik vb.) ödenek", "english": "allowance", "example": "Jest na zasiłku dla bezrobotnych.", "exampleTranslation": "İşsizlik ödeneği alıyor.", "gender": "MASCULINE_INANIMATE", "plural": "zasiłki"},
+    {"code": "b2-pomoc-spoleczna", "type": "WORD", "partOfSpeech": "NOUN", "polish": "pomoc społeczna", "turkish": "sosyal yardım", "english": "social assistance", "example": "Rodzina korzysta z pomocy społecznej.", "exampleTranslation": "Aile sosyal yardımdan yararlanıyor.", "gender": "FEMININE"},
+    {"code": "b2-wykluczenie-spoleczne", "type": "WORD", "partOfSpeech": "NOUN", "polish": "wykluczenie społeczne", "turkish": "sosyal dışlanma", "english": "social exclusion", "example": "Bezrobocie prowadzi do wykluczenia społecznego.", "exampleTranslation": "İşsizlik sosyal dışlanmaya yol açar.", "gender": "NEUTER"},
+    {"code": "b2-renta", "type": "WORD", "partOfSpeech": "NOUN", "polish": "renta", "turkish": "maluliyet aylığı; kira geliri", "english": "disability pension", "example": "Po wypadku dostał rentę.", "exampleTranslation": "Kazadan sonra maluliyet aylığı aldı.", "gender": "FEMININE", "plural": "renty"},
+    {"code": "b2-panstwo-opiekuncze", "type": "WORD", "partOfSpeech": "NOUN", "polish": "państwo opiekuńcze", "turkish": "sosyal refah devleti", "english": "welfare state", "example": "Skandynawia to wzór państwa opiekuńczego.", "exampleTranslation": "İskandinavya sosyal refah devletinin örneğidir.", "gender": "NEUTER", "plural": "państwa opiekuńcze"},
+    {"code": "b2-minimum-socjalne", "type": "WORD", "partOfSpeech": "NOUN", "polish": "minimum socjalne", "turkish": "asgari geçim seviyesi", "english": "subsistence minimum", "example": "Wiele rodzin żyje poniżej minimum socjalnego.", "exampleTranslation": "Birçok aile asgari geçim seviyesinin altında yaşıyor.", "gender": "NEUTER"},
+    {"code": "b2-ubezpieczenie-spoleczne", "type": "WORD", "partOfSpeech": "NOUN", "polish": "ubezpieczenie społeczne", "turkish": "sosyal güvenlik", "english": "social security", "example": "Składki na ubezpieczenie społeczne są wysokie.", "exampleTranslation": "Sosyal güvenlik primleri yüksek.", "gender": "NEUTER", "plural": "ubezpieczenia społeczne"},
+    {"code": "b2-socjalny", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "socjalny", "turkish": "sosyal (yardım ile ilgili)", "english": "social, welfare", "example": "Firma oferuje pakiet socjalny.", "exampleTranslation": "Şirket sosyal haklar paketi sunuyor."},
+    {"code": "b2-zyc-od-pierwszego-do-pierwszego", "type": "EXPRESSION", "polish": "Żyć od pierwszego do pierwszego", "turkish": "aydan aya zor geçinmek", "english": "to live from paycheck to paycheck", "example": "Wiele rodzin żyje od pierwszego do pierwszego.", "exampleTranslation": "Birçok aile aydan aya zor geçiniyor."},
+    {"code": "b2-wiazac-koniec-z-koncem", "type": "EXPRESSION", "polish": "Wiązać koniec z końcem", "turkish": "iki yakayı bir araya getirmek", "english": "to make ends meet", "example": "Z jednej pensji trudno związać koniec z końcem.", "exampleTranslation": "Tek maaşla iki yakayı bir araya getirmek zor."},
+    {"code": "b2-siatka-bezpieczenstwa", "type": "EXPRESSION", "polish": "Siatka bezpieczeństwa", "turkish": "sosyal güvenlik ağı", "english": "safety net", "example": "Zasiłki tworzą siatkę bezpieczeństwa dla najbiedniejszych.", "exampleTranslation": "Ödenekler en yoksullar için bir güvenlik ağı oluşturuyor."}
+  ]
+}

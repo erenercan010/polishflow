@@ -1,0 +1,21 @@
+{
+  "code": "b2-61-gaming-and-streaming",
+  "level": "B2",
+  "sequence": 61,
+  "topic": "TECHNOLOGY",
+  "title": "Oyun ve yayıncılık",
+  "items": [
+    {"code": "b2-gra-komputerowa", "type": "WORD", "partOfSpeech": "NOUN", "polish": "gra komputerowa", "turkish": "bilgisayar oyunu", "english": "computer game", "example": "Polskie gry komputerowe są znane na całym świecie.", "exampleTranslation": "Polonya bilgisayar oyunları dünya çapında tanınıyor.", "gender": "FEMININE", "plural": "gry komputerowe"},
+    {"code": "b2-gracz", "type": "WORD", "partOfSpeech": "NOUN", "polish": "gracz", "turkish": "oyuncu", "english": "player, gamer", "example": "Gracze czekają na nową część gry.", "exampleTranslation": "Oyuncular oyunun yeni bölümünü bekliyor.", "gender": "MASCULINE_PERSONAL", "plural": "gracze"},
+    {"code": "b2-konsola", "type": "WORD", "partOfSpeech": "NOUN", "polish": "konsola", "turkish": "oyun konsolu", "english": "console", "example": "Na urodziny dostał konsolę.", "exampleTranslation": "Doğum gününde oyun konsolu aldı.", "gender": "FEMININE", "plural": "konsole"},
+    {"code": "b2-e-sport", "type": "WORD", "partOfSpeech": "NOUN", "polish": "e-sport", "turkish": "e-spor", "english": "esports", "example": "E-sport przyciąga miliony widzów.", "exampleTranslation": "E-spor milyonlarca izleyiciyi çekiyor.", "gender": "MASCULINE_INANIMATE"},
+    {"code": "b2-transmisja-na-zywo", "type": "WORD", "partOfSpeech": "NOUN", "polish": "transmisja na żywo", "turkish": "canlı yayın", "english": "live stream", "example": "Oglądam transmisję na żywo z turnieju.", "exampleTranslation": "Turnuvanın canlı yayınını izliyorum.", "gender": "FEMININE", "plural": "transmisje na żywo"},
+    {"code": "b2-tworca-internetowy", "type": "WORD", "partOfSpeech": "NOUN", "polish": "twórca internetowy", "turkish": "içerik üreticisi", "english": "content creator", "example": "Twórcy internetowi zarabiają na reklamach.", "exampleTranslation": "İçerik üreticileri reklamlardan para kazanıyor.", "gender": "MASCULINE_PERSONAL", "plural": "twórcy internetowi"},
+    {"code": "b2-widz", "type": "WORD", "partOfSpeech": "NOUN", "polish": "widz", "turkish": "izleyici", "english": "viewer", "example": "Program obejrzało milion widzów.", "exampleTranslation": "Programı bir milyon izleyici izledi.", "gender": "MASCULINE_PERSONAL", "plural": "widzowie"},
+    {"code": "b2-poziom-trudnosci", "type": "WORD", "partOfSpeech": "NOUN", "polish": "poziom trudności", "turkish": "zorluk seviyesi", "english": "difficulty level", "example": "Wybierz poziom trudności.", "exampleTranslation": "Zorluk seviyesini seç.", "gender": "MASCULINE_INANIMATE", "plural": "poziomy trudności"},
+    {"code": "b2-streamowac", "type": "WORD", "partOfSpeech": "VERB", "polish": "streamować", "turkish": "canlı yayın yapmak", "english": "to stream", "example": "Codziennie wieczorem streamuje swoje rozgrywki.", "exampleTranslation": "Her akşam oyunlarını canlı yayınlıyor.", "aspect": "IMPERFECTIVE", "conjugation": {"tense": "PRESENT", "ja": "streamuję", "ty": "streamujesz", "onOna": "streamuje", "my": "streamujemy", "wy": "streamujecie", "oni": "streamują", "pastMasculine": "streamował", "pastFeminine": "streamowała", "imperative": "streamuj"}},
+    {"code": "b2-przejsc-gre", "type": "EXPRESSION", "polish": "Przejść grę", "turkish": "oyunu bitirmek", "english": "to finish a game", "example": "Przeszedłem tę grę w weekend.", "exampleTranslation": "Bu oyunu hafta sonunda bitirdim."},
+    {"code": "b2-wciagac-jak-bagno", "type": "EXPRESSION", "polish": "Wciągać jak bagno", "turkish": "bataklık gibi içine çekmek (bağımlılık yapmak)", "english": "to be addictive", "example": "Ta gra wciąga jak bagno.", "exampleTranslation": "Bu oyun insanı bataklık gibi içine çekiyor."},
+    {"code": "b2-zostaw-suba", "type": "EXPRESSION", "polish": "Zostaw suba!", "turkish": "Abone ol!", "english": "Subscribe!", "example": "Jeśli podoba ci się film, zostaw suba!", "exampleTranslation": "Videoyu beğendiysen abone ol!", "usageNote": "İnternet argosudur."}
+  ]
+}

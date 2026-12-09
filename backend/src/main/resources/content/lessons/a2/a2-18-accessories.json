@@ -1,0 +1,21 @@
+{
+  "code": "a2-18-accessories",
+  "level": "A2",
+  "sequence": 18,
+  "topic": "CLOTHES",
+  "title": "Aksesuarlar ve kumaşlar",
+  "items": [
+    {"code": "a2-okulary", "type": "WORD", "partOfSpeech": "NOUN", "polish": "okulary", "turkish": "gözlük", "english": "glasses", "example": "Nie mogę czytać bez okularów.", "exampleTranslation": "Gözlüksüz okuyamıyorum.", "usageNote": "Her zaman çoğuldur. Güneş gözlüğü \"okulary przeciwsłoneczne\"dir.", "gender": "PLURAL_ONLY"},
+    {"code": "a2-zegarek", "type": "WORD", "partOfSpeech": "NOUN", "polish": "zegarek", "turkish": "kol saati", "english": "watch", "example": "Dostałem zegarek na urodziny.", "exampleTranslation": "Doğum günümde saat hediye aldım.", "gender": "MASCULINE_INANIMATE", "plural": "zegarki"},
+    {"code": "a2-pasek", "type": "WORD", "partOfSpeech": "NOUN", "polish": "pasek", "turkish": "kemer; kayış", "english": "belt; strap", "example": "Te spodnie są za luźne, potrzebuję paska.", "exampleTranslation": "Bu pantolon bol, kemere ihtiyacım var.", "gender": "MASCULINE_INANIMATE", "plural": "paski"},
+    {"code": "a2-rekawiczka", "type": "WORD", "partOfSpeech": "NOUN", "polish": "rękawiczka", "turkish": "eldiven", "english": "glove", "example": "Zgubiłam jedną rękawiczkę.", "exampleTranslation": "Eldivenlerimden birini kaybettim.", "gender": "FEMININE", "plural": "rękawiczki"},
+    {"code": "a2-szalik", "type": "WORD", "partOfSpeech": "NOUN", "polish": "szalik", "turkish": "atkı", "english": "scarf", "example": "Załóż szalik, jest mróz.", "exampleTranslation": "Atkını tak, ayaz var.", "gender": "MASCULINE_INANIMATE", "plural": "szaliki"},
+    {"code": "a2-parasol", "type": "WORD", "partOfSpeech": "NOUN", "polish": "parasol", "turkish": "şemsiye", "english": "umbrella", "example": "Zostawiłem parasol w autobusie.", "exampleTranslation": "Şemsiyemi otobüste unuttum.", "gender": "MASCULINE_INANIMATE", "plural": "parasole"},
+    {"code": "a2-torebka", "type": "WORD", "partOfSpeech": "NOUN", "polish": "torebka", "turkish": "el çantası; küçük poşet", "english": "handbag; small bag", "example": "Moja torebka jest pełna niepotrzebnych rzeczy.", "exampleTranslation": "Çantam gereksiz şeylerle dolu.", "gender": "FEMININE", "plural": "torebki"},
+    {"code": "a2-bawelna", "type": "WORD", "partOfSpeech": "NOUN", "polish": "bawełna", "turkish": "pamuk", "english": "cotton", "example": "Ta koszulka jest ze stuprocentowej bawełny.", "exampleTranslation": "Bu tişört yüzde yüz pamuk.", "gender": "FEMININE"},
+    {"code": "a2-skora", "type": "WORD", "partOfSpeech": "NOUN", "polish": "skóra", "turkish": "deri; cilt", "english": "leather; skin", "example": "Ta kurtka jest z prawdziwej skóry.", "exampleTranslation": "Bu mont gerçek deriden.", "gender": "FEMININE", "plural": "skóry"},
+    {"code": "a2-zaloz-kurtke", "type": "EXPRESSION", "polish": "Załóż kurtkę.", "turkish": "Montunu giy.", "english": "Put your jacket on.", "example": "Załóż kurtkę, na dworze jest zimno.", "exampleTranslation": "Montunu giy, dışarısı soğuk.", "usageNote": "Giymek \"założyć\", çıkarmak \"zdjąć\"tır."},
+    {"code": "a2-zdejmij-buty", "type": "EXPRESSION", "polish": "Zdejmij buty.", "turkish": "Ayakkabılarını çıkar.", "english": "Take your shoes off.", "example": "Zdejmij buty w przedpokoju, proszę.", "exampleTranslation": "Lütfen ayakkabılarını antrede çıkar.", "usageNote": "Polonya'da evlere çoğunlukla ayakkabıyla girilmez."},
+    {"code": "a2-z-czego-to-jest", "type": "EXPRESSION", "polish": "Z czego to jest?", "turkish": "Bu neyden yapılmış?", "english": "What is it made of?", "example": "Z czego jest ten sweter? – Z wełny.", "exampleTranslation": "Bu kazak neyden? – Yünden."}
+  ]
+}

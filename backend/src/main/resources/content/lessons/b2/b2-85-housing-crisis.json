@@ -1,0 +1,21 @@
+{
+  "code": "b2-85-housing-crisis",
+  "level": "B2",
+  "sequence": 85,
+  "topic": "MEDIA_SOCIETY",
+  "title": "Konut sorunu",
+  "items": [
+    {"code": "b2-mieszkalnictwo", "type": "WORD", "partOfSpeech": "NOUN", "polish": "mieszkalnictwo", "turkish": "konut politikası/sektörü", "english": "housing", "example": "Rząd przygotował nowy program mieszkalnictwa.", "exampleTranslation": "Hükümet yeni bir konut programı hazırladı.", "gender": "NEUTER"},
+    {"code": "b2-mieszkanie-komunalne", "type": "WORD", "partOfSpeech": "NOUN", "polish": "mieszkanie komunalne", "turkish": "belediye konutu", "english": "council flat", "example": "Czeka na mieszkanie komunalne od lat.", "exampleTranslation": "Yıllardır belediye konutu bekliyor.", "gender": "NEUTER", "plural": "mieszkania komunalne"},
+    {"code": "b2-bezdomnosc", "type": "WORD", "partOfSpeech": "NOUN", "polish": "bezdomność", "turkish": "evsizlik", "english": "homelessness", "example": "Bezdomność to rosnący problem w miastach.", "exampleTranslation": "Evsizlik şehirlerde büyüyen bir sorun.", "gender": "FEMININE"},
+    {"code": "b2-najem-krotkoterminowy", "type": "WORD", "partOfSpeech": "NOUN", "polish": "najem krótkoterminowy", "turkish": "kısa süreli kiralama", "english": "short-term rental", "example": "Najem krótkoterminowy podnosi czynsze w centrum.", "exampleTranslation": "Kısa süreli kiralama merkezdeki kiraları artırıyor.", "gender": "MASCULINE_INANIMATE"},
+    {"code": "b2-spekulacja", "type": "WORD", "partOfSpeech": "NOUN", "polish": "spekulacja", "turkish": "spekülasyon", "english": "speculation", "example": "Spekulacja nieruchomościami napędza ceny.", "exampleTranslation": "Gayrimenkul spekülasyonu fiyatları artırıyor.", "gender": "FEMININE", "plural": "spekulacje"},
+    {"code": "b2-zdolnosc-kredytowa", "type": "WORD", "partOfSpeech": "NOUN", "polish": "zdolność kredytowa", "turkish": "kredi notu, kredi alma gücü", "english": "creditworthiness", "example": "Bez umowy o pracę nie mam zdolności kredytowej.", "exampleTranslation": "İş sözleşmem olmadan kredi alamam.", "gender": "FEMININE"},
+    {"code": "b2-dostepnosc-mieszkan", "type": "WORD", "partOfSpeech": "NOUN", "polish": "dostępność mieszkań", "turkish": "konut erişilebilirliği", "english": "housing affordability", "example": "Dostępność mieszkań dla młodych spada.", "exampleTranslation": "Gençler için konut erişilebilirliği düşüyor.", "gender": "FEMININE"},
+    {"code": "b2-kawalerka", "type": "WORD", "partOfSpeech": "NOUN", "polish": "kawalerka", "turkish": "stüdyo daire", "english": "studio flat", "example": "Wynajmuję małą kawalerkę na Mokotowie.", "exampleTranslation": "Mokotów'da küçük bir stüdyo daire kiralıyorum.", "gender": "FEMININE", "plural": "kawalerki"},
+    {"code": "b2-czynszowka", "type": "WORD", "partOfSpeech": "NOUN", "polish": "czynszówka", "turkish": "kiralık apartman", "english": "rental building", "example": "Przed wojną w tej dzielnicy stały czynszówki.", "exampleTranslation": "Savaştan önce bu semtte kiralık apartmanlar vardı.", "gender": "FEMININE", "plural": "czynszówki"},
+    {"code": "b2-mieszkac-katem-u-kogos", "type": "EXPRESSION", "polish": "Mieszkać kątem u kogoś", "turkish": "birinin yanında sığıntı gibi yaşamak", "english": "to lodge with someone", "example": "Po studiach mieszkałem kątem u ciotki.", "exampleTranslation": "Üniversiteden sonra teyzemin yanında sığıntı gibi yaşadım."},
+    {"code": "b2-pokolenie-najemcow", "type": "EXPRESSION", "polish": "Pokolenie najemców", "turkish": "kiracı kuşağı", "english": "generation rent", "example": "Młodzi to pokolenie najemców.", "exampleTranslation": "Gençler kiracı kuşağı."},
+    {"code": "b2-ceny-poszybowaly-w-gore", "type": "EXPRESSION", "polish": "Ceny poszybowały w górę.", "turkish": "Fiyatlar uçtu.", "english": "Prices have skyrocketed.", "example": "W ciągu roku ceny mieszkań poszybowały w górę.", "exampleTranslation": "Bir yıl içinde konut fiyatları uçtu."}
+  ]
+}

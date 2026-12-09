@@ -1,0 +1,139 @@
+L 14 | RESTAURANT | Kafede ve restoranda sorunlar | restaurant-problems
+W NOUN | napiwek | bahşiş | tip | W Polsce zwykle zostawia się dziesięć procent napiwku. | Polonya'da genellikle yüzde on bahşiş bırakılır. | mi:napiwki
+W NOUN | kawiarnia | kafe | café | Spotkajmy się w kawiarni na rogu. | Köşedeki kafede buluşalım. | f:kawiarnie
+W NOUN | porcja | porsiyon | portion | Ta porcja jest ogromna. | Bu porsiyon kocaman. | f:porcje
+W NOUN | przystawka | başlangıç yemeği, meze | starter | Na przystawkę zamówiliśmy sałatkę. | Başlangıç olarak salata söyledik. | f:przystawki
+W NOUN | karta | kart; menü | card; menu | Poproszę kartę win. | Şarap menüsünü alabilir miyim? | f:karty | Restoranda "karta" menü anlamına da gelir.
+W NOUN | obsługa | servis, hizmet | service | Obsługa w tej restauracji jest bardzo szybka. | Bu restoranda servis çok hızlı. | f:
+W ADJECTIVE | wliczony | dahil | included | Czy napiwek jest wliczony w rachunek? | Bahşiş hesaba dahil mi? | -
+W ADVERB | osobno | ayrı ayrı | separately | Czy możemy zapłacić osobno? | Ayrı ayrı ödeyebilir miyiz? | -
+E | To nie jest to, co zamówiłem. | Bu sipariş ettiğim şey değil. | This isn't what I ordered. | Przepraszam, to nie jest to, co zamówiłem. Prosiłem o rybę. | Affedersiniz, bu sipariş ettiğim şey değil. Balık istemiştim. | Kadınlar "zamówiłam" der.
+E | Zupa jest zimna. | Çorba soğuk. | The soup is cold. | Przepraszam, zupa jest zimna. Czy można ją podgrzać? | Affedersiniz, çorba soğuk. Isıtılabilir mi?
+E | Długo jeszcze? | Daha çok sürecek mi? | Will it be much longer? | Czekamy już pół godziny. Długo jeszcze? | Yarım saattir bekliyoruz. Daha çok sürecek mi?
+E | Wszystko smakowało? | Her şeyi beğendiniz mi? | Did you enjoy everything? | Wszystko smakowało? – Tak, było pyszne. | Her şeyi beğendiniz mi? – Evet, nefisti. | Garsonların masayı toplarken sorduğu sorudur.
+
+L 15 | SHOPPING | Alışveriş merkezinde | shopping-centre
+W NOUN | centrum handlowe | alışveriş merkezi | shopping centre | W weekend centrum handlowe jest pełne ludzi. | Hafta sonu alışveriş merkezi insanlarla dolu. | n:centra handlowe
+W NOUN | wyprzedaż | indirim sezonu | sale | Po świętach zaczynają się wyprzedaże. | Bayramlardan sonra indirimler başlar. | f:wyprzedaże
+W NOUN | przymierzalnia | deneme kabini | fitting room | Przymierzalnia jest na końcu sklepu. | Deneme kabini mağazanın sonunda. | f:przymierzalnie
+W NOUN | reklamacja | (kusurlu ürün için) şikâyet, iade talebi | complaint | Złożyłam reklamację, bo buty się rozkleiły. | Ayakkabıların tabanı ayrıldığı için şikâyette bulundum. | f:reklamacje | Kusurlu ürünü iade veya tamir için resmî başvurudur.
+W NOUN | zwrot | iade; geri ödeme | return; refund | Zwrot towaru jest możliwy w ciągu czternastu dni. | Ürün iadesi on dört gün içinde mümkündür. | mi:zwroty
+W NOUN | przecena | indirim | price reduction | Ta kurtka jest po przecenie. | Bu mont indirimli. | f:przeceny
+W VERB | kupić | satın almak (tek seferlik) | to buy | Jutro kupię nowy telefon. | Yarın yeni bir telefon alacağım. | pf:kupować:kupię,kupisz,kupi,kupimy,kupicie,kupią:kupił,kupiła:kup | Bitmiş tek bir eylemi anlatır. Alışkanlık için "kupować" kullanılır.
+W VERB | wydać | harcamak; yayımlamak | to spend; to publish | Wydałem dziś za dużo pieniędzy. | Bugün çok fazla para harcadım. | pf:wydawać:wydam,wydasz,wyda,wydamy,wydacie,wydadzą:wydał,wydała:wydaj
+E | Czy mogę to zwrócić? | Bunu iade edebilir miyim? | Can I return this? | Czy mogę to zwrócić, jeśli nie będzie pasować? | Olmazsa bunu iade edebilir miyim?
+E | Tylko oglądam. | Sadece bakıyorum. | I'm just looking. | Mogę w czymś pomóc? – Dziękuję, tylko oglądam. | Yardımcı olabilir miyim? – Teşekkürler, sadece bakıyorum.
+E | Biorę to. | Bunu alıyorum. | I'll take it. | Dobrze, biorę to. Gdzie jest kasa? | Tamam, bunu alıyorum. Kasa nerede?
+E | Czy przyjmujecie karty? | Kart geçiyor mu? | Do you take cards? | Czy przyjmujecie karty, czy tylko gotówkę? | Kart kabul ediyor musunuz, yoksa sadece nakit mi?
+
+L 16 | SHOPPING | Postanede ve kargo | post-office
+W NOUN | list | mektup | letter | Dostałem list z urzędu. | Resmî daireden bir mektup aldım. | mi:listy
+W NOUN | znaczek | pul | stamp | Ile kosztuje znaczek do Turcji? | Türkiye'ye pul ne kadar? | mi:znaczki
+W NOUN | koperta | zarf | envelope | Włóż dokumenty do koperty. | Belgeleri zarfa koy. | f:koperty
+W VERB | nadać | (postayla) göndermek; yayınlamak | to send (by post); to broadcast | Muszę nadać paczkę do Turcji. | Türkiye'ye bir paket göndermem lazım. | pf:nadawać:nadam,nadasz,nada,nadamy,nadacie,nadadzą:nadał,nadała:nadaj
+W VERB | odebrać | teslim almak; (telefonu) açmak | to collect; to answer (the phone) | Mogę odebrać paczkę jutro po pracy. | Paketi yarın işten sonra alabilirim. | pf:odbierać:odbiorę,odbierzesz,odbierze,odbierzemy,odbierzecie,odbiorą:odebrał,odebrała:odbierz
+W NOUN | paczkomat | kargo dolabı | parcel locker | Paczka czeka w paczkomacie pod blokiem. | Paket apartmanın önündeki kargo dolabında bekliyor. | mi:paczkomaty
+W NOUN | kurier | kurye | courier | Kurier przyjdzie między dziesiątą a czternastą. | Kurye saat on ile on dört arasında gelecek. | mp:kurierzy
+W NOUN | nadawca | gönderen | sender | Na kopercie nie ma adresu nadawcy. | Zarfın üstünde gönderenin adresi yok. | mp:nadawcy | Alıcı "odbiorca"dır.
+E | Chciałbym wysłać list polecony. | Taahhütlü mektup göndermek istiyorum. | I'd like to send a registered letter. | Dzień dobry, chciałbym wysłać list polecony do Krakowa. | İyi günler, Krakow'a taahhütlü mektup göndermek istiyorum.
+E | Mam awizo. | Bildirim kâğıdım var. | I have a delivery notice. | Dzień dobry, mam awizo, chciałbym odebrać przesyłkę. | İyi günler, bildirim kâğıdım var, gönderiyi almak istiyorum. | Postacı sizi evde bulamazsa kapıya "awizo" bırakır; gönderi postaneden alınır.
+E | Ile idzie list do Turcji? | Türkiye'ye mektup kaç günde gider? | How long does a letter to Turkey take? | Ile idzie list do Turcji? – Około tygodnia. | Türkiye'ye mektup kaç günde gider? – Yaklaşık bir hafta.
+E | Proszę podpisać tutaj. | Lütfen buraya imza atın. | Please sign here. | To pana paczka. Proszę podpisać tutaj. | Bu sizin paketiniz. Lütfen buraya imza atın.
+
+L 17 | SHOPPING | Bankada ve döviz bürosunda | bank
+W NOUN | konto | (banka) hesap | account | Chcę założyć konto w banku. | Bankada hesap açmak istiyorum. | n:konta
+W NOUN | przelew | havale | bank transfer | Czynsz płacę przelewem. | Kirayı havaleyle ödüyorum. | mi:przelewy
+W NOUN | bankomat | ATM | cash machine | Bankomat połknął moją kartę! | ATM kartımı yuttu! | mi:bankomaty
+W VERB | wypłacić | (para) çekmek; ödemek | to withdraw; to pay out | Muszę wypłacić pieniądze z bankomatu. | ATM'den para çekmem lazım. | pf:wypłacać:wypłacę,wypłacisz,wypłaci,wypłacimy,wypłacicie,wypłacą:wypłacił,wypłaciła:wypłać
+W VERB | oszczędzać | biriktirmek; tasarruf etmek | to save | Oszczędzamy na nowe mieszkanie. | Yeni bir ev için para biriktiriyoruz. | ipf:oszczędzić:oszczędzam,oszczędzasz,oszczędza,oszczędzamy,oszczędzacie,oszczędzają:oszczędzał,oszczędzała:oszczędzaj
+W VERB | pożyczyć | ödünç vermek; ödünç almak | to lend; to borrow | Pożyczysz mi sto złotych do piątku? | Cumaya kadar bana yüz zloti borç verir misin? | pf:pożyczać:pożyczę,pożyczysz,pożyczy,pożyczymy,pożyczycie,pożyczą:pożyczył,pożyczyła:pożycz | "pożyczyć komuś" birine vermek, "pożyczyć od kogoś" birinden almak demektir.
+W NOUN | gotówka | nakit | cash | Nie mam przy sobie gotówki. | Yanımda nakit yok. | f:
+W NOUN | waluta | döviz, para birimi | currency | Złoty to polska waluta. | Zloti Polonya'nın para birimidir. | f:waluty
+W NOUN | kantor | döviz bürosu | exchange office | W kantorze kurs jest lepszy niż w banku. | Döviz bürosunda kur bankadan daha iyi. | mi:kantory
+E | Chciałbym wymienić pieniądze. | Para bozdurmak istiyorum. | I'd like to change some money. | Chciałbym wymienić pieniądze, sto euro na złotówki. | Para bozdurmak istiyorum, yüz euroyu zlotiye.
+E | Jaki jest kurs euro? | Euro kuru ne? | What's the euro rate? | Przepraszam, jaki jest dziś kurs euro? | Affedersiniz, bugün euro kuru ne?
+E | Karta została odrzucona. | Kart reddedildi. | The card was declined. | Przykro mi, karta została odrzucona. Ma pan inną? | Üzgünüm, kart reddedildi. Başka kartınız var mı?
+
+L 18 | CLOTHES | Aksesuarlar ve kumaşlar | accessories
+W NOUN | okulary | gözlük | glasses | Nie mogę czytać bez okularów. | Gözlüksüz okuyamıyorum. | pt: | Her zaman çoğuldur. Güneş gözlüğü "okulary przeciwsłoneczne"dir.
+W NOUN | zegarek | kol saati | watch | Dostałem zegarek na urodziny. | Doğum günümde saat hediye aldım. | mi:zegarki
+W NOUN | pasek | kemer; kayış | belt; strap | Te spodnie są za luźne, potrzebuję paska. | Bu pantolon bol, kemere ihtiyacım var. | mi:paski
+W NOUN | rękawiczka | eldiven | glove | Zgubiłam jedną rękawiczkę. | Eldivenlerimden birini kaybettim. | f:rękawiczki
+W NOUN | szalik | atkı | scarf | Załóż szalik, jest mróz. | Atkını tak, ayaz var. | mi:szaliki
+W NOUN | parasol | şemsiye | umbrella | Zostawiłem parasol w autobusie. | Şemsiyemi otobüste unuttum. | mi:parasole
+W NOUN | torebka | el çantası; küçük poşet | handbag; small bag | Moja torebka jest pełna niepotrzebnych rzeczy. | Çantam gereksiz şeylerle dolu. | f:torebki
+W NOUN | bawełna | pamuk | cotton | Ta koszulka jest ze stuprocentowej bawełny. | Bu tişört yüzde yüz pamuk. | f:
+W NOUN | skóra | deri; cilt | leather; skin | Ta kurtka jest z prawdziwej skóry. | Bu mont gerçek deriden. | f:skóry
+E | Załóż kurtkę. | Montunu giy. | Put your jacket on. | Załóż kurtkę, na dworze jest zimno. | Montunu giy, dışarısı soğuk. | Giymek "założyć", çıkarmak "zdjąć"tır.
+E | Zdejmij buty. | Ayakkabılarını çıkar. | Take your shoes off. | Zdejmij buty w przedpokoju, proszę. | Lütfen ayakkabılarını antrede çıkar. | Polonya'da evlere çoğunlukla ayakkabıyla girilmez.
+E | Z czego to jest? | Bu neyden yapılmış? | What is it made of? | Z czego jest ten sweter? – Z wełny. | Bu kazak neyden? – Yünden.
+
+L 19 | CLOTHES | Dış görünüş | appearance
+W NOUN | broda | sakal; çene | beard; chin | Mój tata ma siwą brodę. | Babamın kır sakalı var. | f:brody
+W NOUN | wąsy | bıyık | moustache | Dziadek od zawsze nosi wąsy. | Dedemin her zaman bıyığı vardı. | pt: | Genellikle çoğul kullanılır.
+W NOUN | fryzura | saç modeli | hairstyle | Podoba mi się twoja nowa fryzura. | Yeni saç modelini beğendim. | f:fryzury
+W ADJECTIVE | szczupły | ince, zayıf | slim | Ona jest wysoka i szczupła. | O uzun boylu ve ince. | -
+W ADJECTIVE | gruby | şişman; kalın | fat; thick | Ta książka jest bardzo gruba. | Bu kitap çok kalın. | - | İnsan için kaba kaçabilir; daha nazik söylemek için "puszysty" denir.
+W ADJECTIVE | przystojny | yakışıklı | handsome | Jej mąż jest bardzo przystojny. | Kocası çok yakışıklı. | -
+W ADJECTIVE | kręcony | kıvırcık | curly | Mam kręcone włosy po mamie. | Kıvırcık saçlarımı annemden aldım. | -
+W NOUN | blondyn | sarışın (erkek) | blond man | Na zdjęciu to ten blondyn po lewej. | Fotoğrafta soldaki sarışın adam o. | mp:blondyni | Sarışın kadın "blondynka"dır.
+W NOUN | wygląd | görünüş | appearance | Nie oceniaj ludzi po wyglądzie. | İnsanları görünüşlerine göre yargılama. | mi:
+E | Jak wyglądam? | Nasıl görünüyorum? | How do I look? | Jak wyglądam w tej sukience? – Pięknie! | Bu elbiseyle nasıl görünüyorum? – Çok güzel!
+E | Ale się zmieniłeś! | Ne kadar değişmişsin! | You've changed so much! | Nie widziałam cię pięć lat. Ale się zmieniłeś! | Seni beş yıldır görmedim. Ne kadar değişmişsin! | Bir kadına "Ale się zmieniłaś!" denir.
+E | Idę do fryzjera. | Kuaföre gidiyorum. | I'm going to the hairdresser's. | Jutro idę do fryzjera, chcę ściąć włosy. | Yarın kuaföre gidiyorum, saçlarımı kestirmek istiyorum.
+
+L 20 | TRANSPORT | Arabayla | by-car
+W NOUN | prawo jazdy | ehliyet | driving licence | Zrobiłem prawo jazdy w wieku osiemnastu lat. | On sekiz yaşında ehliyet aldım. | n: | "zrobić prawo jazdy" ehliyet almak demektir.
+W NOUN | benzyna | benzin | petrol | Benzyna znowu zdrożała. | Benzine yine zam geldi. | f:
+W NOUN | stacja benzynowa | benzin istasyonu | petrol station | Zatrzymajmy się na stacji benzynowej. | Benzin istasyonunda duralım. | f:stacje benzynowe
+W NOUN | korek | trafik sıkışıklığı; mantar tıpa | traffic jam; cork | W godzinach szczytu są ogromne korki. | Yoğun saatlerde müthiş trafik olur. | mi:korki
+W NOUN | wypadek | kaza | accident | Na autostradzie był wypadek. | Otoyolda kaza oldu. | mi:wypadki
+W VERB | prowadzić | (araç) kullanmak; yönetmek | to drive; to run | Nie piję, bo prowadzę. | İçmiyorum, çünkü araba kullanıyorum. | ipf:poprowadzić:prowadzę,prowadzisz,prowadzi,prowadzimy,prowadzicie,prowadzą:prowadził,prowadziła:prowadź
+W VERB | parkować | park etmek | to park | Tutaj nie wolno parkować. | Buraya park etmek yasak. | ipf:zaparkować:parkuję,parkujesz,parkuje,parkujemy,parkujecie,parkują:parkował,parkowała:parkuj
+W NOUN | mandat | (trafik) cezası | fine, ticket | Dostałem mandat za zbyt szybką jazdę. | Hız yaptığım için ceza yedim. | mi:mandaty
+W NOUN | światła | trafik ışıkları | traffic lights | Na światłach skręć w prawo. | Işıklarda sağa dön. | pt: | Tekil "światło" ışık demektir.
+E | Zapnij pasy. | Kemerini bağla. | Fasten your seat belt. | Zapnij pasy, ruszamy. | Kemerini bağla, yola çıkıyoruz.
+E | Gdzie można zaparkować? | Nereye park edilebilir? | Where can I park? | Przepraszam, gdzie można tu zaparkować? | Affedersiniz, buralarda nereye park edilebilir?
+E | Stoimy w korku. | Trafikte kaldık. | We're stuck in traffic. | Spóźnimy się, stoimy w korku. | Geç kalacağız, trafikte kaldık.
+
+L 21 | TRANSPORT | Trenle yolculuk | train-travel
+W NOUN | peron | peron | platform | Pociąg odjeżdża z peronu trzeciego. | Tren üçüncü perondan kalkıyor. | mi:perony
+W NOUN | rozkład jazdy | sefer tarifesi | timetable | Sprawdź rozkład jazdy w aplikacji. | Sefer saatlerini uygulamadan kontrol et. | mi:rozkłady jazdy
+W NOUN | opóźnienie | gecikme, rötar | delay | Pociąg ma czterdzieści minut opóźnienia. | Trenin kırk dakika rötarı var. | n:opóźnienia
+W NOUN | wagon | vagon | carriage | Nasze miejsca są w wagonie numer pięć. | Yerlerimiz beş numaralı vagonda. | mi:wagony
+W NOUN | miejscówka | koltuk rezervasyonu | seat reservation | W tym pociągu miejscówka jest obowiązkowa. | Bu trende koltuk rezervasyonu zorunlu. | f:miejscówki
+W NOUN | odjazd | kalkış | departure | Do odjazdu zostało pięć minut. | Kalkışa beş dakika kaldı. | mi:odjazdy
+W NOUN | przyjazd | varış | arrival | Przyjazd do Gdańska jest o czternastej. | Gdańsk'a varış saat on dörtte. | mi:przyjazdy
+W NOUN | podróżny | yolcu | traveller | Podróżni proszeni są o zajęcie miejsc. | Yolcuların yerlerini almaları rica olunur. | mp:podróżni | Taşıtlardaki yolcu için daha çok "pasażer" kullanılır.
+W NOUN | konduktor | kondüktör | ticket inspector | Konduktor sprawdza bilety. | Kondüktör biletleri kontrol ediyor. | mp:konduktorzy
+E | Z którego peronu odjeżdża pociąg do Krakowa? | Krakow treni hangi perondan kalkıyor? | Which platform does the Kraków train leave from? | Przepraszam, z którego peronu odjeżdża pociąg do Krakowa? | Affedersiniz, Krakow treni hangi perondan kalkıyor?
+E | Czy to miejsce jest zajęte? | Bu yer dolu mu? | Is this seat taken? | Przepraszam, czy to miejsce jest zajęte? – Nie, proszę siadać. | Affedersiniz, bu yer dolu mu? – Hayır, buyurun oturun.
+E | Bilet w jedną stronę, proszę. | Tek yön bir bilet lütfen. | A single ticket, please. | Bilet w jedną stronę do Poznania, proszę. | Poznań'a tek yön bir bilet lütfen. | Gidiş-dönüş bilet "bilet w obie strony" ya da "bilet powrotny"dur.
+
+L 22 | TRAVEL | Havalimanında | airport
+W NOUN | lot | uçuş | flight | Lot do Stambułu trwa dwie i pół godziny. | İstanbul uçuşu iki buçuk saat sürüyor. | mi:loty
+W NOUN | samolot | uçak | plane | Samolot wylądował punktualnie. | Uçak tam zamanında indi. | mi:samoloty
+W NOUN | bagaż | bagaj | luggage | Mój bagaż nie przyleciał. | Bagajım gelmedi. | mi:bagaże
+W NOUN | odprawa | check-in; kontrol işlemi | check-in | Odprawa zaczyna się dwie godziny przed lotem. | Check-in uçuştan iki saat önce başlıyor. | f:odprawy
+W NOUN | karta pokładowa | biniş kartı | boarding pass | Proszę przygotować kartę pokładową. | Lütfen biniş kartınızı hazırlayın. | f:karty pokładowe
+W NOUN | wyjście | çıkış; (havalimanında) kapı | exit; gate | Boarding odbywa się przy wyjściu numer dwanaście. | Biniş on iki numaralı kapıda yapılıyor. | n:wyjścia
+W VERB | lecieć | uçmak; uçakla gitmek | to fly | W piątek lecę do Turcji. | Cuma günü Türkiye'ye uçuyorum. | ipf:polecieć:lecę,lecisz,leci,lecimy,lecicie,lecą:leciał,leciała:leć
+W NOUN | kontrola bezpieczeństwa | güvenlik kontrolü | security check | Na kontroli bezpieczeństwa trzeba wyjąć laptopa. | Güvenlik kontrolünde dizüstü bilgisayarı çıkarmak gerekiyor. | f:kontrole bezpieczeństwa
+E | Lot jest opóźniony. | Uçuş rötarlı. | The flight is delayed. | Niestety lot jest opóźniony o dwie godziny. | Maalesef uçuş iki saat rötarlı.
+E | Okno czy przejście? | Pencere kenarı mı, koridor mu? | Window or aisle? | Okno czy przejście? – Poproszę przy oknie. | Pencere kenarı mı, koridor mu? – Pencere kenarı lütfen.
+E | Mam tylko bagaż podręczny. | Sadece el bagajım var. | I only have hand luggage. | Nie nadaję walizki, mam tylko bagaż podręczny. | Bavul vermiyorum, sadece el bagajım var.
+E | Gdzie jest odbiór bagażu? | Bagaj teslim yeri nerede? | Where is baggage claim? | Przepraszam, gdzie jest odbiór bagażu? | Affedersiniz, bagaj teslim yeri nerede?
+
+L 23 | TRAVEL | Otelde | hotel
+W NOUN | recepcja | resepsiyon | reception | Klucz można zostawić w recepcji. | Anahtarı resepsiyona bırakabilirsiniz. | f:recepcje
+W NOUN | nocleg | konaklama, kalacak yer | place to stay | Szukamy taniego noclegu w centrum. | Merkezde ucuz bir kalacak yer arıyoruz. | mi:noclegi
+W NOUN | doba | yirmi dört saat; gece (otelde) | day (24 hours); night | Pokój kosztuje trzysta złotych za dobę. | Oda gecelik üç yüz zloti. | f:doby
+W NOUN | klimatyzacja | klima | air conditioning | Klimatyzacja w pokoju nie działa. | Odadaki klima çalışmıyor. | f:
+W NOUN | zakwaterowanie | odaya yerleşme, konaklama | check-in; accommodation | Zakwaterowanie jest od godziny piętnastej. | Odaya giriş saat on beşten itibaren. | n:
+W VERB | wymeldować się | (otelden) çıkış yapmak | to check out | Musimy się wymeldować do jedenastej. | On bire kadar çıkış yapmamız gerekiyor. | pf:wymeldowywać się:wymelduję się,wymeldujesz się,wymelduje się,wymeldujemy się,wymeldujecie się,wymeldują się:wymeldował się,wymeldowała się:wymelduj się
+W NOUN | widok | manzara | view | Pokój ma piękny widok na morze. | Odanın güzel bir deniz manzarası var. | mi:widoki
+W VERB | rezerwować | rezervasyon yapmak | to book | Zawsze rezerwuję hotel przez internet. | Oteli hep internetten ayırtırım. | ipf:zarezerwować:rezerwuję,rezerwujesz,rezerwuje,rezerwujemy,rezerwujecie,rezerwują:rezerwował,rezerwowała:rezerwuj
+E | Czy śniadanie jest wliczone w cenę? | Kahvaltı fiyata dahil mi? | Is breakfast included in the price? | Czy śniadanie jest wliczone w cenę pokoju? | Kahvaltı oda fiyatına dahil mi?
+E | Poproszę pokój dwuosobowy. | İki kişilik bir oda lütfen. | A double room, please. | Poproszę pokój dwuosobowy na dwie noce. | İki gecelik, iki kişilik bir oda lütfen. | Tek kişilik oda "pokój jednoosobowy"dur.
+E | O której jest śniadanie? | Kahvaltı saat kaçta? | What time is breakfast? | O której jest śniadanie? – Od siódmej do dziesiątej. | Kahvaltı saat kaçta? – Yediden ona kadar.
+E | Proszę o budzenie o szóstej. | Saat altıda uyandırılmak istiyorum. | A wake-up call at six, please. | Jutro mam wczesny samolot. Proszę o budzenie o szóstej. | Yarın erken uçağım var. Saat altıda uyandırılmak istiyorum.

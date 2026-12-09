@@ -1,0 +1,21 @@
+{
+  "code": "b1-65-tenancy",
+  "level": "B1",
+  "sequence": 65,
+  "topic": "HOUSING",
+  "title": "Kiracılık",
+  "items": [
+    {"code": "b1-najemca", "type": "WORD", "partOfSpeech": "NOUN", "polish": "najemca", "turkish": "kiracı", "english": "tenant", "example": "Najemca musi płacić czynsz do dziesiątego.", "exampleTranslation": "Kiracı kirayı ayın onuna kadar ödemek zorunda.", "gender": "MASCULINE_PERSONAL", "plural": "najemcy"},
+    {"code": "b1-wynajmujacy", "type": "WORD", "partOfSpeech": "NOUN", "polish": "wynajmujący", "turkish": "kiraya veren", "english": "landlord", "example": "Wynajmujący nie chce oddać kaucji.", "exampleTranslation": "Ev sahibi depozitoyu geri vermek istemiyor.", "gender": "MASCULINE_PERSONAL", "plural": "wynajmujący"},
+    {"code": "b1-licznik", "type": "WORD", "partOfSpeech": "NOUN", "polish": "licznik", "turkish": "sayaç", "english": "meter", "example": "Spisz stan licznika prądu.", "exampleTranslation": "Elektrik sayacındaki değeri yaz.", "gender": "MASCULINE_INANIMATE", "plural": "liczniki"},
+    {"code": "b1-rachunek-za-prad", "type": "WORD", "partOfSpeech": "NOUN", "polish": "rachunek za prąd", "turkish": "elektrik faturası", "english": "electricity bill", "example": "Rachunek za prąd był w tym miesiącu wysoki.", "exampleTranslation": "Bu ay elektrik faturası yüksek geldi.", "gender": "MASCULINE_INANIMATE", "plural": "rachunki za prąd"},
+    {"code": "b1-zaleglosc", "type": "WORD", "partOfSpeech": "NOUN", "polish": "zaległość", "turkish": "gecikmiş borç", "english": "arrears", "example": "Mam zaległości w czynszu.", "exampleTranslation": "Kira borcum birikti.", "gender": "FEMININE", "plural": "zaległości"},
+    {"code": "b1-okres-wypowiedzenia", "type": "WORD", "partOfSpeech": "NOUN", "polish": "okres wypowiedzenia", "turkish": "ihbar süresi", "english": "notice period", "example": "Okres wypowiedzenia umowy najmu to miesiąc.", "exampleTranslation": "Kira sözleşmesinin ihbar süresi bir ay.", "gender": "MASCULINE_INANIMATE", "plural": "okresy wypowiedzenia"},
+    {"code": "b1-wypowiedziec", "type": "WORD", "partOfSpeech": "VERB", "polish": "wypowiedzieć", "turkish": "feshetmek", "english": "to terminate (a contract)", "example": "Wypowiedziałem umowę najmu.", "exampleTranslation": "Kira sözleşmesini feshettim.", "aspect": "PERFECTIVE", "aspectPair": "wypowiadać", "conjugation": {"tense": "FUTURE", "ja": "wypowiem", "ty": "wypowiesz", "onOna": "wypowie", "my": "wypowiemy", "wy": "wypowiecie", "oni": "wypowiedzą", "pastMasculine": "wypowiedział", "pastFeminine": "wypowiedziała", "imperative": "wypowiedz"}},
+    {"code": "b1-protokol-zdawczo-odbiorczy", "type": "WORD", "partOfSpeech": "NOUN", "polish": "protokół zdawczo-odbiorczy", "turkish": "teslim tutanağı", "english": "handover report", "example": "Przy wyprowadzce podpisaliśmy protokół zdawczo-odbiorczy.", "exampleTranslation": "Taşınırken teslim tutanağını imzaladık.", "gender": "MASCULINE_INANIMATE", "plural": "protokoły zdawczo-odbiorcze"},
+    {"code": "b1-zadbany", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "zadbany", "turkish": "bakımlı", "english": "well-kept", "example": "Mieszkanie jest małe, ale zadbane.", "exampleTranslation": "Daire küçük ama bakımlı."},
+    {"code": "b1-czynsz-plus-media", "type": "EXPRESSION", "polish": "Czynsz plus media", "turkish": "kira artı faturalar", "english": "rent plus utilities", "example": "Płacę dwa tysiące czynszu plus media.", "exampleTranslation": "İki bin kira artı faturaları ödüyorum."},
+    {"code": "b1-szukam-wspollokatora", "type": "EXPRESSION", "polish": "Szukam współlokatora.", "turkish": "Ev arkadaşı arıyorum.", "english": "I'm looking for a flatmate.", "example": "Mam wolny pokój i szukam współlokatora.", "exampleTranslation": "Boş bir odam var, ev arkadaşı arıyorum."},
+    {"code": "b1-bez-zwierzat", "type": "EXPRESSION", "polish": "Bez zwierząt", "turkish": "evcil hayvansız", "english": "no pets", "example": "Mieszkanie do wynajęcia, bez zwierząt.", "exampleTranslation": "Kiralık daire, evcil hayvan kabul edilmez."}
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "code": "b1-74-climate-and-seasons",
+  "level": "B1",
+  "sequence": 74,
+  "topic": "WEATHER",
+  "title": "İklim ve mevsimler",
+  "items": [
+    {"code": "b1-odwilz", "type": "WORD", "partOfSpeech": "NOUN", "polish": "odwilż", "turkish": "buzların çözülmesi, ılıma", "english": "thaw", "example": "Po mrozach przyszła odwilż.", "exampleTranslation": "Ayazlardan sonra havalar ılıdı.", "gender": "FEMININE", "plural": "odwilże"},
+    {"code": "b1-szron", "type": "WORD", "partOfSpeech": "NOUN", "polish": "szron", "turkish": "kırağı", "english": "hoarfrost", "example": "Rano na trawie był szron.", "exampleTranslation": "Sabah çimlerin üstünde kırağı vardı.", "gender": "MASCULINE_INANIMATE"},
+    {"code": "b1-gololedz", "type": "WORD", "partOfSpeech": "NOUN", "polish": "gołoledź", "turkish": "buzlanma (yolda)", "english": "black ice", "example": "Uważaj, na drogach jest gołoledź.", "exampleTranslation": "Dikkat et, yollarda buzlanma var.", "gender": "FEMININE"},
+    {"code": "b1-wilgotnosc", "type": "WORD", "partOfSpeech": "NOUN", "polish": "wilgotność", "turkish": "nem", "english": "humidity", "example": "Latem wilgotność powietrza jest wysoka.", "exampleTranslation": "Yazın havanın nemi yüksek olur.", "gender": "FEMININE"},
+    {"code": "b1-opady", "type": "WORD", "partOfSpeech": "NOUN", "polish": "opady", "turkish": "yağış", "english": "precipitation", "example": "Jutro spodziewane są opady śniegu.", "exampleTranslation": "Yarın kar yağışı bekleniyor.", "gender": "PLURAL_ONLY"},
+    {"code": "b1-zachmurzenie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "zachmurzenie", "turkish": "bulutluluk", "english": "cloud cover", "example": "Przez cały dzień duże zachmurzenie.", "exampleTranslation": "Gün boyu çok bulutlu.", "gender": "NEUTER"},
+    {"code": "b1-wietrzny", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "wietrzny", "turkish": "rüzgârlı", "english": "windy", "example": "Nad morzem jest wietrzna pogoda.", "exampleTranslation": "Deniz kenarında hava rüzgârlı."},
+    {"code": "b1-mrozny", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "mroźny", "turkish": "ayazlı, dondurucu", "english": "frosty", "example": "Był mroźny, słoneczny poranek.", "exampleTranslation": "Ayazlı, güneşli bir sabahtı."},
+    {"code": "b1-przymrozek", "type": "WORD", "partOfSpeech": "NOUN", "polish": "przymrozek", "turkish": "hafif don", "english": "light frost", "example": "Majowe przymrozki zniszczyły kwiaty.", "exampleTranslation": "Mayıs donları çiçekleri mahvetti.", "gender": "MASCULINE_INANIMATE", "plural": "przymrozki"},
+    {"code": "b1-zlota-polska-jesien", "type": "EXPRESSION", "polish": "Złota polska jesień", "turkish": "altın Polonya sonbaharı", "english": "golden Polish autumn", "example": "Wrzesień był piękny, prawdziwa złota polska jesień.", "exampleTranslation": "Eylül çok güzeldi, gerçek bir altın Polonya sonbaharı."},
+    {"code": "b1-pogoda-pod-psem", "type": "EXPRESSION", "polish": "Pogoda pod psem", "turkish": "berbat hava", "english": "lousy weather", "example": "Dziś pogoda pod psem, zostańmy w domu.", "exampleTranslation": "Bugün hava berbat, evde kalalım."},
+    {"code": "b1-kwiecien-plecien-bo-przeplata-troche-zimy-troche-lata", "type": "EXPRESSION", "polish": "Kwiecień plecień, bo przeplata trochę zimy, trochę lata.", "turkish": "Nisan değişkendir, biraz kış biraz yaz karışır.", "english": "April weather is changeable.", "example": "Rano śnieg, po południu słońce – kwiecień plecień, bo przeplata trochę zimy, trochę lata.", "exampleTranslation": "Sabah kar, öğleden sonra güneş – nisan işte, biraz kış biraz yaz.", "usageNote": "Polonya'da çok bilinen bir halk sözüdür."}
+  ]
+}

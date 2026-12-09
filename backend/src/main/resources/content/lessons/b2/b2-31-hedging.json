@@ -1,0 +1,21 @@
+{
+  "code": "b2-31-hedging",
+  "level": "B2",
+  "sequence": 31,
+  "topic": "EVERYDAY_CONVERSATION",
+  "title": "Kibar ve temkinli ifadeler",
+  "items": [
+    {"code": "b2-prawdopodobnie", "type": "WORD", "partOfSpeech": "ADVERB", "polish": "prawdopodobnie", "turkish": "muhtemelen", "english": "probably", "example": "Prawdopodobnie spóźnię się kwadrans.", "exampleTranslation": "Muhtemelen çeyrek saat gecikeceğim."},
+    {"code": "b2-rzekomo", "type": "WORD", "partOfSpeech": "ADVERB", "polish": "rzekomo", "turkish": "iddiaya göre", "english": "allegedly", "example": "Rzekomo wiedział o wszystkim.", "exampleTranslation": "İddiaya göre her şeyden haberi varmış."},
+    {"code": "b2-poniekad", "type": "WORD", "partOfSpeech": "ADVERB", "polish": "poniekąd", "turkish": "bir bakıma", "english": "in a way", "example": "Poniekąd masz rację.", "exampleTranslation": "Bir bakıma haklısın."},
+    {"code": "b2-bynajmniej", "type": "WORD", "partOfSpeech": "ADVERB", "polish": "bynajmniej", "turkish": "hiç de (değil)", "english": "by no means", "example": "Nie jestem bynajmniej przeciwny.", "exampleTranslation": "Hiç de karşı değilim.", "usageNote": "Yaygın bir hatayla \"en azından\" anlamında kullanılır; doğru anlamı \"hiç de\"dir."},
+    {"code": "b2-owszem", "type": "WORD", "partOfSpeech": "OTHER", "polish": "owszem", "turkish": "evet, elbette (resmî)", "english": "indeed, yes", "example": "Czy pan to podpisał? – Owszem.", "exampleTranslation": "Bunu siz mi imzaladınız? – Evet, öyle."},
+    {"code": "b2-skadinad", "type": "WORD", "partOfSpeech": "ADVERB", "polish": "skądinąd", "turkish": "aslında, öte yandan", "english": "incidentally, otherwise", "example": "To skądinąd bardzo miły człowiek.", "exampleTranslation": "Aslında çok iyi bir insandır."},
+    {"code": "b2-ewidentnie", "type": "WORD", "partOfSpeech": "ADVERB", "polish": "ewidentnie", "turkish": "açıkça", "english": "evidently", "example": "Ewidentnie ktoś tu popełnił błąd.", "exampleTranslation": "Açıkça burada biri hata yapmış."},
+    {"code": "b2-stosunkowo", "type": "WORD", "partOfSpeech": "ADVERB", "polish": "stosunkowo", "turkish": "nispeten", "english": "relatively", "example": "Mieszkanie jest stosunkowo tanie.", "exampleTranslation": "Daire nispeten ucuz."},
+    {"code": "b2-zasadniczo", "type": "WORD", "partOfSpeech": "ADVERB", "polish": "zasadniczo", "turkish": "esasen", "english": "basically, in principle", "example": "Zasadniczo się zgadzam, ale mam jedną uwagę.", "exampleTranslation": "Esasen katılıyorum ama bir notum var."},
+    {"code": "b2-jesli-moge-cos-dodac", "type": "EXPRESSION", "polish": "Jeśli mogę coś dodać", "turkish": "bir şey ekleyebilirsem", "english": "if I may add something", "example": "Jeśli mogę coś dodać, warto też pomyśleć o kosztach.", "exampleTranslation": "Bir şey ekleyebilirsem, maliyetleri de düşünmekte fayda var."},
+    {"code": "b2-nie-chce-sie-wtracac-ale", "type": "EXPRESSION", "polish": "Nie chcę się wtrącać, ale…", "turkish": "Karışmak istemem ama…", "english": "I don't want to interfere, but…", "example": "Nie chcę się wtrącać, ale to chyba zły pomysł.", "exampleTranslation": "Karışmak istemem ama bu galiba kötü bir fikir."},
+    {"code": "b2-o-ile-sie-nie-myle", "type": "EXPRESSION", "polish": "O ile się nie mylę", "turkish": "yanılmıyorsam", "english": "if I'm not mistaken", "example": "O ile się nie mylę, spotkanie jest jutro.", "exampleTranslation": "Yanılmıyorsam toplantı yarın."}
+  ]
+}

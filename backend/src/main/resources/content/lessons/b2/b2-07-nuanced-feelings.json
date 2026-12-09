@@ -1,0 +1,21 @@
+{
+  "code": "b2-07-nuanced-feelings",
+  "level": "B2",
+  "sequence": 7,
+  "topic": "EMOTIONS",
+  "title": "İnce duygular",
+  "items": [
+    {"code": "b2-rozgoryczony", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "rozgoryczony", "turkish": "hayal kırıklığıyla kırgın, buruk", "english": "embittered", "example": "Po zwolnieniu był rozgoryczony.", "exampleTranslation": "İşten çıkarıldıktan sonra kırgın ve buruktu."},
+    {"code": "b2-przygnebiony", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "przygnębiony", "turkish": "kederli, morali bozuk", "english": "depressed, dejected", "example": "Od tygodnia chodzi przygnębiony.", "exampleTranslation": "Bir haftadır morali bozuk dolaşıyor."},
+    {"code": "b2-oburzony", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "oburzony", "turkish": "öfkeli, infial içinde", "english": "outraged", "example": "Mieszkańcy są oburzeni decyzją władz.", "exampleTranslation": "Halk yetkililerin kararına öfkeli."},
+    {"code": "b2-zniechecony", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "zniechęcony", "turkish": "cesareti kırılmış", "english": "discouraged", "example": "Po kolejnej porażce jestem zniechęcony.", "exampleTranslation": "Bir yenilgi daha aldıktan sonra cesaretim kırıldı."},
+    {"code": "b2-wzruszony", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "wzruszony", "turkish": "duygulanmış", "english": "moved, touched", "example": "Byłam wzruszona do łez.", "exampleTranslation": "Gözlerim yaşaracak kadar duygulandım."},
+    {"code": "b2-otucha", "type": "WORD", "partOfSpeech": "NOUN", "polish": "otucha", "turkish": "teselli, cesaret", "english": "comfort, encouragement", "example": "Jego słowa dodały mi otuchy.", "exampleTranslation": "Sözleri bana cesaret verdi.", "gender": "FEMININE"},
+    {"code": "b2-niepokoj", "type": "WORD", "partOfSpeech": "NOUN", "polish": "niepokój", "turkish": "huzursuzluk, kaygı", "english": "anxiety, unease", "example": "Czuję niepokój przed operacją.", "exampleTranslation": "Ameliyattan önce kaygılıyım.", "gender": "MASCULINE_INANIMATE", "plural": "niepokoje"},
+    {"code": "b2-zazenowanie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "zażenowanie", "turkish": "mahcubiyet, utanç", "english": "embarrassment", "example": "Z zażenowaniem przyznał się do błędu.", "exampleTranslation": "Hatasını mahcubiyetle kabul etti.", "gender": "NEUTER"},
+    {"code": "b2-rozdrazniony", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "rozdrażniony", "turkish": "sinirli, gergin", "english": "irritable", "example": "Gdy jest głodny, jest rozdrażniony.", "exampleTranslation": "Acıktığında sinirli olur."},
+    {"code": "b2-kamien-spadl-mi-z-serca", "type": "EXPRESSION", "polish": "Kamień spadł mi z serca.", "turkish": "İçim rahatladı.", "english": "That's a weight off my mind.", "example": "Wyniki są dobre, kamień spadł mi z serca.", "exampleTranslation": "Sonuçlar iyi, içim rahatladı."},
+    {"code": "b2-miec-mieszane-uczucia", "type": "EXPRESSION", "polish": "Mieć mieszane uczucia", "turkish": "karışık duygular içinde olmak", "english": "to have mixed feelings", "example": "Mam mieszane uczucia co do tej przeprowadzki.", "exampleTranslation": "Bu taşınma konusunda karışık duygular içindeyim."},
+    {"code": "b2-puscily-mi-nerwy", "type": "EXPRESSION", "polish": "Puściły mi nerwy.", "turkish": "Sinirlerim boşaldı.", "english": "I lost my temper.", "example": "Przepraszam, puściły mi nerwy.", "exampleTranslation": "Özür dilerim, sinirlerim boşaldı."}
+  ]
+}

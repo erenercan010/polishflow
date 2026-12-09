@@ -1,0 +1,21 @@
+{
+  "code": "b1-68-public-transport",
+  "level": "B1",
+  "sequence": 68,
+  "topic": "TRANSPORT",
+  "title": "Toplu taşıma",
+  "items": [
+    {"code": "b1-kanar", "type": "WORD", "partOfSpeech": "NOUN", "polish": "kanar", "turkish": "bilet kontrolörü (günlük dil)", "english": "ticket inspector", "example": "Kanar wlepił mi mandat za brak biletu.", "exampleTranslation": "Kontrolör biletsiz olduğum için bana ceza kesti.", "usageNote": "Günlük dildir; resmî adı \"kontroler biletów\"dür.", "gender": "MASCULINE_PERSONAL", "plural": "kanary"},
+    {"code": "b1-bilet-okresowy", "type": "WORD", "partOfSpeech": "NOUN", "polish": "bilet okresowy", "turkish": "abonman bileti", "english": "season ticket", "example": "Kupuję bilet okresowy na miesiąc.", "exampleTranslation": "Aylık abonman bileti alıyorum.", "gender": "MASCULINE_INANIMATE", "plural": "bilety okresowe"},
+    {"code": "b1-kasownik", "type": "WORD", "partOfSpeech": "NOUN", "polish": "kasownik", "turkish": "bilet onaylama makinesi", "english": "ticket validator", "example": "Skasuj bilet w kasowniku.", "exampleTranslation": "Bileti onaylama makinesinde damgalat.", "gender": "MASCULINE_INANIMATE", "plural": "kasowniki"},
+    {"code": "b1-przystanek-na-zadanie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "przystanek na żądanie", "turkish": "istek üzerine durak", "english": "request stop", "example": "To jest przystanek na żądanie, naciśnij przycisk.", "exampleTranslation": "Bu istek üzerine durak, düğmeye bas.", "gender": "MASCULINE_INANIMATE", "plural": "przystanki na żądanie"},
+    {"code": "b1-linia-nocna", "type": "WORD", "partOfSpeech": "NOUN", "polish": "linia nocna", "turkish": "gece hattı", "english": "night bus line", "example": "Po północy jeżdżą tylko linie nocne.", "exampleTranslation": "Gece yarısından sonra sadece gece hatları çalışır.", "gender": "FEMININE", "plural": "linie nocne"},
+    {"code": "b1-petla", "type": "WORD", "partOfSpeech": "NOUN", "polish": "pętla", "turkish": "son durak, ring; ilmek", "english": "terminus; loop", "example": "Wysiadamy na pętli.", "exampleTranslation": "Son durakta iniyoruz.", "gender": "FEMININE", "plural": "pętle"},
+    {"code": "b1-ulga", "type": "WORD", "partOfSpeech": "NOUN", "polish": "ulga", "turkish": "indirim (öğrenci, emekli)", "english": "concession", "example": "Studenci mają ulgę na bilety.", "exampleTranslation": "Öğrencilerin bilet indirimi var.", "gender": "FEMININE", "plural": "ulgi"},
+    {"code": "b1-skasowac", "type": "WORD", "partOfSpeech": "VERB", "polish": "skasować", "turkish": "(bileti) onaylatmak; silmek", "english": "to validate; to delete", "example": "Zapomniałem skasować bilet.", "exampleTranslation": "Bileti onaylatmayı unuttum.", "aspect": "PERFECTIVE", "aspectPair": "kasować", "conjugation": {"tense": "FUTURE", "ja": "skasuję", "ty": "skasujesz", "onOna": "skasuje", "my": "skasujemy", "wy": "skasujecie", "oni": "skasują", "pastMasculine": "skasował", "pastFeminine": "skasowała", "imperative": "skasuj"}},
+    {"code": "b1-pasazer", "type": "WORD", "partOfSpeech": "NOUN", "polish": "pasażer", "turkish": "yolcu", "english": "passenger", "example": "Pasażerowie proszeni są o zajęcie miejsc.", "exampleTranslation": "Yolcuların yerlerine oturmaları rica olunur.", "gender": "MASCULINE_PERSONAL", "plural": "pasażerowie"},
+    {"code": "b1-bilet-do-kontroli", "type": "EXPRESSION", "polish": "Bilet do kontroli!", "turkish": "Biletler kontrol!", "english": "Tickets, please!", "example": "Dzień dobry, bilet do kontroli!", "exampleTranslation": "İyi günler, bilet kontrolü!"},
+    {"code": "b1-czy-ten-autobus-jedzie-do-centrum", "type": "EXPRESSION", "polish": "Czy ten autobus jedzie do centrum?", "turkish": "Bu otobüs merkeze gidiyor mu?", "english": "Does this bus go to the centre?", "example": "Przepraszam, czy ten autobus jedzie do centrum?", "exampleTranslation": "Affedersiniz, bu otobüs merkeze gidiyor mu?"},
+    {"code": "b1-wysiadam-na-nastepnym", "type": "EXPRESSION", "polish": "Wysiadam na następnym.", "turkish": "Bir sonrakinde iniyorum.", "english": "I'm getting off at the next stop.", "example": "Przepuści mnie pani? Wysiadam na następnym.", "exampleTranslation": "Geçebilir miyim? Bir sonraki durakta iniyorum."}
+  ]
+}

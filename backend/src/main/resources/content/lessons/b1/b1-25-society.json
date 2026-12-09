@@ -1,0 +1,21 @@
+{
+  "code": "b1-25-society",
+  "level": "B1",
+  "sequence": 25,
+  "topic": "MEDIA_SOCIETY",
+  "title": "Toplum",
+  "items": [
+    {"code": "b1-spoleczenstwo", "type": "WORD", "partOfSpeech": "NOUN", "polish": "społeczeństwo", "turkish": "toplum", "english": "society", "example": "Polskie społeczeństwo się starzeje.", "exampleTranslation": "Polonya toplumu yaşlanıyor.", "gender": "NEUTER", "plural": "społeczeństwa"},
+    {"code": "b1-mieszkaniec", "type": "WORD", "partOfSpeech": "NOUN", "polish": "mieszkaniec", "turkish": "sakin, oturan", "english": "resident, inhabitant", "example": "Warszawa ma prawie dwa miliony mieszkańców.", "exampleTranslation": "Varşova'nın yaklaşık iki milyon nüfusu var.", "gender": "MASCULINE_PERSONAL", "plural": "mieszkańcy"},
+    {"code": "b1-imigrant", "type": "WORD", "partOfSpeech": "NOUN", "polish": "imigrant", "turkish": "göçmen", "english": "immigrant", "example": "W Polsce mieszka coraz więcej imigrantów.", "exampleTranslation": "Polonya'da giderek daha fazla göçmen yaşıyor.", "gender": "MASCULINE_PERSONAL", "plural": "imigranci"},
+    {"code": "b1-bezrobocie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "bezrobocie", "turkish": "işsizlik", "english": "unemployment", "example": "Bezrobocie w regionie spadło.", "exampleTranslation": "Bölgede işsizlik düştü.", "gender": "NEUTER"},
+    {"code": "b1-ubostwo", "type": "WORD", "partOfSpeech": "NOUN", "polish": "ubóstwo", "turkish": "yoksulluk", "english": "poverty", "example": "Wiele rodzin żyje w ubóstwie.", "exampleTranslation": "Birçok aile yoksulluk içinde yaşıyor.", "gender": "NEUTER"},
+    {"code": "b1-rownosc", "type": "WORD", "partOfSpeech": "NOUN", "polish": "równość", "turkish": "eşitlik", "english": "equality", "example": "Walczymy o równość kobiet i mężczyzn.", "exampleTranslation": "Kadın ve erkek eşitliği için mücadele ediyoruz.", "gender": "FEMININE"},
+    {"code": "b1-problem-spoleczny", "type": "WORD", "partOfSpeech": "NOUN", "polish": "problem społeczny", "turkish": "toplumsal sorun", "english": "social problem", "example": "Samotność starszych ludzi to poważny problem społeczny.", "exampleTranslation": "Yaşlıların yalnızlığı ciddi bir toplumsal sorun.", "gender": "MASCULINE_INANIMATE", "plural": "problemy społeczne"},
+    {"code": "b1-wolontariusz", "type": "WORD", "partOfSpeech": "NOUN", "polish": "wolontariusz", "turkish": "gönüllü", "english": "volunteer", "example": "Jako wolontariusz pomagam w schronisku dla zwierząt.", "exampleTranslation": "Gönüllü olarak hayvan barınağında yardım ediyorum.", "gender": "MASCULINE_PERSONAL", "plural": "wolontariusze"},
+    {"code": "b1-tolerancyjny", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "tolerancyjny", "turkish": "hoşgörülü", "english": "tolerant", "example": "Młodzi ludzie są bardziej tolerancyjni.", "exampleTranslation": "Gençler daha hoşgörülü."},
+    {"code": "b1-coraz-wiecej-ludzi", "type": "EXPRESSION", "polish": "Coraz więcej ludzi", "turkish": "giderek daha fazla insan", "english": "more and more people", "example": "Coraz więcej ludzi pracuje z domu.", "exampleTranslation": "Giderek daha fazla insan evden çalışıyor."},
+    {"code": "b1-w-dzisiejszych-czasach", "type": "EXPRESSION", "polish": "W dzisiejszych czasach", "turkish": "günümüzde", "english": "nowadays", "example": "W dzisiejszych czasach każdy ma smartfon.", "exampleTranslation": "Günümüzde herkesin akıllı telefonu var."},
+    {"code": "b1-to-kwestia-czasu", "type": "EXPRESSION", "polish": "To kwestia czasu.", "turkish": "Bu bir zaman meselesi.", "english": "It's a matter of time.", "example": "Zmiany na pewno przyjdą, to kwestia czasu.", "exampleTranslation": "Değişiklikler mutlaka gelecek, bu bir zaman meselesi."}
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "code": "b2-30-urban-planning",
+  "level": "B2",
+  "sequence": 30,
+  "topic": "HOUSING",
+  "title": "Şehir planlaması",
+  "items": [
+    {"code": "b2-urbanistyka", "type": "WORD", "partOfSpeech": "NOUN", "polish": "urbanistyka", "turkish": "şehircilik", "english": "urban planning", "example": "Studiuje architekturę i urbanistykę.", "exampleTranslation": "Mimarlık ve şehircilik okuyor.", "gender": "FEMININE"},
+    {"code": "b2-zabudowa", "type": "WORD", "partOfSpeech": "NOUN", "polish": "zabudowa", "turkish": "yapılaşma", "english": "development, buildings", "example": "Gęsta zabudowa zabiera tereny zielone.", "exampleTranslation": "Yoğun yapılaşma yeşil alanları yok ediyor.", "gender": "FEMININE", "plural": "zabudowy"},
+    {"code": "b2-rewitalizacja", "type": "WORD", "partOfSpeech": "NOUN", "polish": "rewitalizacja", "turkish": "kentsel yenileme", "english": "regeneration", "example": "Rewitalizacja dzielnicy trwała dziesięć lat.", "exampleTranslation": "Semtin kentsel yenilemesi on yıl sürdü.", "gender": "FEMININE", "plural": "rewitalizacje"},
+    {"code": "b2-gentryfikacja", "type": "WORD", "partOfSpeech": "NOUN", "polish": "gentryfikacja", "turkish": "soylulaştırma", "english": "gentrification", "example": "Gentryfikacja wypycha starych mieszkańców.", "exampleTranslation": "Soylulaştırma eski sakinleri dışarı itiyor.", "gender": "FEMININE"},
+    {"code": "b2-teren-zielony", "type": "WORD", "partOfSpeech": "NOUN", "polish": "teren zielony", "turkish": "yeşil alan", "english": "green area", "example": "Miasto potrzebuje więcej terenów zielonych.", "exampleTranslation": "Şehrin daha fazla yeşil alana ihtiyacı var.", "gender": "MASCULINE_INANIMATE", "plural": "tereny zielone"},
+    {"code": "b2-sciezka-rowerowa", "type": "WORD", "partOfSpeech": "NOUN", "polish": "ścieżka rowerowa", "turkish": "bisiklet yolu", "english": "cycle path", "example": "Wzdłuż rzeki powstała nowa ścieżka rowerowa.", "exampleTranslation": "Nehir boyunca yeni bir bisiklet yolu yapıldı.", "gender": "FEMININE", "plural": "ścieżki rowerowe"},
+    {"code": "b2-pustostan", "type": "WORD", "partOfSpeech": "NOUN", "polish": "pustostan", "turkish": "boş bina/daire", "english": "vacant property", "example": "W centrum stoi wiele pustostanów.", "exampleTranslation": "Merkezde birçok boş bina var.", "gender": "MASCULINE_INANIMATE", "plural": "pustostany"},
+    {"code": "b2-kamienica", "type": "WORD", "partOfSpeech": "NOUN", "polish": "kamienica", "turkish": "eski apartman (tarihî)", "english": "tenement house", "example": "Mieszkamy w przedwojennej kamienicy.", "exampleTranslation": "Savaş öncesinden kalma eski bir apartmanda oturuyoruz.", "gender": "FEMININE", "plural": "kamienice"},
+    {"code": "b2-samorzad", "type": "WORD", "partOfSpeech": "NOUN", "polish": "samorząd", "turkish": "yerel yönetim", "english": "local government", "example": "Samorząd sfinansował budowę parku.", "exampleTranslation": "Yerel yönetim parkın yapımını finanse etti.", "gender": "MASCULINE_INANIMATE", "plural": "samorządy"},
+    {"code": "b2-plan-zagospodarowania-przestrzennego", "type": "EXPRESSION", "polish": "Plan zagospodarowania przestrzennego", "turkish": "imar planı", "english": "zoning plan", "example": "Według planu zagospodarowania przestrzennego tu ma być park.", "exampleTranslation": "İmar planına göre burada park olacak."},
+    {"code": "b2-betonoza", "type": "EXPRESSION", "polish": "Betonoza", "turkish": "betonlaşma", "english": "concretisation", "example": "Mieszkańcy protestują przeciwko betonozie rynków.", "exampleTranslation": "Sakinler meydanların betonlaşmasına karşı protesto ediyor.", "usageNote": "Meydanların ağaçsız beton alanlara dönüştürülmesini eleştiren güncel bir sözcüktür."},
+    {"code": "b2-miasto-pietnastominutowe", "type": "EXPRESSION", "polish": "Miasto piętnastominutowe", "turkish": "on beş dakikalık şehir", "english": "fifteen-minute city", "example": "Idea miasta piętnastominutowego zyskuje popularność.", "exampleTranslation": "On beş dakikalık şehir fikri popülerlik kazanıyor."}
+  ]
+}

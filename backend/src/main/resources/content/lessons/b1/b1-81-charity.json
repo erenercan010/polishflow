@@ -1,0 +1,21 @@
+{
+  "code": "b1-81-charity",
+  "level": "B1",
+  "sequence": 81,
+  "topic": "SOCIAL_LIFE",
+  "title": "Gönüllülük ve yardım",
+  "items": [
+    {"code": "b1-organizacja-charytatywna", "type": "WORD", "partOfSpeech": "NOUN", "polish": "organizacja charytatywna", "turkish": "hayır kurumu", "english": "charity", "example": "Wspieram organizację charytatywną dla dzieci.", "exampleTranslation": "Çocuklar için bir hayır kurumunu destekliyorum.", "gender": "FEMININE", "plural": "organizacje charytatywne"},
+    {"code": "b1-zbiorka", "type": "WORD", "partOfSpeech": "NOUN", "polish": "zbiórka", "turkish": "bağış toplama; toplanma", "english": "fundraiser; collection", "example": "Zorganizowaliśmy zbiórkę na leczenie kolegi.", "exampleTranslation": "Arkadaşımızın tedavisi için bağış topladık.", "gender": "FEMININE", "plural": "zbiórki"},
+    {"code": "b1-darowizna", "type": "WORD", "partOfSpeech": "NOUN", "polish": "darowizna", "turkish": "bağış", "english": "donation", "example": "Każda darowizna się liczy.", "exampleTranslation": "Her bağış önemlidir.", "gender": "FEMININE", "plural": "darowizny"},
+    {"code": "b1-potrzebujacy", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "potrzebujący", "turkish": "muhtaç, ihtiyaç sahibi", "english": "needy", "example": "Zbieramy ubrania dla potrzebujących.", "exampleTranslation": "İhtiyaç sahipleri için giysi topluyoruz."},
+    {"code": "b1-fundacja", "type": "WORD", "partOfSpeech": "NOUN", "polish": "fundacja", "turkish": "vakıf", "english": "foundation", "example": "Fundacja pomaga bezdomnym zwierzętom.", "exampleTranslation": "Vakıf sokak hayvanlarına yardım ediyor.", "gender": "FEMININE", "plural": "fundacje"},
+    {"code": "b1-wesprzec", "type": "WORD", "partOfSpeech": "VERB", "polish": "wesprzeć", "turkish": "desteklemek", "english": "to support", "example": "Wesprzyj naszą akcję!", "exampleTranslation": "Kampanyamızı destekle!", "aspect": "PERFECTIVE", "aspectPair": "wspierać", "conjugation": {"tense": "FUTURE", "ja": "wesprę", "ty": "wesprzesz", "onOna": "wesprze", "my": "wesprzemy", "wy": "wesprzecie", "oni": "wesprą", "pastMasculine": "wsparł", "pastFeminine": "wsparła", "imperative": "wesprzyj"}},
+    {"code": "b1-bezdomny", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "bezdomny", "turkish": "evsiz", "english": "homeless", "example": "Zimą bezdomni śpią na dworcach.", "exampleTranslation": "Kışın evsizler istasyonlarda uyuyor."},
+    {"code": "b1-akcja", "type": "WORD", "partOfSpeech": "NOUN", "polish": "akcja", "turkish": "kampanya; eylem; aksiyon", "english": "campaign; action", "example": "Szkoła prowadzi akcję zbierania makulatury.", "exampleTranslation": "Okul atık kâğıt toplama kampanyası yürütüyor.", "gender": "FEMININE", "plural": "akcje"},
+    {"code": "b1-dobroczynnosc", "type": "WORD", "partOfSpeech": "NOUN", "polish": "dobroczynność", "turkish": "hayırseverlik", "english": "charity, philanthropy", "example": "Przeznacza część zarobków na dobroczynność.", "exampleTranslation": "Kazancının bir kısmını hayır işlerine ayırıyor.", "gender": "FEMININE"},
+    {"code": "b1-kazdy-grosz-sie-liczy", "type": "EXPRESSION", "polish": "Każdy grosz się liczy.", "turkish": "Her kuruş önemli.", "english": "Every penny counts.", "example": "Wrzuć coś do puszki, każdy grosz się liczy.", "exampleTranslation": "Kutuya bir şey at, her kuruş önemli."},
+    {"code": "b1-wielka-orkiestra-swiatecznej-pomocy", "type": "EXPRESSION", "polish": "Wielka Orkiestra Świątecznej Pomocy", "turkish": "Büyük Noel Yardım Orkestrası", "english": "the Great Orchestra of Christmas Charity", "example": "W styczniu gra Wielka Orkiestra Świątecznej Pomocy.", "exampleTranslation": "Ocakta Büyük Noel Yardım Orkestrası düzenleniyor.", "usageNote": "Polonya'nın her yıl ocak ayında yapılan en büyük yardım kampanyasıdır."},
+    {"code": "b1-oddac-krew", "type": "EXPRESSION", "polish": "Oddać krew", "turkish": "kan bağışlamak", "english": "to give blood", "example": "Co pół roku oddaję krew.", "exampleTranslation": "Altı ayda bir kan bağışlıyorum."}
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "code": "b1-50-weddings",
+  "level": "B1",
+  "sequence": 50,
+  "topic": "SOCIAL_LIFE",
+  "title": "Nişan ve düğün",
+  "items": [
+    {"code": "b1-slub-cywilny", "type": "WORD", "partOfSpeech": "NOUN", "polish": "ślub cywilny", "turkish": "resmî nikâh", "english": "civil wedding", "example": "Wzięliśmy ślub cywilny w urzędzie stanu cywilnego.", "exampleTranslation": "Evlendirme dairesinde resmî nikâh kıydık.", "gender": "MASCULINE_INANIMATE", "plural": "śluby cywilne"},
+    {"code": "b1-panna-mloda", "type": "WORD", "partOfSpeech": "NOUN", "polish": "panna młoda", "turkish": "gelin", "english": "bride", "example": "Panna młoda wyglądała przepięknie.", "exampleTranslation": "Gelin çok güzel görünüyordu.", "gender": "FEMININE", "plural": "panny młode"},
+    {"code": "b1-pan-mlody", "type": "WORD", "partOfSpeech": "NOUN", "polish": "pan młody", "turkish": "damat", "english": "groom", "example": "Pan młody bardzo się denerwował.", "exampleTranslation": "Damat çok heyecanlanmıştı.", "gender": "MASCULINE_PERSONAL", "plural": "panowie młodzi"},
+    {"code": "b1-obraczka", "type": "WORD", "partOfSpeech": "NOUN", "polish": "obrączka", "turkish": "alyans", "english": "wedding ring", "example": "Zgubiłem obrączkę na plaży.", "exampleTranslation": "Alyansımı plajda kaybettim.", "gender": "FEMININE", "plural": "obrączki"},
+    {"code": "b1-zareczyny", "type": "WORD", "partOfSpeech": "NOUN", "polish": "zaręczyny", "turkish": "nişan", "english": "engagement", "example": "Zaręczyny były bardzo romantyczne.", "exampleTranslation": "Nişan çok romantikti.", "gender": "PLURAL_ONLY"},
+    {"code": "b1-oswiadczyc-sie", "type": "WORD", "partOfSpeech": "VERB", "polish": "oświadczyć się", "turkish": "evlenme teklif etmek", "english": "to propose", "example": "Oświadczył się jej w Paryżu.", "exampleTranslation": "Ona Paris'te evlenme teklif etti.", "aspect": "PERFECTIVE", "aspectPair": "oświadczać się", "conjugation": {"tense": "FUTURE", "ja": "oświadczę się", "ty": "oświadczysz się", "onOna": "oświadczy się", "my": "oświadczymy się", "wy": "oświadczycie się", "oni": "oświadczą się", "pastMasculine": "oświadczył się", "pastFeminine": "oświadczyła się", "imperative": "oświadcz się"}},
+    {"code": "b1-toast", "type": "WORD", "partOfSpeech": "NOUN", "polish": "toast", "turkish": "kadeh kaldırma", "english": "toast", "example": "Wznieśmy toast za młodą parę!", "exampleTranslation": "Genç çift için kadeh kaldıralım!", "gender": "MASCULINE_INANIMATE", "plural": "toasty"},
+    {"code": "b1-narzeczona", "type": "WORD", "partOfSpeech": "NOUN", "polish": "narzeczona", "turkish": "nişanlı (kadın)", "english": "fiancée", "example": "Moja narzeczona jest z Gdańska.", "exampleTranslation": "Nişanlım Gdańsklı.", "usageNote": "Erkek nişanlı \"narzeczony\"dir.", "gender": "FEMININE", "plural": "narzeczone"},
+    {"code": "b1-miesiac-miodowy", "type": "WORD", "partOfSpeech": "NOUN", "polish": "miesiąc miodowy", "turkish": "balayı", "english": "honeymoon", "example": "W miesiąc miodowy pojechaliśmy na Bali.", "exampleTranslation": "Balayında Bali'ye gittik.", "gender": "MASCULINE_INANIMATE", "plural": "miesiące miodowe"},
+    {"code": "b1-gorzko-gorzko", "type": "EXPRESSION", "polish": "Gorzko, gorzko!", "turkish": "Öpüşün! (düğünde)", "english": "Kiss! Kiss!", "example": "Goście krzyczeli „gorzko, gorzko!” i młodzi się pocałowali.", "exampleTranslation": "Konuklar \"öpüşün, öpüşün!\" diye bağırdı ve gençler öpüştü.", "usageNote": "Polonya düğünlerinde konuklar böyle bağırınca gelin ile damat öpüşür."},
+    {"code": "b1-sto-lat-mlodej-parze", "type": "EXPRESSION", "polish": "Sto lat młodej parze!", "turkish": "Genç çifte nice mutlu yıllar!", "english": "Long live the newlyweds!", "example": "Wszyscy wstali i zaśpiewali: sto lat młodej parze!", "exampleTranslation": "Herkes ayağa kalktı ve şarkı söyledi: genç çifte nice mutlu yıllar!"},
+    {"code": "b1-wziac-slub", "type": "EXPRESSION", "polish": "Wziąć ślub", "turkish": "evlenmek (nikâh kıymak)", "english": "to get married", "example": "Wzięliśmy ślub w zeszłym roku.", "exampleTranslation": "Geçen yıl evlendik."}
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "code": "a1-19-breakfast",
+  "level": "A1",
+  "sequence": 19,
+  "topic": "FOOD",
+  "title": "Kahvaltı ve temel yiyecekler",
+  "items": [
+    {"code": "a1-jajko", "type": "WORD", "partOfSpeech": "NOUN", "polish": "jajko", "turkish": "yumurta", "english": "egg", "pronunciation": "yayko", "example": "Ugotuję ci jajko na miękko.", "exampleTranslation": "Sana rafadan yumurta haşlayayım.", "gender": "NEUTER", "plural": "jajka"},
+    {"code": "a1-ser", "type": "WORD", "partOfSpeech": "NOUN", "polish": "ser", "turkish": "peynir", "english": "cheese", "pronunciation": "ser", "example": "Ten ser jest bardzo słony.", "exampleTranslation": "Bu peynir çok tuzlu.", "usageNote": "Beyaz peynire \"twaróg\", sarı peynire \"ser żółty\" denir.", "gender": "MASCULINE_INANIMATE", "plural": "sery"},
+    {"code": "a1-maslo", "type": "WORD", "partOfSpeech": "NOUN", "polish": "masło", "turkish": "tereyağı", "english": "butter", "pronunciation": "maswo", "example": "Posmaruj chleb masłem.", "exampleTranslation": "Ekmeğe tereyağı sür.", "gender": "NEUTER", "plural": "masła"},
+    {"code": "a1-miod", "type": "WORD", "partOfSpeech": "NOUN", "polish": "miód", "turkish": "bal", "english": "honey", "pronunciation": "myut", "example": "Herbata z miodem pomaga na przeziębienie.", "exampleTranslation": "Ballı çay soğuk algınlığına iyi gelir.", "gender": "MASCULINE_INANIMATE", "plural": "miody"},
+    {"code": "a1-dzem", "type": "WORD", "partOfSpeech": "NOUN", "polish": "dżem", "turkish": "reçel", "english": "jam", "pronunciation": "cem", "example": "Dzieci lubią chleb z dżemem.", "exampleTranslation": "Çocuklar reçelli ekmeği sever.", "gender": "MASCULINE_INANIMATE", "plural": "dżemy"},
+    {"code": "a1-bulka", "type": "WORD", "partOfSpeech": "NOUN", "polish": "bułka", "turkish": "küçük ekmek", "english": "bread roll", "pronunciation": "buwka", "example": "Rano kupuję świeże bułki.", "exampleTranslation": "Sabahları taze küçük ekmek alırım.", "gender": "FEMININE", "plural": "bułki"},
+    {"code": "a1-cukier", "type": "WORD", "partOfSpeech": "NOUN", "polish": "cukier", "turkish": "şeker", "english": "sugar", "pronunciation": "tsukyer", "example": "Pijesz kawę z cukrem?", "exampleTranslation": "Kahveni şekerli mi içersin?", "gender": "MASCULINE_INANIMATE", "plural": "cukry"},
+    {"code": "a1-sol", "type": "WORD", "partOfSpeech": "NOUN", "polish": "sól", "turkish": "tuz", "english": "salt", "pronunciation": "sul", "example": "Podaj mi sól, proszę.", "exampleTranslation": "Tuzu uzatır mısın lütfen?", "gender": "FEMININE", "plural": "sole"},
+    {"code": "a1-sok", "type": "WORD", "partOfSpeech": "NOUN", "polish": "sok", "turkish": "meyve suyu", "english": "juice", "pronunciation": "sok", "example": "Poproszę sok pomarańczowy.", "exampleTranslation": "Portakal suyu lütfen.", "gender": "MASCULINE_INANIMATE", "plural": "soki"},
+    {"code": "a1-co-jesz-na-sniadanie", "type": "EXPRESSION", "polish": "Co jesz na śniadanie?", "turkish": "Kahvaltıda ne yersin?", "english": "What do you have for breakfast?", "pronunciation": "tso yeş na şnyadanye", "example": "Co jesz na śniadanie? – Zwykle owsiankę z owocami.", "exampleTranslation": "Kahvaltıda ne yersin? – Genellikle meyveli yulaf lapası."},
+    {"code": "a1-napijesz-sie-czegos", "type": "EXPRESSION", "polish": "Napijesz się czegoś?", "turkish": "Bir şey içer misin?", "english": "Would you like something to drink?", "pronunciation": "napiyeş şe çegoş", "example": "Napijesz się czegoś? – Chętnie, poproszę herbatę.", "exampleTranslation": "Bir şey içer misin? – Memnuniyetle, çay alayım."},
+    {"code": "a1-jestem-najedzony", "type": "EXPRESSION", "polish": "Jestem najedzony.", "turkish": "Doydum. (erkek)", "english": "I'm full.", "pronunciation": "yestem nayedzonı", "example": "Dziękuję, już jestem najedzony.", "exampleTranslation": "Teşekkürler, doydum artık.", "usageNote": "Kadınlar \"Jestem najedzona\" der."}
+  ]
+}

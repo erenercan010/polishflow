@@ -1,0 +1,21 @@
+{
+  "code": "b1-33-hosting-guests",
+  "level": "B1",
+  "sequence": 33,
+  "topic": "SOCIAL_LIFE",
+  "title": "Davetler ve misafirlik",
+  "items": [
+    {"code": "b1-domownik", "type": "WORD", "partOfSpeech": "NOUN", "polish": "domownik", "turkish": "ev halkından biri", "english": "household member", "example": "Wszyscy domownicy już śpią.", "exampleTranslation": "Evdekilerin hepsi uyuyor.", "gender": "MASCULINE_PERSONAL", "plural": "domownicy"},
+    {"code": "b1-gospodarz", "type": "WORD", "partOfSpeech": "NOUN", "polish": "gospodarz", "turkish": "ev sahibi", "english": "host", "example": "Gospodarz przywitał nas w drzwiach.", "exampleTranslation": "Ev sahibi bizi kapıda karşıladı.", "usageNote": "Kadın ev sahibi \"gospodyni\"dir.", "gender": "MASCULINE_PERSONAL", "plural": "gospodarze"},
+    {"code": "b1-parapetowka", "type": "WORD", "partOfSpeech": "NOUN", "polish": "parapetówka", "turkish": "ev hayırlısı partisi", "english": "housewarming party", "example": "W sobotę robimy parapetówkę.", "exampleTranslation": "Cumartesi ev hayırlısı partisi yapıyoruz.", "gender": "FEMININE", "plural": "parapetówki"},
+    {"code": "b1-ugoscic", "type": "WORD", "partOfSpeech": "VERB", "polish": "ugościć", "turkish": "ağırlamak", "english": "to host, to entertain", "example": "Babcia ugościła nas obiadem.", "exampleTranslation": "Büyükannem bizi yemekle ağırladı.", "aspect": "PERFECTIVE", "aspectPair": "gościć", "conjugation": {"tense": "FUTURE", "ja": "ugoszczę", "ty": "ugościsz", "onOna": "ugości", "my": "ugościmy", "wy": "ugościcie", "oni": "ugoszczą", "pastMasculine": "ugościł", "pastFeminine": "ugościła", "imperative": "ugość"}},
+    {"code": "b1-czestowac", "type": "WORD", "partOfSpeech": "VERB", "polish": "częstować", "turkish": "ikram etmek", "english": "to offer (food), to treat", "example": "Częstuję was ciastem, sama upiekłam.", "exampleTranslation": "Size pasta ikram ediyorum, kendim yaptım.", "aspect": "IMPERFECTIVE", "aspectPair": "poczęstować", "conjugation": {"tense": "PRESENT", "ja": "częstuję", "ty": "częstujesz", "onOna": "częstuje", "my": "częstujemy", "wy": "częstujecie", "oni": "częstują", "pastMasculine": "częstował", "pastFeminine": "częstowała", "imperative": "częstuj"}},
+    {"code": "b1-goscinny", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "gościnny", "turkish": "misafirperver", "english": "hospitable", "example": "Polacy są bardzo gościnni.", "exampleTranslation": "Polonyalılar çok misafirperverdir."},
+    {"code": "b1-poczestunek", "type": "WORD", "partOfSpeech": "NOUN", "polish": "poczęstunek", "turkish": "ikram", "english": "refreshments", "example": "Po spotkaniu był skromny poczęstunek.", "exampleTranslation": "Toplantıdan sonra mütevazı bir ikram vardı.", "gender": "MASCULINE_INANIMATE", "plural": "poczęstunki"},
+    {"code": "b1-kapcie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "kapcie", "turkish": "terlik (ev)", "english": "slippers", "example": "Proszę, tu są kapcie dla gości.", "exampleTranslation": "Buyurun, burada misafir terlikleri var.", "gender": "PLURAL_ONLY"},
+    {"code": "b1-rozgosccie-sie", "type": "EXPRESSION", "polish": "Rozgośćcie się!", "turkish": "Kendi evinizdeymiş gibi rahat olun!", "english": "Make yourselves at home!", "example": "Wchodźcie, rozgośćcie się!", "exampleTranslation": "Girin, kendi evinizdeymiş gibi rahat olun!"},
+    {"code": "b1-czestuj-sie", "type": "EXPRESSION", "polish": "Częstuj się!", "turkish": "Buyur, al! (ikramda)", "english": "Help yourself!", "example": "Na stole są ciastka, częstuj się!", "exampleTranslation": "Masada kurabiyeler var, buyur al!"},
+    {"code": "b1-co-przyniesc", "type": "EXPRESSION", "polish": "Co przynieść?", "turkish": "Ne getireyim?", "english": "What should I bring?", "example": "Przyjdę na pewno. Co przynieść?", "exampleTranslation": "Kesin geleceğim. Ne getireyim?"},
+    {"code": "b1-dziekujemy-za-goscine", "type": "EXPRESSION", "polish": "Dziękujemy za gościnę.", "turkish": "Misafirperverliğiniz için teşekkürler.", "english": "Thank you for having us.", "example": "Było wspaniale, dziękujemy za gościnę!", "exampleTranslation": "Harikaydı, misafirperverliğiniz için teşekkürler!"}
+  ]
+}

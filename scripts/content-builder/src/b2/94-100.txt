@@ -1,0 +1,97 @@
+L 94 | WORK | Verileri sunmak | presenting-data
+W NOUN | wykres | grafik | chart, graph | Na wykresie widać wyraźny wzrost. | Grafikte belirgin bir artış görülüyor. | mi:wykresy
+W NOUN | tabela | tablo | table | Dane przedstawiłem w tabeli. | Verileri tabloda sundum. | f:tabele
+W NOUN | odsetek | oran, yüzde | percentage, proportion | Odsetek osób pracujących zdalnie wzrósł. | Uzaktan çalışanların oranı arttı. | mi:odsetki
+W NOUN | średnia | ortalama | average | Średnia wieku w zespole to trzydzieści lat. | Ekipteki yaş ortalaması otuz. | f:średnie
+W NOUN | wskaźnik | gösterge, endeks | indicator, rate | Wskaźnik bezrobocia spadł do pięciu procent. | İşsizlik oranı yüzde beşe düştü. | mi:wskaźniki
+W NOUN | zestawienie | döküm, karşılaştırmalı tablo | summary, breakdown | Przygotuj zestawienie kosztów za kwartał. | Çeyreklik maliyet dökümünü hazırla. | n:zestawienia
+W NOUN | prognoza | tahmin, öngörü | forecast | Prognozy na przyszły rok są optymistyczne. | Gelecek yıl için tahminler iyimser. | f:prognozy
+W NOUN | kwartał | çeyrek (yıl) | quarter | W trzecim kwartale sprzedaż wzrosła. | Üçüncü çeyrekte satışlar arttı. | mi:kwartały
+W VERB | wzrosnąć | artmak, yükselmek | to rise | Ceny wzrosły o dziesięć procent. | Fiyatlar yüzde on arttı. | pf:wzrastać:wzrosnę,wzrośniesz,wzrośnie,wzrośniemy,wzrośniecie,wzrosną:wzrósł,wzrosła:wzrośnij
+E | Rok do roku | yıllık bazda | year on year | Przychody rosną o dwadzieścia procent rok do roku. | Gelirler yıllık bazda yüzde yirmi artıyor.
+E | Dane mówią same za siebie. | Veriler kendini anlatıyor. | The data speaks for itself. | Nie muszę nic dodawać, dane mówią same za siebie. | Bir şey eklememe gerek yok, veriler kendini anlatıyor.
+E | W ujęciu procentowym | yüzde olarak | in percentage terms | W ujęciu procentowym to niewielka zmiana. | Yüzde olarak bu küçük bir değişiklik.
+
+L 95 | MEDIA_SOCIETY | Seçimler ve siyasi sistem | elections
+W NOUN | kampania wyborcza | seçim kampanyası | election campaign | Kampania wyborcza była bardzo brutalna. | Seçim kampanyası çok sert geçti. | f:kampanie wyborcze
+W VERB | kandydować | aday olmak | to run (for office) | Zamierza kandydować na prezydenta miasta. | Belediye başkanlığına aday olmayı düşünüyor. | ipf::kandyduję,kandydujesz,kandyduje,kandydujemy,kandydujecie,kandydują:kandydował,kandydowała:kandyduj
+W NOUN | frekwencja | katılım oranı | turnout | Frekwencja w wyborach była rekordowa. | Seçimlere katılım rekor düzeydeydi. | f:
+W NOUN | koalicja | koalisyon | coalition | Partie utworzyły koalicję rządową. | Partiler hükümet koalisyonu kurdu. | f:koalicje
+W NOUN | opozycja | muhalefet | opposition | Opozycja krytykuje budżet. | Muhalefet bütçeyi eleştiriyor. | f:opozycje
+W NOUN | sondaż | anket (kamuoyu) | opinion poll | Według sondażu partia ma trzydzieści procent poparcia. | Ankete göre partinin yüzde otuz desteği var. | mi:sondaże
+W NOUN | kadencja | görev süresi, dönem | term of office | Kadencja Sejmu trwa cztery lata. | Meclisin görev süresi dört yıldır. | f:kadencje
+W NOUN | okręg wyborczy | seçim bölgesi | constituency | Startuje z okręgu wyborczego w Gdańsku. | Gdańsk seçim bölgesinden aday. | mi:okręgi wyborcze
+W NOUN | poparcie | destek | support | Projekt cieszy się szerokim poparciem. | Proje geniş bir destek görüyor. | n:
+E | Pójść do urn | sandığa gitmek | to go to the polls | W niedzielę Polacy pójdą do urn. | Pazar günü Polonyalılar sandığa gidecek.
+E | Cisza wyborcza | seçim yasağı | electoral silence | W czasie ciszy wyborczej nie wolno prowadzić kampanii. | Seçim yasağı süresince kampanya yapılamaz.
+E | Druga tura | ikinci tur | second round | O wyniku zdecyduje druga tura. | Sonucu ikinci tur belirleyecek.
+
+L 96 | EMOTIONS | Mutluluk ve doyum | happiness
+W NOUN | zadowolenie | memnuniyet | satisfaction | Z zadowoleniem przyjęliśmy tę wiadomość. | Bu haberi memnuniyetle karşıladık. | n:
+W NOUN | spełnienie | tatmin, gerçekleşme | fulfilment | W pracy znalazła spełnienie. | İşinde tatmin buldu. | n:
+W NOUN | optymizm | iyimserlik | optimism | Patrzę w przyszłość z optymizmem. | Geleceğe iyimserlikle bakıyorum. | mi:
+W NOUN | pesymizm | kötümserlik | pessimism | Jego pesymizm mnie męczy. | Onun kötümserliği beni yoruyor. | mi:
+W ADJECTIVE | beztroski | kaygısız | carefree | Wspominam beztroskie dzieciństwo. | Kaygısız çocukluğumu anıyorum. | -
+W ADJECTIVE | błogi | huzurlu, tatlı | blissful | Zapanowała błoga cisza. | Huzurlu bir sessizlik çöktü. | -
+W NOUN | harmonia | uyum | harmony | Żyjemy w harmonii z naturą. | Doğayla uyum içinde yaşıyoruz. | f:
+W NOUN | wdzięk | zarafet, çekicilik | charm, grace | Tańczyła z wielkim wdziękiem. | Büyük bir zarafetle dans etti. | mi:
+W NOUN | radość życia | yaşama sevinci | joie de vivre | Mimo choroby nie straciła radości życia. | Hastalığına rağmen yaşama sevincini kaybetmedi. | f:
+E | Być w siódmym niebie | yedinci kat göklerde olmak | to be on cloud nine | Po oświadczynach była w siódmym niebie. | Evlenme teklifinden sonra havalara uçtu.
+E | Cieszyć się drobnostkami | küçük şeylerden mutlu olmak | to enjoy the little things | Nauczyłem się cieszyć drobnostkami. | Küçük şeylerden mutlu olmayı öğrendim.
+E | Szczęście w nieszczęściu | kötünün iyisi | a blessing in disguise | Szczęście w nieszczęściu, że nikt nie ucierpiał. | Kimsenin zarar görmemesi kötünün iyisi.
+
+L 97 | HEALTH | Duyular ve algı | senses
+W NOUN | zmysł | duyu | sense | Człowiek ma pięć zmysłów. | İnsanın beş duyusu vardır. | mi:zmysły
+W NOUN | dotyk | dokunma, dokunuş | touch | Niewidomi czytają za pomocą dotyku. | Görme engelliler dokunarak okur. | mi:
+W NOUN | węch | koku alma duyusu | sense of smell | Psy mają doskonały węch. | Köpeklerin koku alma duyusu mükemmeldir. | mi:
+W VERB | postrzegać | algılamak | to perceive | Każdy postrzega świat inaczej. | Herkes dünyayı farklı algılar. | ipf:postrzec:postrzegam,postrzegasz,postrzega,postrzegamy,postrzegacie,postrzegają:postrzegał,postrzegała:postrzegaj
+W NOUN | bodziec | uyarıcı | stimulus | Dziecko reaguje na bodźce dźwiękowe. | Bebek sesli uyarıcılara tepki veriyor. | mi:bodźce
+W VERB | odczuwać | hissetmek, duymak | to feel, to experience | Odczuwam ból w kolanie. | Dizimde ağrı hissediyorum. | ipf:odczuć:odczuwam,odczuwasz,odczuwa,odczuwamy,odczuwacie,odczuwają:odczuwał,odczuwała:odczuwaj
+W NOUN | wrażliwość | hassasiyet, duyarlılık | sensitivity | Mam dużą wrażliwość na hałas. | Gürültüye karşı çok hassasım. | f:
+W NOUN | percepcja | algı | perception | Zmęczenie wpływa na percepcję. | Yorgunluk algıyı etkiler. | f:
+W NOUN | złudzenie optyczne | göz yanılması | optical illusion | To tylko złudzenie optyczne. | Bu sadece bir göz yanılması. | n:złudzenia optyczne
+E | Szósty zmysł | altıncı his | sixth sense | Mam szósty zmysł do ludzi. | İnsanlar konusunda altıncı hissim var.
+E | Na pierwszy rzut oka | ilk bakışta | at first glance | Na pierwszy rzut oka wszystko wydawało się w porządku. | İlk bakışta her şey yolunda görünüyordu.
+E | Nie wierzyć własnym oczom | gözlerine inanamamak | not to believe one's eyes | Nie wierzyłem własnym oczom, kiedy go zobaczyłem. | Onu gördüğümde gözlerime inanamadım.
+
+L 98 | OFFICIAL_MATTERS | Tüketici hukuku ve uyuşmazlıklar | consumer-law
+W NOUN | rzecznik praw konsumenta | tüketici hakları temsilcisi | consumer ombudsman | Zwróciłem się do rzecznika praw konsumenta. | Tüketici hakları temsilcisine başvurdum. | mp:rzecznicy praw konsumenta
+W NOUN | pozew | dava dilekçesi | lawsuit | Złożyliśmy pozew przeciwko deweloperowi. | Müteahhide karşı dava açtık. | mi:pozwy
+W NOUN | mediacja | arabuluculuk | mediation | Spór rozwiązano w drodze mediacji. | Anlaşmazlık arabuluculuk yoluyla çözüldü. | f:mediacje
+W NOUN | ugoda | sulh, uzlaşma anlaşması | settlement | Strony zawarły ugodę. | Taraflar uzlaşmaya vardı. | f:ugody
+W NOUN | roszczenie | talep (hukuki) | claim | Firma odrzuciła moje roszczenie. | Şirket talebimi reddetti. | n:roszczenia
+W NOUN | klauzula niedozwolona | haksız şart | unfair contract term | Umowa zawiera klauzule niedozwolone. | Sözleşmede haksız şartlar var. | f:klauzule niedozwolone
+W ADJECTIVE | konsumencki | tüketiciye ait, tüketici | consumer (adj.) | Prawa konsumenckie chronią kupujących. | Tüketici hakları alıcıları korur. | -
+W NOUN | strona | taraf; sayfa; yan | party; page; side | Obie strony podpisały porozumienie. | Her iki taraf da anlaşmayı imzaladı. | f:strony
+W VERB | pozwać | dava etmek | to sue | Pozwę ich do sądu! | Onları mahkemeye vereceğim! | pf:pozywać:pozwę,pozwiesz,pozwie,pozwiemy,pozwiecie,pozwą:pozwał,pozwała:pozwij
+E | Dochodzić swoich praw | hakkını aramak | to assert one's rights | Nie bój się dochodzić swoich praw. | Hakkını aramaktan korkma.
+E | Na drodze sądowej | yargı yoluyla | through the courts | Sprawa zostanie rozstrzygnięta na drodze sądowej. | Mesele yargı yoluyla çözülecek.
+E | Drobny druk | küçük puntolu yazı | the small print | Zawsze czytaj drobny druk w umowie. | Sözleşmedeki küçük puntolu yazıları her zaman oku.
+
+L 99 | SOCIAL_LIFE | Resmî kutlamalar | formal-celebrations
+W NOUN | jubileusz | jübile | jubilee, anniversary | Firma obchodzi jubileusz pięćdziesięciolecia. | Şirket ellinci yıl jübilesini kutluyor. | mi:jubileusze
+W NOUN | bankiet | ziyafet | banquet | Po konferencji odbył się bankiet. | Konferanstan sonra ziyafet verildi. | mi:bankiety
+W NOUN | przyjęcie | davet, parti; kabul | reception, party; admission | Wydali przyjęcie z okazji rocznicy. | Yıl dönümü için bir davet verdiler. | n:przyjęcia
+W NOUN | gala | gala | gala | Na gali wręczono nagrody filmowe. | Galada film ödülleri verildi. | f:gale
+W NOUN | organizator | organizatör | organiser | Organizatorzy przeprosili za opóźnienie. | Organizatörler gecikme için özür diledi. | mp:organizatorzy
+W NOUN | catering | catering | catering | Catering zapewniła lokalna restauracja. | Catering hizmetini yerel bir restoran sağladı. | mi:
+W ADJECTIVE | uroczysty | resmî, törensel | formal, ceremonial | Uroczysta kolacja zaczyna się o dziewiętnastej. | Resmî akşam yemeği saat on dokuzda başlıyor. | -
+W ADJECTIVE | okolicznościowy | özel gün için hazırlanmış | occasional, commemorative | Wydano okolicznościowy znaczek. | Özel bir hatıra pulu basıldı. | -
+W NOUN | przemowa | konuşma (kutlamada) | speech | Dziadek wygłosił wzruszającą przemowę. | Dedem duygulandırıcı bir konuşma yaptı. | f:przemowy
+E | Wznieść toast | kadeh kaldırmak | to raise a toast | Wznieśmy toast za zdrowie jubilata! | Jübile sahibinin sağlığına kadeh kaldıralım!
+E | Strój wieczorowy | gece kıyafeti | evening dress | Obowiązuje strój wieczorowy. | Gece kıyafeti zorunludur.
+E | Być gościem honorowym | onur konuğu olmak | to be the guest of honour | Na gali była gościem honorowym. | Galada onur konuğuydu.
+
+L 100 | EVERYDAY_CONVERSATION | Atasözleri | proverbs
+W NOUN | frazeologizm | deyim | idiom | Frazeologizmy trudno przetłumaczyć dosłownie. | Deyimleri kelimesi kelimesine çevirmek zordur. | mi:frazeologizmy
+W NOUN | kontekst | bağlam | context | Znaczenie zależy od kontekstu. | Anlam bağlama bağlıdır. | mi:konteksty
+W NOUN | rejestr | dil düzeyi (resmî/gayriresmî); sicil | register | W mailu do szefa używaj formalnego rejestru. | Patrona e-postada resmî bir dil kullan. | mi:rejestry
+W NOUN | slang | argo | slang | Młodzieżowy slang szybko się zmienia. | Gençlerin argosu hızla değişiyor. | mi:
+W NOUN | żargon | jargon, meslek dili | jargon | Prawniczy żargon jest niezrozumiały. | Hukuk jargonu anlaşılmaz. | mi:żargony
+W NOUN | neologizm | yeni kelime | neologism | „Hejt” to stosunkowo nowy neologizm. | "Hejt" nispeten yeni bir kelime. | mi:neologizmy
+W NOUN | mądrość ludowa | halk bilgeliği | folk wisdom | Przysłowia to mądrość ludowa. | Atasözleri halk bilgeliğidir. | f:
+E | Nie ma róży bez kolców. | Gülü seven dikenine katlanır. | Every rose has its thorn. | Praca marzeń, ale z nadgodzinami – nie ma róży bez kolców. | Hayalimdeki iş ama fazla mesaili – gülü seven dikenine katlanır.
+E | Gdzie kucharek sześć, tam nie ma co jeść. | Bir gemide iki kaptan olmaz. | Too many cooks spoil the broth. | Każdy chce decydować, a gdzie kucharek sześć, tam nie ma co jeść. | Herkes karar vermek istiyor, ama bir gemide iki kaptan olmaz.
+E | Prawda w oczy kole. | Doğruyu söyleyeni dokuz köyden kovarlar. | The truth hurts. | Obraził się, bo prawda w oczy kole. | Alındı, çünkü gerçekler acıtır.
+E | Kto pyta, nie błądzi. | Sora sora Bağdat bulunur. | Ask and you won't get lost. | Nie wstydź się pytać, kto pyta, nie błądzi. | Sormaktan utanma, sora sora Bağdat bulunur.
+E | Darowanemu koniowi nie zagląda się w zęby. | Bahşiş atın dişine bakılmaz. | Don't look a gift horse in the mouth. | Prezent ci się nie podoba? Darowanemu koniowi nie zagląda się w zęby. | Hediyeyi beğenmedin mi? Bahşiş atın dişine bakılmaz.

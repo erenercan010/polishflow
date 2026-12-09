@@ -1,0 +1,21 @@
+{
+  "code": "b2-99-formal-celebrations",
+  "level": "B2",
+  "sequence": 99,
+  "topic": "SOCIAL_LIFE",
+  "title": "Resmî kutlamalar",
+  "items": [
+    {"code": "b2-jubileusz", "type": "WORD", "partOfSpeech": "NOUN", "polish": "jubileusz", "turkish": "jübile", "english": "jubilee, anniversary", "example": "Firma obchodzi jubileusz pięćdziesięciolecia.", "exampleTranslation": "Şirket ellinci yıl jübilesini kutluyor.", "gender": "MASCULINE_INANIMATE", "plural": "jubileusze"},
+    {"code": "b2-bankiet", "type": "WORD", "partOfSpeech": "NOUN", "polish": "bankiet", "turkish": "ziyafet", "english": "banquet", "example": "Po konferencji odbył się bankiet.", "exampleTranslation": "Konferanstan sonra ziyafet verildi.", "gender": "MASCULINE_INANIMATE", "plural": "bankiety"},
+    {"code": "b2-przyjecie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "przyjęcie", "turkish": "davet, parti; kabul", "english": "reception, party; admission", "example": "Wydali przyjęcie z okazji rocznicy.", "exampleTranslation": "Yıl dönümü için bir davet verdiler.", "gender": "NEUTER", "plural": "przyjęcia"},
+    {"code": "b2-gala", "type": "WORD", "partOfSpeech": "NOUN", "polish": "gala", "turkish": "gala", "english": "gala", "example": "Na gali wręczono nagrody filmowe.", "exampleTranslation": "Galada film ödülleri verildi.", "gender": "FEMININE", "plural": "gale"},
+    {"code": "b2-organizator", "type": "WORD", "partOfSpeech": "NOUN", "polish": "organizator", "turkish": "organizatör", "english": "organiser", "example": "Organizatorzy przeprosili za opóźnienie.", "exampleTranslation": "Organizatörler gecikme için özür diledi.", "gender": "MASCULINE_PERSONAL", "plural": "organizatorzy"},
+    {"code": "b2-catering", "type": "WORD", "partOfSpeech": "NOUN", "polish": "catering", "turkish": "catering", "english": "catering", "example": "Catering zapewniła lokalna restauracja.", "exampleTranslation": "Catering hizmetini yerel bir restoran sağladı.", "gender": "MASCULINE_INANIMATE"},
+    {"code": "b2-uroczysty", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "uroczysty", "turkish": "resmî, törensel", "english": "formal, ceremonial", "example": "Uroczysta kolacja zaczyna się o dziewiętnastej.", "exampleTranslation": "Resmî akşam yemeği saat on dokuzda başlıyor."},
+    {"code": "b2-okolicznosciowy", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "okolicznościowy", "turkish": "özel gün için hazırlanmış", "english": "occasional, commemorative", "example": "Wydano okolicznościowy znaczek.", "exampleTranslation": "Özel bir hatıra pulu basıldı."},
+    {"code": "b2-przemowa", "type": "WORD", "partOfSpeech": "NOUN", "polish": "przemowa", "turkish": "konuşma (kutlamada)", "english": "speech", "example": "Dziadek wygłosił wzruszającą przemowę.", "exampleTranslation": "Dedem duygulandırıcı bir konuşma yaptı.", "gender": "FEMININE", "plural": "przemowy"},
+    {"code": "b2-wzniesc-toast", "type": "EXPRESSION", "polish": "Wznieść toast", "turkish": "kadeh kaldırmak", "english": "to raise a toast", "example": "Wznieśmy toast za zdrowie jubilata!", "exampleTranslation": "Jübile sahibinin sağlığına kadeh kaldıralım!"},
+    {"code": "b2-stroj-wieczorowy", "type": "EXPRESSION", "polish": "Strój wieczorowy", "turkish": "gece kıyafeti", "english": "evening dress", "example": "Obowiązuje strój wieczorowy.", "exampleTranslation": "Gece kıyafeti zorunludur."},
+    {"code": "b2-byc-gosciem-honorowym", "type": "EXPRESSION", "polish": "Być gościem honorowym", "turkish": "onur konuğu olmak", "english": "to be the guest of honour", "example": "Na gali była gościem honorowym.", "exampleTranslation": "Galada onur konuğuydu."}
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "code": "b1-36-injuries",
+  "level": "B1",
+  "sequence": 36,
+  "topic": "HEALTH",
+  "title": "Vücut ve yaralanmalar",
+  "items": [
+    {"code": "b1-kosc", "type": "WORD", "partOfSpeech": "NOUN", "polish": "kość", "turkish": "kemik", "english": "bone", "example": "Na szczęście kość nie jest złamana.", "exampleTranslation": "Neyse ki kemik kırık değil.", "gender": "FEMININE", "plural": "kości"},
+    {"code": "b1-pluca", "type": "WORD", "partOfSpeech": "NOUN", "polish": "płuca", "turkish": "akciğerler", "english": "lungs", "example": "Palenie niszczy płuca.", "exampleTranslation": "Sigara akciğerleri tahrip eder.", "usageNote": "Tekil \"płuco\" (n) daha az kullanılır.", "gender": "PLURAL_ONLY"},
+    {"code": "b1-staw", "type": "WORD", "partOfSpeech": "NOUN", "polish": "staw", "turkish": "eklem; gölet", "english": "joint; pond", "example": "Bolą mnie stawy, kiedy zmienia się pogoda.", "exampleTranslation": "Hava değişince eklemlerim ağrıyor.", "gender": "MASCULINE_INANIMATE", "plural": "stawy"},
+    {"code": "b1-kregoslup", "type": "WORD", "partOfSpeech": "NOUN", "polish": "kręgosłup", "turkish": "omurga, bel", "english": "spine", "example": "Od siedzenia boli mnie kręgosłup.", "exampleTranslation": "Oturmaktan belim ağrıyor.", "gender": "MASCULINE_INANIMATE", "plural": "kręgosłupy"},
+    {"code": "b1-siniak", "type": "WORD", "partOfSpeech": "NOUN", "polish": "siniak", "turkish": "morluk", "english": "bruise", "example": "Mam siniaka na kolanie.", "exampleTranslation": "Dizimde morluk var.", "gender": "MASCULINE_INANIMATE", "plural": "siniaki"},
+    {"code": "b1-zwichnac", "type": "WORD", "partOfSpeech": "VERB", "polish": "zwichnąć", "turkish": "burkmak, çıkarmak (eklem)", "english": "to sprain, to dislocate", "example": "Zwichnąłem kostkę na schodach.", "exampleTranslation": "Merdivende bileğimi burktum.", "aspect": "PERFECTIVE", "aspectPair": "zwichać", "conjugation": {"tense": "FUTURE", "ja": "zwichnę", "ty": "zwichniesz", "onOna": "zwichnie", "my": "zwichniemy", "wy": "zwichniecie", "oni": "zwichną", "pastMasculine": "zwichnął", "pastFeminine": "zwichnęła", "imperative": "zwichnij"}},
+    {"code": "b1-spuchniety", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "spuchnięty", "turkish": "şişmiş", "english": "swollen", "example": "Kostka jest spuchnięta i boli.", "exampleTranslation": "Bilek şişmiş ve ağrıyor."},
+    {"code": "b1-rana", "type": "WORD", "partOfSpeech": "NOUN", "polish": "rana", "turkish": "yara", "english": "wound", "example": "Trzeba zdezynfekować ranę.", "exampleTranslation": "Yarayı dezenfekte etmek gerekir.", "gender": "FEMININE", "plural": "rany"},
+    {"code": "b1-gips", "type": "WORD", "partOfSpeech": "NOUN", "polish": "gips", "turkish": "alçı", "english": "plaster cast", "example": "Przez sześć tygodni miałem nogę w gipsie.", "exampleTranslation": "Altı hafta bacağım alçıdaydı.", "gender": "MASCULINE_INANIMATE", "plural": "gipsy"},
+    {"code": "b1-uderzylem-sie-w-glowe", "type": "EXPRESSION", "polish": "Uderzyłem się w głowę.", "turkish": "Başımı çarptım. (erkek)", "english": "I hit my head.", "example": "Uderzyłem się w głowę o szafkę.", "exampleTranslation": "Başımı dolaba çarptım.", "usageNote": "Kadınlar \"Uderzyłam się\" der."},
+    {"code": "b1-krwawi-mi-nos", "type": "EXPRESSION", "polish": "Krwawi mi nos.", "turkish": "Burnum kanıyor.", "english": "My nose is bleeding.", "example": "Krwawi mi nos, masz chusteczkę?", "exampleTranslation": "Burnum kanıyor, peçeten var mı?"},
+    {"code": "b1-pierwsza-pomoc", "type": "EXPRESSION", "polish": "Pierwsza pomoc", "turkish": "ilk yardım", "english": "first aid", "example": "Każdy kierowca powinien znać zasady pierwszej pomocy.", "exampleTranslation": "Her sürücü ilk yardım kurallarını bilmeli."}
+  ]
+}

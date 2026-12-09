@@ -1,0 +1,167 @@
+L 34 | WORK | Meslekler 2 | jobs-2
+W NOUN | prawnik | avukat, hukukçu | lawyer | Potrzebuję dobrego prawnika. | İyi bir avukata ihtiyacım var. | mp:prawnicy
+W NOUN | inżynier | mühendis | engineer | Mój mąż jest inżynierem budownictwa. | Kocam inşaat mühendisi. | mp:inżynierowie
+W NOUN | fryzjer | kuaför, berber | hairdresser | Mój fryzjer ma salon w centrum. | Kuaförümün merkezde salonu var. | mp:fryzjerzy | Kadın kuaför "fryzjerka"dır.
+W NOUN | mechanik | tamirci | mechanic | Mechanik naprawił mi samochód w jeden dzień. | Tamirci arabamı bir günde tamir etti. | mp:mechanicy
+W NOUN | księgowy | muhasebeci | accountant | Nasz księgowy pracuje z domu. | Muhasebecimiz evden çalışıyor. | mp:księgowi | Kadın muhasebeci "księgowa"dır.
+W NOUN | architekt | mimar | architect | Architekt zaprojektował nasz dom. | Mimar evimizi tasarladı. | mp:architekci
+W NOUN | sprzątaczka | temizlikçi (kadın) | cleaner | Sprzątaczka przychodzi do biura wieczorem. | Temizlikçi ofise akşam gelir. | f:sprzątaczki
+W NOUN | budowlaniec | inşaat işçisi | construction worker | Budowlańcy pracują od szóstej rano. | İnşaat işçileri sabah altıdan itibaren çalışıyor. | mp:budowlańcy
+W NOUN | listonosz | postacı | postman | Listonosz przynosi pocztę około południa. | Postacı postayı öğleye doğru getirir. | mp:listonosze
+E | Kim jesteś z zawodu? | Mesleğin ne? | What do you do for a living? | Kim jesteś z zawodu? – Jestem fryzjerką. | Mesleğin ne? – Kuaförüm.
+E | Pracuję na własny rachunek. | Kendi hesabıma çalışıyorum. | I'm self-employed. | Nie mam szefa, pracuję na własny rachunek. | Patronum yok, kendi hesabıma çalışıyorum.
+E | Lubię swoją pracę. | İşimi seviyorum. | I like my job. | Mało zarabiam, ale lubię swoją pracę. | Az kazanıyorum ama işimi seviyorum.
+
+L 35 | WORK | İş günü | working-day
+W VERB | zaczynać | başlamak | to start | Zaczynam pracę o ósmej. | İşe sekizde başlıyorum. | ipf:zacząć:zaczynam,zaczynasz,zaczyna,zaczynamy,zaczynacie,zaczynają:zaczynał,zaczynała:zaczynaj
+W VERB | kończyć | bitirmek | to finish | W piątek kończymy wcześniej. | Cuma günü daha erken bitiriyoruz. | ipf:skończyć:kończę,kończysz,kończy,kończymy,kończycie,kończą:kończył,kończyła:kończ
+W VERB | spóźniać się | geç kalmak (alışkanlıkla) | to be late | On zawsze spóźnia się na zebrania. | O toplantılara hep geç kalır. | ipf:spóźnić się:spóźniam się,spóźniasz się,spóźnia się,spóźniamy się,spóźniacie się,spóźniają się:spóźniał się,spóźniała się:spóźniaj się
+W VERB | dojeżdżać | (işe, okula) gidip gelmek | to commute | Codziennie dojeżdżam do pracy pociągiem. | Her gün işe trenle gidip geliyorum. | ipf:dojechać:dojeżdżam,dojeżdżasz,dojeżdża,dojeżdżamy,dojeżdżacie,dojeżdżają:dojeżdżał,dojeżdżała:dojeżdżaj
+W NOUN | zmiana | vardiya; değişiklik | shift; change | W tym tygodniu pracuję na nocną zmianę. | Bu hafta gece vardiyasında çalışıyorum. | f:zmiany
+W NOUN | pensja | maaş | salary | Pensję dostajemy dziesiątego każdego miesiąca. | Maaşımızı her ayın onunda alırız. | f:pensje
+W NOUN | pracownik | çalışan | employee | Firma zatrudnia stu pracowników. | Şirkette yüz kişi çalışıyor. | mp:pracownicy
+W NOUN | kierownik | müdür, yönetici | manager | Muszę porozmawiać z kierownikiem. | Müdürle konuşmam lazım. | mp:kierownicy
+E | Mam wolne. | İzinliyim. | I have the day off. | Jutro mam wolne, możemy się spotkać. | Yarın izinliyim, buluşabiliriz.
+E | Pracuję zdalnie. | Uzaktan çalışıyorum. | I work remotely. | Dwa dni w tygodniu pracuję zdalnie z domu. | Haftada iki gün evden uzaktan çalışıyorum.
+E | Kończę o piątej. | Beşte çıkıyorum. | I finish at five. | Kończę o piątej, potem możemy iść na kawę. | Beşte çıkıyorum, sonra kahveye gidebiliriz.
+E | Jestem na urlopie. | İzindeyim. | I'm on leave. | Do końca miesiąca jestem na urlopie. | Ay sonuna kadar izindeyim.
+
+L 36 | TIME | Ne sıklıkla? | frequency
+W ADVERB | zawsze | her zaman | always | Zawsze piję kawę bez cukru. | Kahveyi hep şekersiz içerim. | -
+W ADVERB | często | sık sık | often | Często chodzimy do teatru. | Sık sık tiyatroya gideriz. | -
+W ADVERB | czasem | bazen | sometimes | Czasem pracuję w weekendy. | Bazen hafta sonları çalışırım. | - | "czasami" biçimi de aynı anlamdadır.
+W ADVERB | rzadko | nadiren | rarely | Rzadko oglądam telewizję. | Nadiren televizyon izlerim. | -
+W ADVERB | nigdy | asla, hiç | never | Nigdy nie byłem w Gdańsku. | Gdańsk'a hiç gitmedim. | - | Lehçede fiil de olumsuz olur: nigdy nie… (çifte olumsuzluk).
+W ADVERB | zwykle | genellikle | usually | W tygodniu zwykle jem obiad w pracy. | Hafta içi genellikle öğle yemeğini işte yerim. | -
+W ADVERB | już | artık; çoktan | already; now | Już skończyłem pracę. | İşi çoktan bitirdim. | -
+W ADVERB | jeszcze | hâlâ; daha; henüz | still; yet; more | Jeszcze nie jadłem obiadu. | Henüz öğle yemeği yemedim. | -
+W NOUN | raz | kez, defa | time (occasion) | Byłem w Polsce tylko raz. | Polonya'ya sadece bir kez geldim. | mi:razy
+E | Od czasu do czasu. | Ara sıra. | From time to time. | Gotujesz? – Od czasu do czasu. | Yemek yapar mısın? – Ara sıra.
+E | Jak często? | Ne sıklıkla? | How often? | Jak często chodzisz na siłownię? – Dwa razy w tygodniu. | Ne sıklıkla spor salonuna gidersin? – Haftada iki kez.
+E | Prawie nigdy. | Neredeyse hiç. | Almost never. | Jesz fast food? – Prawie nigdy. | Fast food yer misin? – Neredeyse hiç.
+
+L 37 | TIME | Planlar ve zaman sırası | plans-and-sequence
+W NOUN | kalendarz | takvim; ajanda | calendar; diary | Zapiszę to w kalendarzu. | Bunu ajandama yazayım. | mi:kalendarze
+W NOUN | plan | plan | plan | Jakie masz plany na wakacje? | Tatil için ne planların var? | mi:plany
+W NOUN | data | tarih (gün) | date | Proszę wpisać datę urodzenia. | Lütfen doğum tarihinizi yazın. | f:daty
+W ADVERB | wcześnie | erken | early | Jutro muszę wstać bardzo wcześnie. | Yarın çok erken kalkmam lazım. | -
+W ADVERB | późno | geç | late | Jest już późno, idę do domu. | Saat geç oldu, eve gidiyorum. | -
+W ADVERB | najpierw | önce, ilk önce | first | Najpierw zjedz, potem wyjdziesz. | Önce ye, sonra çıkarsın. | -
+W ADVERB | potem | sonra | then, afterwards | Idziemy do kina, a potem na pizzę. | Sinemaya gidiyoruz, sonra da pizza yemeye. | -
+W ADVERB | w końcu | sonunda; nihayet | finally, in the end | W końcu znalazłem dobrą pracę. | Sonunda iyi bir iş buldum. | -
+W ADVERB | wkrótce | yakında | soon | Wkrótce przeprowadzamy się do nowego mieszkania. | Yakında yeni eve taşınıyoruz. | -
+E | Na kiedy? | Ne zamana? | By when? | Potrzebuję tego raportu. – Na kiedy? – Na jutro. | Bu rapora ihtiyacım var. – Ne zamana? – Yarına.
+E | Za tydzień. | Bir hafta sonra. | In a week. | Kiedy wracasz? – Za tydzień. | Ne zaman dönüyorsun? – Bir hafta sonra. | "za" gelecekteki süreyi, "temu" geçmişteki süreyi anlatır.
+E | Dwa dni temu. | İki gün önce. | Two days ago. | Kiedy przyjechałeś? – Dwa dni temu. | Ne zaman geldin? – İki gün önce.
+
+L 38 | HOBBIES | Kültür ve sanat | culture
+W NOUN | teatr | tiyatro | theatre | W sobotę idziemy do teatru na komedię. | Cumartesi bir komedi izlemek için tiyatroya gidiyoruz. | mi:teatry
+W NOUN | koncert | konser | concert | Koncert zaczyna się o dwudziestej. | Konser saat yirmide başlıyor. | mi:koncerty
+W NOUN | wystawa | sergi; vitrin | exhibition; shop window | Byliśmy na wystawie sztuki współczesnej. | Çağdaş sanat sergisine gittik. | f:wystawy
+W NOUN | sztuka | sanat; (tiyatro) oyun; adet | art; play; piece | Ta sztuka była bardzo wzruszająca. | Bu oyun çok dokunaklıydı. | f:sztuki
+W NOUN | obraz | tablo; görüntü | painting; picture | W salonie wisi stary obraz. | Salonda eski bir tablo asılı. | mi:obrazy
+W NOUN | aktor | oyuncu, aktör | actor | Ten aktor gra w wielu polskich filmach. | Bu aktör birçok Polonya filminde oynuyor. | mp:aktorzy | Kadın oyuncu "aktorka"dır.
+W NOUN | piosenka | şarkı | song | Znasz tę piosenkę? | Bu şarkıyı biliyor musun? | f:piosenki
+W VERB | śpiewać | şarkı söylemek | to sing | Moja siostra pięknie śpiewa. | Kız kardeşim çok güzel şarkı söyler. | ipf:zaśpiewać:śpiewam,śpiewasz,śpiewa,śpiewamy,śpiewacie,śpiewają:śpiewał,śpiewała:śpiewaj
+E | Jak ci się podobał film? | Filmi nasıl buldun? | How did you like the film? | Jak ci się podobał film? – Był świetny! | Filmi nasıl buldun? – Harikaydı!
+E | Podoba mi się. | Hoşuma gidiyor. | I like it. | Podoba mi się ten obraz, kto go namalował? | Bu tablo hoşuma gitti, kim yapmış? | Beğenilen şey cümlenin öznesidir: Podobają mi się te buty (Bu ayakkabılar hoşuma gidiyor).
+E | Czy są jeszcze bilety? | Hâlâ bilet var mı? | Are there any tickets left? | Czy są jeszcze bilety na sobotni koncert? | Cumartesi konserine hâlâ bilet var mı?
+E | Było super! | Süperdi! | It was great! | Jak było na koncercie? – Było super! | Konser nasıldı? – Süperdi!
+
+L 39 | HOBBIES | Hobiler | hobbies
+W NOUN | hobby | hobi | hobby | Każdy powinien mieć jakieś hobby. | Herkesin bir hobisi olmalı. | n:hobby | Çekimde değişmez: moje hobby, o hobby.
+W VERB | rysować | (kalemle) çizmek | to draw | Mój syn świetnie rysuje zwierzęta. | Oğlum hayvanları harika çiziyor. | ipf:narysować:rysuję,rysujesz,rysuje,rysujemy,rysujecie,rysują:rysował,rysowała:rysuj
+W VERB | malować | boyamak; (boyayla) resim yapmak | to paint | W weekend malujemy kuchnię. | Hafta sonu mutfağı boyuyoruz. | ipf:namalować:maluję,malujesz,maluje,malujemy,malujecie,malują:malował,malowała:maluj | Duvar boyamak için tam hâli "pomalować"tır.
+W VERB | tańczyć | dans etmek | to dance | Nie umiem tańczyć, ale lubię. | Dans etmeyi bilmiyorum ama severim. | ipf:zatańczyć:tańczę,tańczysz,tańczy,tańczymy,tańczycie,tańczą:tańczył,tańczyła:tańcz
+W VERB | kolekcjonować | koleksiyon yapmak | to collect | Dziadek kolekcjonuje stare monety. | Dedem eski madeni paraları biriktiriyor. | ipf::kolekcjonuję,kolekcjonujesz,kolekcjonuje,kolekcjonujemy,kolekcjonujecie,kolekcjonują:kolekcjonował,kolekcjonowała:kolekcjonuj
+W NOUN | gra | oyun | game | Wieczorem gramy w gry planszowe. | Akşamları kutu oyunları oynarız. | f:gry
+W NOUN | gitara | gitar | guitar | Kupiłem używaną gitarę. | İkinci el bir gitar aldım. | f:gitary
+W NOUN | fotografia | fotoğrafçılık; fotoğraf | photography; photograph | Fotografia to moja pasja. | Fotoğrafçılık benim tutkum. | f:fotografie
+W VERB | wędkować | balık tutmak (oltayla) | to fish | Tata wędkuje nad jeziorem co sobotę. | Babam her cumartesi gölde balık tutar. | ipf::wędkuję,wędkujesz,wędkuje,wędkujemy,wędkujecie,wędkują:wędkował,wędkowała:wędkuj
+E | Robię to dla przyjemności. | Bunu zevk için yapıyorum. | I do it for pleasure. | Nie zarabiam na tym, robię to dla przyjemności. | Bundan para kazanmıyorum, zevk için yapıyorum.
+E | Nauczysz mnie? | Bana öğretir misin? | Will you teach me? | Świetnie grasz na gitarze! Nauczysz mnie? | Gitarı harika çalıyorsun! Bana öğretir misin?
+E | To mnie relaksuje. | Bu beni rahatlatıyor. | It relaxes me. | Lubię gotować, to mnie relaksuje. | Yemek yapmayı severim, beni rahatlatır.
+
+L 40 | HOBBIES | Spor ve yarışmalar | competitions
+W NOUN | narty | kayak (takımı) | skis | Zimą jeździmy na nartach w Zakopanem. | Kışın Zakopane'de kayak yaparız. | pt: | "jeździć na nartach" kayak yapmak demektir.
+W NOUN | trening | antrenman | training | Trening trwa półtorej godziny. | Antrenman bir buçuk saat sürüyor. | mi:treningi
+W VERB | wygrać | kazanmak (yarışmada) | to win | Mam nadzieję, że wygramy finał. | Umarım finali kazanırız. | pf:wygrywać:wygram,wygrasz,wygra,wygramy,wygracie,wygrają:wygrał,wygrała:wygraj
+W VERB | przegrać | kaybetmek (yarışmada) | to lose | Nasza drużyna przegrała zero do dwóch. | Takımımız sıfıra iki kaybetti. | pf:przegrywać:przegram,przegrasz,przegra,przegramy,przegracie,przegrają:przegrał,przegrała:przegraj | Bir eşyayı kaybetmek "zgubić"tir.
+W NOUN | kibic | taraftar | fan, supporter | Na stadionie było pięćdziesiąt tysięcy kibiców. | Stadyumda elli bin taraftar vardı. | mp:kibice
+W NOUN | stadion | stadyum | stadium | Stadion Narodowy jest w Warszawie. | Ulusal Stadyum Varşova'da. | mi:stadiony
+W NOUN | zawody | yarışma, müsabaka | competition | W niedzielę są zawody pływackie. | Pazar günü yüzme yarışması var. | pt: | Yarışma anlamında çoğuldur. Tekil "zawód" ise meslek demektir.
+W NOUN | bramka | gol; kale | goal | Napastnik strzelił dwie bramki. | Forvet iki gol attı. | f:bramki
+W NOUN | wynik | sonuç; skor | result; score | Jaki jest wynik meczu? | Maçın skoru ne? | mi:wyniki
+E | Komu kibicujesz? | Hangi takımı tutuyorsun? | Which team do you support? | Komu kibicujesz? – Legii Warszawa. | Hangi takımı tutuyorsun? – Legia Varşova'yı.
+E | Gol! | Gol! | Goal! | Gol! Prowadzimy jeden do zera! | Gol! Bir sıfır öndeyiz!
+E | Był remis. | Berabere bitti. | It was a draw. | Jak skończył się mecz? – Był remis, jeden do jednego. | Maç nasıl bitti? – Berabere, bire bir.
+
+L 41 | EMOTIONS | Karakter | character
+W ADJECTIVE | cierpliwy | sabırlı | patient | Nauczyciel musi być cierpliwy. | Öğretmen sabırlı olmalı. | -
+W ADJECTIVE | leniwy | tembel | lazy | W niedzielę jestem bardzo leniwy. | Pazar günleri çok tembel olurum. | -
+W ADJECTIVE | pracowity | çalışkan | hard-working | Nowy kolega jest bardzo pracowity. | Yeni iş arkadaşımız çok çalışkan. | -
+W ADJECTIVE | nieśmiały | utangaç | shy | Jako dziecko byłem bardzo nieśmiały. | Çocukken çok utangaçtım. | -
+W ADJECTIVE | wesoły | neşeli | cheerful | Babcia jest zawsze wesoła. | Büyükannem hep neşelidir. | -
+W ADJECTIVE | uprzejmy | kibar | polite | Pani w urzędzie była bardzo uprzejma. | Dairedeki hanım çok kibardı. | -
+W ADJECTIVE | szczery | samimi, dürüst | sincere, honest | Bądź ze mną szczery. | Bana karşı dürüst ol. | -
+W ADJECTIVE | uparty | inatçı | stubborn | Mój brat jest uparty jak osioł. | Kardeşim keçi gibi inatçıdır. | - | Lehçede inatçılık eşekle anlatılır: uparty jak osioł (eşek gibi inatçı).
+W ADJECTIVE | odpowiedzialny | sorumlu; sorumluluk sahibi | responsible | To bardzo odpowiedzialna praca. | Bu çok sorumluluk isteyen bir iş. | -
+E | Ma poczucie humoru. | Espri anlayışı var. | He has a sense of humour. | Lubię go, bo ma świetne poczucie humoru. | Ondan hoşlanıyorum, çünkü harika bir espri anlayışı var.
+E | Jaki on jest? | O nasıl biri? (karakter olarak) | What's he like? | Znasz nowego szefa? Jaki on jest? – Wymagający, ale sprawiedliwy. | Yeni patronu tanıyor musun? Nasıl biri? – Talepkâr ama adil. | Görünüşü sormak için "Jak on wygląda?" denir.
+E | Nie bądź taki! | Öyle yapma! | Don't be like that! | Nie bądź taki, pożycz mi samochód na jeden dzień. | Öyle yapma, arabanı bir günlüğüne ödünç ver.
+
+L 42 | EMOTIONS | Duygular 2 | feelings-2
+W ADJECTIVE | przestraszony | korkmuş | frightened | Dziecko było przestraszone burzą. | Çocuk fırtınadan korkmuştu. | -
+W ADJECTIVE | rozczarowany | hayal kırıklığına uğramış | disappointed | Jestem rozczarowany wynikiem egzaminu. | Sınav sonucundan hayal kırıklığına uğradım. | -
+W ADJECTIVE | zazdrosny | kıskanç | jealous | Mój chłopak jest bardzo zazdrosny. | Erkek arkadaşım çok kıskanç. | -
+W VERB | wstydzić się | utanmak; çekinmek | to be ashamed; to be embarrassed | Wstydzę się mówić po polsku przy obcych. | Yabancıların yanında Lehçe konuşmaya utanıyorum. | ipf:zawstydzić się:wstydzę się,wstydzisz się,wstydzi się,wstydzimy się,wstydzicie się,wstydzą się:wstydził się,wstydziła się:wstydź się
+W VERB | denerwować się | sinirlenmek; heyecanlanmak | to get nervous; to get annoyed | Zawsze denerwuję się przed rozmową o pracę. | İş görüşmesinden önce hep heyecanlanırım. | ipf:zdenerwować się:denerwuję się,denerwujesz się,denerwuje się,denerwujemy się,denerwujecie się,denerwują się:denerwował się,denerwowała się:denerwuj się | Olumsuzu "Nie denerwuj się!" (sinirlenme, heyecanlanma) çok sık kullanılır.
+W NOUN | nadzieja | umut | hope | Mam nadzieję, że wszystko się uda. | Umarım her şey yolunda gider. | f:nadzieje | "Mam nadzieję, że…" kalıbı "umarım ki…" demektir.
+W NOUN | strach | korku | fear | Ze strachu nie mogłem nic powiedzieć. | Korkudan hiçbir şey söyleyemedim. | mi:
+W VERB | płakać | ağlamak | to cry | Dziecko płacze, bo jest głodne. | Çocuk aç olduğu için ağlıyor. | ipf::płaczę,płaczesz,płacze,płaczemy,płaczecie,płaczą:płakał,płakała:płacz
+W VERB | śmiać się | gülmek | to laugh | Śmialiśmy się cały wieczór. | Bütün akşam güldük. | ipf:zaśmiać się:śmieję się,śmiejesz się,śmieje się,śmiejemy się,śmiejecie się,śmieją się:śmiał się,śmiała się:śmiej się
+E | Mam tego dość! | Bıktım artık! | I've had enough! | Znowu nie ma ciepłej wody? Mam tego dość! | Yine sıcak su yok mu? Bıktım artık!
+E | Uspokój się. | Sakin ol. | Calm down. | Uspokój się, wszystko sobie wyjaśnimy. | Sakin ol, her şeyi konuşup açıklığa kavuşturacağız.
+E | Szkoda! | Ne yazık! | What a pity! | Nie przyjdziesz na imprezę? Szkoda! | Partiye gelmiyor musun? Ne yazık!
+
+L 43 | TECHNOLOGY | Bilgisayar | computer
+W NOUN | laptop | dizüstü bilgisayar | laptop | Codziennie biorę laptopa do pracy. | Her gün dizüstü bilgisayarımı işe götürüyorum. | mi:laptopy
+W NOUN | klawiatura | klavye | keyboard | Na tej klawiaturze nie ma polskich liter. | Bu klavyede Lehçe harfler yok. | f:klawiatury
+W NOUN | ekran | ekran | screen | Ekran mojego telefonu jest pęknięty. | Telefonumun ekranı çatlak. | mi:ekrany
+W NOUN | myszka | (bilgisayar) fare | mouse | Myszka nie działa, chyba wyczerpała się bateria. | Fare çalışmıyor, galiba pili bitti. | f:myszki
+W NOUN | program | program | program | Ten program do edycji zdjęć jest darmowy. | Bu fotoğraf düzenleme programı ücretsiz. | mi:programy
+W NOUN | aplikacja | uygulama | app | Bilety kupuję w aplikacji. | Biletleri uygulamadan alıyorum. | f:aplikacje
+W VERB | pobrać | indirmek; almak | to download; to take | Pobierz aplikację na telefon. | Uygulamayı telefona indir. | pf:pobierać:pobiorę,pobierzesz,pobierze,pobierzemy,pobierzecie,pobiorą:pobrał,pobrała:pobierz
+W VERB | zainstalować | yüklemek, kurmak | to install | Muszę zainstalować nowy system. | Yeni sistemi kurmam lazım. | pf:instalować:zainstaluję,zainstalujesz,zainstaluje,zainstalujemy,zainstalujecie,zainstalują:zainstalował,zainstalowała:zainstaluj
+W NOUN | ładowarka | şarj aleti | charger | Zapomniałem ładowarki do telefonu. | Telefonumun şarj aletini unuttum. | f:ładowarki
+E | Komputer się zawiesił. | Bilgisayar dondu. | The computer has frozen. | Komputer się zawiesił, muszę go zrestartować. | Bilgisayar dondu, yeniden başlatmam lazım.
+E | Nie mam zasięgu. | Telefonum çekmiyor. | I have no signal. | Nie słyszę cię dobrze, nie mam tu zasięgu. | Seni iyi duyamıyorum, burada telefonum çekmiyor.
+E | Bateria mi się kończy. | Şarjım bitiyor. | My battery is running out. | Muszę kończyć, bateria mi się kończy. | Kapatmam lazım, şarjım bitiyor.
+
+L 44 | TECHNOLOGY | İnternet ve sosyal medya | online
+W NOUN | strona internetowa | internet sitesi | website | Wszystkie informacje są na naszej stronie internetowej. | Tüm bilgiler internet sitemizde. | f:strony internetowe
+W NOUN | e-mail | e-posta | e-mail | Dostałem dziwny e-mail z banku. | Bankadan tuhaf bir e-posta aldım. | mi:e-maile | Günlük dilde kısaca "mail" de denir.
+W VERB | zalogować się | (hesaba) giriş yapmak | to log in | Nie mogę się zalogować do banku. | Banka hesabıma giriş yapamıyorum. | pf:logować się:zaloguję się,zalogujesz się,zaloguje się,zalogujemy się,zalogujecie się,zalogują się:zalogował się,zalogowała się:zaloguj się
+W NOUN | wyszukiwarka | arama motoru | search engine | Wpisz to w wyszukiwarkę. | Bunu arama motoruna yaz. | f:wyszukiwarki
+W NOUN | media społecznościowe | sosyal medya | social media | Spędzam za dużo czasu w mediach społecznościowych. | Sosyal medyada çok fazla vakit geçiriyorum. | pt:
+W NOUN | link | bağlantı, link | link | Wyślij mi link do tego artykułu. | Bana o makalenin bağlantısını gönder. | mi:linki
+W NOUN | post | gönderi | post | Jej ostatni post ma tysiąc polubień. | Son gönderisinin bin beğenisi var. | mi:posty
+W VERB | udostępnić | paylaşmak; erişime açmak | to share | Udostępnij ten post znajomym. | Bu gönderiyi arkadaşlarınla paylaş. | pf:udostępniać:udostępnię,udostępnisz,udostępni,udostępnimy,udostępnicie,udostępnią:udostępnił,udostępniła:udostępnij
+E | Jaki masz adres e-mail? | E-posta adresin ne? | What's your e-mail address? | Jaki masz adres e-mail? Wyślę ci zdjęcia. | E-posta adresin ne? Sana fotoğrafları göndereyim.
+E | Zapomniałem hasła. | Şifremi unuttum. (erkek) | I've forgotten my password. | Zapomniałem hasła i nie mogę się zalogować. | Şifremi unuttum ve giriş yapamıyorum. | Kadınlar "Zapomniałam hasła" der.
+E | Napisz do mnie. | Bana yaz. | Write to me. | Jak będziesz na miejscu, napisz do mnie. | Vardığında bana yaz.
+E | Dodaj mnie do znajomych. | Beni arkadaş olarak ekle. | Add me as a friend. | Znajdź mnie na Facebooku i dodaj mnie do znajomych. | Beni Facebook'ta bul ve arkadaş olarak ekle.
+
+L 45 | SOCIAL_LIFE | Buluşma ayarlamak | arranging-to-meet
+W VERB | umówić się | sözleşmek, randevulaşmak | to arrange to meet | Umówiłem się z Kasią na piątek. | Kasia ile cuma için sözleştim. | pf:umawiać się:umówię się,umówisz się,umówi się,umówimy się,umówicie się,umówią się:umówił się,umówiła się:umów się
+W VERB | odwołać | iptal etmek | to cancel | Musiałem odwołać wizytę u dentysty. | Dişçi randevumu iptal etmek zorunda kaldım. | pf:odwoływać:odwołam,odwołasz,odwoła,odwołamy,odwołacie,odwołają:odwołał,odwołała:odwołaj
+W NOUN | randka | (romantik) buluşma | date | W sobotę mam pierwszą randkę. | Cumartesi ilk buluşmam var. | f:randki
+W NOUN | zaproszenie | davet; davetiye | invitation | Dostaliśmy zaproszenie na ślub. | Nikâha davetiye aldık. | n:zaproszenia
+W VERB | spóźnić się | geç kalmak (bir defa) | to be late | Przepraszam, spóźnię się dziesięć minut. | Kusura bakma, on dakika geç kalacağım. | pf:spóźniać się:spóźnię się,spóźnisz się,spóźni się,spóźnimy się,spóźnicie się,spóźnią się:spóźnił się,spóźniła się:spóźnij się
+W ADVERB | punktualnie | tam zamanında | on time | Zaczynamy punktualnie o siódmej. | Tam yedide başlıyoruz. | -
+W NOUN | znajomy | tanıdık, arkadaş | acquaintance, friend | Spotkałem znajomego w autobusie. | Otobüste bir tanıdığa rastladım. | mp:znajomi | Kadın için "znajoma" kullanılır.
+W VERB | odwiedzić | ziyaret etmek | to visit | W weekend odwiedzimy dziadków. | Hafta sonu büyükannemle büyükbabamı ziyaret edeceğiz. | pf:odwiedzać:odwiedzę,odwiedzisz,odwiedzi,odwiedzimy,odwiedzicie,odwiedzą:odwiedził,odwiedziła:odwiedź
+E | Pasuje ci w piątek? | Cuma sana uyar mı? | Does Friday suit you? | Pasuje ci w piątek o szóstej? – Tak, pasuje. | Cuma altıda sana uyar mı? – Evet, uyar.
+E | Może innym razem. | Belki başka zaman. | Maybe another time. | Dziś nie mogę, może innym razem. | Bugün olmaz, belki başka zaman.
+E | Gdzie się spotkamy? | Nerede buluşalım? | Where shall we meet? | Gdzie się spotkamy? – Pod zegarem na dworcu. | Nerede buluşalım? – Gardaki saatin altında.
+E | Coś mi wypadło. | Bir işim çıktı. | Something's come up. | Przepraszam, nie przyjdę, coś mi wypadło. | Kusura bakma, gelemeyeceğim, bir işim çıktı.

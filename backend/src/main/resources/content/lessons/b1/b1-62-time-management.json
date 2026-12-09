@@ -1,0 +1,21 @@
+{
+  "code": "b1-62-time-management",
+  "level": "B1",
+  "sequence": 62,
+  "topic": "TIME",
+  "title": "Zamanı yönetmek",
+  "items": [
+    {"code": "b1-zaplanowac", "type": "WORD", "partOfSpeech": "VERB", "polish": "zaplanować", "turkish": "planlamak", "english": "to plan", "example": "Zaplanowałem cały tydzień.", "exampleTranslation": "Bütün haftayı planladım.", "aspect": "PERFECTIVE", "aspectPair": "planować", "conjugation": {"tense": "FUTURE", "ja": "zaplanuję", "ty": "zaplanujesz", "onOna": "zaplanuje", "my": "zaplanujemy", "wy": "zaplanujecie", "oni": "zaplanują", "pastMasculine": "zaplanował", "pastFeminine": "zaplanowała", "imperative": "zaplanuj"}},
+    {"code": "b1-odkladac", "type": "WORD", "partOfSpeech": "VERB", "polish": "odkładać", "turkish": "ertelemek; biriktirmek", "english": "to put off; to save", "example": "Ciągle odkładam wizytę u dentysty.", "exampleTranslation": "Dişçi randevusunu sürekli erteliyorum.", "aspect": "IMPERFECTIVE", "aspectPair": "odłożyć", "conjugation": {"tense": "PRESENT", "ja": "odkładam", "ty": "odkładasz", "onOna": "odkłada", "my": "odkładamy", "wy": "odkładacie", "oni": "odkładają", "pastMasculine": "odkładał", "pastFeminine": "odkładała", "imperative": "odkładaj"}},
+    {"code": "b1-zdazyc", "type": "WORD", "partOfSpeech": "VERB", "polish": "zdążyć", "turkish": "yetişmek, vaktinde yapmak", "english": "to make it in time", "example": "Nie zdążyłem na autobus.", "exampleTranslation": "Otobüse yetişemedim.", "aspect": "PERFECTIVE", "aspectPair": "zdążać", "conjugation": {"tense": "FUTURE", "ja": "zdążę", "ty": "zdążysz", "onOna": "zdąży", "my": "zdążymy", "wy": "zdążycie", "oni": "zdążą", "pastMasculine": "zdążył", "pastFeminine": "zdążyła", "imperative": "zdąż"}},
+    {"code": "b1-punktualny", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "punktualny", "turkish": "dakik", "english": "punctual", "example": "Niemcy są bardzo punktualni.", "exampleTranslation": "Almanlar çok dakiktir."},
+    {"code": "b1-priorytet", "type": "WORD", "partOfSpeech": "NOUN", "polish": "priorytet", "turkish": "öncelik", "english": "priority", "example": "Zdrowie jest dla mnie priorytetem.", "exampleTranslation": "Sağlık benim için önceliktir.", "gender": "MASCULINE_INANIMATE", "plural": "priorytety"},
+    {"code": "b1-lista-zadan", "type": "WORD", "partOfSpeech": "NOUN", "polish": "lista zadań", "turkish": "yapılacaklar listesi", "english": "to-do list", "example": "Codziennie rano piszę listę zadań.", "exampleTranslation": "Her sabah yapılacaklar listesi yazarım.", "gender": "FEMININE", "plural": "listy zadań"},
+    {"code": "b1-pospiech", "type": "WORD", "partOfSpeech": "NOUN", "polish": "pośpiech", "turkish": "acele", "english": "hurry, rush", "example": "W pośpiechu zapomniałem telefonu.", "exampleTranslation": "Aceleyle telefonumu unuttum.", "gender": "MASCULINE_INANIMATE"},
+    {"code": "b1-wolny-czas", "type": "WORD", "partOfSpeech": "NOUN", "polish": "wolny czas", "turkish": "boş zaman", "english": "free time", "example": "W wolnym czasie czytam książki.", "exampleTranslation": "Boş zamanımda kitap okurum.", "gender": "MASCULINE_INANIMATE"},
+    {"code": "b1-na-biezaco", "type": "WORD", "partOfSpeech": "ADVERB", "polish": "na bieżąco", "turkish": "güncel olarak, anında", "english": "on an ongoing basis", "example": "Odpowiadam na maile na bieżąco.", "exampleTranslation": "E-postalara anında cevap veririm."},
+    {"code": "b1-z-wyprzedzeniem", "type": "EXPRESSION", "polish": "Z wyprzedzeniem", "turkish": "önceden", "english": "in advance", "example": "Bilety trzeba kupić z wyprzedzeniem.", "exampleTranslation": "Biletleri önceden almak gerekir."},
+    {"code": "b1-nie-mam-na-nic-czasu", "type": "EXPRESSION", "polish": "Nie mam na nic czasu.", "turkish": "Hiçbir şeye vaktim yok.", "english": "I don't have time for anything.", "example": "Od kiedy mam dziecko, nie mam na nic czasu.", "exampleTranslation": "Çocuğum olduğundan beri hiçbir şeye vaktim yok."},
+    {"code": "b1-czas-leci", "type": "EXPRESSION", "polish": "Czas leci!", "turkish": "Zaman uçup gidiyor!", "english": "Time flies!", "example": "Już grudzień? Ale czas leci!", "exampleTranslation": "Aralık mı oldu bile? Zaman ne çabuk geçiyor!"}
+  ]
+}

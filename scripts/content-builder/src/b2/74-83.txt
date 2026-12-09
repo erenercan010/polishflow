@@ -1,0 +1,139 @@
+L 74 | WORK | İş etiği | business-ethics
+W NOUN | korupcja | yolsuzluk | corruption | Walka z korupcją to priorytet rządu. | Yolsuzlukla mücadele hükümetin önceliği. | f:
+W NOUN | łapówka | rüşvet | bribe | Urzędnik przyjął łapówkę. | Memur rüşvet aldı. | f:łapówki
+W NOUN | konflikt interesów | çıkar çatışması | conflict of interest | W tej sprawie zachodzi konflikt interesów. | Bu konuda çıkar çatışması var. | mi:konflikty interesów
+W NOUN | przejrzystość | şeffaflık | transparency | Klienci oczekują przejrzystości. | Müşteriler şeffaflık bekliyor. | f:
+W NOUN | sygnalista | muhbir (kurum içi) | whistle-blower | Sygnalista ujawnił nieprawidłowości w firmie. | Muhbir şirketteki usulsüzlükleri ortaya çıkardı. | mp:sygnaliści
+W NOUN | nadużycie | suiistimal | abuse, misuse | Doszło do nadużycia władzy. | Görevi kötüye kullanma yaşandı. | n:nadużycia
+W NOUN | etyka zawodowa | meslek etiği | professional ethics | Lekarza obowiązuje etyka zawodowa. | Doktor meslek etiğine bağlıdır. | f:
+W NOUN | defraudacja | zimmete para geçirme | embezzlement | Księgowa została oskarżona o defraudację. | Muhasebeci zimmete para geçirmekle suçlandı. | f:defraudacje
+W NOUN | nieprawidłowość | usulsüzlük | irregularity | Kontrola wykazała nieprawidłowości. | Denetim usulsüzlükler ortaya çıkardı. | f:nieprawidłowości
+E | Społeczna odpowiedzialność biznesu | kurumsal sosyal sorumluluk | corporate social responsibility | Firma inwestuje w społeczną odpowiedzialność biznesu. | Şirket kurumsal sosyal sorumluluğa yatırım yapıyor.
+E | Załatwić coś po znajomości | bir işi torpille halletmek | to pull strings | W tym kraju wszystko załatwia się po znajomości. | Bu ülkede her iş torpille halledilir.
+E | Mieć czyste ręce | elleri temiz olmak | to have clean hands | Prezes twierdzi, że ma czyste ręce. | Genel müdür ellerinin temiz olduğunu iddia ediyor.
+
+L 75 | MEDIA_SOCIETY | Kültürel miras | heritage
+W NOUN | dziedzictwo | miras | heritage | Musimy chronić dziedzictwo kulturowe. | Kültürel mirası korumamız gerekiyor. | n:
+W NOUN | folklor | folklor | folklore | Folklor góralski jest bardzo żywy. | Dağlıların folkloru hâlâ çok canlı. | mi:
+W NOUN | rzemiosło | zanaat | craft | Tradycyjne rzemiosło powoli zanika. | Geleneksel zanaatlar yavaş yavaş yok oluyor. | n:rzemiosła
+W NOUN | obrzęd | ayin, gelenek | ritual | Topienie Marzanny to dawny obrzęd wiosenny. | Marzanna'yı suda boğmak eski bir bahar geleneğidir. | mi:obrzędy
+W ADJECTIVE | ludowy | halk (ile ilgili), folklorik | folk | Na festiwalu grały zespoły ludowe. | Festivalde halk müziği grupları çaldı. | -
+W NOUN | skansen | açık hava müzesi | open-air museum | W skansenie zobaczysz dawne chaty. | Açık hava müzesinde eski köy evlerini görebilirsin. | mi:skanseny
+W NOUN | strój ludowy | yöresel kıyafet | folk costume | Tancerze mieli na sobie stroje ludowe. | Dansçılar yöresel kıyafetler giymişti. | mi:stroje ludowe
+W NOUN | zabytek klasy zerowej | birinci derece tarihî eser | landmark of the highest class | Kopalnia soli w Wieliczce to zabytek klasy zerowej. | Wieliczka Tuz Madeni birinci derece tarihî eserdir. | mi:zabytki klasy zerowej
+W NOUN | wpis na listę UNESCO | UNESCO listesine girme | UNESCO listing | Stare Miasto doczekało się wpisu na listę UNESCO. | Eski Şehir UNESCO listesine girdi. | mi:wpisy na listę UNESCO
+E | Kultywować tradycję | geleneği yaşatmak | to cultivate a tradition | Na wsi wciąż kultywuje się dawne tradycje. | Köyde eski gelenekler hâlâ yaşatılıyor.
+E | Przekazywać z pokolenia na pokolenie | kuşaktan kuşağa aktarmak | to pass down from generation to generation | Przepis przekazywany jest z pokolenia na pokolenie. | Tarif kuşaktan kuşağa aktarılıyor.
+E | Dobro narodowe | ulusal değer | national treasure | Chopin to nasze dobro narodowe. | Chopin bizim ulusal değerimizdir.
+
+L 76 | EMOTIONS | Motivasyon ve erteleme | procrastination
+W VERB | zwlekać | oyalanmak, geciktirmek | to delay, to procrastinate | Nie zwlekaj z decyzją. | Kararı geciktirme. | ipf::zwlekam,zwlekasz,zwleka,zwlekamy,zwlekacie,zwlekają:zwlekał,zwlekała:zwlekaj
+W NOUN | prokrastynacja | erteleme hastalığı | procrastination | Prokrastynacja to mój największy problem. | Erteleme en büyük sorunum. | f:
+W NOUN | lenistwo | tembellik | laziness | Lenistwo to nie zawsze wada. | Tembellik her zaman kusur değildir. | n:
+W NOUN | zapał | şevk, heves | enthusiasm, zeal | Zaczął pracę z wielkim zapałem. | İşe büyük bir şevkle başladı. | mi:
+W NOUN | determinacja | kararlılık | determination | Dzięki determinacji osiągnęła sukces. | Kararlılığı sayesinde başarıya ulaştı. | f:
+W NOUN | wytrwałość | azim, sebat | perseverance | Nauka języka wymaga wytrwałości. | Dil öğrenmek azim gerektirir. | f:
+W NOUN | zniechęcenie | hevesin kırılması, bıkkınlık | discouragement | Po porażce przyszło zniechęcenie. | Yenilginin ardından bıkkınlık geldi. | n:
+W NOUN | nawyk | alışkanlık | habit | Codzienne czytanie to dobry nawyk. | Her gün okumak iyi bir alışkanlıktır. | mi:nawyki
+W NOUN | rutyna | rutin | routine | Wpadłem w rutynę. | Rutine kapıldım. | f:rutyny
+E | Odkładać na święty nigdy | ölüme kadar ertelemek | to put off indefinitely | Nie odkładaj marzeń na święty nigdy. | Hayallerini ölüme kadar erteleme.
+E | Wziąć się w garść | kendini toplamak | to pull oneself together | Weź się w garść i zacznij działać. | Kendini topla ve harekete geç.
+E | Słomiany zapał | saman alevi | short-lived enthusiasm | Jego postanowienia to słomiany zapał. | Onun kararları saman alevi gibi.
+
+L 77 | EDUCATION | Felsefe ve soyut düşünce | philosophy
+W NOUN | pojęcie | kavram; fikir | concept; idea | Nie mam pojęcia, o czym mówisz. | Neden bahsettiğin hakkında hiçbir fikrim yok. | n:pojęcia
+W NOUN | zjawisko | olgu, fenomen | phenomenon | To ciekawe zjawisko społeczne. | Bu ilginç bir toplumsal olgu. | n:zjawiska
+W NOUN | istota | öz; varlık | essence; being | Istota problemu leży gdzie indziej. | Sorunun özü başka yerde. | f:istoty
+W NOUN | rzeczywistość | gerçeklik | reality | Rzeczywistość okazała się brutalna. | Gerçeklik acımasız çıktı. | f:
+W NOUN | świadomość | bilinç; farkındalık | consciousness; awareness | Rośnie świadomość ekologiczna. | Çevre bilinci artıyor. | f:
+W NOUN | sens | anlam | sense, meaning | Szuka sensu życia. | Hayatın anlamını arıyor. | mi:
+W NOUN | pogląd | görüş | view, opinion | Mamy odmienne poglądy polityczne. | Farklı siyasi görüşlerimiz var. | mi:poglądy
+W NOUN | przekonanie | kanaat, inanç | conviction | Jestem głęboko przekonany o jego niewinności. | Masumiyetine kesinlikle inanıyorum. | n:przekonania
+W ADJECTIVE | abstrakcyjny | soyut | abstract | To zbyt abstrakcyjne pojęcie dla dzieci. | Bu, çocuklar için fazla soyut bir kavram. | -
+E | Wolna wola | özgür irade | free will | Czy człowiek ma wolną wolę? | İnsanın özgür iradesi var mıdır?
+E | Myślę, więc jestem. | Düşünüyorum, öyleyse varım. | I think, therefore I am. | Kartezjusz powiedział: „Myślę, więc jestem”. | Descartes "Düşünüyorum, öyleyse varım" demiştir.
+E | Z filozoficznego punktu widzenia | felsefi açıdan | from a philosophical point of view | Z filozoficznego punktu widzenia to ciekawe pytanie. | Felsefi açıdan bu ilginç bir soru.
+
+L 78 | HEALTH | Halk sağlığı | public-health
+W NOUN | epidemia | salgın | epidemic | W szkole wybuchła epidemia grypy. | Okulda grip salgını başladı. | f:epidemie
+W NOUN | pandemia | pandemi | pandemic | Pandemia zmieniła nasz styl życia. | Pandemi yaşam tarzımızı değiştirdi. | f:pandemie
+W NOUN | kwarantanna | karantina | quarantine | Musiałem odbyć dwutygodniową kwarantannę. | İki haftalık karantinaya girmek zorunda kaldım. | f:kwarantanny
+W NOUN | zakażenie | enfeksiyon, bulaşma | infection | Liczba zakażeń spada. | Vaka sayısı düşüyor. | n:zakażenia
+W NOUN | szczepionka | aşı (madde) | vaccine | Szczepionka jest bezpłatna. | Aşı ücretsiz. | f:szczepionki
+W NOUN | maseczka | maske | face mask | W szpitalu trzeba nosić maseczkę. | Hastanede maske takmak gerekiyor. | f:maseczki
+W ADJECTIVE | zakaźny | bulaşıcı | infectious | Odra to bardzo zakaźna choroba. | Kızamık çok bulaşıcı bir hastalıktır. | -
+W NOUN | odporność zbiorowa | sürü bağışıklığı | herd immunity | Szczepienia budują odporność zbiorową. | Aşılar sürü bağışıklığı oluşturur. | f:
+W NOUN | lockdown | sokağa çıkma kısıtlaması | lockdown | Podczas lockdownu pracowaliśmy z domu. | Kısıtlama döneminde evden çalıştık. | mi:lockdowny
+E | Zachować dystans | mesafeyi korumak | to keep one's distance | Proszę zachować dystans dwóch metrów. | Lütfen iki metre mesafeyi koruyun.
+E | Złapać wirusa | virüs kapmak | to catch a virus | W pracy złapałem jakiegoś wirusa. | İşte bir virüs kaptım.
+E | Rozprzestrzeniać się w szybkim tempie | hızla yayılmak | to spread rapidly | Choroba rozprzestrzenia się w szybkim tempie. | Hastalık hızla yayılıyor.
+
+L 79 | HOBBIES | El sanatları ve koleksiyon | crafts-and-collecting
+W NOUN | rękodzieło | el işi | handicraft | Na jarmarku kupiłam piękne rękodzieło. | Panayırda güzel bir el işi aldım. | n:rękodzieła
+W VERB | szydełkować | tığ işi yapmak | to crochet | Babcia szydełkuje serwetki. | Büyükannem tığla dantel örüyor. | ipf::szydełkuję,szydełkujesz,szydełkuje,szydełkujemy,szydełkujecie,szydełkują:szydełkował,szydełkowała:szydełkuj
+W NOUN | haft | nakış | embroidery | Ta bluzka ma ręczny haft. | Bu bluzda el nakışı var. | mi:hafty
+W NOUN | ceramika | seramik | ceramics, pottery | Chodzę na zajęcia z ceramiki. | Seramik kursuna gidiyorum. | f:
+W NOUN | stolarstwo | marangozluk | carpentry | Stolarstwo to jego pasja. | Marangozluk onun tutkusu. | n:
+W NOUN | kolekcjoner | koleksiyoncu | collector | Kolekcjonerzy płacą fortunę za rzadkie znaczki. | Koleksiyoncular nadir pullara servet ödüyor. | mp:kolekcjonerzy
+W NOUN | antyk | antika | antique | W salonie stoi prawdziwy antyk. | Salonda gerçek bir antika duruyor. | mi:antyki
+W NOUN | pchli targ | bit pazarı | flea market | Na pchlim targu znalazłem stary aparat. | Bit pazarında eski bir fotoğraf makinesi buldum. | mi:pchle targi
+W NOUN | włóczka | yün iplik | yarn | Kupiłam włóczkę na szalik. | Atkı için yün iplik aldım. | f:włóczki
+E | Robić na drutach | şişle örgü örmek | to knit | Zimą robię na drutach swetry. | Kışın şişle kazak örüyorum.
+E | Zrobić coś własnoręcznie | bir şeyi kendi elleriyle yapmak | to make something by hand | Ten stół zrobiłem własnoręcznie. | Bu masayı kendi ellerimle yaptım.
+E | Mieć smykałkę do czegoś | bir şeye yeteneği olmak | to have a knack for something | Masz smykałkę do majsterkowania. | Tamirat işlerine yeteneğin var.
+
+L 80 | TRAVEL | Havalimanı güvenliği | airport-security
+W NOUN | skaner ciała | vücut tarayıcısı | body scanner | Na lotnisku przeszedłem przez skaner ciała. | Havalimanında vücut tarayıcısından geçtim. | mi:skanery ciała
+W NOUN | nadbagaż | fazla bagaj | excess baggage | Za nadbagaż zapłaciłem sto złotych. | Fazla bagaj için yüz zloti ödedim. | mi:
+W NOUN | bagaż podręczny | el bagajı | hand luggage | Płyny w bagażu podręcznym są ograniczone. | El bagajında sıvılar sınırlıdır. | mi:bagaże podręczne
+W NOUN | strefa wolnocłowa | gümrüksüz bölge | duty-free zone | W strefie wolnocłowej kupiłam perfumy. | Gümrüksüz bölgede parfüm aldım. | f:strefy wolnocłowe
+W NOUN | międzylądowanie | ara iniş | stopover | Lecimy z międzylądowaniem w Stambule. | İstanbul'da ara inişli uçuyoruz. | n:międzylądowania
+W NOUN | jet lag | jet lag, saat farkı yorgunluğu | jet lag | Po locie z Azji długo miałem jet lag. | Asya'dan uçtuktan sonra uzun süre jet lag yaşadım. | mi:
+W NOUN | przejście graniczne | sınır kapısı | border crossing | Na przejściu granicznym była długa kolejka. | Sınır kapısında uzun bir kuyruk vardı. | n:przejścia graniczne
+W NOUN | przedmiot zabroniony | yasaklı eşya | prohibited item | Nożyczki to przedmiot zabroniony w samolocie. | Makas uçakta yasaklı eşyadır. | mi:przedmioty zabronione
+W NOUN | kontrola paszportowa | pasaport kontrolü | passport control | Przy kontroli paszportowej zapytano mnie o cel podróży. | Pasaport kontrolünde seyahat amacım soruldu. | f:kontrole paszportowe
+E | Mieć coś do oclenia | gümrüğe tabi eşyası olmak | to have something to declare | Czy ma pan coś do oclenia? | Gümrüğe tabi eşyanız var mı?
+E | Zdjąć pasek i buty | kemer ve ayakkabıları çıkarmak | to take off one's belt and shoes | Przy bramce trzeba zdjąć pasek i buty. | Güvenlik kapısında kemer ve ayakkabıları çıkarmak gerekiyor.
+E | Zostać zawróconym z granicy | sınırdan geri çevrilmek | to be turned back at the border | Bez wizy możesz zostać zawrócony z granicy. | Vizesiz sınırdan geri çevrilebilirsin.
+
+L 81 | SOCIAL_LIFE | Çevrimiçi topluluklar | online-communities
+W NOUN | forum | forum | forum | Na forum znalazłem rozwiązanie problemu. | Sorunun çözümünü bir forumda buldum. | n:fora | Tekilde çekimde değişmez: na forum.
+W NOUN | społeczność | topluluk | community | Społeczność graczy jest bardzo aktywna. | Oyuncu topluluğu çok aktif. | f:społeczności
+W VERB | moderować | moderatörlük yapmak | to moderate | Moderuję grupę dla rodziców. | Ebeveynler için bir grubun moderatörlüğünü yapıyorum. | ipf::moderuję,moderujesz,moderuje,moderujemy,moderujecie,moderują:moderował,moderowała:moderuj
+W NOUN | trolling | trollük | trolling | Trolling psuje dyskusję. | Trollük tartışmayı bozuyor. | mi:
+W NOUN | anonimowość | anonimlik | anonymity | Anonimowość sprzyja agresji w sieci. | Anonimlik internette saldırganlığı körüklüyor. | f:
+W NOUN | mem | mim, caps | meme | Ten mem obiegł cały internet. | Bu mim bütün interneti dolaştı. | mi:memy
+W NOUN | zasięgi | erişim (sosyal medya) | reach | Post miał ogromne zasięgi. | Gönderinin erişimi çok büyüktü. | pt:
+W NOUN | obserwujący | takipçi | follower | Ma sto tysięcy obserwujących. | Yüz bin takipçisi var. | mp:obserwujący
+W NOUN | regulamin | kurallar, yönetmelik | terms and rules | Przeczytaj regulamin grupy przed dodaniem posta. | Gönderi eklemeden önce grubun kurallarını oku. | mi:regulaminy
+E | Stać się viralem | viral olmak | to go viral | Jego filmik stał się viralem w ciągu jednej nocy. | Videosu bir gecede viral oldu.
+E | Nie karmić trolla | trolü beslememek | don't feed the troll | Nie odpowiadaj mu, nie karm trolla. | Ona cevap verme, trolü besleme.
+E | Bańka informacyjna | bilgi balonu | filter bubble | Algorytmy zamykają nas w bańce informacyjnej. | Algoritmalar bizi bir bilgi balonuna hapsediyor.
+
+L 82 | TECHNOLOGY | Veri gizliliği | data-privacy
+W NOUN | RODO | GDPR (AB Genel Veri Koruma Tüzüğü) | GDPR | Zgodnie z RODO masz prawo do usunięcia danych. | GDPR'ye göre verilerinin silinmesini isteme hakkın var. | n: | Polonya'da "RODO" olarak kısaltılır.
+W NOUN | ciasteczka | çerezler (internet); kurabiyeler | cookies | Strona używa ciasteczek. | Site çerez kullanıyor. | pt:
+W NOUN | profilowanie | profilleme | profiling | Nie zgadzam się na profilowanie reklam. | Reklam profillemesine onay vermiyorum. | n:
+W NOUN | wyciek danych | veri sızıntısı | data leak | Wyciek danych dotknął milionów klientów. | Veri sızıntısı milyonlarca müşteriyi etkiledi. | mi:wycieki danych
+W NOUN | szyfrowanie | şifreleme | encryption | Komunikator stosuje szyfrowanie end-to-end. | Mesajlaşma uygulaması uçtan uca şifreleme kullanıyor. | n:
+W NOUN | administrator danych | veri sorumlusu | data controller | Administratorem danych jest spółka z Warszawy. | Veri sorumlusu Varşovalı bir şirkettir. | mp:administratorzy danych
+W NOUN | uwierzytelnianie | kimlik doğrulama | authentication | Włącz uwierzytelnianie dwuskładnikowe. | İki faktörlü kimlik doğrulamayı aç. | n:
+W NOUN | zgoda | onay, rıza; uzlaşma | consent; agreement | Potrzebujemy pani zgody na przetwarzanie danych. | Verilerinizin işlenmesi için onayınıza ihtiyacımız var. | f:zgody
+W VERB | udostępniać | paylaşmak, erişime açmak | to share, to make available | Firma nie udostępnia danych osobom trzecim. | Şirket verileri üçüncü kişilerle paylaşmıyor. | ipf:udostępnić:udostępniam,udostępniasz,udostępnia,udostępniamy,udostępniacie,udostępniają:udostępniał,udostępniała:udostępniaj
+E | Przetwarzanie danych osobowych | kişisel verilerin işlenmesi | processing of personal data | Wyrażam zgodę na przetwarzanie danych osobowych. | Kişisel verilerimin işlenmesine onay veriyorum.
+E | Prawo do bycia zapomnianym | unutulma hakkı | right to be forgotten | Każdy ma prawo do bycia zapomnianym. | Herkesin unutulma hakkı vardır.
+E | Wielki Brat patrzy. | Büyük Birader seni izliyor. | Big Brother is watching. | Kamery na każdym rogu? Wielki Brat patrzy. | Her köşede kamera mı? Büyük Birader seni izliyor.
+
+L 83 | EVERYDAY_CONVERSATION | Zaman ve emek deyimleri | effort-idioms
+W NOUN | harówka | ağır iş, angarya | slog, drudgery | Ta praca to straszna harówka. | Bu iş korkunç bir angarya. | f:harówki
+W NOUN | mozół | zahmet, emek | toil | Dom zbudował z wielkim mozołem. | Evi büyük zahmetle inşa etti. | mi:
+W NOUN | trud | zahmet, güçlük | hardship, effort | Dziękuję za trud, jaki w to włożyłeś. | Buna harcadığın emek için teşekkürler. | mi:trudy
+W NOUN | zryw | atılım; ani çaba | burst, spurt | W ostatnim zrywie wyprzedził rywala. | Son atılımda rakibini geçti. | mi:zrywy
+W NOUN | tempo | tempo, hız | pace | Pracujemy w szalonym tempie. | Çılgın bir tempoda çalışıyoruz. | n:tempa
+W NOUN | przestój | duraklama, aksama | downtime, standstill | Przez awarię mieliśmy dwa dni przestoju. | Arıza yüzünden iki gün iş durdu. | mi:przestoje
+W ADJECTIVE | żmudny | zahmetli, uğraştırıcı | tedious, painstaking | To żmudna, ale potrzebna praca. | Zahmetli ama gerekli bir iş. | -
+E | Mieć urwanie głowy | başını kaşıyacak vakti olmamak | to be up to one's eyes | Przed świętami mam urwanie głowy. | Bayram öncesi başımı kaşıyacak vaktim yok.
+E | Na ostatnią chwilę | son dakikada | at the last minute | Zawsze wszystko robi na ostatnią chwilę. | Her şeyi hep son dakikada yapar.
+E | W pocie czoła | alın teriyle | by the sweat of one's brow | Pracował w pocie czoła całe życie. | Bütün hayatı boyunca alın teriyle çalıştı.
+E | Lada chwila | her an | any minute now | Pociąg przyjedzie lada chwila. | Tren her an gelecek.
+E | Kuć żelazo, póki gorące | demir tavında dövülür | strike while the iron is hot | Mają dobrą passę, trzeba kuć żelazo, póki gorące. | İyi bir dönemdeler, demir tavında dövülür.

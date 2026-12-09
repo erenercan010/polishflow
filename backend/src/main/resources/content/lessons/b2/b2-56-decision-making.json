@@ -1,0 +1,21 @@
+{
+  "code": "b2-56-decision-making",
+  "level": "B2",
+  "sequence": 56,
+  "topic": "EMOTIONS",
+  "title": "Karar vermek",
+  "items": [
+    {"code": "b2-wahac-sie", "type": "WORD", "partOfSpeech": "VERB", "polish": "wahać się", "turkish": "tereddüt etmek", "english": "to hesitate", "example": "Długo się wahałem, zanim się zgodziłem.", "exampleTranslation": "Kabul etmeden önce uzun süre tereddüt ettim.", "aspect": "IMPERFECTIVE", "aspectPair": "zawahać się", "conjugation": {"tense": "PRESENT", "ja": "waham się", "ty": "wahasz się", "onOna": "waha się", "my": "wahamy się", "wy": "wahacie się", "oni": "wahają się", "pastMasculine": "wahał się", "pastFeminine": "wahała się", "imperative": "wahaj się"}},
+    {"code": "b2-dylemat", "type": "WORD", "partOfSpeech": "NOUN", "polish": "dylemat", "turkish": "ikilem", "english": "dilemma", "example": "Stoję przed trudnym dylematem.", "exampleTranslation": "Zor bir ikilemle karşı karşıyayım.", "gender": "MASCULINE_INANIMATE", "plural": "dylematy"},
+    {"code": "b2-rozterka", "type": "WORD", "partOfSpeech": "NOUN", "polish": "rozterka", "turkish": "kararsızlık, iç çatışma", "english": "quandary", "example": "Jestem w rozterce, nie wiem, co wybrać.", "exampleTranslation": "Kararsızım, ne seçeceğimi bilmiyorum.", "gender": "FEMININE", "plural": "rozterki"},
+    {"code": "b2-zdecydowany", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "zdecydowany", "turkish": "kararlı", "english": "determined, decisive", "example": "Jestem zdecydowany wyjechać.", "exampleTranslation": "Gitmeye kararlıyım."},
+    {"code": "b2-impulsywny", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "impulsywny", "turkish": "dürtüsel, aceleci", "english": "impulsive", "example": "To była impulsywna decyzja.", "exampleTranslation": "Bu dürtüsel bir karardı."},
+    {"code": "b2-przemyslec", "type": "WORD", "partOfSpeech": "VERB", "polish": "przemyśleć", "turkish": "iyice düşünmek", "english": "to think over", "example": "Muszę to jeszcze przemyśleć.", "exampleTranslation": "Bunu bir daha iyice düşünmem lazım.", "aspect": "PERFECTIVE", "aspectPair": "przemyśliwać", "conjugation": {"tense": "FUTURE", "ja": "przemyślę", "ty": "przemyślisz", "onOna": "przemyśli", "my": "przemyślimy", "wy": "przemyślicie", "oni": "przemyślą", "pastMasculine": "przemyślał", "pastFeminine": "przemyślała", "imperative": "przemyśl"}},
+    {"code": "b2-konsekwencja", "type": "WORD", "partOfSpeech": "NOUN", "polish": "konsekwencja", "turkish": "sonuç; tutarlılık", "english": "consequence; consistency", "example": "Musisz ponieść konsekwencje.", "exampleTranslation": "Sonuçlarına katlanmak zorundasın.", "gender": "FEMININE", "plural": "konsekwencje"},
+    {"code": "b2-wybor", "type": "WORD", "partOfSpeech": "NOUN", "polish": "wybór", "turkish": "seçim, tercih", "english": "choice", "example": "To był trudny wybór.", "exampleTranslation": "Zor bir seçimdi.", "gender": "MASCULINE_INANIMATE", "plural": "wybory"},
+    {"code": "b2-intuicja", "type": "WORD", "partOfSpeech": "NOUN", "polish": "intuicja", "turkish": "sezgi", "english": "intuition", "example": "Zaufaj swojej intuicji.", "exampleTranslation": "Sezgilerine güven.", "gender": "FEMININE"},
+    {"code": "b2-rzucic-moneta", "type": "EXPRESSION", "polish": "Rzucić monetą", "turkish": "yazı tura atmak", "english": "to toss a coin", "example": "Nie mogliśmy się zdecydować, więc rzuciliśmy monetą.", "exampleTranslation": "Karar veremedik, o yüzden yazı tura attık."},
+    {"code": "b2-przespij-sie-z-tym", "type": "EXPRESSION", "polish": "Prześpij się z tym.", "turkish": "Bir gece üzerinde düşün.", "english": "Sleep on it.", "example": "Nie decyduj teraz, prześpij się z tym.", "exampleTranslation": "Şimdi karar verme, bir gece üzerinde düşün."},
+    {"code": "b2-mleko-sie-rozlalo", "type": "EXPRESSION", "polish": "Mleko się rozlało.", "turkish": "Olan oldu.", "english": "What's done is done.", "example": "Nie ma co płakać, mleko się rozlało.", "exampleTranslation": "Ağlamanın anlamı yok, olan oldu."}
+  ]
+}

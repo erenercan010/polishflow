@@ -1,0 +1,21 @@
+{
+  "code": "b1-77-religion",
+  "level": "B1",
+  "sequence": 77,
+  "topic": "MEDIA_SOCIETY",
+  "title": "Din ve inanç",
+  "items": [
+    {"code": "b1-religia", "type": "WORD", "partOfSpeech": "NOUN", "polish": "religia", "turkish": "din", "english": "religion", "example": "W szkole jest lekcja religii.", "exampleTranslation": "Okulda din dersi var.", "gender": "FEMININE", "plural": "religie"},
+    {"code": "b1-wiara", "type": "WORD", "partOfSpeech": "NOUN", "polish": "wiara", "turkish": "inanç, iman", "english": "faith", "example": "Wiara daje mu siłę.", "exampleTranslation": "İnanç ona güç veriyor.", "gender": "FEMININE"},
+    {"code": "b1-meczet", "type": "WORD", "partOfSpeech": "NOUN", "polish": "meczet", "turkish": "cami", "english": "mosque", "example": "W Warszawie jest kilka meczetów.", "exampleTranslation": "Varşova'da birkaç cami var.", "gender": "MASCULINE_INANIMATE", "plural": "meczety"},
+    {"code": "b1-modlic-sie", "type": "WORD", "partOfSpeech": "VERB", "polish": "modlić się", "turkish": "dua etmek", "english": "to pray", "example": "Babcia modli się co wieczór.", "exampleTranslation": "Büyükannem her akşam dua eder.", "aspect": "IMPERFECTIVE", "aspectPair": "pomodlić się", "conjugation": {"tense": "PRESENT", "ja": "modlę się", "ty": "modlisz się", "onOna": "modli się", "my": "modlimy się", "wy": "modlicie się", "oni": "modlą się", "pastMasculine": "modlił się", "pastFeminine": "modliła się", "imperative": "módl się"}},
+    {"code": "b1-wierzacy", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "wierzący", "turkish": "inançlı, dindar", "english": "believing, religious", "example": "Jestem wierzący, ale nie praktykujący.", "exampleTranslation": "İnançlıyım ama ibadetlerimi yerine getirmiyorum."},
+    {"code": "b1-ateista", "type": "WORD", "partOfSpeech": "NOUN", "polish": "ateista", "turkish": "ateist", "english": "atheist", "example": "Mój brat jest ateistą.", "exampleTranslation": "Kardeşim ateist.", "gender": "MASCULINE_PERSONAL", "plural": "ateiści"},
+    {"code": "b1-ramadan", "type": "WORD", "partOfSpeech": "NOUN", "polish": "ramadan", "turkish": "Ramazan", "english": "Ramadan", "example": "W czasie ramadanu muzułmanie poszczą od świtu do zmierzchu.", "exampleTranslation": "Ramazan'da Müslümanlar şafaktan gün batımına kadar oruç tutar.", "gender": "MASCULINE_INANIMATE", "plural": "ramadany"},
+    {"code": "b1-ksiadz", "type": "WORD", "partOfSpeech": "NOUN", "polish": "ksiądz", "turkish": "(Katolik) rahip", "english": "priest", "example": "Ksiądz udzielił im ślubu.", "exampleTranslation": "Rahip onların nikâhını kıydı.", "gender": "MASCULINE_PERSONAL", "plural": "księża"},
+    {"code": "b1-pielgrzymka", "type": "WORD", "partOfSpeech": "NOUN", "polish": "pielgrzymka", "turkish": "hac, kutsal yolculuk", "english": "pilgrimage", "example": "Co roku tysiące ludzi idą na pielgrzymkę do Częstochowy.", "exampleTranslation": "Her yıl binlerce kişi Częstochowa'ya hacca gider.", "gender": "FEMININE", "plural": "pielgrzymki"},
+    {"code": "b1-bog-zaplac", "type": "EXPRESSION", "polish": "Bóg zapłać.", "turkish": "Allah razı olsun.", "english": "God bless you (thank you).", "example": "Dziękuję za pomoc, Bóg zapłać.", "exampleTranslation": "Yardımın için teşekkürler, Allah razı olsun.", "usageNote": "Özellikle yaşlı kuşak arasında kullanılır."},
+    {"code": "b1-isc-do-kosciola", "type": "EXPRESSION", "polish": "Iść do kościoła", "turkish": "kiliseye gitmek", "english": "to go to church", "example": "W niedzielę babcia idzie do kościoła.", "exampleTranslation": "Pazar günü büyükannem kiliseye gider."},
+    {"code": "b1-szanuje-twoje-przekonania", "type": "EXPRESSION", "polish": "Szanuję twoje przekonania.", "turkish": "İnançlarına saygı duyuyorum.", "english": "I respect your beliefs.", "example": "Nie zgadzam się, ale szanuję twoje przekonania.", "exampleTranslation": "Katılmıyorum ama inançlarına saygı duyuyorum."}
+  ]
+}

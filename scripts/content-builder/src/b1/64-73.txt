@@ -1,0 +1,143 @@
+L 64 | WORK | İşyerinde sorunlar | workplace-problems
+W NOUN | wypalenie zawodowe | tükenmişlik sendromu | burnout | Po latach nadgodzin dopadło mnie wypalenie zawodowe. | Yıllarca fazla mesaiden sonra tükenmişlik sendromu yaşadım. | n:
+W NOUN | presja | baskı | pressure | Pracujemy pod ogromną presją czasu. | Büyük bir zaman baskısı altında çalışıyoruz. | f:
+W NOUN | atmosfera | atmosfer, ortam | atmosphere | W biurze panuje miła atmosfera. | Ofiste hoş bir ortam var. | f:atmosfery
+W NOUN | zarząd | yönetim kurulu | management board | Zarząd zdecydował o zamknięciu oddziału. | Yönetim kurulu şubeyi kapatmaya karar verdi. | mi:zarządy
+W NOUN | delegacja | iş seyahati; heyet | business trip; delegation | W przyszłym tygodniu jadę w delegację do Berlina. | Gelecek hafta Berlin'e iş seyahatine gidiyorum. | f:delegacje
+W NOUN | dyrektor | müdür | director | Dyrektor wezwał mnie do gabinetu. | Müdür beni odasına çağırdı. | mp:dyrektorzy
+W NOUN | szkolenie | eğitim (iş) | training course | Firma organizuje szkolenie z obsługi klienta. | Şirket müşteri hizmetleri eğitimi düzenliyor. | n:szkolenia
+W NOUN | mobbing | mobbing, işyerinde psikolojik taciz | workplace bullying | Mobbing w pracy trzeba zgłosić. | İşyerindeki mobbing bildirilmelidir. | mi:
+W NOUN | obciążenie | yük, iş yükü | workload, burden | Mam za duże obciążenie pracą. | İş yüküm çok fazla. | n:obciążenia
+E | Mam pełne ręce roboty. | İşim başımdan aşkın. | I've got my hands full. | Nie mogę teraz rozmawiać, mam pełne ręce roboty. | Şimdi konuşamam, işim başımdan aşkın.
+E | Rzucić papierami | işi bırakıp gitmek | to quit on the spot | Miałem dość szefa i rzuciłem papierami. | Patrondan bıkmıştım ve işi bırakıp gittim.
+E | Iść na zwolnienie | rapor almak | to go on sick leave | Jestem chora, muszę iść na zwolnienie. | Hastayım, rapor almam lazım.
+
+L 65 | HOUSING | Kiracılık | tenancy
+W NOUN | najemca | kiracı | tenant | Najemca musi płacić czynsz do dziesiątego. | Kiracı kirayı ayın onuna kadar ödemek zorunda. | mp:najemcy
+W NOUN | wynajmujący | kiraya veren | landlord | Wynajmujący nie chce oddać kaucji. | Ev sahibi depozitoyu geri vermek istemiyor. | mp:wynajmujący
+W NOUN | licznik | sayaç | meter | Spisz stan licznika prądu. | Elektrik sayacındaki değeri yaz. | mi:liczniki
+W NOUN | rachunek za prąd | elektrik faturası | electricity bill | Rachunek za prąd był w tym miesiącu wysoki. | Bu ay elektrik faturası yüksek geldi. | mi:rachunki za prąd
+W NOUN | zaległość | gecikmiş borç | arrears | Mam zaległości w czynszu. | Kira borcum birikti. | f:zaległości
+W NOUN | okres wypowiedzenia | ihbar süresi | notice period | Okres wypowiedzenia umowy najmu to miesiąc. | Kira sözleşmesinin ihbar süresi bir ay. | mi:okresy wypowiedzenia
+W VERB | wypowiedzieć | feshetmek | to terminate (a contract) | Wypowiedziałem umowę najmu. | Kira sözleşmesini feshettim. | pf:wypowiadać:wypowiem,wypowiesz,wypowie,wypowiemy,wypowiecie,wypowiedzą:wypowiedział,wypowiedziała:wypowiedz
+W NOUN | protokół zdawczo-odbiorczy | teslim tutanağı | handover report | Przy wyprowadzce podpisaliśmy protokół zdawczo-odbiorczy. | Taşınırken teslim tutanağını imzaladık. | mi:protokoły zdawczo-odbiorcze
+W ADJECTIVE | zadbany | bakımlı | well-kept | Mieszkanie jest małe, ale zadbane. | Daire küçük ama bakımlı. | -
+E | Czynsz plus media | kira artı faturalar | rent plus utilities | Płacę dwa tysiące czynszu plus media. | İki bin kira artı faturaları ödüyorum.
+E | Szukam współlokatora. | Ev arkadaşı arıyorum. | I'm looking for a flatmate. | Mam wolny pokój i szukam współlokatora. | Boş bir odam var, ev arkadaşı arıyorum.
+E | Bez zwierząt | evcil hayvansız | no pets | Mieszkanie do wynajęcia, bez zwierząt. | Kiralık daire, evcil hayvan kabul edilmez.
+
+L 66 | EMOTIONS | Aşk ve özlem | love-and-longing
+W VERB | tęsknić | özlemek | to miss | Bardzo tęsknię za rodziną. | Ailemi çok özlüyorum. | ipf:zatęsknić:tęsknię,tęsknisz,tęskni,tęsknimy,tęsknicie,tęsknią:tęsknił,tęskniła:tęsknij | Özlenen kişi "za" ile söylenir: tęsknię za tobą.
+W NOUN | tęsknota | özlem | longing | Tęsknota za domem jest najgorsza wieczorem. | Ev özlemi en çok akşamları ağır gelir. | f:tęsknoty
+W ADJECTIVE | zakochany | âşık | in love | Są w sobie zakochani jak nastolatki. | Birbirlerine ergenler gibi âşıklar. | -
+W NOUN | pocałunek | öpücük | kiss | Pamiętam nasz pierwszy pocałunek. | İlk öpücüğümüzü hatırlıyorum. | mi:pocałunki
+W VERB | przytulić | sarılmak | to hug | Przytul mnie mocno. | Bana sıkıca sarıl. | pf:przytulać:przytulę,przytulisz,przytuli,przytulimy,przytulicie,przytulą:przytulił,przytuliła:przytul
+W NOUN | zdrada | aldatma; ihanet | infidelity; betrayal | Nie potrafiła wybaczyć zdrady. | Aldatılmayı affedemedi. | f:zdrady
+W NOUN | zazdrość | kıskançlık | jealousy | Zazdrość zniszczyła ich związek. | Kıskançlık ilişkilerini mahvetti. | f:
+W NOUN | czułość | şefkat | tenderness | Patrzył na nią z czułością. | Ona şefkatle bakıyordu. | f:
+W VERB | kochać | sevmek | to love | Kocham cię nad życie. | Seni canımdan çok seviyorum. | ipf:pokochać:kocham,kochasz,kocha,kochamy,kochacie,kochają:kochał,kochała:kochaj
+E | Związek na odległość | uzak mesafe ilişkisi | long-distance relationship | Związek na odległość to duże wyzwanie. | Uzak mesafe ilişkisi büyük bir zorluktur.
+E | Tęsknię za tobą. | Seni özlüyorum. | I miss you. | Wracaj szybko, tęsknię za tobą. | Çabuk dön, seni özlüyorum.
+E | Miłość od pierwszego wejrzenia | ilk görüşte aşk | love at first sight | Wierzysz w miłość od pierwszego wejrzenia? | İlk görüşte aşka inanır mısın?
+E | Złamać komuś serce | birinin kalbini kırmak | to break someone's heart | Złamał jej serce i wyjechał. | Onun kalbini kırıp gitti.
+
+L 67 | SHOPPING | Ödemeler ve döviz | payments
+W NOUN | lokata | vadeli mevduat | term deposit | Założyłem lokatę na rok. | Bir yıllık vadeli mevduat hesabı açtım. | f:lokaty
+W NOUN | kurs walut | döviz kuru | exchange rate | Kurs walut zmienia się codziennie. | Döviz kuru her gün değişiyor. | mi:kursy walut
+W NOUN | prowizja | komisyon | commission, fee | Bank pobiera prowizję za przelew. | Banka havale için komisyon alıyor. | f:prowizje
+W NOUN | karta kredytowa | kredi kartı | credit card | Zapłaciłem kartą kredytową. | Kredi kartıyla ödedim. | f:karty kredytowe
+W NOUN | debet | eksi bakiye | overdraft | Jestem na debecie do końca miesiąca. | Ay sonuna kadar hesabım ekside. | mi:debety
+W NOUN | wpłatomat | para yatırma makinesi | cash deposit machine | Wpłaciłem gotówkę we wpłatomacie. | Nakit parayı para yatırma makinesine yatırdım. | mi:wpłatomaty
+W VERB | przelać | havale etmek; dökmek | to transfer; to pour | Przelałem ci pieniądze za bilety. | Biletlerin parasını sana havale ettim. | pf:przelewać:przeleję,przelejesz,przeleje,przelejemy,przelejecie,przeleją:przelał,przelała:przelej
+W NOUN | płatność zbliżeniowa | temassız ödeme | contactless payment | Płatność zbliżeniowa jest bardzo wygodna. | Temassız ödeme çok pratik. | f:płatności zbliżeniowe
+W NOUN | potwierdzenie | onay, teyit; makbuz | confirmation | Wyślę ci potwierdzenie przelewu. | Sana havale dekontunu göndereceğim. | n:potwierdzenia
+E | Zapłacę BLIK-iem. | BLIK ile ödeyeceğim. | I'll pay with BLIK. | Nie mam karty, zapłacę BLIK-iem. | Kartım yok, BLIK ile ödeyeceğim. | BLIK, Polonya'da çok yaygın bir mobil ödeme sistemidir.
+E | Płacę za siebie. | Kendi hesabımı ödüyorum. | I'll pay for myself. | Nie, dziękuję, płacę za siebie. | Hayır, teşekkürler, kendi hesabımı ödüyorum.
+E | Rozbić banknot | bozdurmak (banknot) | to break a banknote | Czy może pan rozbić dwieście złotych? | İki yüz zlotiyi bozabilir misiniz?
+
+L 68 | TRANSPORT | Toplu taşıma | public-transport
+W NOUN | kanar | bilet kontrolörü (günlük dil) | ticket inspector | Kanar wlepił mi mandat za brak biletu. | Kontrolör biletsiz olduğum için bana ceza kesti. | mp:kanary | Günlük dildir; resmî adı "kontroler biletów"dür.
+W NOUN | bilet okresowy | abonman bileti | season ticket | Kupuję bilet okresowy na miesiąc. | Aylık abonman bileti alıyorum. | mi:bilety okresowe
+W NOUN | kasownik | bilet onaylama makinesi | ticket validator | Skasuj bilet w kasowniku. | Bileti onaylama makinesinde damgalat. | mi:kasowniki
+W NOUN | przystanek na żądanie | istek üzerine durak | request stop | To jest przystanek na żądanie, naciśnij przycisk. | Bu istek üzerine durak, düğmeye bas. | mi:przystanki na żądanie
+W NOUN | linia nocna | gece hattı | night bus line | Po północy jeżdżą tylko linie nocne. | Gece yarısından sonra sadece gece hatları çalışır. | f:linie nocne
+W NOUN | pętla | son durak, ring; ilmek | terminus; loop | Wysiadamy na pętli. | Son durakta iniyoruz. | f:pętle
+W NOUN | ulga | indirim (öğrenci, emekli) | concession | Studenci mają ulgę na bilety. | Öğrencilerin bilet indirimi var. | f:ulgi
+W VERB | skasować | (bileti) onaylatmak; silmek | to validate; to delete | Zapomniałem skasować bilet. | Bileti onaylatmayı unuttum. | pf:kasować:skasuję,skasujesz,skasuje,skasujemy,skasujecie,skasują:skasował,skasowała:skasuj
+W NOUN | pasażer | yolcu | passenger | Pasażerowie proszeni są o zajęcie miejsc. | Yolcuların yerlerine oturmaları rica olunur. | mp:pasażerowie
+E | Bilet do kontroli! | Biletler kontrol! | Tickets, please! | Dzień dobry, bilet do kontroli! | İyi günler, bilet kontrolü!
+E | Czy ten autobus jedzie do centrum? | Bu otobüs merkeze gidiyor mu? | Does this bus go to the centre? | Przepraszam, czy ten autobus jedzie do centrum? | Affedersiniz, bu otobüs merkeze gidiyor mu?
+E | Wysiadam na następnym. | Bir sonrakinde iniyorum. | I'm getting off at the next stop. | Przepuści mnie pani? Wysiadam na następnym. | Geçebilir miyim? Bir sonraki durakta iniyorum.
+
+L 69 | EDUCATION | Bilim | science
+W NOUN | nauka | bilim; öğrenme | science; learning | Nauka rozwija się bardzo szybko. | Bilim çok hızlı gelişiyor. | f:nauki
+W NOUN | naukowiec | bilim insanı | scientist | Polscy naukowcy odkryli nowy lek. | Polonyalı bilim insanları yeni bir ilaç keşfetti. | mp:naukowcy
+W NOUN | eksperyment | deney | experiment | Eksperyment się nie udał. | Deney başarısız oldu. | mi:eksperymenty
+W NOUN | odkrycie | keşif | discovery | To odkrycie zmieniło medycynę. | Bu keşif tıbbı değiştirdi. | n:odkrycia
+W NOUN | teoria | teori, kuram | theory | Teoria względności to dzieło Einsteina. | Görelilik teorisi Einstein'ın eseridir. | f:teorie
+W NOUN | laboratorium | laboratuvar | laboratory | Pracuję w laboratorium chemicznym. | Kimya laboratuvarında çalışıyorum. | n:laboratoria | Tekilde çekimde değişmez: w laboratorium.
+W NOUN | fizyka | fizik | physics | Maria Skłodowska-Curie zdobyła Nobla z fizyki. | Maria Skłodowska-Curie fizik dalında Nobel kazandı. | f:
+W NOUN | chemia | kimya; (günlük dil) temizlik ürünleri | chemistry; cleaning products | Chemia była moim najsłabszym przedmiotem. | Kimya en zayıf dersimdi. | f:
+W VERB | udowodnić | kanıtlamak | to prove | Naukowcy udowodnili, że sen poprawia pamięć. | Bilim insanları uykunun hafızayı güçlendirdiğini kanıtladı. | pf:udowadniać:udowodnię,udowodnisz,udowodni,udowodnimy,udowodnicie,udowodnią:udowodnił,udowodniła:udowodnij
+E | Prowadzić badania | araştırma yapmak | to conduct research | Prowadzę badania nad nowymi materiałami. | Yeni malzemeler üzerine araştırma yapıyorum.
+E | Z naukowego punktu widzenia | bilimsel açıdan | from a scientific point of view | Z naukowego punktu widzenia to niemożliwe. | Bilimsel açıdan bu imkânsız.
+E | Metodą prób i błędów | deneme yanılma yoluyla | by trial and error | Nauczyłem się gotować metodą prób i błędów. | Yemek yapmayı deneme yanılma yoluyla öğrendim.
+E | Nagroda Nobla | Nobel Ödülü | Nobel Prize | Wisława Szymborska dostała Nagrodę Nobla w 1996 roku. | Wisława Szymborska 1996'da Nobel Ödülü aldı.
+
+L 70 | MEETING_PEOPLE | Tanışma ve sohbet | small-talk
+W NOUN | rozmówca | sohbet ettiği kişi, muhatap | interlocutor | Patrz rozmówcy w oczy. | Konuştuğun kişinin gözlerine bak. | mp:rozmówcy
+W NOUN | pogawędka | sohbet, laflama | chat | Zatrzymaliśmy się na krótką pogawędkę. | Kısa bir sohbet için durduk. | f:pogawędki
+W NOUN | wizytówka | kartvizit | business card | Proszę, oto moja wizytówka. | Buyurun, kartvizitim. | f:wizytówki
+W NOUN | znajomość | tanışıklık; bilgi (dil vb.) | acquaintance; knowledge | Nasza znajomość zaczęła się na studiach. | Tanışıklığımız üniversitede başladı. | f:znajomości
+W VERB | poznać się | tanışmak | to meet (for the first time) | Poznaliśmy się na weselu u znajomych. | Arkadaşlarımızın düğününde tanıştık. | pf:poznawać się:poznam się,poznasz się,pozna się,poznamy się,poznacie się,poznają się:poznał się,poznała się:poznaj się
+W ADJECTIVE | towarzyski | girişken, sosyal | sociable | Jest bardzo towarzyska i ma wielu przyjaciół. | Çok sosyal biri ve birçok arkadaşı var. | -
+W NOUN | kontakt | iletişim, temas | contact | Jesteśmy w stałym kontakcie. | Sürekli iletişim halindeyiz. | mi:kontakty
+W ADJECTIVE | sympatyczny | sevimli, cana yakın | nice, likeable | Twój kolega jest bardzo sympatyczny. | Arkadaşın çok cana yakın. | -
+W NOUN | niezręczna cisza | tuhaf sessizlik | awkward silence | Zapadła niezręczna cisza. | Tuhaf bir sessizlik oldu. | f:
+E | Skąd się znacie? | Nereden tanışıyorsunuz? | How do you know each other? | Skąd się znacie z Markiem? – Z pracy. | Marek'le nereden tanışıyorsunuz? – İşten.
+E | Miło było cię poznać. | Seninle tanışmak güzeldi. | It was nice meeting you. | Muszę już iść. Miło było cię poznać! | Artık gitmem lazım. Seninle tanışmak güzeldi!
+E | Przejdźmy na ty. | Senli benli konuşalım. | Let's use first names. | Jesteśmy w podobnym wieku, przejdźmy na ty. | Yaşlarımız yakın, senli benli konuşalım. | Polonya'da "pan/pani" yerine "ty" kullanmayı genelde yaşça büyük olan önerir.
+
+L 71 | FOOD | Pasta ve tatlılar | cakes-and-sweets
+W NOUN | lukier | şeker kaplaması, glaze | icing | Pączki z lukrem są najsłodsze. | Şeker kaplamalı pączki'ler en tatlısıdır. | mi:
+W NOUN | makowiec | haşhaşlı rulo kek | poppy-seed cake | Na święta zawsze jest makowiec. | Bayramlarda her zaman haşhaşlı kek olur. | mi:makowce
+W NOUN | szarlotka | elmalı turta | apple pie | Szarlotka najlepiej smakuje na ciepło. | Elmalı turta en iyi sıcak yenir. | f:szarlotki
+W NOUN | pączek | pączek (reçelli lokma tatlısı); tomurcuk | doughnut; bud | W tłusty czwartek zjadłem pięć pączków. | Yağlı perşembe günü beş pączek yedim. | mi:pączki | "Tłusty czwartek" Polonya'da pączek yeme günüdür.
+W NOUN | ciasteczko | kurabiye | biscuit, cookie | Dzieci upiekły ciasteczka z babcią. | Çocuklar büyükanneleriyle kurabiye yaptı. | n:ciasteczka
+W NOUN | cynamon | tarçın | cinnamon | Do szarlotki dodaj cynamon. | Elmalı turtaya tarçın ekle. | mi:
+W NOUN | wanilia | vanilya | vanilla | Lody waniliowe to klasyka. | Vanilyalı dondurma bir klasiktir. | f:
+W NOUN | kruszonka | kurabiye kırıntısı (kek üstü) | crumble topping | Ciasto drożdżowe z kruszonką to mój ulubiony deser. | Kurabiye kırıntılı mayalı kek en sevdiğim tatlı. | f:kruszonki
+W NOUN | słodycze | tatlılar, şekerlemeler | sweets | Staram się nie jeść słodyczy. | Tatlı yememeye çalışıyorum. | pt:
+E | Mieć słabość do słodyczy | tatlıya zaafı olmak | to have a sweet tooth | Mam słabość do słodyczy, zwłaszcza do czekolady. | Tatlıya zaafım var, özellikle çikolataya.
+E | Palce lizać! | Parmak yedirten! | Finger-licking good! | Ten sernik jest palce lizać! | Bu cheesecake parmak yedirtiyor!
+E | Ciasto wyrosło. | Hamur kabardı. | The dough has risen. | Po godzinie ciasto wyrosło i można piec. | Bir saat sonra hamur kabardı ve pişirilebilir.
+
+L 72 | HEALTH | Kronik hastalıklar ve önleme | chronic-illness
+W NOUN | cukrzyca | şeker hastalığı | diabetes | Dziadek choruje na cukrzycę. | Dedem şeker hastası. | f:
+W NOUN | nadciśnienie | yüksek tansiyon | high blood pressure | Mam nadciśnienie i biorę leki. | Yüksek tansiyonum var ve ilaç kullanıyorum. | n:
+W NOUN | otyłość | obezite | obesity | Otyłość to problem wielu dzieci. | Obezite birçok çocuğun sorunu. | f:
+W NOUN | zawał | kalp krizi | heart attack | Wujek przeszedł zawał serca. | Amcam kalp krizi geçirdi. | mi:zawały
+W NOUN | udar | inme | stroke | Po udarze babcia ma problemy z mówieniem. | İnmeden sonra büyükannemin konuşma sorunları var. | mi:udary
+W NOUN | profilaktyka | koruyucu sağlık, önleme | prevention | Profilaktyka jest lepsza niż leczenie. | Önlemek tedavi etmekten iyidir. | f:
+W NOUN | szczepienie | aşı(lama) | vaccination | Szczepienie przeciw grypie jest zalecane. | Grip aşısı önerilir. | n:szczepienia
+W NOUN | nowotwór | tümör, kanser | cancer, tumour | Wczesne wykrycie nowotworu ratuje życie. | Kanserin erken teşhisi hayat kurtarır. | mi:nowotwory
+W NOUN | ciśnienie | basınç; tansiyon | pressure; blood pressure | Pielęgniarka zmierzyła mi ciśnienie. | Hemşire tansiyonumu ölçtü. | n:ciśnienia
+E | Badać się regularnie | düzenli check-up yaptırmak | to have regular check-ups | Po czterdziestce trzeba badać się regularnie. | Kırktan sonra düzenli check-up yaptırmak gerekir.
+E | Choroba przewlekła | kronik hastalık | chronic illness | Astma to choroba przewlekła. | Astım kronik bir hastalıktır.
+E | Lepiej zapobiegać, niż leczyć. | Önlemek tedavi etmekten iyidir. | Prevention is better than cure. | Zaszczep się, lepiej zapobiegać, niż leczyć. | Aşı ol, önlemek tedavi etmekten iyidir.
+E | Być na diecie cukrzycowej | şeker hastası diyetinde olmak | to be on a diabetic diet | Mama jest na diecie cukrzycowej. | Annem şeker hastası diyetinde.
+
+L 73 | TRAVEL | Yurt dışında yaşamak | living-abroad
+W NOUN | emigracja | göç (dışa), gurbet | emigration | Po studiach wyjechał na emigrację do Anglii. | Üniversiteden sonra İngiltere'ye göç etti. | f:emigracje
+W NOUN | emigrant | göçmen (giden) | emigrant | Mój pradziadek był emigrantem w Ameryce. | Büyük dedem Amerika'da göçmendi. | mp:emigranci
+W NOUN | ojczyzna | anavatan | homeland | Tęsknię za ojczyzną. | Anavatanımı özlüyorum. | f:ojczyzny
+W NOUN | przyzwyczajenie | alışkanlık | habit | Stare przyzwyczajenia trudno zmienić. | Eski alışkanlıkları değiştirmek zor. | n:przyzwyczajenia
+W VERB | przyzwyczaić się | alışmak | to get used to | Przyzwyczaiłem się do polskiej zimy. | Polonya kışına alıştım. | pf:przyzwyczajać się:przyzwyczaję się,przyzwyczaisz się,przyzwyczai się,przyzwyczaimy się,przyzwyczaicie się,przyzwyczają się:przyzwyczaił się,przyzwyczaiła się:przyzwyczaj się
+W NOUN | integracja | uyum, entegrasyon | integration | Nauka języka pomaga w integracji. | Dil öğrenmek uyuma yardımcı olur. | f:
+W ADJECTIVE | odmienny | farklı | different | Mamy odmienne zwyczaje. | Farklı âdetlerimiz var. | -
+W NOUN | Polonia | yurt dışındaki Polonyalılar | the Polish diaspora | Polonia w Chicago jest bardzo liczna. | Chicago'daki Polonyalı topluluğu çok kalabalık. | f:
+W NOUN | różnica kulturowa | kültürel fark | cultural difference | Różnice kulturowe czasem prowadzą do nieporozumień. | Kültürel farklar bazen yanlış anlaşılmalara yol açar. | f:różnice kulturowe
+E | Szok kulturowy | kültür şoku | culture shock | Na początku przeżyłem szok kulturowy. | Başta kültür şoku yaşadım.
+E | Czuję się tu jak w domu. | Burada kendimi evimde gibi hissediyorum. | I feel at home here. | Mieszkam w Krakowie od lat i czuję się tu jak w domu. | Yıllardır Krakow'da yaşıyorum ve burada kendimi evimde gibi hissediyorum.
+E | Wszędzie dobrze, ale w domu najlepiej. | Hiçbir yer ev gibi değildir. | There's no place like home. | Wróciłam z podróży i mówię: wszędzie dobrze, ale w domu najlepiej. | Yolculuktan döndüm ve diyorum ki: hiçbir yer ev gibi değil.
+E | Zacząć od zera | sıfırdan başlamak | to start from scratch | W nowym kraju musiałem zacząć od zera. | Yeni ülkede sıfırdan başlamak zorunda kaldım.

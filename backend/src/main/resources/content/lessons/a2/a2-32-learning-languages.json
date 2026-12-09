@@ -1,0 +1,21 @@
+{
+  "code": "a2-32-learning-languages",
+  "level": "A2",
+  "sequence": 32,
+  "topic": "EDUCATION",
+  "title": "Dil öğrenmek",
+  "items": [
+    {"code": "a2-gramatyka", "type": "WORD", "partOfSpeech": "NOUN", "polish": "gramatyka", "turkish": "dil bilgisi", "english": "grammar", "example": "Polska gramatyka ma siedem przypadków.", "exampleTranslation": "Lehçe dil bilgisinde yedi hâl vardır.", "gender": "FEMININE"},
+    {"code": "a2-cwiczenie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "ćwiczenie", "turkish": "alıştırma; egzersiz", "english": "exercise", "example": "Zrób ćwiczenie numer trzy na stronie dziesiątej.", "exampleTranslation": "Onuncu sayfadaki üç numaralı alıştırmayı yap.", "gender": "NEUTER", "plural": "ćwiczenia"},
+    {"code": "a2-blad", "type": "WORD", "partOfSpeech": "NOUN", "polish": "błąd", "turkish": "hata", "english": "mistake", "example": "Robię jeszcze dużo błędów.", "exampleTranslation": "Hâlâ çok hata yapıyorum.", "gender": "MASCULINE_INANIMATE", "plural": "błędy"},
+    {"code": "a2-slownik", "type": "WORD", "partOfSpeech": "NOUN", "polish": "słownik", "turkish": "sözlük", "english": "dictionary", "example": "Sprawdź to słowo w słowniku.", "exampleTranslation": "Bu kelimeye sözlükte bak.", "gender": "MASCULINE_INANIMATE", "plural": "słowniki"},
+    {"code": "a2-wymowa", "type": "WORD", "partOfSpeech": "NOUN", "polish": "wymowa", "turkish": "telaffuz", "english": "pronunciation", "example": "Polska wymowa jest dla mnie trudna.", "exampleTranslation": "Lehçe telaffuz benim için zor.", "gender": "FEMININE"},
+    {"code": "a2-powtarzac", "type": "WORD", "partOfSpeech": "VERB", "polish": "powtarzać", "turkish": "tekrarlamak; tekrar etmek (ders)", "english": "to repeat; to revise", "example": "Codziennie powtarzam nowe słówka.", "exampleTranslation": "Her gün yeni kelimeleri tekrar ediyorum.", "aspect": "IMPERFECTIVE", "aspectPair": "powtórzyć", "conjugation": {"tense": "PRESENT", "ja": "powtarzam", "ty": "powtarzasz", "onOna": "powtarza", "my": "powtarzamy", "wy": "powtarzacie", "oni": "powtarzają", "pastMasculine": "powtarzał", "pastFeminine": "powtarzała", "imperative": "powtarzaj"}},
+    {"code": "a2-tlumaczyc", "type": "WORD", "partOfSpeech": "VERB", "polish": "tłumaczyć", "turkish": "çevirmek; açıklamak", "english": "to translate; to explain", "example": "Tłumaczę tekst z polskiego na turecki.", "exampleTranslation": "Metni Lehçeden Türkçeye çeviriyorum.", "usageNote": "\"Açıklamak\" anlamında tam hâli \"wytłumaczyć\"tır.", "aspect": "IMPERFECTIVE", "aspectPair": "przetłumaczyć", "conjugation": {"tense": "PRESENT", "ja": "tłumaczę", "ty": "tłumaczysz", "onOna": "tłumaczy", "my": "tłumaczymy", "wy": "tłumaczycie", "oni": "tłumaczą", "pastMasculine": "tłumaczył", "pastFeminine": "tłumaczyła", "imperative": "tłumacz"}},
+    {"code": "a2-kurs", "type": "WORD", "partOfSpeech": "NOUN", "polish": "kurs", "turkish": "kurs; (döviz) kuru", "english": "course; exchange rate", "example": "Zapisałam się na kurs polskiego.", "exampleTranslation": "Lehçe kursuna yazıldım.", "gender": "MASCULINE_INANIMATE", "plural": "kursy"},
+    {"code": "a2-plynnie", "type": "WORD", "partOfSpeech": "ADVERB", "polish": "płynnie", "turkish": "akıcı bir şekilde", "english": "fluently", "example": "Chciałbym mówić płynnie po polsku.", "exampleTranslation": "Akıcı bir şekilde Lehçe konuşmak isterim."},
+    {"code": "a2-prosze-mowic-wolniej", "type": "EXPRESSION", "polish": "Proszę mówić wolniej.", "turkish": "Lütfen daha yavaş konuşun.", "english": "Please speak more slowly.", "example": "Przepraszam, proszę mówić wolniej, jeszcze słabo rozumiem.", "exampleTranslation": "Affedersiniz, lütfen daha yavaş konuşun, hâlâ pek anlamıyorum."},
+    {"code": "a2-czy-mozesz-mnie-poprawiac", "type": "EXPRESSION", "polish": "Czy możesz mnie poprawiać?", "turkish": "Hatalarımı düzeltir misin?", "english": "Can you correct me?", "example": "Czy możesz mnie poprawiać, kiedy robię błędy?", "exampleTranslation": "Hata yaptığımda beni düzeltir misin?"},
+    {"code": "a2-mowisz-bardzo-dobrze-po-polsku", "type": "EXPRESSION", "polish": "Mówisz bardzo dobrze po polsku!", "turkish": "Çok iyi Lehçe konuşuyorsun!", "english": "Your Polish is very good!", "example": "Mówisz bardzo dobrze po polsku! Długo się uczysz?", "exampleTranslation": "Çok iyi Lehçe konuşuyorsun! Uzun süredir mi öğreniyorsun?"}
+  ]
+}

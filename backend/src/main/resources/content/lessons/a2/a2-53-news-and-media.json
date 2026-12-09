@@ -1,0 +1,21 @@
+{
+  "code": "a2-53-news-and-media",
+  "level": "A2",
+  "sequence": 53,
+  "topic": "MEDIA_SOCIETY",
+  "title": "Haberler ve medya",
+  "items": [
+    {"code": "a2-gazeta", "type": "WORD", "partOfSpeech": "NOUN", "polish": "gazeta", "turkish": "gazete", "english": "newspaper", "example": "Tata czyta gazetę przy śniadaniu.", "exampleTranslation": "Babam kahvaltıda gazete okur.", "gender": "FEMININE", "plural": "gazety"},
+    {"code": "a2-telewizja", "type": "WORD", "partOfSpeech": "NOUN", "polish": "telewizja", "turkish": "televizyon (yayın)", "english": "television", "example": "W telewizji nie ma dziś nic ciekawego.", "exampleTranslation": "Bugün televizyonda ilginç bir şey yok.", "gender": "FEMININE", "plural": "telewizje"},
+    {"code": "a2-radio", "type": "WORD", "partOfSpeech": "NOUN", "polish": "radio", "turkish": "radyo", "english": "radio", "example": "Włącz radio, są wiadomości.", "exampleTranslation": "Radyoyu aç, haberler var.", "gender": "NEUTER", "plural": "radia"},
+    {"code": "a2-artykul", "type": "WORD", "partOfSpeech": "NOUN", "polish": "artykuł", "turkish": "makale, yazı", "english": "article", "example": "Przeczytałem ciekawy artykuł o Polsce.", "exampleTranslation": "Polonya hakkında ilginç bir makale okudum.", "gender": "MASCULINE_INANIMATE", "plural": "artykuły"},
+    {"code": "a2-dziennikarz", "type": "WORD", "partOfSpeech": "NOUN", "polish": "dziennikarz", "turkish": "gazeteci", "english": "journalist", "example": "Dziennikarz zadał ministrowi trudne pytanie.", "exampleTranslation": "Gazeteci bakana zor bir soru sordu.", "gender": "MASCULINE_PERSONAL", "plural": "dziennikarze"},
+    {"code": "a2-reklama", "type": "WORD", "partOfSpeech": "NOUN", "polish": "reklama", "turkish": "reklam", "english": "advertisement", "example": "W przerwie filmu jest za dużo reklam.", "exampleTranslation": "Film arasında çok fazla reklam var.", "gender": "FEMININE", "plural": "reklamy"},
+    {"code": "a2-informacja", "type": "WORD", "partOfSpeech": "NOUN", "polish": "informacja", "turkish": "bilgi; danışma", "english": "information", "example": "Ta informacja jest nieprawdziwa.", "exampleTranslation": "Bu bilgi doğru değil.", "gender": "FEMININE", "plural": "informacje"},
+    {"code": "a2-polityka", "type": "WORD", "partOfSpeech": "NOUN", "polish": "polityka", "turkish": "siyaset; politika", "english": "politics; policy", "example": "Nie rozmawiamy o polityce przy obiedzie.", "exampleTranslation": "Yemekte siyaset konuşmayız.", "gender": "FEMININE"},
+    {"code": "a2-wybory", "type": "WORD", "partOfSpeech": "NOUN", "polish": "wybory", "turkish": "seçim", "english": "election", "example": "W niedzielę są wybory parlamentarne.", "exampleTranslation": "Pazar günü genel seçimler var.", "usageNote": "Seçim anlamında her zaman çoğuldur.", "gender": "PLURAL_ONLY"},
+    {"code": "a2-slyszales-o-tym", "type": "EXPRESSION", "polish": "Słyszałeś o tym?", "turkish": "Bunu duydun mu?", "english": "Did you hear about it?", "example": "Słyszałeś o tym wypadku na autostradzie?", "exampleTranslation": "Otoyoldaki o kazayı duydun mu?"},
+    {"code": "a2-co-slychac", "type": "EXPRESSION", "polish": "Co słychać?", "turkish": "Ne var ne yok?", "english": "What's new?", "example": "Cześć! Co słychać? – Wszystko po staremu.", "exampleTranslation": "Selam! Ne var ne yok? – Her şey eskisi gibi."},
+    {"code": "a2-podobno", "type": "EXPRESSION", "polish": "Podobno", "turkish": "duyduğuma göre, söylendiğine göre", "english": "apparently", "example": "Podobno od stycznia bilety będą droższe.", "exampleTranslation": "Duyduğuma göre ocaktan itibaren biletler pahalanacakmış."}
+  ]
+}

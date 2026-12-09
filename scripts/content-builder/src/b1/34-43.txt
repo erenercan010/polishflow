@@ -1,0 +1,139 @@
+L 34 | WORK | İş dünyası | business
+W NOUN | przedsiębiorstwo | işletme, şirket | enterprise, company | Pracuję w dużym przedsiębiorstwie państwowym. | Büyük bir devlet işletmesinde çalışıyorum. | n:przedsiębiorstwa
+W NOUN | branża | sektör | industry, sector | W branży turystycznej jest kryzys. | Turizm sektöründe kriz var. | f:branże
+W NOUN | konkurencja | rekabet; rakipler | competition | Konkurencja na rynku jest ogromna. | Piyasada rekabet çok büyük. | f:
+W NOUN | zysk | kâr | profit | Firma miała w tym roku rekordowe zyski. | Şirket bu yıl rekor kâr elde etti. | mi:zyski
+W NOUN | strata | kayıp, zarar | loss | Sklep przynosi same straty. | Dükkân sadece zarar ediyor. | f:straty
+W NOUN | rynek pracy | iş piyasası | labour market | Na rynku pracy brakuje informatyków. | İş piyasasında bilişimci açığı var. | mi:rynki pracy
+W NOUN | inwestycja | yatırım | investment | Mieszkanie to dobra inwestycja. | Ev iyi bir yatırımdır. | f:inwestycje
+W NOUN | działalność gospodarcza | ticari faaliyet, şahıs şirketi | sole proprietorship, business activity | Założyłem własną działalność gospodarczą. | Kendi şahıs şirketimi kurdum. | f:działalności gospodarcze
+W VERB | założyć | kurmak; giymek; varsaymak | to found; to put on; to assume | Założyła firmę zaraz po studiach. | Üniversiteden hemen sonra şirket kurdu. | pf:zakładać:założę,założysz,założy,założymy,założycie,założą:założył,założyła:załóż
+E | Interes się kręci. | İşler yolunda. | Business is going well. | Otworzyliśmy drugi sklep, interes się kręci. | İkinci dükkânı açtık, işler yolunda.
+E | Na własną rękę | kendi başına | on one's own | Postanowiłem działać na własną rękę. | Kendi başıma iş yapmaya karar verdim.
+E | Zbankrutować | iflas etmek | to go bankrupt | Po pandemii wiele restauracji zbankrutowało. | Pandemiden sonra birçok restoran iflas etti.
+
+L 35 | MEDIA_SOCIETY | Siyaset | politics
+W NOUN | rząd | hükümet; sıra | government; row | Rząd wprowadził nowe przepisy. | Hükümet yeni düzenlemeler getirdi. | mi:rządy
+W NOUN | minister | bakan | minister | Minister zdrowia udzielił wywiadu. | Sağlık bakanı röportaj verdi. | mp:ministrowie
+W NOUN | partia | parti | party | Na którą partię głosowałeś? | Hangi partiye oy verdin? | f:partie
+W NOUN | poseł | milletvekili | member of parliament | Poseł odpowiadał na pytania dziennikarzy. | Milletvekili gazetecilerin sorularını yanıtladı. | mp:posłowie
+W NOUN | demokracja | demokrasi | democracy | Wolne media są ważne dla demokracji. | Özgür medya demokrasi için önemlidir. | f:demokracje
+W VERB | głosować | oy vermek | to vote | Zawsze głosuję w wyborach. | Seçimlerde her zaman oy veririm. | ipf:zagłosować:głosuję,głosujesz,głosuje,głosujemy,głosujecie,głosują:głosował,głosowała:głosuj
+W NOUN | prezydent | cumhurbaşkanı | president | Prezydent spotkał się z premierem. | Cumhurbaşkanı başbakanla görüştü. | mp:prezydenci
+W NOUN | ustawa | kanun | act, statute | Sejm przyjął nową ustawę. | Meclis yeni bir kanun kabul etti. | f:ustawy
+W NOUN | obywatel | vatandaş | citizen | Każdy obywatel ma prawo głosu. | Her vatandaşın oy hakkı vardır. | mp:obywatele
+E | Mieć prawo głosu | oy hakkına sahip olmak | to have the right to vote | Cudzoziemcy z UE mają prawo głosu w wyborach lokalnych. | AB'li yabancıların yerel seçimlerde oy hakkı vardır.
+E | Nie interesuję się polityką. | Siyasetle ilgilenmiyorum. | I'm not interested in politics. | Szczerze mówiąc, nie interesuję się polityką. | Açıkçası siyasetle ilgilenmiyorum.
+E | Po stronie | tarafında | on the side of | Jestem po stronie pracowników. | Ben çalışanların tarafındayım.
+
+L 36 | HEALTH | Vücut ve yaralanmalar | injuries
+W NOUN | kość | kemik | bone | Na szczęście kość nie jest złamana. | Neyse ki kemik kırık değil. | f:kości
+W NOUN | płuca | akciğerler | lungs | Palenie niszczy płuca. | Sigara akciğerleri tahrip eder. | pt: | Tekil "płuco" (n) daha az kullanılır.
+W NOUN | staw | eklem; gölet | joint; pond | Bolą mnie stawy, kiedy zmienia się pogoda. | Hava değişince eklemlerim ağrıyor. | mi:stawy
+W NOUN | kręgosłup | omurga, bel | spine | Od siedzenia boli mnie kręgosłup. | Oturmaktan belim ağrıyor. | mi:kręgosłupy
+W NOUN | siniak | morluk | bruise | Mam siniaka na kolanie. | Dizimde morluk var. | mi:siniaki
+W VERB | zwichnąć | burkmak, çıkarmak (eklem) | to sprain, to dislocate | Zwichnąłem kostkę na schodach. | Merdivende bileğimi burktum. | pf:zwichać:zwichnę,zwichniesz,zwichnie,zwichniemy,zwichniecie,zwichną:zwichnął,zwichnęła:zwichnij
+W ADJECTIVE | spuchnięty | şişmiş | swollen | Kostka jest spuchnięta i boli. | Bilek şişmiş ve ağrıyor. | -
+W NOUN | rana | yara | wound | Trzeba zdezynfekować ranę. | Yarayı dezenfekte etmek gerekir. | f:rany
+W NOUN | gips | alçı | plaster cast | Przez sześć tygodni miałem nogę w gipsie. | Altı hafta bacağım alçıdaydı. | mi:gipsy
+E | Uderzyłem się w głowę. | Başımı çarptım. (erkek) | I hit my head. | Uderzyłem się w głowę o szafkę. | Başımı dolaba çarptım. | Kadınlar "Uderzyłam się" der.
+E | Krwawi mi nos. | Burnum kanıyor. | My nose is bleeding. | Krwawi mi nos, masz chusteczkę? | Burnum kanıyor, peçeten var mı?
+E | Pierwsza pomoc | ilk yardım | first aid | Każdy kierowca powinien znać zasady pierwszej pomocy. | Her sürücü ilk yardım kurallarını bilmeli.
+
+L 37 | EMOTIONS | Kişilik 2 | personality
+W ADJECTIVE | ambitny | hırslı | ambitious | Jest bardzo ambitna i chce zostać dyrektorką. | Çok hırslı ve müdür olmak istiyor. | -
+W ADJECTIVE | skromny | alçakgönüllü; mütevazı | modest | Mimo sukcesu został skromnym człowiekiem. | Başarısına rağmen alçakgönüllü biri olarak kaldı. | -
+W ADJECTIVE | zarozumiały | kibirli | arrogant, conceited | Nie lubię go, jest zarozumiały. | Ondan hoşlanmıyorum, kibirli. | -
+W ADJECTIVE | życzliwy | iyi niyetli, nazik | kind, friendly | Sąsiedzi są bardzo życzliwi. | Komşular çok iyi niyetli. | -
+W ADJECTIVE | egoistyczny | bencil | selfish | To było bardzo egoistyczne zachowanie. | Bu çok bencilce bir davranıştı. | -
+W ADJECTIVE | spontaniczny | spontane, kendiliğinden | spontaneous | Lubię spontaniczne wyjazdy. | Plansız yolculukları severim. | -
+W ADJECTIVE | wrażliwy | duyarlı, hassas | sensitive | Jest wrażliwy na krytykę. | Eleştiriye karşı hassastır. | -
+W ADJECTIVE | odważny | cesur | brave | To była odważna decyzja. | Bu cesur bir karardı. | -
+W ADJECTIVE | pewny siebie | kendinden emin | self-confident | Na rozmowie bądź pewny siebie. | Görüşmede kendinden emin ol. | -
+E | Ma złote serce. | Altın gibi bir kalbi var. | He has a heart of gold. | Babcia każdemu pomaga, ma złote serce. | Büyükannem herkese yardım eder, altın gibi bir kalbi var.
+E | Ma charakter. | Karakterlidir, kişilik sahibidir. | She has a strong character. | Nie da sobą rządzić, ma charakter. | Kimsenin kendisini yönetmesine izin vermez, kişilik sahibidir.
+E | Woda sodowa uderzyła mu do głowy. | Başarı başını döndürdü. | Success went to his head. | Od kiedy jest sławny, woda sodowa uderzyła mu do głowy. | Ünlü olduğundan beri başarı başını döndürdü.
+
+L 38 | EVERYDAY_CONVERSATION | Konuşmayı yönlendirmek | discourse-markers
+W ADVERB | właściwie | aslında | actually | Właściwie masz rację. | Aslında haklısın. | -
+W ADVERB | zresztą | zaten; hem | anyway, besides | Nie chcę iść, zresztą nie mam czasu. | Gitmek istemiyorum, zaten vaktim de yok. | -
+W OTHER | przecież | ama, ne de olsa | after all, but | Przecież mówiłem ci o tym wczoraj! | Ama sana bunu dün söylemiştim! | - | Karşıdakinin bilmesi gereken bir şeyi vurgular.
+W ADVERB | raczej | daha çok, pek; oldukça | rather | Raczej nie przyjdę. | Pek gelebileceğimi sanmıyorum. | -
+W CONJUNCTION | natomiast | ise, oysa | whereas, however | Ja lubię morze, natomiast mój mąż góry. | Ben denizi severim, kocam ise dağları. | -
+W CONJUNCTION | jednak | ancak, yine de | however, after all | Zaplanowaliśmy wycieczkę, jednak pogoda się zepsuła. | Gezi planladık, ancak hava bozdu. | -
+W ADVERB | mianowicie | yani, şöyle ki | namely | Mam jeden problem, mianowicie brak czasu. | Bir sorunum var, o da zaman yokluğu. | -
+W ADVERB | ewentualnie | gerekirse; ya da | possibly, alternatively | Możemy się spotkać w piątek, ewentualnie w sobotę. | Cuma, gerekirse cumartesi buluşabiliriz. | - | İngilizcedeki "eventually" anlamına gelmez!
+W ADVERB | ostatecznie | nihayetinde, en son | ultimately | Ostatecznie zdecydowaliśmy się zostać. | Nihayetinde kalmaya karar verdik. | -
+E | W każdym razie | her neyse, her hâlükârda | anyway | W każdym razie zadzwoń, jak dojedziesz. | Her neyse, vardığında ara.
+E | Poza tym | bunun dışında, ayrıca | besides | Mieszkanie jest tanie, poza tym blisko pracy. | Daire ucuz, ayrıca işe yakın.
+E | Krótko mówiąc | kısacası | in short | Krótko mówiąc, nie mamy pieniędzy. | Kısacası, paramız yok.
+
+L 39 | TRAVEL | Dağ ve deniz tatili | mountains-and-sea
+W NOUN | szlak | (yürüyüş) parkur, rota | trail | Ten szlak prowadzi na Giewont. | Bu parkur Giewont'a çıkıyor. | mi:szlaki
+W NOUN | szczyt | zirve; doruk | peak, summit | Weszliśmy na szczyt w cztery godziny. | Zirveye dört saatte çıktık. | mi:szczyty
+W VERB | opalać się | güneşlenmek | to sunbathe | Całe dnie opalaliśmy się na plaży. | Bütün gün plajda güneşlendik. | ipf:opalić się:opalam się,opalasz się,opala się,opalamy się,opalacie się,opalają się:opalał się,opalała się:opalaj się
+W NOUN | kąpielisko | (gözetimli) yüzme alanı | bathing area | Pływaj tylko na strzeżonym kąpielisku. | Sadece cankurtaranlı yüzme alanında yüz. | n:kąpieliska
+W NOUN | ratownik | cankurtaran | lifeguard | Ratownik wyciągnął chłopca z wody. | Cankurtaran çocuğu sudan çıkardı. | mp:ratownicy
+W NOUN | krem z filtrem | güneş kremi | sunscreen | Nie zapomnij kremu z filtrem! | Güneş kremini unutma! | mi:kremy z filtrem
+W NOUN | fala | dalga | wave | Dziś są wysokie fale, uważaj. | Bugün dalgalar yüksek, dikkat et. | f:fale
+W NOUN | wybrzeże | kıyı, sahil | coast | Wakacje spędzamy na wybrzeżu Bałtyku. | Tatili Baltık kıyısında geçiriyoruz. | n:wybrzeża
+W NOUN | plecak | sırt çantası | backpack | Spakowałem plecak na wycieczkę w góry. | Dağ gezisi için sırt çantamı hazırladım. | mi:plecaki
+E | Wybierać się w góry | dağa gitmeye niyetlenmek | to head for the mountains | W lipcu wybieramy się w góry. | Temmuzda dağa gitmeyi düşünüyoruz.
+E | Spaliłem się na słońcu. | Güneşte yandım. (erkek) | I got sunburnt. | Zasnąłem na plaży i spaliłem się na słońcu. | Plajda uyuyakaldım ve güneşte yandım. | Kadınlar "Spaliłam się" der.
+E | Nad morzem | deniz kenarında | at the seaside | Każde lato spędzamy nad morzem. | Her yazı deniz kenarında geçiririz.
+
+L 40 | HOME | Ev aletleri ve işler | household-appliances
+W NOUN | odkurzacz | elektrikli süpürge | vacuum cleaner | Odkurzacz jest w szafie w przedpokoju. | Elektrikli süpürge antredeki dolapta. | mi:odkurzacze
+W NOUN | czajnik elektryczny | elektrikli su ısıtıcısı | electric kettle | Czajnik elektryczny wyłącza się sam. | Elektrikli su ısıtıcısı kendi kendine kapanıyor. | mi:czajniki elektryczne
+W NOUN | żelazko | ütü | iron | Żelazko się przegrzało. | Ütü aşırı ısındı. | n:żelazka
+W VERB | prasować | ütülemek | to iron | Nienawidzę prasować koszul. | Gömlek ütülemekten nefret ediyorum. | ipf:wyprasować:prasuję,prasujesz,prasuje,prasujemy,prasujecie,prasują:prasował,prasowała:prasuj
+W VERB | wietrzyć | havalandırmak | to air | Wietrzę sypialnię każdego ranka. | Yatak odasını her sabah havalandırırım. | ipf:wywietrzyć:wietrzę,wietrzysz,wietrzy,wietrzymy,wietrzycie,wietrzą:wietrzył,wietrzyła:wietrz
+W VERB | wycierać | silmek, kurulamak | to wipe, to dry | Wycieram kurze raz w tygodniu. | Haftada bir toz alıyorum. | ipf:wytrzeć:wycieram,wycierasz,wyciera,wycieramy,wycieracie,wycierają:wycierał,wycierała:wycieraj
+W NOUN | suszarka | kurutma makinesi; saç kurutma makinesi | dryer; hairdryer | Pożycz mi suszarkę do włosów. | Saç kurutma makineni ödünç ver. | f:suszarki
+W NOUN | środek czystości | temizlik malzemesi | cleaning product | Środki czystości trzymamy wysoko, z dala od dzieci. | Temizlik malzemelerini çocuklardan uzakta, yüksekte tutuyoruz. | mi:środki czystości
+W NOUN | kurz | toz | dust | Na półkach jest pełno kurzu. | Raflar toz içinde. | mi:
+E | Robić pranie | çamaşır yıkamak | to do the laundry | W niedzielę robię pranie i sprzątam. | Pazar günü çamaşır yıkar ve temizlik yaparım.
+E | Wynieś śmieci! | Çöpü çıkar! | Take out the rubbish! | Kochanie, wynieś śmieci, kosz jest pełny. | Canım, çöpü çıkar, kutu dolu.
+E | Dzielimy się obowiązkami. | Ev işlerini paylaşıyoruz. | We share the chores. | W domu dzielimy się obowiązkami po równo. | Evde işleri eşit paylaşıyoruz.
+
+L 41 | SHOPPING | İnternetten alışveriş | online-shopping
+W NOUN | zamówienie | sipariş | order | Twoje zamówienie zostało wysłane. | Siparişin gönderildi. | n:zamówienia
+W NOUN | przesyłka | gönderi, kargo | parcel, shipment | Przesyłka dotrze jutro. | Kargo yarın ulaşacak. | f:przesyłki
+W NOUN | sklep internetowy | internet mağazası | online shop | Ten sklep internetowy ma świetne opinie. | Bu internet mağazasının yorumları harika. | mi:sklepy internetowe
+W NOUN | opinia | yorum, görüş; değerlendirme | review; opinion | Przed zakupem czytam opinie innych klientów. | Satın almadan önce diğer müşterilerin yorumlarını okurum. | f:opinie
+W NOUN | dostawa | teslimat | delivery | Dostawa jest darmowa od stu złotych. | Yüz zlotinin üzeri teslimat ücretsiz. | f:dostawy
+W NOUN | kod rabatowy | indirim kodu | discount code | Wpisz kod rabatowy przy płatności. | Ödeme sırasında indirim kodunu gir. | mi:kody rabatowe
+W NOUN | płatność | ödeme | payment | Płatność przy odbiorze kosztuje więcej. | Kapıda ödeme daha pahalı. | f:płatności
+W VERB | śledzić | takip etmek | to track, to follow | Możesz śledzić przesyłkę w aplikacji. | Gönderiyi uygulamadan takip edebilirsin. | ipf::śledzę,śledzisz,śledzi,śledzimy,śledzicie,śledzą:śledził,śledziła:śledź
+W VERB | zamówić | sipariş vermek | to order | Zamówiłam buty przez internet. | İnternetten ayakkabı sipariş ettim. | pf:zamawiać:zamówię,zamówisz,zamówi,zamówimy,zamówicie,zamówią:zamówił,zamówiła:zamów
+E | Paczka nie doszła. | Paket gelmedi. | The parcel hasn't arrived. | Minął tydzień, a paczka nie doszła. | Bir hafta geçti ama paket gelmedi.
+E | Za pobraniem | kapıda ödemeli | cash on delivery | Zamówiłem książki za pobraniem. | Kitapları kapıda ödemeli sipariş ettim.
+E | Zwrot w ciągu 30 dni | 30 gün içinde iade | returns within 30 days | Sklep oferuje darmowy zwrot w ciągu 30 dni. | Mağaza 30 gün içinde ücretsiz iade imkânı sunuyor.
+
+L 42 | TIME | Hayatın evreleri | stages-of-life
+W NOUN | młodość | gençlik | youth | W młodości dużo podróżowałem. | Gençliğimde çok seyahat ettim. | f:
+W NOUN | starość | yaşlılık | old age | Chcę spokojnie przeżyć starość. | Yaşlılığımı huzur içinde geçirmek istiyorum. | f:
+W ADJECTIVE | dorosły | yetişkin | adult | Moje dzieci są już dorosłe. | Çocuklarım artık yetişkin. | -
+W NOUN | nastolatek | ergen, genç | teenager | Mamy w domu dwóch nastolatków. | Evde iki ergenimiz var. | mp:nastolatki | Kız ergen "nastolatka"dır.
+W NOUN | emerytura | emeklilik; emekli maaşı | retirement; pension | Za dwa lata przechodzę na emeryturę. | İki yıl sonra emekli oluyorum. | f:emerytury
+W NOUN | dorosłość | yetişkinlik | adulthood | Dorosłość to przede wszystkim odpowiedzialność. | Yetişkinlik her şeyden önce sorumluluktur. | f:
+W ADJECTIVE | dojrzały | olgun | mature; ripe | Jak na swój wiek jest bardzo dojrzały. | Yaşına göre çok olgun. | -
+W VERB | dorastać | büyümek, yetişmek | to grow up | Dorastałem w małym miasteczku. | Küçük bir kasabada büyüdüm. | ipf:dorosnąć:dorastam,dorastasz,dorasta,dorastamy,dorastacie,dorastają:dorastał,dorastała:dorastaj
+W NOUN | pogrzeb | cenaze | funeral | Na pogrzebie była cała rodzina. | Cenazede bütün aile vardı. | mi:pogrzeby
+E | Kiedy byłem mały | küçükken (erkek) | when I was little | Kiedy byłem mały, chciałem zostać strażakiem. | Küçükken itfaiyeci olmak istiyordum. | Kadınlar "Kiedy byłam mała" der.
+E | Wyprowadzić się z domu | evden ayrılmak | to move out | Wyprowadziłam się z domu w wieku dziewiętnastu lat. | On dokuz yaşında evden ayrıldım.
+E | Moje kondolencje. | Başınız sağ olsun. | My condolences. | Słyszałem o twoim ojcu. Moje kondolencje. | Babanı duydum. Başın sağ olsun.
+
+L 43 | HOBBIES | Müzik | music
+W NOUN | instrument | enstrüman, çalgı | instrument | Grasz na jakimś instrumencie? | Herhangi bir enstrüman çalıyor musun? | mi:instrumenty
+W NOUN | perkusja | davul seti, bateri | drums | Mój syn gra na perkusji w garażu. | Oğlum garajda bateri çalıyor. | f:perkusje
+W NOUN | skrzypce | keman | violin | Uczę się grać na skrzypcach. | Keman çalmayı öğreniyorum. | pt:
+W NOUN | nuty | nota, notalar | sheet music | Nie umiem czytać nut. | Nota okumayı bilmiyorum. | pt:
+W NOUN | występ | gösteri, sahne performansı | performance | Występ zespołu był niesamowity. | Grubun performansı inanılmazdı. | mi:występy
+W NOUN | publiczność | seyirci, dinleyici | audience | Publiczność biła brawo przez pięć minut. | Seyirciler beş dakika alkışladı. | f:
+W NOUN | płyta | albüm, plak; levha | record, album; plate | Zespół nagrał nową płytę. | Grup yeni bir albüm kaydetti. | f:płyty
+W NOUN | wokalista | vokalist, şarkıcı | vocalist | Wokalista ma niesamowity głos. | Vokalistin inanılmaz bir sesi var. | mp:wokaliści
+W NOUN | słuch | kulak (müzik); işitme | hearing; ear for music | Ona ma świetny słuch muzyczny. | Onun harika bir müzik kulağı var. | mi:
+E | Na żywo | canlı | live | Wolę słuchać muzyki na żywo. | Müziği canlı dinlemeyi tercih ederim.
+E | Fałszować | (şarkıda) detone olmak | to sing out of tune | Lubię śpiewać, ale fałszuję. | Şarkı söylemeyi severim ama detone oluyorum.
+E | Wpada w ucho. | Kulağa hoş geliyor, akılda kalıyor. | It's catchy. | Ta piosenka od razu wpada w ucho. | Bu şarkı hemen akılda kalıyor.

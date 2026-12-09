@@ -1,0 +1,21 @@
+{
+  "code": "b2-50-energy-efficiency",
+  "level": "B2",
+  "sequence": 50,
+  "topic": "HOUSING",
+  "title": "Evde enerji verimliliği",
+  "items": [
+    {"code": "b2-ocieplenie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "ocieplenie", "turkish": "yalıtım (dış cephe); ısınma", "english": "insulation; warming", "example": "Ocieplenie budynku obniżyło rachunki.", "exampleTranslation": "Binanın yalıtımı faturaları düşürdü.", "gender": "NEUTER", "plural": "ocieplenia"},
+    {"code": "b2-pompa-ciepla", "type": "WORD", "partOfSpeech": "NOUN", "polish": "pompa ciepła", "turkish": "ısı pompası", "english": "heat pump", "example": "Zamontowaliśmy pompę ciepła.", "exampleTranslation": "Isı pompası taktırdık.", "gender": "FEMININE", "plural": "pompy ciepła"},
+    {"code": "b2-izolacja", "type": "WORD", "partOfSpeech": "NOUN", "polish": "izolacja", "turkish": "izolasyon, yalıtım", "english": "insulation, isolation", "example": "Stary dom ma słabą izolację.", "exampleTranslation": "Eski evin yalıtımı zayıf.", "gender": "FEMININE", "plural": "izolacje"},
+    {"code": "b2-fotowoltaika", "type": "WORD", "partOfSpeech": "NOUN", "polish": "fotowoltaika", "turkish": "fotovoltaik sistem", "english": "photovoltaics", "example": "Fotowoltaika na dachu produkuje prąd.", "exampleTranslation": "Çatıdaki fotovoltaik sistem elektrik üretiyor.", "gender": "FEMININE"},
+    {"code": "b2-kociol-gazowy", "type": "WORD", "partOfSpeech": "NOUN", "polish": "kocioł gazowy", "turkish": "kombi", "english": "gas boiler", "example": "Kocioł gazowy wymaga corocznego przeglądu.", "exampleTranslation": "Kombinin her yıl bakımdan geçmesi gerekir.", "gender": "MASCULINE_INANIMATE", "plural": "kotły gazowe"},
+    {"code": "b2-wentylacja", "type": "WORD", "partOfSpeech": "NOUN", "polish": "wentylacja", "turkish": "havalandırma", "english": "ventilation", "example": "W łazience brakuje wentylacji.", "exampleTranslation": "Banyoda havalandırma yok.", "gender": "FEMININE"},
+    {"code": "b2-zuzycie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "zużycie", "turkish": "tüketim; aşınma", "english": "consumption; wear", "example": "Zużycie prądu spadło o jedną trzecią.", "exampleTranslation": "Elektrik tüketimi üçte bir azaldı.", "gender": "NEUTER"},
+    {"code": "b2-dofinansowanie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "dofinansowanie", "turkish": "(devlet) destek, hibe", "english": "subsidy", "example": "Dostaliśmy dofinansowanie na wymianę okien.", "exampleTranslation": "Pencere değişimi için hibe aldık.", "gender": "NEUTER", "plural": "dofinansowania"},
+    {"code": "b2-energooszczedny", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "energooszczędny", "turkish": "enerji tasarruflu", "english": "energy-efficient", "example": "Kupujemy tylko energooszczędne urządzenia.", "exampleTranslation": "Sadece enerji tasarruflu cihazlar alıyoruz."},
+    {"code": "b2-termomodernizacja-budynku", "type": "EXPRESSION", "polish": "Termomodernizacja budynku", "turkish": "binanın ısı yalıtımıyla yenilenmesi", "english": "thermal retrofit", "example": "Termomodernizacja budynku trwała całe lato.", "exampleTranslation": "Binanın ısı yalıtımı yenilemesi bütün yaz sürdü."},
+    {"code": "b2-rachunki-ida-w-gore", "type": "EXPRESSION", "polish": "Rachunki idą w górę.", "turkish": "Faturalar artıyor.", "english": "Bills are going up.", "example": "Zimą rachunki idą w górę.", "exampleTranslation": "Kışın faturalar artıyor."},
+    {"code": "b2-klasa-energetyczna", "type": "EXPRESSION", "polish": "Klasa energetyczna", "turkish": "enerji sınıfı", "english": "energy rating", "example": "Ta lodówka ma najwyższą klasę energetyczną.", "exampleTranslation": "Bu buzdolabı en yüksek enerji sınıfına sahip."}
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "code": "b1-20-employment",
+  "level": "B1",
+  "sequence": 20,
+  "topic": "WORK",
+  "title": "İş sözleşmesi",
+  "items": [
+    {"code": "b1-umowa-o-prace", "type": "WORD", "partOfSpeech": "NOUN", "polish": "umowa o pracę", "turkish": "iş sözleşmesi", "english": "employment contract", "example": "Dostałem umowę o pracę na czas nieokreślony.", "exampleTranslation": "Belirsiz süreli iş sözleşmesi aldım.", "gender": "FEMININE", "plural": "umowy o pracę"},
+    {"code": "b1-okres-probny", "type": "WORD", "partOfSpeech": "NOUN", "polish": "okres próbny", "turkish": "deneme süresi", "english": "probation period", "example": "Okres próbny trwa trzy miesiące.", "exampleTranslation": "Deneme süresi üç ay sürüyor.", "gender": "MASCULINE_INANIMATE", "plural": "okresy próbne"},
+    {"code": "b1-pracodawca", "type": "WORD", "partOfSpeech": "NOUN", "polish": "pracodawca", "turkish": "işveren", "english": "employer", "example": "Pracodawca musi opłacać ubezpieczenie.", "exampleTranslation": "İşveren sigortayı ödemek zorunda.", "gender": "MASCULINE_PERSONAL", "plural": "pracodawcy"},
+    {"code": "b1-zwolnic", "type": "WORD", "partOfSpeech": "VERB", "polish": "zwolnić", "turkish": "işten çıkarmak; yavaşlamak", "english": "to dismiss; to slow down", "example": "Firma zwolniła dwudziestu pracowników.", "exampleTranslation": "Şirket yirmi çalışanı işten çıkardı.", "aspect": "PERFECTIVE", "aspectPair": "zwalniać", "conjugation": {"tense": "FUTURE", "ja": "zwolnię", "ty": "zwolnisz", "onOna": "zwolni", "my": "zwolnimy", "wy": "zwolnicie", "oni": "zwolnią", "pastMasculine": "zwolnił", "pastFeminine": "zwolniła", "imperative": "zwolnij"}},
+    {"code": "b1-premia", "type": "WORD", "partOfSpeech": "NOUN", "polish": "premia", "turkish": "prim, ikramiye", "english": "bonus", "example": "Na koniec roku dostaliśmy premię.", "exampleTranslation": "Yıl sonunda ikramiye aldık.", "gender": "FEMININE", "plural": "premie"},
+    {"code": "b1-staz", "type": "WORD", "partOfSpeech": "NOUN", "polish": "staż", "turkish": "staj; kıdem", "english": "internship; seniority", "example": "Po studiach zrobiłam staż w banku.", "exampleTranslation": "Üniversiteden sonra bankada staj yaptım.", "gender": "MASCULINE_INANIMATE", "plural": "staże"},
+    {"code": "b1-bezrobotny", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "bezrobotny", "turkish": "işsiz", "english": "unemployed", "example": "Od trzech miesięcy jestem bezrobotny.", "exampleTranslation": "Üç aydır işsizim."},
+    {"code": "b1-zwiazek-zawodowy", "type": "WORD", "partOfSpeech": "NOUN", "polish": "związek zawodowy", "turkish": "sendika", "english": "trade union", "example": "Związek zawodowy negocjuje podwyżki.", "exampleTranslation": "Sendika zam görüşmeleri yapıyor.", "gender": "MASCULINE_INANIMATE", "plural": "związki zawodowe"},
+    {"code": "b1-zatrudnienie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "zatrudnienie", "turkish": "istihdam, iş", "english": "employment", "example": "Szukam zatrudnienia w branży IT.", "exampleTranslation": "Bilişim sektöründe iş arıyorum.", "gender": "NEUTER"},
+    {"code": "b1-na-czarno", "type": "EXPRESSION", "polish": "Na czarno", "turkish": "kayıt dışı", "english": "off the books", "example": "Nie chcę pracować na czarno, chcę mieć umowę.", "exampleTranslation": "Kayıt dışı çalışmak istemiyorum, sözleşmem olsun istiyorum.", "usageNote": "Günlük dildir."},
+    {"code": "b1-zlozylem-wypowiedzenie", "type": "EXPRESSION", "polish": "Złożyłem wypowiedzenie.", "turkish": "İstifa ettim. (erkek)", "english": "I've handed in my notice.", "example": "Złożyłem wypowiedzenie, od maja mam nową pracę.", "exampleTranslation": "İstifa ettim, mayıstan itibaren yeni işim var.", "usageNote": "Kadınlar \"Złożyłam wypowiedzenie\" der."},
+    {"code": "b1-pracuje-na-zlecenie", "type": "EXPRESSION", "polish": "Pracuję na zlecenie.", "turkish": "Serbest sözleşmeyle çalışıyorum.", "english": "I work on a freelance contract.", "example": "Nie mam etatu, pracuję na zlecenie.", "exampleTranslation": "Kadrom yok, serbest sözleşmeyle çalışıyorum.", "usageNote": "\"umowa zlecenie\" Polonya'da yaygın bir hizmet sözleşmesi türüdür."}
+  ]
+}

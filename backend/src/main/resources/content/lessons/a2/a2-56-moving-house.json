@@ -1,0 +1,21 @@
+{
+  "code": "a2-56-moving-house",
+  "level": "A2",
+  "sequence": 56,
+  "topic": "HOME",
+  "title": "Taşınma",
+  "items": [
+    {"code": "a2-przeprowadzac-sie", "type": "WORD", "partOfSpeech": "VERB", "polish": "przeprowadzać się", "turkish": "taşınmak", "english": "to move (house)", "example": "W przyszłym miesiącu przeprowadzamy się do Gdyni.", "exampleTranslation": "Gelecek ay Gdynia'ya taşınıyoruz.", "aspect": "IMPERFECTIVE", "aspectPair": "przeprowadzić się", "conjugation": {"tense": "PRESENT", "ja": "przeprowadzam się", "ty": "przeprowadzasz się", "onOna": "przeprowadza się", "my": "przeprowadzamy się", "wy": "przeprowadzacie się", "oni": "przeprowadzają się", "pastMasculine": "przeprowadzał się", "pastFeminine": "przeprowadzała się", "imperative": "przeprowadzaj się"}},
+    {"code": "a2-przeprowadzka", "type": "WORD", "partOfSpeech": "NOUN", "polish": "przeprowadzka", "turkish": "taşınma", "english": "move, removal", "example": "Przeprowadzka zajęła nam cały weekend.", "exampleTranslation": "Taşınma bütün hafta sonumuzu aldı.", "gender": "FEMININE", "plural": "przeprowadzki"},
+    {"code": "a2-meble", "type": "WORD", "partOfSpeech": "NOUN", "polish": "meble", "turkish": "mobilya", "english": "furniture", "example": "Kupiliśmy nowe meble do salonu.", "exampleTranslation": "Salon için yeni mobilya aldık.", "usageNote": "Tekil \"mebel\" nadiren kullanılır.", "gender": "PLURAL_ONLY"},
+    {"code": "a2-karton", "type": "WORD", "partOfSpeech": "NOUN", "polish": "karton", "turkish": "karton kutu", "english": "cardboard box", "example": "Spakowałem książki do kartonów.", "exampleTranslation": "Kitapları kartonlara koydum.", "gender": "MASCULINE_INANIMATE", "plural": "kartony"},
+    {"code": "a2-pakowac", "type": "WORD", "partOfSpeech": "VERB", "polish": "pakować", "turkish": "paketlemek; (bavul) hazırlamak", "english": "to pack", "example": "Pakuję walizkę na wyjazd.", "exampleTranslation": "Yolculuk için bavulumu hazırlıyorum.", "aspect": "IMPERFECTIVE", "aspectPair": "spakować", "conjugation": {"tense": "PRESENT", "ja": "pakuję", "ty": "pakujesz", "onOna": "pakuje", "my": "pakujemy", "wy": "pakujecie", "oni": "pakują", "pastMasculine": "pakował", "pastFeminine": "pakowała", "imperative": "pakuj"}},
+    {"code": "a2-remont", "type": "WORD", "partOfSpeech": "NOUN", "polish": "remont", "turkish": "tadilat", "english": "renovation", "example": "Mamy remont kuchni, wszędzie jest kurz.", "exampleTranslation": "Mutfakta tadilat var, her yer toz.", "gender": "MASCULINE_INANIMATE", "plural": "remonty"},
+    {"code": "a2-pusty", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "pusty", "turkish": "boş", "english": "empty", "example": "Mieszkanie jest już puste.", "exampleTranslation": "Daire artık boş."},
+    {"code": "a2-ciezki", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "ciężki", "turkish": "ağır; zor", "english": "heavy; hard", "example": "Ta szafa jest bardzo ciężka.", "exampleTranslation": "Bu dolap çok ağır."},
+    {"code": "a2-lekki", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "lekki", "turkish": "hafif", "english": "light", "example": "Ten karton jest lekki, weź go.", "exampleTranslation": "Bu karton hafif, sen al."},
+    {"code": "a2-pomozesz-mi-z-przeprowadzka", "type": "EXPRESSION", "polish": "Pomożesz mi z przeprowadzką?", "turkish": "Taşınırken bana yardım eder misin?", "english": "Will you help me move?", "example": "Pomożesz mi w sobotę z przeprowadzką?", "exampleTranslation": "Cumartesi taşınırken bana yardım eder misin?"},
+    {"code": "a2-gdzie-to-postawic", "type": "EXPRESSION", "polish": "Gdzie to postawić?", "turkish": "Bunu nereye koyayım?", "english": "Where shall I put this?", "example": "Gdzie to postawić? – Do sypialni.", "exampleTranslation": "Bunu nereye koyayım? – Yatak odasına."},
+    {"code": "a2-mam-nowy-adres", "type": "EXPRESSION", "polish": "Mam nowy adres.", "turkish": "Yeni adresim var.", "english": "I have a new address.", "example": "Zapisz, mam nowy adres: ulica Długa 5.", "exampleTranslation": "Not al, yeni adresim var: Długa Sokağı 5."}
+  ]
+}

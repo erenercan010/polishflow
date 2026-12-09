@@ -1,0 +1,21 @@
+{
+  "code": "a2-08-bathroom",
+  "level": "A2",
+  "sequence": 8,
+  "topic": "HOME",
+  "title": "Banyo ve kişisel bakım",
+  "items": [
+    {"code": "a2-recznik", "type": "WORD", "partOfSpeech": "NOUN", "polish": "ręcznik", "turkish": "havlu", "english": "towel", "example": "Czysty ręcznik jest w szafce.", "exampleTranslation": "Temiz havlu dolapta.", "gender": "MASCULINE_INANIMATE", "plural": "ręczniki"},
+    {"code": "a2-mydlo", "type": "WORD", "partOfSpeech": "NOUN", "polish": "mydło", "turkish": "sabun", "english": "soap", "example": "Skończyło się mydło.", "exampleTranslation": "Sabun bitti.", "gender": "NEUTER", "plural": "mydła"},
+    {"code": "a2-szampon", "type": "WORD", "partOfSpeech": "NOUN", "polish": "szampon", "turkish": "şampuan", "english": "shampoo", "example": "Ten szampon jest dla dzieci.", "exampleTranslation": "Bu şampuan çocuklar için.", "gender": "MASCULINE_INANIMATE", "plural": "szampony"},
+    {"code": "a2-szczoteczka", "type": "WORD", "partOfSpeech": "NOUN", "polish": "szczoteczka", "turkish": "küçük fırça; diş fırçası", "english": "small brush; toothbrush", "example": "Zapomniałem szczoteczki do zębów.", "exampleTranslation": "Diş fırçamı unuttum.", "usageNote": "Diş fırçası tam olarak \"szczoteczka do zębów\"dür.", "gender": "FEMININE", "plural": "szczoteczki"},
+    {"code": "a2-pasta", "type": "WORD", "partOfSpeech": "NOUN", "polish": "pasta", "turkish": "macun; ezme", "english": "paste", "example": "Kup pastę do zębów.", "exampleTranslation": "Diş macunu al.", "usageNote": "Dikkat: Lehçede makarnaya \"pasta\" değil \"makaron\" denir.", "gender": "FEMININE", "plural": "pasty"},
+    {"code": "a2-prysznic", "type": "WORD", "partOfSpeech": "NOUN", "polish": "prysznic", "turkish": "duş", "english": "shower", "example": "Biorę prysznic rano i wieczorem.", "exampleTranslation": "Sabah ve akşam duş alırım.", "usageNote": "\"brać prysznic\" duş almak demektir.", "gender": "MASCULINE_INANIMATE", "plural": "prysznice"},
+    {"code": "a2-lustro", "type": "WORD", "partOfSpeech": "NOUN", "polish": "lustro", "turkish": "ayna", "english": "mirror", "example": "Lustro w łazience jest zaparowane.", "exampleTranslation": "Banyodaki ayna buğulanmış.", "gender": "NEUTER", "plural": "lustra"},
+    {"code": "a2-czesac-sie", "type": "WORD", "partOfSpeech": "VERB", "polish": "czesać się", "turkish": "taranmak", "english": "to comb one's hair", "example": "Czeszę się przed lustrem.", "exampleTranslation": "Aynanın karşısında saçımı tararım.", "aspect": "IMPERFECTIVE", "aspectPair": "uczesać się", "conjugation": {"tense": "PRESENT", "ja": "czeszę się", "ty": "czeszesz się", "onOna": "czesze się", "my": "czeszemy się", "wy": "czeszecie się", "oni": "czeszą się", "pastMasculine": "czesał się", "pastFeminine": "czesała się", "imperative": "czesz się"}},
+    {"code": "a2-golic-sie", "type": "WORD", "partOfSpeech": "VERB", "polish": "golić się", "turkish": "tıraş olmak", "english": "to shave", "example": "Mój mąż goli się codziennie.", "exampleTranslation": "Kocam her gün tıraş olur.", "aspect": "IMPERFECTIVE", "aspectPair": "ogolić się", "conjugation": {"tense": "PRESENT", "ja": "golę się", "ty": "golisz się", "onOna": "goli się", "my": "golimy się", "wy": "golicie się", "oni": "golą się", "pastMasculine": "golił się", "pastFeminine": "goliła się", "imperative": "gol się"}},
+    {"code": "a2-czy-moge-wziac-prysznic", "type": "EXPRESSION", "polish": "Czy mogę wziąć prysznic?", "turkish": "Duş alabilir miyim?", "english": "Can I take a shower?", "example": "Czy mogę wziąć prysznic przed wyjściem?", "exampleTranslation": "Çıkmadan önce duş alabilir miyim?"},
+    {"code": "a2-nie-ma-cieplej-wody", "type": "EXPRESSION", "polish": "Nie ma ciepłej wody.", "turkish": "Sıcak su yok.", "english": "There's no hot water.", "example": "Nie ma ciepłej wody, chyba coś się zepsuło.", "exampleTranslation": "Sıcak su yok, galiba bir şey bozuldu."},
+    {"code": "a2-lazienka-jest-zajeta", "type": "EXPRESSION", "polish": "Łazienka jest zajęta.", "turkish": "Banyo dolu.", "english": "The bathroom is occupied.", "example": "Poczekaj chwilę, łazienka jest zajęta.", "exampleTranslation": "Biraz bekle, banyo dolu."}
+  ]
+}

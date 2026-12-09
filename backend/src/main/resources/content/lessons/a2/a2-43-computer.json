@@ -1,0 +1,21 @@
+{
+  "code": "a2-43-computer",
+  "level": "A2",
+  "sequence": 43,
+  "topic": "TECHNOLOGY",
+  "title": "Bilgisayar",
+  "items": [
+    {"code": "a2-laptop", "type": "WORD", "partOfSpeech": "NOUN", "polish": "laptop", "turkish": "dizüstü bilgisayar", "english": "laptop", "example": "Codziennie biorę laptopa do pracy.", "exampleTranslation": "Her gün dizüstü bilgisayarımı işe götürüyorum.", "gender": "MASCULINE_INANIMATE", "plural": "laptopy"},
+    {"code": "a2-klawiatura", "type": "WORD", "partOfSpeech": "NOUN", "polish": "klawiatura", "turkish": "klavye", "english": "keyboard", "example": "Na tej klawiaturze nie ma polskich liter.", "exampleTranslation": "Bu klavyede Lehçe harfler yok.", "gender": "FEMININE", "plural": "klawiatury"},
+    {"code": "a2-ekran", "type": "WORD", "partOfSpeech": "NOUN", "polish": "ekran", "turkish": "ekran", "english": "screen", "example": "Ekran mojego telefonu jest pęknięty.", "exampleTranslation": "Telefonumun ekranı çatlak.", "gender": "MASCULINE_INANIMATE", "plural": "ekrany"},
+    {"code": "a2-myszka", "type": "WORD", "partOfSpeech": "NOUN", "polish": "myszka", "turkish": "(bilgisayar) fare", "english": "mouse", "example": "Myszka nie działa, chyba wyczerpała się bateria.", "exampleTranslation": "Fare çalışmıyor, galiba pili bitti.", "gender": "FEMININE", "plural": "myszki"},
+    {"code": "a2-program", "type": "WORD", "partOfSpeech": "NOUN", "polish": "program", "turkish": "program", "english": "program", "example": "Ten program do edycji zdjęć jest darmowy.", "exampleTranslation": "Bu fotoğraf düzenleme programı ücretsiz.", "gender": "MASCULINE_INANIMATE", "plural": "programy"},
+    {"code": "a2-aplikacja", "type": "WORD", "partOfSpeech": "NOUN", "polish": "aplikacja", "turkish": "uygulama", "english": "app", "example": "Bilety kupuję w aplikacji.", "exampleTranslation": "Biletleri uygulamadan alıyorum.", "gender": "FEMININE", "plural": "aplikacje"},
+    {"code": "a2-pobrac", "type": "WORD", "partOfSpeech": "VERB", "polish": "pobrać", "turkish": "indirmek; almak", "english": "to download; to take", "example": "Pobierz aplikację na telefon.", "exampleTranslation": "Uygulamayı telefona indir.", "aspect": "PERFECTIVE", "aspectPair": "pobierać", "conjugation": {"tense": "FUTURE", "ja": "pobiorę", "ty": "pobierzesz", "onOna": "pobierze", "my": "pobierzemy", "wy": "pobierzecie", "oni": "pobiorą", "pastMasculine": "pobrał", "pastFeminine": "pobrała", "imperative": "pobierz"}},
+    {"code": "a2-zainstalowac", "type": "WORD", "partOfSpeech": "VERB", "polish": "zainstalować", "turkish": "yüklemek, kurmak", "english": "to install", "example": "Muszę zainstalować nowy system.", "exampleTranslation": "Yeni sistemi kurmam lazım.", "aspect": "PERFECTIVE", "aspectPair": "instalować", "conjugation": {"tense": "FUTURE", "ja": "zainstaluję", "ty": "zainstalujesz", "onOna": "zainstaluje", "my": "zainstalujemy", "wy": "zainstalujecie", "oni": "zainstalują", "pastMasculine": "zainstalował", "pastFeminine": "zainstalowała", "imperative": "zainstaluj"}},
+    {"code": "a2-ladowarka", "type": "WORD", "partOfSpeech": "NOUN", "polish": "ładowarka", "turkish": "şarj aleti", "english": "charger", "example": "Zapomniałem ładowarki do telefonu.", "exampleTranslation": "Telefonumun şarj aletini unuttum.", "gender": "FEMININE", "plural": "ładowarki"},
+    {"code": "a2-komputer-sie-zawiesil", "type": "EXPRESSION", "polish": "Komputer się zawiesił.", "turkish": "Bilgisayar dondu.", "english": "The computer has frozen.", "example": "Komputer się zawiesił, muszę go zrestartować.", "exampleTranslation": "Bilgisayar dondu, yeniden başlatmam lazım."},
+    {"code": "a2-nie-mam-zasiegu", "type": "EXPRESSION", "polish": "Nie mam zasięgu.", "turkish": "Telefonum çekmiyor.", "english": "I have no signal.", "example": "Nie słyszę cię dobrze, nie mam tu zasięgu.", "exampleTranslation": "Seni iyi duyamıyorum, burada telefonum çekmiyor."},
+    {"code": "a2-bateria-mi-sie-konczy", "type": "EXPRESSION", "polish": "Bateria mi się kończy.", "turkish": "Şarjım bitiyor.", "english": "My battery is running out.", "example": "Muszę kończyć, bateria mi się kończy.", "exampleTranslation": "Kapatmam lazım, şarjım bitiyor."}
+  ]
+}

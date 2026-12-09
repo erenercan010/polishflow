@@ -1,0 +1,21 @@
+{
+  "code": "a2-22-airport",
+  "level": "A2",
+  "sequence": 22,
+  "topic": "TRAVEL",
+  "title": "Havalimanında",
+  "items": [
+    {"code": "a2-lot", "type": "WORD", "partOfSpeech": "NOUN", "polish": "lot", "turkish": "uçuş", "english": "flight", "example": "Lot do Stambułu trwa dwie i pół godziny.", "exampleTranslation": "İstanbul uçuşu iki buçuk saat sürüyor.", "gender": "MASCULINE_INANIMATE", "plural": "loty"},
+    {"code": "a2-samolot", "type": "WORD", "partOfSpeech": "NOUN", "polish": "samolot", "turkish": "uçak", "english": "plane", "example": "Samolot wylądował punktualnie.", "exampleTranslation": "Uçak tam zamanında indi.", "gender": "MASCULINE_INANIMATE", "plural": "samoloty"},
+    {"code": "a2-bagaz", "type": "WORD", "partOfSpeech": "NOUN", "polish": "bagaż", "turkish": "bagaj", "english": "luggage", "example": "Mój bagaż nie przyleciał.", "exampleTranslation": "Bagajım gelmedi.", "gender": "MASCULINE_INANIMATE", "plural": "bagaże"},
+    {"code": "a2-odprawa", "type": "WORD", "partOfSpeech": "NOUN", "polish": "odprawa", "turkish": "check-in; kontrol işlemi", "english": "check-in", "example": "Odprawa zaczyna się dwie godziny przed lotem.", "exampleTranslation": "Check-in uçuştan iki saat önce başlıyor.", "gender": "FEMININE", "plural": "odprawy"},
+    {"code": "a2-karta-pokladowa", "type": "WORD", "partOfSpeech": "NOUN", "polish": "karta pokładowa", "turkish": "biniş kartı", "english": "boarding pass", "example": "Proszę przygotować kartę pokładową.", "exampleTranslation": "Lütfen biniş kartınızı hazırlayın.", "gender": "FEMININE", "plural": "karty pokładowe"},
+    {"code": "a2-wyjscie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "wyjście", "turkish": "çıkış; (havalimanında) kapı", "english": "exit; gate", "example": "Boarding odbywa się przy wyjściu numer dwanaście.", "exampleTranslation": "Biniş on iki numaralı kapıda yapılıyor.", "gender": "NEUTER", "plural": "wyjścia"},
+    {"code": "a2-leciec", "type": "WORD", "partOfSpeech": "VERB", "polish": "lecieć", "turkish": "uçmak; uçakla gitmek", "english": "to fly", "example": "W piątek lecę do Turcji.", "exampleTranslation": "Cuma günü Türkiye'ye uçuyorum.", "aspect": "IMPERFECTIVE", "aspectPair": "polecieć", "conjugation": {"tense": "PRESENT", "ja": "lecę", "ty": "lecisz", "onOna": "leci", "my": "lecimy", "wy": "lecicie", "oni": "lecą", "pastMasculine": "leciał", "pastFeminine": "leciała", "imperative": "leć"}},
+    {"code": "a2-kontrola-bezpieczenstwa", "type": "WORD", "partOfSpeech": "NOUN", "polish": "kontrola bezpieczeństwa", "turkish": "güvenlik kontrolü", "english": "security check", "example": "Na kontroli bezpieczeństwa trzeba wyjąć laptopa.", "exampleTranslation": "Güvenlik kontrolünde dizüstü bilgisayarı çıkarmak gerekiyor.", "gender": "FEMININE", "plural": "kontrole bezpieczeństwa"},
+    {"code": "a2-lot-jest-opozniony", "type": "EXPRESSION", "polish": "Lot jest opóźniony.", "turkish": "Uçuş rötarlı.", "english": "The flight is delayed.", "example": "Niestety lot jest opóźniony o dwie godziny.", "exampleTranslation": "Maalesef uçuş iki saat rötarlı."},
+    {"code": "a2-okno-czy-przejscie", "type": "EXPRESSION", "polish": "Okno czy przejście?", "turkish": "Pencere kenarı mı, koridor mu?", "english": "Window or aisle?", "example": "Okno czy przejście? – Poproszę przy oknie.", "exampleTranslation": "Pencere kenarı mı, koridor mu? – Pencere kenarı lütfen."},
+    {"code": "a2-mam-tylko-bagaz-podreczny", "type": "EXPRESSION", "polish": "Mam tylko bagaż podręczny.", "turkish": "Sadece el bagajım var.", "english": "I only have hand luggage.", "example": "Nie nadaję walizki, mam tylko bagaż podręczny.", "exampleTranslation": "Bavul vermiyorum, sadece el bagajım var."},
+    {"code": "a2-gdzie-jest-odbior-bagazu", "type": "EXPRESSION", "polish": "Gdzie jest odbiór bagażu?", "turkish": "Bagaj teslim yeri nerede?", "english": "Where is baggage claim?", "example": "Przepraszam, gdzie jest odbiór bagażu?", "exampleTranslation": "Affedersiniz, bagaj teslim yeri nerede?"}
+  ]
+}

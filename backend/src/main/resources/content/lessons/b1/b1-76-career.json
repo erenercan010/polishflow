@@ -1,0 +1,21 @@
+{
+  "code": "b1-76-career",
+  "level": "B1",
+  "sequence": 76,
+  "topic": "WORK",
+  "title": "Kariyer",
+  "items": [
+    {"code": "b1-kariera", "type": "WORD", "partOfSpeech": "NOUN", "polish": "kariera", "turkish": "kariyer", "english": "career", "example": "Zrobiła szybką karierę w banku.", "exampleTranslation": "Bankada hızlı kariyer yaptı.", "gender": "FEMININE", "plural": "kariery"},
+    {"code": "b1-przekwalifikowac-sie", "type": "WORD", "partOfSpeech": "VERB", "polish": "przekwalifikować się", "turkish": "meslek değiştirmek (yeniden eğitimle)", "english": "to retrain", "example": "W wieku czterdziestu lat przekwalifikowałem się na programistę.", "exampleTranslation": "Kırk yaşında yazılımcı olmak için meslek değiştirdim.", "aspect": "PERFECTIVE", "aspectPair": "przekwalifikowywać się", "conjugation": {"tense": "FUTURE", "ja": "przekwalifikuję się", "ty": "przekwalifikujesz się", "onOna": "przekwalifikuje się", "my": "przekwalifikujemy się", "wy": "przekwalifikujecie się", "oni": "przekwalifikują się", "pastMasculine": "przekwalifikował się", "pastFeminine": "przekwalifikowała się", "imperative": "przekwalifikuj się"}},
+    {"code": "b1-doradca-zawodowy", "type": "WORD", "partOfSpeech": "NOUN", "polish": "doradca zawodowy", "turkish": "kariyer danışmanı", "english": "career adviser", "example": "Doradca zawodowy pomógł mi wybrać studia.", "exampleTranslation": "Kariyer danışmanı üniversite bölümü seçmeme yardım etti.", "gender": "MASCULINE_PERSONAL", "plural": "doradcy zawodowi"},
+    {"code": "b1-przedsiebiorca", "type": "WORD", "partOfSpeech": "NOUN", "polish": "przedsiębiorca", "turkish": "girişimci, işletme sahibi", "english": "entrepreneur", "example": "Jako przedsiębiorca sam płacę składki.", "exampleTranslation": "Girişimci olarak primlerimi kendim ödüyorum.", "gender": "MASCULINE_PERSONAL", "plural": "przedsiębiorcy"},
+    {"code": "b1-freelancer", "type": "WORD", "partOfSpeech": "NOUN", "polish": "freelancer", "turkish": "serbest çalışan", "english": "freelancer", "example": "Jako freelancer mam elastyczne godziny.", "exampleTranslation": "Serbest çalışan olarak esnek saatlerim var.", "gender": "MASCULINE_PERSONAL", "plural": "freelancerzy"},
+    {"code": "b1-umiejetnosci-miekkie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "umiejętności miękkie", "turkish": "sosyal beceriler", "english": "soft skills", "example": "Pracodawcy cenią umiejętności miękkie.", "exampleTranslation": "İşverenler sosyal becerilere değer veriyor.", "gender": "PLURAL_ONLY"},
+    {"code": "b1-sciezka-kariery", "type": "WORD", "partOfSpeech": "NOUN", "polish": "ścieżka kariery", "turkish": "kariyer yolu", "english": "career path", "example": "Firma oferuje jasną ścieżkę kariery.", "exampleTranslation": "Şirket net bir kariyer yolu sunuyor.", "gender": "FEMININE", "plural": "ścieżki kariery"},
+    {"code": "b1-doswiadczenie-zawodowe", "type": "WORD", "partOfSpeech": "NOUN", "polish": "doświadczenie zawodowe", "turkish": "iş deneyimi", "english": "work experience", "example": "Mam pięć lat doświadczenia zawodowego.", "exampleTranslation": "Beş yıllık iş deneyimim var.", "gender": "NEUTER", "plural": "doświadczenia zawodowe"},
+    {"code": "b1-branza-it", "type": "WORD", "partOfSpeech": "NOUN", "polish": "branża IT", "turkish": "bilişim sektörü", "english": "IT industry", "example": "W branży IT są dobre zarobki.", "exampleTranslation": "Bilişim sektöründe kazançlar iyi.", "gender": "FEMININE"},
+    {"code": "b1-zaczynac-od-zera", "type": "EXPRESSION", "polish": "Zaczynać od zera", "turkish": "sıfırdan başlamak (işte)", "english": "to start from the bottom", "example": "W nowej firmie zaczynałem od zera.", "exampleTranslation": "Yeni şirkette sıfırdan başladım."},
+    {"code": "b1-piac-sie-po-szczeblach-kariery", "type": "EXPRESSION", "polish": "Piąć się po szczeblach kariery", "turkish": "kariyer basamaklarını tırmanmak", "english": "to climb the career ladder", "example": "Szybko pnie się po szczeblach kariery.", "exampleTranslation": "Kariyer basamaklarını hızla tırmanıyor."},
+    {"code": "b1-praca-marzen", "type": "EXPRESSION", "polish": "Praca marzeń", "turkish": "hayalindeki iş", "english": "dream job", "example": "Wreszcie dostałam pracę marzeń!", "exampleTranslation": "Sonunda hayalimdeki işi buldum!"}
+  ]
+}

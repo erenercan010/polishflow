@@ -1,0 +1,21 @@
+{
+  "code": "b1-57-at-the-butchers",
+  "level": "B1",
+  "sequence": 57,
+  "topic": "FOOD",
+  "title": "Kasapta ve şarküteride",
+  "items": [
+    {"code": "b1-mieso-mielone", "type": "WORD", "partOfSpeech": "NOUN", "polish": "mięso mielone", "turkish": "kıyma", "english": "minced meat", "example": "Poproszę pół kilo mięsa mielonego.", "exampleTranslation": "Yarım kilo kıyma lütfen.", "gender": "NEUTER"},
+    {"code": "b1-wedlina", "type": "WORD", "partOfSpeech": "NOUN", "polish": "wędlina", "turkish": "şarküteri ürünü (salam, jambon vb.)", "english": "cold meats", "example": "Na śniadanie jemy chleb z wędliną.", "exampleTranslation": "Kahvaltıda ekmekle şarküteri ürünleri yeriz.", "gender": "FEMININE", "plural": "wędliny"},
+    {"code": "b1-filet", "type": "WORD", "partOfSpeech": "NOUN", "polish": "filet", "turkish": "fileto", "english": "fillet", "example": "Usmaż filet z dorsza.", "exampleTranslation": "Morina filetosunu kızart.", "gender": "MASCULINE_INANIMATE", "plural": "filety"},
+    {"code": "b1-piers-z-kurczaka", "type": "WORD", "partOfSpeech": "NOUN", "polish": "pierś z kurczaka", "turkish": "tavuk göğsü", "english": "chicken breast", "example": "Pierś z kurczaka jest dziś w promocji.", "exampleTranslation": "Tavuk göğsü bugün indirimde.", "gender": "FEMININE", "plural": "piersi z kurczaka"},
+    {"code": "b1-boczek", "type": "WORD", "partOfSpeech": "NOUN", "polish": "boczek", "turkish": "domuz pastırması", "english": "bacon", "example": "Do jajecznicy dodaję boczek.", "exampleTranslation": "Yumurtaya domuz pastırması ekliyorum.", "gender": "MASCULINE_INANIMATE", "plural": "boczki"},
+    {"code": "b1-twarog", "type": "WORD", "partOfSpeech": "NOUN", "polish": "twaróg", "turkish": "lor peyniri", "english": "cottage cheese", "example": "Z twarogu robimy pierogi ruskie.", "exampleTranslation": "Lor peynirinden pierogi ruskie yapıyoruz.", "gender": "MASCULINE_INANIMATE", "plural": "twarogi"},
+    {"code": "b1-wolowina", "type": "WORD", "partOfSpeech": "NOUN", "polish": "wołowina", "turkish": "sığır eti", "english": "beef", "example": "Nie jem wieprzowiny, tylko wołowinę.", "exampleTranslation": "Domuz eti yemem, sadece sığır eti yerim.", "gender": "FEMININE"},
+    {"code": "b1-wieprzowina", "type": "WORD", "partOfSpeech": "NOUN", "polish": "wieprzowina", "turkish": "domuz eti", "english": "pork", "example": "Kotlet schabowy jest z wieprzowiny.", "exampleTranslation": "Kotlet schabowy domuz etinden yapılır.", "gender": "FEMININE"},
+    {"code": "b1-baranina", "type": "WORD", "partOfSpeech": "NOUN", "polish": "baranina", "turkish": "kuzu/koyun eti", "english": "lamb, mutton", "example": "Gdzie można kupić baraninę?", "exampleTranslation": "Kuzu eti nereden alınabilir?", "gender": "FEMININE"},
+    {"code": "b1-w-plasterkach-czy-w-kawalku", "type": "EXPRESSION", "polish": "W plasterkach czy w kawałku?", "turkish": "Dilimlenmiş mi, parça mı?", "english": "Sliced or in one piece?", "example": "Szynka w plasterkach czy w kawałku?", "exampleTranslation": "Jambon dilimlenmiş mi, parça mı?"},
+    {"code": "b1-czy-to-mieso-jest-halal", "type": "EXPRESSION", "polish": "Czy to mięso jest halal?", "turkish": "Bu et helal mi?", "english": "Is this meat halal?", "example": "Przepraszam, czy to mięso jest halal?", "exampleTranslation": "Affedersiniz, bu et helal mi?"},
+    {"code": "b1-troche-wiecej-prosze", "type": "EXPRESSION", "polish": "Trochę więcej, proszę.", "turkish": "Biraz daha fazla lütfen.", "english": "A bit more, please.", "example": "Wyszło dwadzieścia deko. – Trochę więcej, proszę.", "exampleTranslation": "Yirmi dekagram oldu. – Biraz daha fazla lütfen.", "usageNote": "Polonya'da dekagram (deko = 10 g) çok kullanılır."}
+  ]
+}

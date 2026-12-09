@@ -1,0 +1,144 @@
+L 21 | SHOPPING | Markette: ambalajlar ve kasa | supermarket
+W NOUN | butelka | şişe | bottle | Poproszę butelkę wody. | Bir şişe su lütfen. | f:butelki
+W NOUN | kilogram | kilogram | kilogram | Kilogram mąki kosztuje cztery złote. | Bir kilo un dört zloti. | mi:kilogramy | Günlük konuşmada kısaca "kilo" denir: kilo jabłek.
+W NOUN | paczka | paket; koli | packet; parcel | Kupiłem paczkę herbaty. | Bir paket çay aldım. | f:paczki
+W NOUN | torba | çanta, poşet | bag | Czy potrzebuje pan torby? | Poşet ister misiniz? | f:torby
+W NOUN | koszyk | sepet | basket | Weź koszyk przy wejściu. | Girişten bir sepet al. | mi:koszyki
+W NOUN | paragon | fiş | receipt | Proszę zachować paragon. | Lütfen fişi saklayın. | mi:paragony
+W NOUN | promocja | indirim, kampanya | special offer | Ten jogurt jest teraz w promocji. | Bu yoğurt şu anda indirimde. | f:promocje
+W ADJECTIVE | otwarty | açık | open | Apteka jest otwarta do dwudziestej. | Eczane saat yirmiye kadar açık. | -
+W ADJECTIVE | zamknięty | kapalı | closed | Sklep jest dziś zamknięty z powodu remontu. | Mağaza bugün tadilat nedeniyle kapalı. | -
+E | Gdzie znajdę ryż? | Pirinci nerede bulabilirim? | Where can I find rice? | Przepraszam, gdzie znajdę ryż? – W alejce numer trzy. | Affedersiniz, pirinci nerede bulabilirim? – Üç numaralı reyonda.
+E | Coś jeszcze? | Başka bir şey? | Anything else? | Coś jeszcze? – Nie, dziękuję. | Başka bir şey? – Hayır, teşekkürler.
+E | To wszystko. | Bu kadar. | That's all. | To wszystko, ile płacę? | Bu kadar, ne kadar ödüyorum?
+
+L 22 | CLOTHES | Giysiler | clothes
+W NOUN | ubranie | giysi | piece of clothing | Muszę kupić nowe ubrania na zimę. | Kış için yeni giysiler almam lazım. | n:ubrania | Genellikle çoğul kullanılır: ubrania (giysiler).
+W NOUN | koszula | gömlek | shirt | Do pracy noszę białą koszulę. | İşe beyaz gömlek giyerim. | f:koszule
+W NOUN | spodnie | pantolon | trousers | Te spodnie są za długie. | Bu pantolon çok uzun. | pt: | Her zaman çoğuldur: te spodnie (bu pantolon).
+W NOUN | sukienka | elbise | dress | Kupiłam nową sukienkę na wesele. | Düğün için yeni bir elbise aldım. | f:sukienki
+W NOUN | kurtka | mont, ceket | jacket | Weź kurtkę, wieczorem będzie zimno. | Montunu al, akşam soğuk olacak. | f:kurtki
+W NOUN | but | ayakkabı | shoe | Te buty są bardzo wygodne. | Bu ayakkabılar çok rahat. | mi:buty | Genellikle çift olarak, çoğul kullanılır: buty.
+W NOUN | czapka | bere, şapka | cap, hat | Zimą noszę ciepłą czapkę. | Kışın sıcak tutan bir bere takarım. | f:czapki
+W NOUN | sweter | kazak | sweater | Ten sweter jest z wełny. | Bu kazak yünden. | mi:swetry
+W VERB | nosić | giymek (alışkanlıkla); taşımak | to wear; to carry | Na co dzień noszę dżinsy. | Günlük hayatta kot pantolon giyerim. | ipf::noszę,nosisz,nosi,nosimy,nosicie,noszą:nosił,nosiła:noś | Şu an üzerinde olan için "mieć na sobie" denir: Mam na sobie kurtkę.
+W NOUN | rozmiar | beden, ölçü | size | Ten rozmiar jest za mały. | Bu beden çok küçük. | mi:rozmiary
+E | Czy mogę to przymierzyć? | Bunu deneyebilir miyim? | Can I try this on? | Czy mogę to przymierzyć? – Oczywiście, przymierzalnia jest tam. | Bunu deneyebilir miyim? – Tabii, deneme kabini orada.
+E | Czy jest większy rozmiar? | Daha büyük bedeni var mı? | Is there a bigger size? | Ta kurtka jest za mała. Czy jest większy rozmiar? | Bu mont çok küçük. Daha büyük bedeni var mı? | Daha küçüğü için: "mniejszy rozmiar".
+E | Dobrze ci w tym. | Bu sana yakışmış. | That suits you. | Dobrze ci w tej sukience! | Bu elbise sana çok yakışmış!
+
+L 23 | CLOTHES | Renkler | colours
+W NOUN | kolor | renk | colour | Jaki jest twój ulubiony kolor? | En sevdiğin renk ne? | mi:kolory
+W ADJECTIVE | biały | beyaz | white | Mamy biały samochód. | Beyaz bir arabamız var. | -
+W ADJECTIVE | czarny | siyah | black | Piję czarną kawę bez cukru. | Şekersiz sade kahve içerim. | - | "czarna kawa" sütsüz (sade) kahve demektir.
+W ADJECTIVE | czerwony | kırmızı | red | Kupiłam czerwoną sukienkę. | Kırmızı bir elbise aldım. | -
+W ADJECTIVE | niebieski | mavi | blue | Niebo jest dziś niebieskie. | Bugün gökyüzü masmavi. | - | Lacivert "granatowy", açık mavi "błękitny"dir.
+W ADJECTIVE | zielony | yeşil | green | To jabłko jest jeszcze zielone. | Bu elma henüz yeşil. | -
+W ADJECTIVE | żółty | sarı | yellow | Jesienią liście są żółte i czerwone. | Sonbaharda yapraklar sarı ve kırmızı olur. | -
+W ADJECTIVE | szary | gri | grey | Mam szary płaszcz. | Gri bir paltom var. | -
+W ADJECTIVE | brązowy | kahverengi | brown | Ona ma piękne brązowe oczy. | Onun güzel kahverengi gözleri var. | -
+W ADJECTIVE | jasny | açık (renk); aydınlık | light; bright | Wolę jasne kolory. | Açık renkleri tercih ederim. | - | Zıt anlamlısı "ciemny" (koyu; karanlık).
+E | Jaki to kolor? | Bu ne renk? | What colour is it? | Jaki to kolor? Zielony czy niebieski? | Bu ne renk? Yeşil mi mavi mi?
+E | Czy jest w innym kolorze? | Başka renkte var mı? | Is it available in another colour? | Ładna kurtka. Czy jest w innym kolorze? | Güzel mont. Başka renkte var mı?
+E | Do twarzy ci w niebieskim. | Mavi sana yakışıyor. | Blue suits you. | Do twarzy ci w niebieskim, powinnaś go częściej nosić. | Mavi sana yakışıyor, daha sık giymelisin.
+
+L 24 | RESTAURANT | Restoranda sipariş | ordering
+W NOUN | kelner | garson | waiter | Kelner zaraz przyniesie menu. | Garson birazdan menüyü getirecek. | mp:kelnerzy | Kadın garson "kelnerka"dır. Garsona seslenirken "Przepraszam!" denir.
+W NOUN | danie | yemek (tabak) | dish, course | Pierogi to typowe polskie danie. | Pierogi tipik bir Polonya yemeğidir. | n:dania | "danie główne" ana yemek demektir.
+W NOUN | deser | tatlı | dessert | Na deser zamówię lody. | Tatlı olarak dondurma söyleyeceğim. | mi:desery
+W VERB | zamawiać | sipariş vermek | to order | Zawsze zamawiam to samo. | Hep aynı şeyi sipariş ederim. | ipf:zamówić:zamawiam,zamawiasz,zamawia,zamawiamy,zamawiacie,zamawiają:zamawiał,zamawiała:zamawiaj
+W NOUN | napój | içecek | drink | Napoje są w cenie obiadu. | İçecekler yemek fiyatına dahil. | mi:napoje
+W NOUN | piwo | bira | beer | Poproszę jedno piwo i sok. | Bir bira ve bir meyve suyu lütfen. | n:piwa
+W NOUN | lody | dondurma | ice cream | Dzieci jedzą lody w parku. | Çocuklar parkta dondurma yiyor. | pt: | Dondurma anlamında her zaman çoğuldur. Tekil "lód" buz demektir.
+W ADJECTIVE | ostry | acı; keskin | spicy; sharp | Lubisz ostre jedzenie? | Acı yemek sever misin? | -
+W NOUN | rezerwacja | rezervasyon | reservation | Mamy rezerwację na ósmą. | Saat sekize rezervasyonumuz var. | f:rezerwacje
+E | Stolik dla dwóch osób, proszę. | İki kişilik bir masa lütfen. | A table for two, please. | Dobry wieczór, stolik dla dwóch osób, proszę. | İyi akşamlar, iki kişilik bir masa lütfen.
+E | Co pan poleca? | Ne önerirsiniz? | What do you recommend? | Co pan poleca na obiad? – Dziś mamy świeżą rybę. | Yemek için ne önerirsiniz? – Bugün taze balığımız var. | Kadın garsona "Co pani poleca?" denir.
+E | Dla mnie to samo. | Bana da aynısından. | The same for me. | Poproszę pierogi. – Dla mnie to samo. | Pierogi alayım. – Bana da aynısından.
+E | Czy jest coś bez mięsa? | Etsiz bir şey var mı? | Is there anything without meat? | Przepraszam, czy jest coś bez mięsa? | Affedersiniz, etsiz bir şey var mı?
+
+L 25 | TRANSPORT | Şehirde ulaşım | getting-around
+W NOUN | samochód | araba | car | Mój samochód jest w warsztacie. | Arabam tamirde. | mi:samochody
+W NOUN | rower | bisiklet | bicycle | Do pracy jeżdżę rowerem. | İşe bisikletle giderim. | mi:rowery
+W NOUN | metro | metro | underground, metro | W Warszawie są dwie linie metra. | Varşova'da iki metro hattı var. | n: | "metrem" metroyla demektir: Jadę metrem.
+W NOUN | taksówka | taksi | taxi | Zamówię taksówkę na lotnisko. | Havalimanına gitmek için taksi çağıracağım. | f:taksówki
+W VERB | iść | (yürüyerek) gitmek | to go (on foot) | Idę do sklepu, coś ci kupić? | Markete gidiyorum, sana bir şey alayım mı? | ipf:pójść:idę,idziesz,idzie,idziemy,idziecie,idą:szedł,szła:idź | Yürüyerek gitmek "iść", bir taşıtla gitmek "jechać" ile söylenir.
+W VERB | jechać | (taşıtla) gitmek | to go (by vehicle) | Jutro jadę do Krakowa pociągiem. | Yarın trenle Krakow'a gidiyorum. | ipf:pojechać:jadę,jedziesz,jedzie,jedziemy,jedziecie,jadą:jechał,jechała:jedź
+W NOUN | lotnisko | havalimanı | airport | Lotnisko jest daleko od centrum. | Havalimanı merkezden uzak. | n:lotniska
+W NOUN | dworzec | gar, otogar | station | Spotkajmy się na dworcu o ósmej. | Sekizde garda buluşalım. | mi:dworce | Tren garı "dworzec kolejowy", otogar "dworzec autobusowy"dur.
+W ADVERB | pieszo | yürüyerek, yayan | on foot | Do szkoły chodzę pieszo. | Okula yürüyerek giderim. | -
+E | Jak dojechać do centrum? | Merkeze nasıl gidebilirim? | How do I get to the centre? | Przepraszam, jak dojechać do centrum? – Metrem, to tylko trzy przystanki. | Affedersiniz, merkeze nasıl gidebilirim? – Metroyla, sadece üç durak.
+E | Jak długo się jedzie? | Yol ne kadar sürüyor? | How long does the journey take? | Jak długo się jedzie na lotnisko? – Około pół godziny. | Havalimanına gitmek ne kadar sürüyor? – Yaklaşık yarım saat.
+E | Jadę do pracy. | İşe gidiyorum. | I'm on my way to work. | Nie mogę teraz rozmawiać, jadę do pracy. | Şimdi konuşamam, işe gidiyorum.
+
+L 26 | DIRECTIONS | Şehirdeki yerler | places-in-town
+W NOUN | miasto | şehir | city, town | Kraków to piękne, stare miasto. | Krakow güzel, eski bir şehir. | n:miasta
+W NOUN | centrum | merkez | centre | Mieszkamy blisko centrum. | Merkeze yakın oturuyoruz. | n:centra | Tekilde çekilmez: w centrum (merkezde), do centrum (merkeze).
+W NOUN | bank | banka | bank | Bank jest otwarty do siedemnastej. | Banka saat on yediye kadar açık. | mi:banki
+W NOUN | poczta | postane | post office | Muszę iść na pocztę po paczkę. | Paketimi almak için postaneye gitmem lazım. | f:poczty | "na pocztę" (postaneye), "na poczcie" (postanede) şeklinde "na" ile kullanılır.
+W NOUN | kościół | kilise | church | Obok rynku jest stary kościół. | Meydanın yanında eski bir kilise var. | mi:kościoły
+W NOUN | park | park | park | W niedzielę idziemy do parku. | Pazar günü parka gidiyoruz. | mi:parki
+W NOUN | szpital | hastane | hospital | Mój dziadek leży w szpitalu. | Dedem hastanede yatıyor. | mi:szpitale
+W NOUN | muzeum | müze | museum | W muzeum jest nowa wystawa. | Müzede yeni bir sergi var. | n:muzea | Tekilde çekilmez: w muzeum, do muzeum.
+W NOUN | rynek | çarşı meydanı; piyasa | market square; market | Na rynku jest dużo kawiarni. | Meydanda bir sürü kafe var. | mi:rynki | Polonya şehirlerinde eski şehrin merkez meydanına "Rynek" denir.
+E | Gdzie jest najbliższy bankomat? | En yakın ATM nerede? | Where is the nearest cash machine? | Przepraszam, gdzie jest najbliższy bankomat? – Za rogiem. | Affedersiniz, en yakın ATM nerede? – Köşeyi dönünce.
+E | Jak tam dojść? | Oraya nasıl gidilir? (yürüyerek) | How do I get there? | Ten park wygląda pięknie. Jak tam dojść? | Bu park çok güzel görünüyor. Oraya yürüyerek nasıl gidilir?
+E | Jestem tu pierwszy raz. | Buraya ilk kez geliyorum. | I'm here for the first time. | Przepraszam, nie znam miasta, jestem tu pierwszy raz. | Kusura bakmayın, şehri bilmiyorum, buraya ilk kez geliyorum.
+
+L 27 | DIRECTIONS | Nerede? Konum bildirme | where-is-it
+W ADVERB | tutaj | burada, buraya | here | Czekam tutaj, przy wejściu. | Burada, girişin yanında bekliyorum. | - | Kısa biçimi "tu"dur.
+W ADVERB | tam | orada, oraya | there | Widzisz ten budynek? Tam pracuję. | Şu binayı görüyor musun? Orada çalışıyorum. | -
+W PREPOSITION | za | arkasında; için | behind; for | Parking jest za sklepem. | Otopark marketin arkasında. | - | Konum bildirirken isim -em/-ą ekini alır: za sklepem, za szkołą.
+W PREPOSITION | przed | önünde; -den önce | in front of; before | Czekam na ciebie przed kinem. | Seni sinemanın önünde bekliyorum. | -
+W PREPOSITION | między | arasında | between | Apteka jest między bankiem a pocztą. | Eczane bankayla postanenin arasında. | -
+W PREPOSITION | na | üstünde; -da, -de | on; at | Książka leży na stole. | Kitap masanın üstünde duruyor. | - | Bazı yerlerle "w" yerine "na" kullanılır: na poczcie, na dworcu, na uniwersytecie.
+W PREPOSITION | w | içinde; -da, -de | in | Klucze są w torbie. | Anahtarlar çantanın içinde. | - | "w" ile başlayan kelimelerden önce "we" olur: we Wrocławiu.
+W PREPOSITION | obok | yanında | next to | Sklep jest obok banku. | Dükkân bankanın yanında. | -
+W PREPOSITION | naprzeciwko | karşısında | opposite | Przystanek jest naprzeciwko szkoły. | Durak okulun karşısında. | -
+W NOUN | róg | köşe; boynuz | corner; horn | Kawiarnia jest na rogu ulicy. | Kafe sokağın köşesinde. | mi:rogi | "za rogiem" köşeyi dönünce demektir.
+E | Gdzie to jest? | Bu nerede? | Where is it? | Muzeum Narodowe? Gdzie to jest? | Ulusal Müze mi? O nerede?
+E | Jesteśmy na miejscu. | Vardık. | We're here. | No, jesteśmy na miejscu. To ten dom. | Evet, vardık. Ev bu.
+E | To niedaleko. | Uzak değil. | It's not far. | Chodźmy pieszo, to niedaleko. | Yürüyerek gidelim, uzak değil.
+
+L 28 | HEALTH | Vücudumuz | body
+W NOUN | głowa | baş, kafa | head | Załóż czapkę na głowę. | Başına bere tak. | f:głowy
+W NOUN | ręka | el; kol | hand; arm | Podnieś rękę, jeśli znasz odpowiedź. | Cevabı biliyorsan elini kaldır. | f:ręce | Çoğulu düzensizdir: ręce.
+W NOUN | noga | bacak; ayak | leg; foot | Złamałem nogę na nartach. | Kayak yaparken bacağımı kırdım. | f:nogi
+W NOUN | oko | göz | eye | Mam coś w oku. | Gözüme bir şey kaçtı. | n:oczy | Çoğulu düzensizdir: oczy.
+W NOUN | ucho | kulak | ear | Od rana boli mnie ucho. | Sabahtan beri kulağım ağrıyor. | n:uszy | Çoğulu düzensizdir: uszy.
+W NOUN | brzuch | karın | belly, stomach | Po obiedzie boli mnie brzuch. | Yemekten sonra karnım ağrıyor. | mi:brzuchy
+W NOUN | ząb | diş | tooth | Muszę iść do dentysty, boli mnie ząb. | Dişçiye gitmem lazım, dişim ağrıyor. | mi:zęby
+W NOUN | plecy | sırt | back | Po pracy w ogrodzie bolą mnie plecy. | Bahçede çalıştıktan sonra sırtım ağrıyor. | pt: | Her zaman çoğuldur, bu yüzden fiil de çoğul olur: bolą mnie plecy.
+W NOUN | serce | kalp | heart | Serce bije mi bardzo szybko. | Kalbim çok hızlı atıyor. | n:serca
+E | Bolą mnie nogi. | Bacaklarım ağrıyor. | My legs hurt. | Cały dzień chodziłem po mieście i bolą mnie nogi. | Bütün gün şehirde yürüdüm, bacaklarım ağrıyor. | Ağrıyan yer çoğulsa fiil de çoğul olur: bolą mnie nogi. Tekilse: boli mnie głowa.
+E | Co cię boli? | Neren ağrıyor? | What hurts? | Co cię boli? – Gardło i ucho. | Neren ağrıyor? – Boğazım ve kulağım.
+E | Jestem chory. | Hastayım. (erkek) | I'm ill. | Nie przyjdę dziś do pracy, jestem chory. | Bugün işe gelmeyeceğim, hastayım. | Kadınlar "Jestem chora" der.
+
+L 29 | HEALTH | Kendini nasıl hissediyorsun? | feeling-well
+W ADJECTIVE | zdrowy | sağlıklı | healthy | Staram się jeść zdrowe jedzenie. | Sağlıklı beslenmeye çalışıyorum. | -
+W ADJECTIVE | zmęczony | yorgun | tired | Po pracy jestem bardzo zmęczony. | İşten sonra çok yorgun oluyorum. | - | Kadın kendinden söz ederken "zmęczona" der.
+W VERB | czuć się | (kendini) hissetmek | to feel | Dzisiaj czuję się dużo lepiej. | Bugün kendimi çok daha iyi hissediyorum. | ipf:poczuć się:czuję się,czujesz się,czuje się,czujemy się,czujecie się,czują się:czuł się,czuła się:czuj się
+W NOUN | dentysta | diş hekimi, dişçi | dentist | Jutro mam wizytę u dentysty. | Yarın dişçi randevum var. | mp:dentyści | Kadın diş hekimi "dentystka"dır.
+W NOUN | tabletka | tablet, hap | pill, tablet | Weź tabletkę przeciwbólową. | Bir ağrı kesici al. | f:tabletki
+W NOUN | termometr | termometre, derece | thermometer | Gdzie jest termometr? Chyba mam gorączkę. | Termometre nerede? Galiba ateşim var. | mi:termometry
+W NOUN | zdrowie | sağlık | health | Zdrowie jest najważniejsze. | Sağlık her şeyden önemlidir. | n:
+W VERB | odpoczywać | dinlenmek | to rest | W weekend tylko odpoczywam. | Hafta sonu sadece dinleniyorum. | ipf:odpocząć:odpoczywam,odpoczywasz,odpoczywa,odpoczywamy,odpoczywacie,odpoczywają:odpoczywał,odpoczywała:odpoczywaj
+E | Jak się czujesz? | Nasıl hissediyorsun? | How are you feeling? | Jak się czujesz? – Już lepiej, dziękuję. | Nasıl hissediyorsun? – Artık daha iyiyim, teşekkürler.
+E | Wszystko w porządku? | Her şey yolunda mı? | Is everything OK? | Jesteś blady. Wszystko w porządku? | Solgun görünüyorsun. Her şey yolunda mı?
+E | Na zdrowie! | Çok yaşa! Şerefe! | Bless you! Cheers! | Apsik! – Na zdrowie! | Hapşu! – Çok yaşa! | Hem biri hapşırınca hem de kadeh kaldırırken söylenir.
+E | Muszę iść do lekarza. | Doktora gitmem lazım. | I need to see a doctor. | Kaszlę od tygodnia, muszę iść do lekarza. | Bir haftadır öksürüyorum, doktora gitmem lazım.
+
+L 30 | EDUCATION | Sınıfta | classroom
+W NOUN | szkoła | okul | school | Moja szkoła jest blisko domu. | Okulum eve yakın. | f:szkoły
+W NOUN | nauczyciel | öğretmen | teacher | Nasz nauczyciel mówi bardzo wyraźnie. | Öğretmenimiz çok anlaşılır konuşuyor. | mp:nauczyciele | Kadın öğretmen "nauczycielka"dır.
+W NOUN | uczeń | öğrenci (okulda) | pupil | W klasie jest dwudziestu uczniów. | Sınıfta yirmi öğrenci var. | mp:uczniowie | Kız öğrenci "uczennica"dır. Üniversite öğrencisi ise "student".
+W NOUN | lekcja | ders | lesson | Lekcja zaczyna się o ósmej. | Ders sekizde başlıyor. | f:lekcje
+W NOUN | książka | kitap | book | Pożyczyłem książkę z biblioteki. | Kütüphaneden bir kitap ödünç aldım. | f:książki
+W NOUN | zeszyt | defter | exercise book | Zapisz nowe słowa w zeszycie. | Yeni kelimeleri deftere yaz. | mi:zeszyty
+W NOUN | długopis | tükenmez kalem | pen | Możesz pożyczyć mi długopis? | Bana bir kalem ödünç verebilir misin? | mi:długopisy
+W NOUN | słowo | kelime; söz | word | Nie znam tego słowa. | Bu kelimeyi bilmiyorum. | n:słowa
+W NOUN | pytanie | soru | question | Czy mogę zadać pytanie? | Bir soru sorabilir miyim? | n:pytania
+W VERB | czytać | okumak | to read | Wieczorem czytam dzieciom bajki. | Akşamları çocuklara masal okurum. | ipf:przeczytać:czytam,czytasz,czyta,czytamy,czytacie,czytają:czytał,czytała:czytaj
+E | Nie rozumiem. | Anlamıyorum. | I don't understand. | Przepraszam, nie rozumiem. Może pan powtórzyć? | Affedersiniz, anlamıyorum. Tekrar eder misiniz?
+E | Co znaczy to słowo? | Bu kelime ne demek? | What does this word mean? | Co znaczy to słowo? – „Okno” to po turecku „pencere”. | Bu kelime ne demek? – "Okno" Türkçede "pencere" demek.
+E | Jak się to pisze? | Bu nasıl yazılır? | How do you spell it? | Jak się to pisze? – Przez „ó”. | Bu nasıl yazılır? – "ó" ile.

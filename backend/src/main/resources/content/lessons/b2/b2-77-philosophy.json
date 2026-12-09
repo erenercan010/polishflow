@@ -1,0 +1,21 @@
+{
+  "code": "b2-77-philosophy",
+  "level": "B2",
+  "sequence": 77,
+  "topic": "EDUCATION",
+  "title": "Felsefe ve soyut düşünce",
+  "items": [
+    {"code": "b2-pojecie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "pojęcie", "turkish": "kavram; fikir", "english": "concept; idea", "example": "Nie mam pojęcia, o czym mówisz.", "exampleTranslation": "Neden bahsettiğin hakkında hiçbir fikrim yok.", "gender": "NEUTER", "plural": "pojęcia"},
+    {"code": "b2-zjawisko", "type": "WORD", "partOfSpeech": "NOUN", "polish": "zjawisko", "turkish": "olgu, fenomen", "english": "phenomenon", "example": "To ciekawe zjawisko społeczne.", "exampleTranslation": "Bu ilginç bir toplumsal olgu.", "gender": "NEUTER", "plural": "zjawiska"},
+    {"code": "b2-istota", "type": "WORD", "partOfSpeech": "NOUN", "polish": "istota", "turkish": "öz; varlık", "english": "essence; being", "example": "Istota problemu leży gdzie indziej.", "exampleTranslation": "Sorunun özü başka yerde.", "gender": "FEMININE", "plural": "istoty"},
+    {"code": "b2-rzeczywistosc", "type": "WORD", "partOfSpeech": "NOUN", "polish": "rzeczywistość", "turkish": "gerçeklik", "english": "reality", "example": "Rzeczywistość okazała się brutalna.", "exampleTranslation": "Gerçeklik acımasız çıktı.", "gender": "FEMININE"},
+    {"code": "b2-swiadomosc", "type": "WORD", "partOfSpeech": "NOUN", "polish": "świadomość", "turkish": "bilinç; farkındalık", "english": "consciousness; awareness", "example": "Rośnie świadomość ekologiczna.", "exampleTranslation": "Çevre bilinci artıyor.", "gender": "FEMININE"},
+    {"code": "b2-sens", "type": "WORD", "partOfSpeech": "NOUN", "polish": "sens", "turkish": "anlam", "english": "sense, meaning", "example": "Szuka sensu życia.", "exampleTranslation": "Hayatın anlamını arıyor.", "gender": "MASCULINE_INANIMATE"},
+    {"code": "b2-poglad", "type": "WORD", "partOfSpeech": "NOUN", "polish": "pogląd", "turkish": "görüş", "english": "view, opinion", "example": "Mamy odmienne poglądy polityczne.", "exampleTranslation": "Farklı siyasi görüşlerimiz var.", "gender": "MASCULINE_INANIMATE", "plural": "poglądy"},
+    {"code": "b2-przekonanie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "przekonanie", "turkish": "kanaat, inanç", "english": "conviction", "example": "Jestem głęboko przekonany o jego niewinności.", "exampleTranslation": "Masumiyetine kesinlikle inanıyorum.", "gender": "NEUTER", "plural": "przekonania"},
+    {"code": "b2-abstrakcyjny", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "abstrakcyjny", "turkish": "soyut", "english": "abstract", "example": "To zbyt abstrakcyjne pojęcie dla dzieci.", "exampleTranslation": "Bu, çocuklar için fazla soyut bir kavram."},
+    {"code": "b2-wolna-wola", "type": "EXPRESSION", "polish": "Wolna wola", "turkish": "özgür irade", "english": "free will", "example": "Czy człowiek ma wolną wolę?", "exampleTranslation": "İnsanın özgür iradesi var mıdır?"},
+    {"code": "b2-mysle-wiec-jestem", "type": "EXPRESSION", "polish": "Myślę, więc jestem.", "turkish": "Düşünüyorum, öyleyse varım.", "english": "I think, therefore I am.", "example": "Kartezjusz powiedział: „Myślę, więc jestem”.", "exampleTranslation": "Descartes \"Düşünüyorum, öyleyse varım\" demiştir."},
+    {"code": "b2-z-filozoficznego-punktu-widzenia", "type": "EXPRESSION", "polish": "Z filozoficznego punktu widzenia", "turkish": "felsefi açıdan", "english": "from a philosophical point of view", "example": "Z filozoficznego punktu widzenia to ciekawe pytanie.", "exampleTranslation": "Felsefi açıdan bu ilginç bir soru."}
+  ]
+}

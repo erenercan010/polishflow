@@ -197,6 +197,38 @@ export const tr = {
     doneDescription: (total: number, known: number) => `${total} karttan ${known} tanesini hatırladın.`,
     continue: (remaining: number) => `Devam et (${remaining} kart)`,
   },
+  grammar: {
+    genders: {
+      MASCULINE_PERSONAL: 'eril (insan)',
+      MASCULINE_ANIMATE: 'eril (canlı)',
+      MASCULINE_INANIMATE: 'eril (cansız)',
+      FEMININE: 'dişil',
+      NEUTER: 'nötr',
+      PLURAL_ONLY: 'yalnızca çoğul',
+    },
+    aspects: {
+      IMPERFECTIVE: 'niedokonany: süren ya da tekrarlanan eylem',
+      PERFECTIVE: 'dokonany: tamamlanan eylem',
+      BIASPECTUAL: 'iki görünüşlü',
+    },
+    plural: 'çoğul',
+    aspectPair: 'çifti',
+    conjugation: 'Çekim',
+    present: 'Şimdiki zaman',
+    future: 'Gelecek zaman (dokonany fiilde bu biçimler geleceği anlatır)',
+    past: 'Geçmiş zaman',
+    imperative: 'Emir',
+    masculine: 'er.',
+    feminine: 'diş.',
+  },
+  speech: {
+    listen: 'Dinle',
+    listenSlow: 'Yavaş dinle',
+    loading: 'Ses hazırlanıyor…',
+    stop: 'Durdur',
+    noPolishVoice:
+      'Lehçe ses şu an kullanılamıyor. Yanlış aksanla okumamak için seslendirme yapılmadı.',
+  },
   ai: {
     explain: 'Yapay zekâ ile daha fazla açıkla',
     loading: 'Açıklama hazırlanıyor…',

@@ -1,0 +1,21 @@
+{
+  "code": "b1-46-eating-out",
+  "level": "B1",
+  "sequence": 46,
+  "topic": "RESTAURANT",
+  "title": "Dışarıda yemek",
+  "items": [
+    {"code": "b1-karta-win", "type": "WORD", "partOfSpeech": "NOUN", "polish": "karta win", "turkish": "şarap listesi", "english": "wine list", "example": "Czy mogę prosić kartę win?", "exampleTranslation": "Şarap listesini alabilir miyim?", "gender": "FEMININE", "plural": "karty win"},
+    {"code": "b1-danie-dnia", "type": "WORD", "partOfSpeech": "NOUN", "polish": "danie dnia", "turkish": "günün yemeği", "english": "dish of the day", "example": "Danie dnia kosztuje trzydzieści złotych.", "exampleTranslation": "Günün yemeği otuz zloti.", "gender": "NEUTER", "plural": "dania dnia"},
+    {"code": "b1-degustacja", "type": "WORD", "partOfSpeech": "NOUN", "polish": "degustacja", "turkish": "tadım", "english": "tasting", "example": "Byliśmy na degustacji polskich serów.", "exampleTranslation": "Polonya peynirleri tadımına katıldık.", "gender": "FEMININE", "plural": "degustacje"},
+    {"code": "b1-knajpa", "type": "WORD", "partOfSpeech": "NOUN", "polish": "knajpa", "turkish": "lokanta, bar (günlük dil)", "english": "pub, eatery (colloquial)", "example": "Na rogu jest fajna knajpa z dobrym piwem.", "exampleTranslation": "Köşede iyi birası olan hoş bir mekân var.", "gender": "FEMININE", "plural": "knajpy"},
+    {"code": "b1-stolowka", "type": "WORD", "partOfSpeech": "NOUN", "polish": "stołówka", "turkish": "yemekhane", "english": "canteen", "example": "W pracy jemy obiad na stołówce.", "exampleTranslation": "İşte öğle yemeğini yemekhanede yiyoruz.", "gender": "FEMININE", "plural": "stołówki"},
+    {"code": "b1-kuchnia-wloska", "type": "WORD", "partOfSpeech": "NOUN", "polish": "kuchnia włoska", "turkish": "İtalyan mutfağı", "english": "Italian cuisine", "example": "Uwielbiam kuchnię włoską.", "exampleTranslation": "İtalyan mutfağına bayılırım.", "gender": "FEMININE"},
+    {"code": "b1-bar-mleczny", "type": "WORD", "partOfSpeech": "NOUN", "polish": "bar mleczny", "turkish": "süt barı, ucuz lokanta", "english": "milk bar", "example": "W barze mlecznym zjesz tani obiad.", "exampleTranslation": "Süt barında ucuza öğle yemeği yiyebilirsin.", "usageNote": "Polonya'ya özgü, ev yemeği sunan ucuz lokantalardır.", "gender": "MASCULINE_INANIMATE", "plural": "bary mleczne"},
+    {"code": "b1-wysmienity", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "wyśmienity", "turkish": "nefis, enfes", "english": "excellent, delicious", "example": "Zupa była wyśmienita.", "exampleTranslation": "Çorba enfesti."},
+    {"code": "b1-przesolony", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "przesolony", "turkish": "aşırı tuzlu", "english": "too salty", "example": "Niestety ryba była przesolona.", "exampleTranslation": "Maalesef balık aşırı tuzluydu."},
+    {"code": "b1-na-wynos", "type": "EXPRESSION", "polish": "Na wynos", "turkish": "paket (götürmek için)", "english": "to take away", "example": "Poproszę dwie kawy na wynos.", "exampleTranslation": "İki kahve, paket lütfen."},
+    {"code": "b1-polecam-schabowego", "type": "EXPRESSION", "polish": "Polecam schabowego.", "turkish": "Şnitzeli tavsiye ederim.", "english": "I recommend the pork chop.", "example": "Co pan poleca? – Polecam schabowego z ziemniakami.", "exampleTranslation": "Ne tavsiye edersiniz? – Patatesli şnitzeli tavsiye ederim."},
+    {"code": "b1-zapraszam-ja-stawiam", "type": "EXPRESSION", "polish": "Zapraszam, ja stawiam.", "turkish": "Buyur, benden.", "english": "Be my guest, it's on me.", "example": "Zostaw portfel, dziś ja stawiam.", "exampleTranslation": "Cüzdanını bırak, bugün benden."}
+  ]
+}

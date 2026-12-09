@@ -1,0 +1,21 @@
+{
+  "code": "b2-23-idioms-1",
+  "level": "B2",
+  "sequence": 23,
+  "topic": "EVERYDAY_CONVERSATION",
+  "title": "Deyimler 1",
+  "items": [
+    {"code": "b2-przyslowie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "przysłowie", "turkish": "atasözü", "english": "proverb", "example": "Jak mówi przysłowie, kto rano wstaje, temu Pan Bóg daje.", "exampleTranslation": "Atasözünün dediği gibi, erken kalkan yol alır.", "gender": "NEUTER", "plural": "przysłowia"},
+    {"code": "b2-powiedzenie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "powiedzenie", "turkish": "deyiş, söz", "english": "saying", "example": "To popularne powiedzenie w Polsce.", "exampleTranslation": "Bu Polonya'da yaygın bir söz.", "gender": "NEUTER", "plural": "powiedzenia"},
+    {"code": "b2-przenosnia", "type": "WORD", "partOfSpeech": "NOUN", "polish": "przenośnia", "turkish": "mecaz", "english": "metaphor, figure of speech", "example": "Nie bierz tego dosłownie, to przenośnia.", "exampleTranslation": "Bunu kelimesi kelimesine alma, mecaz.", "gender": "FEMININE", "plural": "przenośnie"},
+    {"code": "b2-doslownie", "type": "WORD", "partOfSpeech": "ADVERB", "polish": "dosłownie", "turkish": "kelimesi kelimesine; resmen", "english": "literally", "example": "Dosłownie wszyscy o tym mówią.", "exampleTranslation": "Resmen herkes bundan bahsediyor."},
+    {"code": "b2-znaczenie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "znaczenie", "turkish": "anlam; önem", "english": "meaning; importance", "example": "Jakie jest znaczenie tego idiomu?", "exampleTranslation": "Bu deyimin anlamı ne?", "gender": "NEUTER", "plural": "znaczenia"},
+    {"code": "b2-wyrazenie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "wyrażenie", "turkish": "ifade", "english": "expression, phrase", "example": "To wyrażenie jest potoczne.", "exampleTranslation": "Bu ifade günlük dile ait.", "gender": "NEUTER", "plural": "wyrażenia"},
+    {"code": "b2-potoczny", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "potoczny", "turkish": "günlük dile ait", "english": "colloquial", "example": "W potocznym języku mówi się inaczej.", "exampleTranslation": "Günlük dilde farklı söylenir."},
+    {"code": "b2-miec-glowe-na-karku", "type": "EXPRESSION", "polish": "Mieć głowę na karku", "turkish": "aklı başında olmak", "english": "to have a good head on one's shoulders", "example": "Możesz mu zaufać, ma głowę na karku.", "exampleTranslation": "Ona güvenebilirsin, aklı başında biri."},
+    {"code": "b2-trzymac-jezyk-za-zebami", "type": "EXPRESSION", "polish": "Trzymać język za zębami", "turkish": "dilini tutmak", "english": "to keep one's mouth shut", "example": "Trzymaj język za zębami, to tajemnica.", "exampleTranslation": "Dilini tut, bu bir sır."},
+    {"code": "b2-miec-cos-na-koncu-jezyka", "type": "EXPRESSION", "polish": "Mieć coś na końcu języka", "turkish": "dilinin ucunda olmak", "english": "to have something on the tip of one's tongue", "example": "Mam jego nazwisko na końcu języka.", "exampleTranslation": "Soyadı dilimin ucunda."},
+    {"code": "b2-wpasc-komus-w-oko", "type": "EXPRESSION", "polish": "Wpaść komuś w oko", "turkish": "birinin gözüne girmek (beğenilmek)", "english": "to catch someone's eye", "example": "Ta dziewczyna od razu wpadła mi w oko.", "exampleTranslation": "O kız hemen gözüme çarptı."},
+    {"code": "b2-isc-na-latwizne", "type": "EXPRESSION", "polish": "Iść na łatwiznę", "turkish": "kolayına kaçmak", "english": "to take the easy way out", "example": "Nie idź na łatwiznę, zrób to porządnie.", "exampleTranslation": "Kolayına kaçma, düzgünce yap."}
+  ]
+}

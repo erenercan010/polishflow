@@ -1,0 +1,21 @@
+{
+  "code": "b2-25-labour-law",
+  "level": "B2",
+  "sequence": 25,
+  "topic": "WORK",
+  "title": "İş hukuku",
+  "items": [
+    {"code": "b2-kodeks-pracy", "type": "WORD", "partOfSpeech": "NOUN", "polish": "kodeks pracy", "turkish": "iş kanunu", "english": "Labour Code", "example": "Kodeks pracy reguluje czas pracy.", "exampleTranslation": "İş kanunu çalışma süresini düzenler.", "gender": "MASCULINE_INANIMATE", "plural": "kodeksy pracy"},
+    {"code": "b2-urlop-macierzynski", "type": "WORD", "partOfSpeech": "NOUN", "polish": "urlop macierzyński", "turkish": "doğum izni", "english": "maternity leave", "example": "Jestem na urlopie macierzyńskim.", "exampleTranslation": "Doğum iznindeyim.", "gender": "MASCULINE_INANIMATE", "plural": "urlopy macierzyńskie"},
+    {"code": "b2-swiadectwo-pracy", "type": "WORD", "partOfSpeech": "NOUN", "polish": "świadectwo pracy", "turkish": "çalışma belgesi", "english": "certificate of employment", "example": "Po zwolnieniu dostałem świadectwo pracy.", "exampleTranslation": "İşten ayrıldıktan sonra çalışma belgemi aldım.", "gender": "NEUTER", "plural": "świadectwa pracy"},
+    {"code": "b2-urlop-wychowawczy", "type": "WORD", "partOfSpeech": "NOUN", "polish": "urlop wychowawczy", "turkish": "çocuk bakım izni", "english": "parental leave", "example": "Po macierzyńskim wzięła urlop wychowawczy.", "exampleTranslation": "Doğum izninden sonra çocuk bakım izni aldı.", "gender": "MASCULINE_INANIMATE", "plural": "urlopy wychowawcze"},
+    {"code": "b2-umowa-na-czas-okreslony", "type": "WORD", "partOfSpeech": "NOUN", "polish": "umowa na czas określony", "turkish": "belirli süreli sözleşme", "english": "fixed-term contract", "example": "Mam umowę na czas określony do grudnia.", "exampleTranslation": "Aralık ayına kadar belirli süreli sözleşmem var.", "gender": "FEMININE", "plural": "umowy na czas określony"},
+    {"code": "b2-zwolnienie-dyscyplinarne", "type": "WORD", "partOfSpeech": "NOUN", "polish": "zwolnienie dyscyplinarne", "turkish": "disiplin nedeniyle işten çıkarma", "english": "dismissal for misconduct", "example": "Za kradzież grozi zwolnienie dyscyplinarne.", "exampleTranslation": "Hırsızlığın cezası disiplin nedeniyle işten çıkarmadır.", "gender": "NEUTER", "plural": "zwolnienia dyscyplinarne"},
+    {"code": "b2-inspekcja-pracy", "type": "WORD", "partOfSpeech": "NOUN", "polish": "inspekcja pracy", "turkish": "iş müfettişliği", "english": "labour inspectorate", "example": "Zgłosiłem sprawę do inspekcji pracy.", "exampleTranslation": "Durumu iş müfettişliğine bildirdim.", "gender": "FEMININE"},
+    {"code": "b2-skladka", "type": "WORD", "partOfSpeech": "NOUN", "polish": "składka", "turkish": "prim; aidat", "english": "contribution", "example": "Pracodawca odprowadza składki emerytalne.", "exampleTranslation": "İşveren emeklilik primlerini yatırıyor.", "gender": "FEMININE", "plural": "składki"},
+    {"code": "b2-wynagrodzenie-minimalne", "type": "WORD", "partOfSpeech": "NOUN", "polish": "wynagrodzenie minimalne", "turkish": "asgari ücret", "english": "minimum wage", "example": "Wynagrodzenie minimalne wzrosło od stycznia.", "exampleTranslation": "Asgari ücret ocaktan itibaren arttı.", "gender": "NEUTER"},
+    {"code": "b2-na-pelen-etat", "type": "EXPRESSION", "polish": "Na pełen etat", "turkish": "tam zamanlı", "english": "full-time", "example": "Pracuję na pełen etat od pięciu lat.", "exampleTranslation": "Beş yıldır tam zamanlı çalışıyorum."},
+    {"code": "b2-umowa-smieciowa", "type": "EXPRESSION", "polish": "Umowa śmieciowa", "turkish": "güvencesiz sözleşme", "english": "junk contract", "example": "Młodzi ludzie często pracują na umowach śmieciowych.", "exampleTranslation": "Gençler sıklıkla güvencesiz sözleşmelerle çalışıyor.", "usageNote": "Sosyal güvencesi zayıf sözleşmeler için kullanılan eleştirel bir ifadedir."},
+    {"code": "b2-ze-skutkiem-natychmiastowym", "type": "EXPRESSION", "polish": "Ze skutkiem natychmiastowym", "turkish": "derhal geçerli olmak üzere", "english": "with immediate effect", "example": "Został zwolniony ze skutkiem natychmiastowym.", "exampleTranslation": "Derhal geçerli olmak üzere işten çıkarıldı."}
+  ]
+}

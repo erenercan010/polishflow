@@ -1,0 +1,20 @@
+{
+  "code": "a1-41-question-words",
+  "level": "A1",
+  "sequence": 41,
+  "topic": "EVERYDAY_CONVERSATION",
+  "title": "Soru kelimeleri",
+  "items": [
+    {"code": "a1-co", "type": "WORD", "partOfSpeech": "PRONOUN", "polish": "co", "turkish": "ne", "english": "what", "pronunciation": "tso", "example": "Co robisz wieczorem?", "exampleTranslation": "Akşam ne yapıyorsun?"},
+    {"code": "a1-kto", "type": "WORD", "partOfSpeech": "PRONOUN", "polish": "kto", "turkish": "kim", "english": "who", "pronunciation": "kto", "example": "Kto dzisiaj gotuje obiad?", "exampleTranslation": "Bugün yemeği kim pişiriyor?"},
+    {"code": "a1-gdzie", "type": "WORD", "partOfSpeech": "ADVERB", "polish": "gdzie", "turkish": "nerede, nereye", "english": "where", "pronunciation": "gce", "example": "Gdzie są moje okulary?", "exampleTranslation": "Gözlüğüm nerede?", "usageNote": "Nereye gidildiğini sormak için \"dokąd\" da kullanılır."},
+    {"code": "a1-kiedy", "type": "WORD", "partOfSpeech": "ADVERB", "polish": "kiedy", "turkish": "ne zaman", "english": "when", "pronunciation": "kyedı", "example": "Kiedy wracasz z Turcji?", "exampleTranslation": "Türkiye'den ne zaman dönüyorsun?"},
+    {"code": "a1-dlaczego", "type": "WORD", "partOfSpeech": "ADVERB", "polish": "dlaczego", "turkish": "neden, niçin", "english": "why", "pronunciation": "dlaçego", "example": "Dlaczego nie przyszedłeś na lekcję?", "exampleTranslation": "Neden derse gelmedin?", "usageNote": "Cevap genellikle \"bo\" (çünkü) ile başlar."},
+    {"code": "a1-jak", "type": "WORD", "partOfSpeech": "ADVERB", "polish": "jak", "turkish": "nasıl", "english": "how", "pronunciation": "yak", "example": "Jak minął ci dzień?", "exampleTranslation": "Günün nasıl geçti?"},
+    {"code": "a1-ile", "type": "WORD", "partOfSpeech": "PRONOUN", "polish": "ile", "turkish": "ne kadar, kaç", "english": "how much, how many", "pronunciation": "ile", "example": "Ile osób przyjdzie na imprezę?", "exampleTranslation": "Partiye kaç kişi gelecek?"},
+    {"code": "a1-ktory", "type": "WORD", "partOfSpeech": "PRONOUN", "polish": "który", "turkish": "hangi, hangisi", "english": "which", "pronunciation": "kturı", "example": "Który autobus jedzie do centrum?", "exampleTranslation": "Hangi otobüs merkeze gidiyor?", "usageNote": "Sıfat gibi çekilir: który, która, które."},
+    {"code": "a1-kto-to-jest", "type": "EXPRESSION", "polish": "Kto to jest?", "turkish": "Bu kim?", "english": "Who is that?", "pronunciation": "kto to yest", "example": "Kto to jest na tym zdjęciu? – Mój dziadek.", "exampleTranslation": "Bu fotoğraftaki kim? – Dedem."},
+    {"code": "a1-co-to-jest", "type": "EXPRESSION", "polish": "Co to jest?", "turkish": "Bu ne?", "english": "What is this?", "pronunciation": "tso to yest", "example": "Co to jest? – To polski deser, sernik.", "exampleTranslation": "Bu ne? – Bir Polonya tatlısı, sernik."},
+    {"code": "a1-dlaczego-nie", "type": "EXPRESSION", "polish": "Dlaczego nie?", "turkish": "Neden olmasın?", "english": "Why not?", "pronunciation": "dlaçego nye", "example": "Pójdziemy jutro na basen? – Dlaczego nie?", "exampleTranslation": "Yarın havuza gidelim mi? – Neden olmasın?"}
+  ]
+}

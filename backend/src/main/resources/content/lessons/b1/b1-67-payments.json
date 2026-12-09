@@ -1,0 +1,21 @@
+{
+  "code": "b1-67-payments",
+  "level": "B1",
+  "sequence": 67,
+  "topic": "SHOPPING",
+  "title": "Ödemeler ve döviz",
+  "items": [
+    {"code": "b1-lokata", "type": "WORD", "partOfSpeech": "NOUN", "polish": "lokata", "turkish": "vadeli mevduat", "english": "term deposit", "example": "Założyłem lokatę na rok.", "exampleTranslation": "Bir yıllık vadeli mevduat hesabı açtım.", "gender": "FEMININE", "plural": "lokaty"},
+    {"code": "b1-kurs-walut", "type": "WORD", "partOfSpeech": "NOUN", "polish": "kurs walut", "turkish": "döviz kuru", "english": "exchange rate", "example": "Kurs walut zmienia się codziennie.", "exampleTranslation": "Döviz kuru her gün değişiyor.", "gender": "MASCULINE_INANIMATE", "plural": "kursy walut"},
+    {"code": "b1-prowizja", "type": "WORD", "partOfSpeech": "NOUN", "polish": "prowizja", "turkish": "komisyon", "english": "commission, fee", "example": "Bank pobiera prowizję za przelew.", "exampleTranslation": "Banka havale için komisyon alıyor.", "gender": "FEMININE", "plural": "prowizje"},
+    {"code": "b1-karta-kredytowa", "type": "WORD", "partOfSpeech": "NOUN", "polish": "karta kredytowa", "turkish": "kredi kartı", "english": "credit card", "example": "Zapłaciłem kartą kredytową.", "exampleTranslation": "Kredi kartıyla ödedim.", "gender": "FEMININE", "plural": "karty kredytowe"},
+    {"code": "b1-debet", "type": "WORD", "partOfSpeech": "NOUN", "polish": "debet", "turkish": "eksi bakiye", "english": "overdraft", "example": "Jestem na debecie do końca miesiąca.", "exampleTranslation": "Ay sonuna kadar hesabım ekside.", "gender": "MASCULINE_INANIMATE", "plural": "debety"},
+    {"code": "b1-wplatomat", "type": "WORD", "partOfSpeech": "NOUN", "polish": "wpłatomat", "turkish": "para yatırma makinesi", "english": "cash deposit machine", "example": "Wpłaciłem gotówkę we wpłatomacie.", "exampleTranslation": "Nakit parayı para yatırma makinesine yatırdım.", "gender": "MASCULINE_INANIMATE", "plural": "wpłatomaty"},
+    {"code": "b1-przelac", "type": "WORD", "partOfSpeech": "VERB", "polish": "przelać", "turkish": "havale etmek; dökmek", "english": "to transfer; to pour", "example": "Przelałem ci pieniądze za bilety.", "exampleTranslation": "Biletlerin parasını sana havale ettim.", "aspect": "PERFECTIVE", "aspectPair": "przelewać", "conjugation": {"tense": "FUTURE", "ja": "przeleję", "ty": "przelejesz", "onOna": "przeleje", "my": "przelejemy", "wy": "przelejecie", "oni": "przeleją", "pastMasculine": "przelał", "pastFeminine": "przelała", "imperative": "przelej"}},
+    {"code": "b1-platnosc-zblizeniowa", "type": "WORD", "partOfSpeech": "NOUN", "polish": "płatność zbliżeniowa", "turkish": "temassız ödeme", "english": "contactless payment", "example": "Płatność zbliżeniowa jest bardzo wygodna.", "exampleTranslation": "Temassız ödeme çok pratik.", "gender": "FEMININE", "plural": "płatności zbliżeniowe"},
+    {"code": "b1-potwierdzenie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "potwierdzenie", "turkish": "onay, teyit; makbuz", "english": "confirmation", "example": "Wyślę ci potwierdzenie przelewu.", "exampleTranslation": "Sana havale dekontunu göndereceğim.", "gender": "NEUTER", "plural": "potwierdzenia"},
+    {"code": "b1-zaplace-blik-iem", "type": "EXPRESSION", "polish": "Zapłacę BLIK-iem.", "turkish": "BLIK ile ödeyeceğim.", "english": "I'll pay with BLIK.", "example": "Nie mam karty, zapłacę BLIK-iem.", "exampleTranslation": "Kartım yok, BLIK ile ödeyeceğim.", "usageNote": "BLIK, Polonya'da çok yaygın bir mobil ödeme sistemidir."},
+    {"code": "b1-place-za-siebie", "type": "EXPRESSION", "polish": "Płacę za siebie.", "turkish": "Kendi hesabımı ödüyorum.", "english": "I'll pay for myself.", "example": "Nie, dziękuję, płacę za siebie.", "exampleTranslation": "Hayır, teşekkürler, kendi hesabımı ödüyorum."},
+    {"code": "b1-rozbic-banknot", "type": "EXPRESSION", "polish": "Rozbić banknot", "turkish": "bozdurmak (banknot)", "english": "to break a banknote", "example": "Czy może pan rozbić dwieście złotych?", "exampleTranslation": "İki yüz zlotiyi bozabilir misiniz?"}
+  ]
+}

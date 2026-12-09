@@ -1,0 +1,21 @@
+{
+  "code": "b1-48-job-application",
+  "level": "B1",
+  "sequence": 48,
+  "topic": "WORK",
+  "title": "İş başvurusu",
+  "items": [
+    {"code": "b1-cv", "type": "WORD", "partOfSpeech": "NOUN", "polish": "CV", "turkish": "özgeçmiş", "english": "CV, résumé", "example": "Wyślij CV na adres firmy.", "exampleTranslation": "Özgeçmişini şirketin adresine gönder.", "usageNote": "Okunuşu \"si-wi\"dır; çekimde değişmez.", "gender": "NEUTER", "plural": "CV"},
+    {"code": "b1-list-motywacyjny", "type": "WORD", "partOfSpeech": "NOUN", "polish": "list motywacyjny", "turkish": "ön yazı", "english": "cover letter", "example": "Do CV dołącz list motywacyjny.", "exampleTranslation": "Özgeçmişe ön yazı ekle.", "gender": "MASCULINE_INANIMATE", "plural": "listy motywacyjne"},
+    {"code": "b1-kwalifikacje", "type": "WORD", "partOfSpeech": "NOUN", "polish": "kwalifikacje", "turkish": "nitelikler", "english": "qualifications", "example": "Ma pan odpowiednie kwalifikacje.", "exampleTranslation": "Uygun niteliklere sahipsiniz.", "gender": "PLURAL_ONLY"},
+    {"code": "b1-aplikowac", "type": "WORD", "partOfSpeech": "VERB", "polish": "aplikować", "turkish": "başvurmak", "english": "to apply", "example": "Aplikowałem na stanowisko kierownika.", "exampleTranslation": "Müdürlük pozisyonuna başvurdum.", "aspect": "IMPERFECTIVE", "aspectPair": "zaaplikować", "conjugation": {"tense": "PRESENT", "ja": "aplikuję", "ty": "aplikujesz", "onOna": "aplikuje", "my": "aplikujemy", "wy": "aplikujecie", "oni": "aplikują", "pastMasculine": "aplikował", "pastFeminine": "aplikowała", "imperative": "aplikuj"}},
+    {"code": "b1-rekrutacja", "type": "WORD", "partOfSpeech": "NOUN", "polish": "rekrutacja", "turkish": "işe alım süreci", "english": "recruitment", "example": "Rekrutacja trwa do końca miesiąca.", "exampleTranslation": "İşe alım süreci ay sonuna kadar sürüyor.", "gender": "FEMININE", "plural": "rekrutacje"},
+    {"code": "b1-ogloszenie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "ogłoszenie", "turkish": "ilan, duyuru", "english": "advertisement, notice", "example": "Znalazłem ogłoszenie o pracy w internecie.", "exampleTranslation": "İnternette bir iş ilanı buldum.", "gender": "NEUTER", "plural": "ogłoszenia"},
+    {"code": "b1-wymagania", "type": "WORD", "partOfSpeech": "NOUN", "polish": "wymagania", "turkish": "gereklilikler", "english": "requirements", "example": "Spełniam wszystkie wymagania.", "exampleTranslation": "Bütün gereklilikleri karşılıyorum.", "gender": "PLURAL_ONLY"},
+    {"code": "b1-kandydat", "type": "WORD", "partOfSpeech": "NOUN", "polish": "kandydat", "turkish": "aday", "english": "candidate", "example": "Na to stanowisko jest pięćdziesięciu kandydatów.", "exampleTranslation": "Bu pozisyon için elli aday var.", "gender": "MASCULINE_PERSONAL", "plural": "kandydaci"},
+    {"code": "b1-stanowisko", "type": "WORD", "partOfSpeech": "NOUN", "polish": "stanowisko", "turkish": "pozisyon, görev", "english": "position, post", "example": "Awansowałam na stanowisko kierowniczki.", "exampleTranslation": "Müdürlük pozisyonuna terfi ettim.", "gender": "NEUTER", "plural": "stanowiska"},
+    {"code": "b1-mocne-strony", "type": "EXPRESSION", "polish": "Mocne strony", "turkish": "güçlü yönler", "english": "strengths", "example": "Jakie są pana mocne strony?", "exampleTranslation": "Güçlü yönleriniz nelerdir?"},
+    {"code": "b1-odezwiemy-sie-do-pana", "type": "EXPRESSION", "polish": "Odezwiemy się do pana.", "turkish": "Size döneceğiz.", "english": "We'll get back to you.", "example": "Dziękujemy za rozmowę, odezwiemy się do pana w ciągu tygodnia.", "exampleTranslation": "Görüşme için teşekkürler, bir hafta içinde size döneceğiz."},
+    {"code": "b1-dlaczego-chce-pan-u-nas-pracowac", "type": "EXPRESSION", "polish": "Dlaczego chce pan u nas pracować?", "turkish": "Neden bizde çalışmak istiyorsunuz?", "english": "Why do you want to work for us?", "example": "Na początek: dlaczego chce pan u nas pracować?", "exampleTranslation": "Başlangıç olarak: neden bizde çalışmak istiyorsunuz?"}
+  ]
+}

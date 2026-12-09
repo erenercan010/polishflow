@@ -1,0 +1,21 @@
+{
+  "code": "b2-40-nutrition-science",
+  "level": "B2",
+  "sequence": 40,
+  "topic": "HEALTH",
+  "title": "Beslenme bilimi",
+  "items": [
+    {"code": "b2-metabolizm", "type": "WORD", "partOfSpeech": "NOUN", "polish": "metabolizm", "turkish": "metabolizma", "english": "metabolism", "example": "Z wiekiem metabolizm zwalnia.", "exampleTranslation": "Yaş ilerledikçe metabolizma yavaşlar.", "gender": "MASCULINE_INANIMATE"},
+    {"code": "b2-blonnik", "type": "WORD", "partOfSpeech": "NOUN", "polish": "błonnik", "turkish": "lif (besin)", "english": "fibre", "example": "Warzywa są bogate w błonnik.", "exampleTranslation": "Sebzeler lif açısından zengindir.", "gender": "MASCULINE_INANIMATE"},
+    {"code": "b2-cholesterol", "type": "WORD", "partOfSpeech": "NOUN", "polish": "cholesterol", "turkish": "kolesterol", "english": "cholesterol", "example": "Mam za wysoki cholesterol.", "exampleTranslation": "Kolesterolüm çok yüksek.", "gender": "MASCULINE_INANIMATE"},
+    {"code": "b2-suplement", "type": "WORD", "partOfSpeech": "NOUN", "polish": "suplement", "turkish": "takviye", "english": "supplement", "example": "Nie wszystkie suplementy są potrzebne.", "exampleTranslation": "Bütün takviyeler gerekli değildir.", "gender": "MASCULINE_INANIMATE", "plural": "suplementy"},
+    {"code": "b2-niedobor", "type": "WORD", "partOfSpeech": "NOUN", "polish": "niedobór", "turkish": "eksiklik", "english": "deficiency", "example": "Badanie wykazało niedobór żelaza.", "exampleTranslation": "Tahlil demir eksikliği gösterdi.", "gender": "MASCULINE_INANIMATE", "plural": "niedobory"},
+    {"code": "b2-odpornosc", "type": "WORD", "partOfSpeech": "NOUN", "polish": "odporność", "turkish": "bağışıklık; dayanıklılık", "english": "immunity; resistance", "example": "Zimą trzeba dbać o odporność.", "exampleTranslation": "Kışın bağışıklığa dikkat etmek gerekir.", "gender": "FEMININE"},
+    {"code": "b2-nawodnienie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "nawodnienie", "turkish": "sıvı alımı, hidrasyon", "english": "hydration", "example": "Odpowiednie nawodnienie jest kluczowe w upały.", "exampleTranslation": "Sıcaklarda yeterli sıvı alımı çok önemlidir.", "gender": "NEUTER"},
+    {"code": "b2-glukoza", "type": "WORD", "partOfSpeech": "NOUN", "polish": "glukoza", "turkish": "glikoz", "english": "glucose", "example": "Lekarz zbadał mi poziom glukozy.", "exampleTranslation": "Doktor glikoz seviyemi ölçtü.", "gender": "FEMININE"},
+    {"code": "b2-pozywny", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "pożywny", "turkish": "besleyici", "english": "nutritious", "example": "Owsianka to pożywne śniadanie.", "exampleTranslation": "Yulaf lapası besleyici bir kahvaltıdır."},
+    {"code": "b2-zdrowe-nawyki-zywieniowe", "type": "EXPRESSION", "polish": "Zdrowe nawyki żywieniowe", "turkish": "sağlıklı beslenme alışkanlıkları", "english": "healthy eating habits", "example": "Zdrowe nawyki żywieniowe kształtują się w dzieciństwie.", "exampleTranslation": "Sağlıklı beslenme alışkanlıkları çocuklukta oluşur."},
+    {"code": "b2-podjadac-miedzy-posilkami", "type": "EXPRESSION", "polish": "Podjadać między posiłkami", "turkish": "öğün aralarında atıştırmak", "english": "to snack between meals", "example": "Staram się nie podjadać między posiłkami.", "exampleTranslation": "Öğün aralarında atıştırmamaya çalışıyorum."},
+    {"code": "b2-efekt-jo-jo", "type": "EXPRESSION", "polish": "Efekt jo-jo", "turkish": "yoyo etkisi", "english": "yo-yo effect", "example": "Po drastycznej diecie pojawił się efekt jo-jo.", "exampleTranslation": "Sert bir diyetten sonra yoyo etkisi ortaya çıktı."}
+  ]
+}

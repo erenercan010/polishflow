@@ -1,0 +1,21 @@
+{
+  "code": "a2-26-nature",
+  "level": "A2",
+  "sequence": 26,
+  "topic": "WEATHER",
+  "title": "Doğa",
+  "items": [
+    {"code": "a2-las", "type": "WORD", "partOfSpeech": "NOUN", "polish": "las", "turkish": "orman", "english": "forest", "example": "W weekend chodzimy do lasu na grzyby.", "exampleTranslation": "Hafta sonu mantar toplamaya ormana gideriz.", "gender": "MASCULINE_INANIMATE", "plural": "lasy"},
+    {"code": "a2-rzeka", "type": "WORD", "partOfSpeech": "NOUN", "polish": "rzeka", "turkish": "nehir", "english": "river", "example": "Wisła to najdłuższa rzeka w Polsce.", "exampleTranslation": "Vistül Polonya'nın en uzun nehridir.", "gender": "FEMININE", "plural": "rzeki"},
+    {"code": "a2-jezioro", "type": "WORD", "partOfSpeech": "NOUN", "polish": "jezioro", "turkish": "göl", "english": "lake", "example": "Latem pływamy w jeziorze.", "exampleTranslation": "Yazın gölde yüzeriz.", "gender": "NEUTER", "plural": "jeziora"},
+    {"code": "a2-drzewo", "type": "WORD", "partOfSpeech": "NOUN", "polish": "drzewo", "turkish": "ağaç", "english": "tree", "example": "Przed domem rośnie stare drzewo.", "exampleTranslation": "Evin önünde yaşlı bir ağaç var.", "gender": "NEUTER", "plural": "drzewa"},
+    {"code": "a2-trawa", "type": "WORD", "partOfSpeech": "NOUN", "polish": "trawa", "turkish": "çimen, ot", "english": "grass", "example": "Nie chodź po trawie!", "exampleTranslation": "Çimlere basma!", "gender": "FEMININE", "plural": "trawy"},
+    {"code": "a2-wies", "type": "WORD", "partOfSpeech": "NOUN", "polish": "wieś", "turkish": "köy; kırsal bölge", "english": "village; countryside", "example": "Dziadkowie mieszkają na wsi.", "exampleTranslation": "Büyükannemle büyükbabam köyde yaşıyor.", "usageNote": "\"na wsi\" köyde, \"na wieś\" köye demektir.", "gender": "FEMININE", "plural": "wsie"},
+    {"code": "a2-pole", "type": "WORD", "partOfSpeech": "NOUN", "polish": "pole", "turkish": "tarla; alan", "english": "field", "example": "Za wsią są pola kukurydzy.", "exampleTranslation": "Köyün arkasında mısır tarlaları var.", "gender": "NEUTER", "plural": "pola"},
+    {"code": "a2-przyroda", "type": "WORD", "partOfSpeech": "NOUN", "polish": "przyroda", "turkish": "doğa", "english": "nature", "example": "Kocham przyrodę i spokój.", "exampleTranslation": "Doğayı ve sessizliği severim.", "gender": "FEMININE"},
+    {"code": "a2-kamien", "type": "WORD", "partOfSpeech": "NOUN", "polish": "kamień", "turkish": "taş", "english": "stone", "example": "Dzieci rzucają kamienie do wody.", "exampleTranslation": "Çocuklar suya taş atıyor.", "gender": "MASCULINE_INANIMATE", "plural": "kamienie"},
+    {"code": "a2-pojedzmy-za-miasto", "type": "EXPRESSION", "polish": "Pojedźmy za miasto.", "turkish": "Şehir dışına çıkalım.", "english": "Let's get out of town.", "example": "Jest piękna pogoda, pojedźmy za miasto.", "exampleTranslation": "Hava çok güzel, şehir dışına çıkalım."},
+    {"code": "a2-ale-piekny-widok", "type": "EXPRESSION", "polish": "Ale piękny widok!", "turkish": "Ne güzel bir manzara!", "english": "What a beautiful view!", "example": "Ale piękny widok na góry!", "exampleTranslation": "Dağların manzarası ne güzel!"},
+    {"code": "a2-nie-smiec-w-lesie", "type": "EXPRESSION", "polish": "Nie śmieć w lesie.", "turkish": "Ormanı kirletme.", "english": "Don't litter in the forest.", "example": "Zabierz butelkę ze sobą, nie śmieć w lesie.", "exampleTranslation": "Şişeyi yanına al, ormanı kirletme."}
+  ]
+}

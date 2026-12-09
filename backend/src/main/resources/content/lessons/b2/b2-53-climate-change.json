@@ -1,0 +1,21 @@
+{
+  "code": "b2-53-climate-change",
+  "level": "B2",
+  "sequence": 53,
+  "topic": "WEATHER",
+  "title": "İklim değişikliği",
+  "items": [
+    {"code": "b2-lodowiec", "type": "WORD", "partOfSpeech": "NOUN", "polish": "lodowiec", "turkish": "buzul", "english": "glacier", "example": "Lodowce topnieją w zastraszającym tempie.", "exampleTranslation": "Buzullar endişe verici bir hızla eriyor.", "gender": "MASCULINE_INANIMATE", "plural": "lodowce"},
+    {"code": "b2-efekt-cieplarniany", "type": "WORD", "partOfSpeech": "NOUN", "polish": "efekt cieplarniany", "turkish": "sera etkisi", "english": "greenhouse effect", "example": "Efekt cieplarniany podnosi temperaturę Ziemi.", "exampleTranslation": "Sera etkisi Dünya'nın sıcaklığını artırıyor.", "gender": "MASCULINE_INANIMATE"},
+    {"code": "b2-gaz-cieplarniany", "type": "WORD", "partOfSpeech": "NOUN", "polish": "gaz cieplarniany", "turkish": "sera gazı", "english": "greenhouse gas", "example": "Rolnictwo też emituje gazy cieplarniane.", "exampleTranslation": "Tarım da sera gazı salıyor.", "gender": "MASCULINE_INANIMATE", "plural": "gazy cieplarniane"},
+    {"code": "b2-bioroznorodnosc", "type": "WORD", "partOfSpeech": "NOUN", "polish": "bioróżnorodność", "turkish": "biyoçeşitlilik", "english": "biodiversity", "example": "Bioróżnorodność gwałtownie maleje.", "exampleTranslation": "Biyoçeşitlilik hızla azalıyor.", "gender": "FEMININE"},
+    {"code": "b2-wylesianie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "wylesianie", "turkish": "ormansızlaşma", "english": "deforestation", "example": "Wylesianie Amazonii to katastrofa.", "exampleTranslation": "Amazon'un ormansızlaşması bir felaket.", "gender": "NEUTER"},
+    {"code": "b2-fala-upalow", "type": "WORD", "partOfSpeech": "NOUN", "polish": "fala upałów", "turkish": "sıcak hava dalgası", "english": "heatwave", "example": "Przez Europę przechodzi fala upałów.", "exampleTranslation": "Avrupa'dan bir sıcak hava dalgası geçiyor.", "gender": "FEMININE", "plural": "fale upałów"},
+    {"code": "b2-gatunek", "type": "WORD", "partOfSpeech": "NOUN", "polish": "gatunek", "turkish": "tür; cins", "english": "species; genre", "example": "Wiele gatunków jest zagrożonych wyginięciem.", "exampleTranslation": "Birçok tür yok olma tehlikesiyle karşı karşıya.", "gender": "MASCULINE_INANIMATE", "plural": "gatunki"},
+    {"code": "b2-poziom-morza", "type": "WORD", "partOfSpeech": "NOUN", "polish": "poziom morza", "turkish": "deniz seviyesi", "english": "sea level", "example": "Poziom morza podnosi się każdego roku.", "exampleTranslation": "Deniz seviyesi her yıl yükseliyor.", "gender": "MASCULINE_INANIMATE"},
+    {"code": "b2-ekstremalne-zjawiska-pogodowe", "type": "WORD", "partOfSpeech": "NOUN", "polish": "ekstremalne zjawiska pogodowe", "turkish": "aşırı hava olayları", "english": "extreme weather events", "example": "Ekstremalne zjawiska pogodowe są coraz częstsze.", "exampleTranslation": "Aşırı hava olayları giderek sıklaşıyor.", "gender": "PLURAL_ONLY"},
+    {"code": "b2-zagrozony-wyginieciem", "type": "EXPRESSION", "polish": "Zagrożony wyginięciem", "turkish": "nesli tükenmekte olan", "english": "endangered", "example": "Żubr był kiedyś gatunkiem zagrożonym wyginięciem.", "exampleTranslation": "Avrupa bizonu bir zamanlar nesli tükenmekte olan bir türdü."},
+    {"code": "b2-punkt-bez-powrotu", "type": "EXPRESSION", "polish": "Punkt bez powrotu", "turkish": "dönüşü olmayan nokta", "english": "point of no return", "example": "Naukowcy ostrzegają, że zbliżamy się do punktu bez powrotu.", "exampleTranslation": "Bilim insanları dönüşü olmayan bir noktaya yaklaştığımızı söylüyor."},
+    {"code": "b2-dzialac-lokalnie-myslec-globalnie", "type": "EXPRESSION", "polish": "Działać lokalnie, myśleć globalnie", "turkish": "yerel davran, küresel düşün", "english": "think globally, act locally", "example": "Ekolodzy powtarzają: działaj lokalnie, myśl globalnie.", "exampleTranslation": "Çevreciler tekrarlıyor: yerel davran, küresel düşün."}
+  ]
+}

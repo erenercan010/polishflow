@@ -1,0 +1,21 @@
+{
+  "code": "b1-44-formalities",
+  "level": "B1",
+  "sequence": 44,
+  "topic": "OFFICIAL_MATTERS",
+  "title": "Resmî işlemler",
+  "items": [
+    {"code": "b1-urzad-skarbowy", "type": "WORD", "partOfSpeech": "NOUN", "polish": "urząd skarbowy", "turkish": "vergi dairesi", "english": "tax office", "example": "Zeznanie podatkowe złożyłem w urzędzie skarbowym.", "exampleTranslation": "Vergi beyannamemi vergi dairesine verdim.", "gender": "MASCULINE_INANIMATE", "plural": "urzędy skarbowe"},
+    {"code": "b1-zaswiadczenie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "zaświadczenie", "turkish": "belge, resmî yazı", "english": "certificate", "example": "Potrzebuję zaświadczenia o zatrudnieniu.", "exampleTranslation": "Çalıştığıma dair bir belgeye ihtiyacım var.", "gender": "NEUTER", "plural": "zaświadczenia"},
+    {"code": "b1-termin-waznosci", "type": "WORD", "partOfSpeech": "NOUN", "polish": "termin ważności", "turkish": "geçerlilik süresi; son kullanma tarihi", "english": "expiry date", "example": "Sprawdź termin ważności paszportu.", "exampleTranslation": "Pasaportunun geçerlilik süresini kontrol et.", "gender": "MASCULINE_INANIMATE", "plural": "terminy ważności"},
+    {"code": "b1-przedluzyc", "type": "WORD", "partOfSpeech": "VERB", "polish": "przedłużyć", "turkish": "uzatmak", "english": "to extend", "example": "Muszę przedłużyć wizę.", "exampleTranslation": "Vizemi uzatmam lazım.", "aspect": "PERFECTIVE", "aspectPair": "przedłużać", "conjugation": {"tense": "FUTURE", "ja": "przedłużę", "ty": "przedłużysz", "onOna": "przedłuży", "my": "przedłużymy", "wy": "przedłużycie", "oni": "przedłużą", "pastMasculine": "przedłużył", "pastFeminine": "przedłużyła", "imperative": "przedłuż"}},
+    {"code": "b1-obywatelstwo", "type": "WORD", "partOfSpeech": "NOUN", "polish": "obywatelstwo", "turkish": "vatandaşlık", "english": "citizenship", "example": "Po dziesięciu latach dostał polskie obywatelstwo.", "exampleTranslation": "On yıl sonra Polonya vatandaşlığı aldı.", "gender": "NEUTER", "plural": "obywatelstwa"},
+    {"code": "b1-wydzial", "type": "WORD", "partOfSpeech": "NOUN", "polish": "wydział", "turkish": "şube, birim; fakülte", "english": "department; faculty", "example": "Proszę iść do wydziału komunikacji.", "exampleTranslation": "Lütfen trafik tescil birimine gidin.", "gender": "MASCULINE_INANIMATE", "plural": "wydziały"},
+    {"code": "b1-pieczatka", "type": "WORD", "partOfSpeech": "NOUN", "polish": "pieczątka", "turkish": "mühür, kaşe", "english": "stamp", "example": "Brakuje pieczątki na dokumencie.", "exampleTranslation": "Belgede mühür eksik.", "gender": "FEMININE", "plural": "pieczątki"},
+    {"code": "b1-oplata-skarbowa", "type": "WORD", "partOfSpeech": "NOUN", "polish": "opłata skarbowa", "turkish": "harç", "english": "stamp duty, official fee", "example": "Opłata skarbowa wynosi siedemnaście złotych.", "exampleTranslation": "Harç on yedi zloti.", "gender": "FEMININE", "plural": "opłaty skarbowe"},
+    {"code": "b1-pelnomocnictwo", "type": "WORD", "partOfSpeech": "NOUN", "polish": "pełnomocnictwo", "turkish": "vekâletname", "english": "power of attorney", "example": "Brat odebrał dokumenty na podstawie pełnomocnictwa.", "exampleTranslation": "Kardeşim belgeleri vekâletnameyle aldı.", "gender": "NEUTER", "plural": "pełnomocnictwa"},
+    {"code": "b1-prosze-pobrac-numerek", "type": "EXPRESSION", "polish": "Proszę pobrać numerek.", "turkish": "Lütfen sıra numarası alın.", "english": "Please take a number.", "example": "Proszę pobrać numerek z automatu przy wejściu.", "exampleTranslation": "Lütfen girişteki makineden sıra numarası alın."},
+    {"code": "b1-sprawa-jest-w-toku", "type": "EXPRESSION", "polish": "Sprawa jest w toku.", "turkish": "İşlem devam ediyor.", "english": "The case is being processed.", "example": "Pana sprawa jest w toku, proszę czekać na list.", "exampleTranslation": "İşleminiz devam ediyor, lütfen mektubu bekleyin."},
+    {"code": "b1-umowic-sie-na-wizyte-w-urzedzie", "type": "EXPRESSION", "polish": "Umówić się na wizytę w urzędzie", "turkish": "dairede randevu almak", "english": "to book an appointment at the office", "example": "Przez internet można umówić się na wizytę w urzędzie.", "exampleTranslation": "İnternetten dairede randevu alınabilir."}
+  ]
+}

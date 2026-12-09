@@ -1,0 +1,21 @@
+{
+  "code": "b2-69-outdoor-sports",
+  "level": "B2",
+  "sequence": 69,
+  "topic": "HOBBIES",
+  "title": "Doğa sporları",
+  "items": [
+    {"code": "b2-wspinaczka", "type": "WORD", "partOfSpeech": "NOUN", "polish": "wspinaczka", "turkish": "tırmanış", "english": "climbing", "example": "Wspinaczka górska wymaga doświadczenia.", "exampleTranslation": "Dağ tırmanışı deneyim gerektirir.", "gender": "FEMININE", "plural": "wspinaczki"},
+    {"code": "b2-zeglarstwo", "type": "WORD", "partOfSpeech": "NOUN", "polish": "żeglarstwo", "turkish": "yelkencilik", "english": "sailing", "example": "Na Mazurach uprawiamy żeglarstwo.", "exampleTranslation": "Mazurlar'da yelken yapıyoruz.", "gender": "NEUTER"},
+    {"code": "b2-kajak", "type": "WORD", "partOfSpeech": "NOUN", "polish": "kajak", "turkish": "kano", "english": "kayak", "example": "Popłynęliśmy kajakiem w dół rzeki.", "exampleTranslation": "Nehirde kanoyla aşağı indik.", "gender": "MASCULINE_INANIMATE", "plural": "kajaki"},
+    {"code": "b2-splyw", "type": "WORD", "partOfSpeech": "NOUN", "polish": "spływ", "turkish": "(kano ile) nehir turu", "english": "river trip", "example": "Spływ trwał trzy dni.", "exampleTranslation": "Nehir turu üç gün sürdü.", "gender": "MASCULINE_INANIMATE", "plural": "spływy"},
+    {"code": "b2-nurkowanie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "nurkowanie", "turkish": "dalış", "english": "diving", "example": "Nurkowanie w Morzu Czerwonym to niezapomniane przeżycie.", "exampleTranslation": "Kızıldeniz'de dalış unutulmaz bir deneyim.", "gender": "NEUTER"},
+    {"code": "b2-sprzet", "type": "WORD", "partOfSpeech": "NOUN", "polish": "sprzęt", "turkish": "ekipman", "english": "equipment", "example": "Sprzęt do wspinaczki jest drogi.", "exampleTranslation": "Tırmanış ekipmanı pahalı.", "gender": "MASCULINE_INANIMATE", "plural": "sprzęty"},
+    {"code": "b2-asekuracja", "type": "WORD", "partOfSpeech": "NOUN", "polish": "asekuracja", "turkish": "emniyet (tırmanışta)", "english": "belaying, safety line", "example": "Bez asekuracji nie wchodź na ściankę.", "exampleTranslation": "Emniyet olmadan tırmanma duvarına çıkma.", "gender": "FEMININE"},
+    {"code": "b2-scianka-wspinaczkowa", "type": "WORD", "partOfSpeech": "NOUN", "polish": "ścianka wspinaczkowa", "turkish": "tırmanma duvarı", "english": "climbing wall", "example": "Zimą trenujemy na ściance wspinaczkowej.", "exampleTranslation": "Kışın tırmanma duvarında antrenman yapıyoruz.", "gender": "FEMININE", "plural": "ścianki wspinaczkowe"},
+    {"code": "b2-adrenalina", "type": "WORD", "partOfSpeech": "NOUN", "polish": "adrenalina", "turkish": "adrenalin", "english": "adrenaline", "example": "Uwielbiam sporty pełne adrenaliny.", "exampleTranslation": "Adrenalin dolu sporlara bayılırım.", "gender": "FEMININE"},
+    {"code": "b2-sporty-ekstremalne", "type": "EXPRESSION", "polish": "Sporty ekstremalne", "turkish": "ekstrem sporlar", "english": "extreme sports", "example": "Sporty ekstremalne są coraz popularniejsze.", "exampleTranslation": "Ekstrem sporlar giderek popülerleşiyor."},
+    {"code": "b2-isc-na-calosc", "type": "EXPRESSION", "polish": "Iść na całość", "turkish": "sonuna kadar gitmek", "english": "to go all out", "example": "Skoro już skaczemy, to idziemy na całość!", "exampleTranslation": "Madem atlıyoruz, sonuna kadar gidiyoruz!"},
+    {"code": "b2-zdobyc-szczyt", "type": "EXPRESSION", "polish": "Zdobyć szczyt", "turkish": "zirveye çıkmak", "english": "to reach the summit", "example": "Po ośmiu godzinach zdobyliśmy szczyt.", "exampleTranslation": "Sekiz saat sonra zirveye ulaştık."}
+  ]
+}

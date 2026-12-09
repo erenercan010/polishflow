@@ -1,0 +1,22 @@
+{
+  "code": "b1-72-chronic-illness",
+  "level": "B1",
+  "sequence": 72,
+  "topic": "HEALTH",
+  "title": "Kronik hastalıklar ve önleme",
+  "items": [
+    {"code": "b1-cukrzyca", "type": "WORD", "partOfSpeech": "NOUN", "polish": "cukrzyca", "turkish": "şeker hastalığı", "english": "diabetes", "example": "Dziadek choruje na cukrzycę.", "exampleTranslation": "Dedem şeker hastası.", "gender": "FEMININE"},
+    {"code": "b1-nadcisnienie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "nadciśnienie", "turkish": "yüksek tansiyon", "english": "high blood pressure", "example": "Mam nadciśnienie i biorę leki.", "exampleTranslation": "Yüksek tansiyonum var ve ilaç kullanıyorum.", "gender": "NEUTER"},
+    {"code": "b1-otylosc", "type": "WORD", "partOfSpeech": "NOUN", "polish": "otyłość", "turkish": "obezite", "english": "obesity", "example": "Otyłość to problem wielu dzieci.", "exampleTranslation": "Obezite birçok çocuğun sorunu.", "gender": "FEMININE"},
+    {"code": "b1-zawal", "type": "WORD", "partOfSpeech": "NOUN", "polish": "zawał", "turkish": "kalp krizi", "english": "heart attack", "example": "Wujek przeszedł zawał serca.", "exampleTranslation": "Amcam kalp krizi geçirdi.", "gender": "MASCULINE_INANIMATE", "plural": "zawały"},
+    {"code": "b1-udar", "type": "WORD", "partOfSpeech": "NOUN", "polish": "udar", "turkish": "inme", "english": "stroke", "example": "Po udarze babcia ma problemy z mówieniem.", "exampleTranslation": "İnmeden sonra büyükannemin konuşma sorunları var.", "gender": "MASCULINE_INANIMATE", "plural": "udary"},
+    {"code": "b1-profilaktyka", "type": "WORD", "partOfSpeech": "NOUN", "polish": "profilaktyka", "turkish": "koruyucu sağlık, önleme", "english": "prevention", "example": "Profilaktyka jest lepsza niż leczenie.", "exampleTranslation": "Önlemek tedavi etmekten iyidir.", "gender": "FEMININE"},
+    {"code": "b1-szczepienie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "szczepienie", "turkish": "aşı(lama)", "english": "vaccination", "example": "Szczepienie przeciw grypie jest zalecane.", "exampleTranslation": "Grip aşısı önerilir.", "gender": "NEUTER", "plural": "szczepienia"},
+    {"code": "b1-nowotwor", "type": "WORD", "partOfSpeech": "NOUN", "polish": "nowotwór", "turkish": "tümör, kanser", "english": "cancer, tumour", "example": "Wczesne wykrycie nowotworu ratuje życie.", "exampleTranslation": "Kanserin erken teşhisi hayat kurtarır.", "gender": "MASCULINE_INANIMATE", "plural": "nowotwory"},
+    {"code": "b1-cisnienie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "ciśnienie", "turkish": "basınç; tansiyon", "english": "pressure; blood pressure", "example": "Pielęgniarka zmierzyła mi ciśnienie.", "exampleTranslation": "Hemşire tansiyonumu ölçtü.", "gender": "NEUTER", "plural": "ciśnienia"},
+    {"code": "b1-badac-sie-regularnie", "type": "EXPRESSION", "polish": "Badać się regularnie", "turkish": "düzenli check-up yaptırmak", "english": "to have regular check-ups", "example": "Po czterdziestce trzeba badać się regularnie.", "exampleTranslation": "Kırktan sonra düzenli check-up yaptırmak gerekir."},
+    {"code": "b1-choroba-przewlekla", "type": "EXPRESSION", "polish": "Choroba przewlekła", "turkish": "kronik hastalık", "english": "chronic illness", "example": "Astma to choroba przewlekła.", "exampleTranslation": "Astım kronik bir hastalıktır."},
+    {"code": "b1-lepiej-zapobiegac-niz-leczyc", "type": "EXPRESSION", "polish": "Lepiej zapobiegać, niż leczyć.", "turkish": "Önlemek tedavi etmekten iyidir.", "english": "Prevention is better than cure.", "example": "Zaszczep się, lepiej zapobiegać, niż leczyć.", "exampleTranslation": "Aşı ol, önlemek tedavi etmekten iyidir."},
+    {"code": "b1-byc-na-diecie-cukrzycowej", "type": "EXPRESSION", "polish": "Być na diecie cukrzycowej", "turkish": "şeker hastası diyetinde olmak", "english": "to be on a diabetic diet", "example": "Mama jest na diecie cukrzycowej.", "exampleTranslation": "Annem şeker hastası diyetinde."}
+  ]
+}

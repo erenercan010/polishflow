@@ -1,0 +1,21 @@
+{
+  "code": "a1-16-furniture",
+  "level": "A1",
+  "sequence": 16,
+  "topic": "HOME",
+  "title": "Evdeki eşyalar",
+  "items": [
+    {"code": "a1-stol", "type": "WORD", "partOfSpeech": "NOUN", "polish": "stół", "turkish": "masa", "english": "table", "pronunciation": "stuw", "example": "Obiad już stoi na stole.", "exampleTranslation": "Yemek masada hazır.", "usageNote": "Kafe veya restorandaki küçük masa \"stolik\"tir.", "gender": "MASCULINE_INANIMATE", "plural": "stoły"},
+    {"code": "a1-krzeslo", "type": "WORD", "partOfSpeech": "NOUN", "polish": "krzesło", "turkish": "sandalye", "english": "chair", "pronunciation": "kşeswo", "example": "Brakuje nam jednego krzesła.", "exampleTranslation": "Bir sandalyemiz eksik.", "gender": "NEUTER", "plural": "krzesła"},
+    {"code": "a1-lozko", "type": "WORD", "partOfSpeech": "NOUN", "polish": "łóżko", "turkish": "yatak", "english": "bed", "pronunciation": "wuşko", "example": "Idę do łóżka, jestem zmęczony.", "exampleTranslation": "Yatmaya gidiyorum, yorgunum.", "gender": "NEUTER", "plural": "łóżka"},
+    {"code": "a1-szafa", "type": "WORD", "partOfSpeech": "NOUN", "polish": "szafa", "turkish": "dolap, gardırop", "english": "wardrobe", "pronunciation": "şafa", "example": "Ubrania są w szafie.", "exampleTranslation": "Giysiler dolapta.", "gender": "FEMININE", "plural": "szafy"},
+    {"code": "a1-lodowka", "type": "WORD", "partOfSpeech": "NOUN", "polish": "lodówka", "turkish": "buzdolabı", "english": "fridge", "pronunciation": "lodufka", "example": "Lodówka jest pusta, musimy zrobić zakupy.", "exampleTranslation": "Buzdolabı boş, alışveriş yapmamız lazım.", "gender": "FEMININE", "plural": "lodówki"},
+    {"code": "a1-lampa", "type": "WORD", "partOfSpeech": "NOUN", "polish": "lampa", "turkish": "lamba", "english": "lamp", "pronunciation": "lampa", "example": "Ta lampa daje za mało światła.", "exampleTranslation": "Bu lamba çok az ışık veriyor.", "gender": "FEMININE", "plural": "lampy"},
+    {"code": "a1-klucz", "type": "WORD", "partOfSpeech": "NOUN", "polish": "klucz", "turkish": "anahtar", "english": "key", "pronunciation": "kluç", "example": "Nie mogę znaleźć kluczy.", "exampleTranslation": "Anahtarları bulamıyorum.", "gender": "MASCULINE_INANIMATE", "plural": "klucze"},
+    {"code": "a1-kanapa", "type": "WORD", "partOfSpeech": "NOUN", "polish": "kanapa", "turkish": "kanepe", "english": "sofa", "pronunciation": "kanapa", "example": "Tata śpi na kanapie przed telewizorem.", "exampleTranslation": "Babam televizyonun önünde kanepede uyuyor.", "gender": "FEMININE", "plural": "kanapy"},
+    {"code": "a1-telewizor", "type": "WORD", "partOfSpeech": "NOUN", "polish": "telewizor", "turkish": "televizyon (cihaz)", "english": "TV set", "pronunciation": "televizor", "example": "Telewizor stoi w salonie.", "exampleTranslation": "Televizyon salonda duruyor.", "usageNote": "Yayın olarak televizyon \"telewizja\"dır: oglądać telewizję.", "gender": "MASCULINE_INANIMATE", "plural": "telewizory"},
+    {"code": "a1-gdzie-sa-klucze", "type": "EXPRESSION", "polish": "Gdzie są klucze?", "turkish": "Anahtarlar nerede?", "english": "Where are the keys?", "pronunciation": "gce son kluçe", "example": "Gdzie są klucze? – Na stole w kuchni.", "exampleTranslation": "Anahtarlar nerede? – Mutfaktaki masanın üstünde."},
+    {"code": "a1-wlacz-swiatlo", "type": "EXPRESSION", "polish": "Włącz światło.", "turkish": "Işığı aç.", "english": "Turn on the light.", "pronunciation": "vwonç şfyatwo", "example": "Włącz światło, nic nie widzę.", "exampleTranslation": "Işığı aç, hiçbir şey görmüyorum.", "usageNote": "Kapatmak için: \"Wyłącz światło.\""},
+    {"code": "a1-musze-posprzatac-mieszkanie", "type": "EXPRESSION", "polish": "Muszę posprzątać mieszkanie.", "turkish": "Evi temizlemem lazım.", "english": "I have to clean the flat.", "pronunciation": "muşe pospşontaç myeşkanye", "example": "W sobotę muszę posprzątać mieszkanie.", "exampleTranslation": "Cumartesi evi temizlemem lazım."}
+  ]
+}

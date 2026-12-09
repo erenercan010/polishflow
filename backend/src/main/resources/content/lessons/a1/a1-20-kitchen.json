@@ -1,0 +1,21 @@
+{
+  "code": "a1-20-kitchen",
+  "level": "A1",
+  "sequence": 20,
+  "topic": "FOOD",
+  "title": "Mutfakta",
+  "items": [
+    {"code": "a1-gotowac", "type": "WORD", "partOfSpeech": "VERB", "polish": "gotować", "turkish": "yemek pişirmek; kaynatmak", "english": "to cook; to boil", "pronunciation": "gotovaç", "example": "Dziś gotuję zupę pomidorową.", "exampleTranslation": "Bugün domates çorbası pişiriyorum.", "aspect": "IMPERFECTIVE", "aspectPair": "ugotować", "conjugation": {"tense": "PRESENT", "ja": "gotuję", "ty": "gotujesz", "onOna": "gotuje", "my": "gotujemy", "wy": "gotujecie", "oni": "gotują", "pastMasculine": "gotował", "pastFeminine": "gotowała", "imperative": "gotuj"}},
+    {"code": "a1-zupa", "type": "WORD", "partOfSpeech": "NOUN", "polish": "zupa", "turkish": "çorba", "english": "soup", "pronunciation": "zupa", "example": "Ta zupa jest za słona.", "exampleTranslation": "Bu çorba fazla tuzlu.", "gender": "FEMININE", "plural": "zupy"},
+    {"code": "a1-mieso", "type": "WORD", "partOfSpeech": "NOUN", "polish": "mięso", "turkish": "et", "english": "meat", "pronunciation": "myenso", "example": "Mięso jest jeszcze surowe.", "exampleTranslation": "Et henüz çiğ.", "gender": "NEUTER", "plural": "mięsa"},
+    {"code": "a1-kurczak", "type": "WORD", "partOfSpeech": "NOUN", "polish": "kurczak", "turkish": "tavuk (yemeklik)", "english": "chicken", "pronunciation": "kurçak", "example": "Na obiad jest kurczak z ryżem.", "exampleTranslation": "Yemekte pilavlı tavuk var.", "gender": "MASCULINE_ANIMATE", "plural": "kurczaki"},
+    {"code": "a1-ryba", "type": "WORD", "partOfSpeech": "NOUN", "polish": "ryba", "turkish": "balık", "english": "fish", "pronunciation": "rıba", "example": "W piątek często jemy rybę.", "exampleTranslation": "Cuma günleri sık sık balık yeriz.", "gender": "FEMININE", "plural": "ryby"},
+    {"code": "a1-ryz", "type": "WORD", "partOfSpeech": "NOUN", "polish": "ryż", "turkish": "pirinç; pilav", "english": "rice", "pronunciation": "rış", "example": "Ryż gotuje się dwadzieścia minut.", "exampleTranslation": "Pirinç yirmi dakikada pişer.", "gender": "MASCULINE_INANIMATE"},
+    {"code": "a1-makaron", "type": "WORD", "partOfSpeech": "NOUN", "polish": "makaron", "turkish": "makarna", "english": "pasta", "pronunciation": "makaron", "example": "Dzieci uwielbiają makaron z sosem.", "exampleTranslation": "Çocuklar soslu makarnaya bayılır.", "gender": "MASCULINE_INANIMATE", "plural": "makarony"},
+    {"code": "a1-noz", "type": "WORD", "partOfSpeech": "NOUN", "polish": "nóż", "turkish": "bıçak", "english": "knife", "pronunciation": "nuş", "example": "Uważaj, ten nóż jest bardzo ostry.", "exampleTranslation": "Dikkat et, bu bıçak çok keskin.", "gender": "MASCULINE_INANIMATE", "plural": "noże"},
+    {"code": "a1-talerz", "type": "WORD", "partOfSpeech": "NOUN", "polish": "talerz", "turkish": "tabak", "english": "plate", "pronunciation": "taleş", "example": "Postaw talerze na stole.", "exampleTranslation": "Tabakları masaya koy.", "gender": "MASCULINE_INANIMATE", "plural": "talerze"},
+    {"code": "a1-co-dzis-na-obiad", "type": "EXPRESSION", "polish": "Co dziś na obiad?", "turkish": "Bugün yemekte ne var?", "english": "What's for dinner today?", "pronunciation": "tso ciş na obyat", "example": "Co dziś na obiad? – Rosół i pierogi.", "exampleTranslation": "Bugün yemekte ne var? – Et suyu çorbası ve pierogi (Leh mantısı)."},
+    {"code": "a1-umiesz-gotowac", "type": "EXPRESSION", "polish": "Umiesz gotować?", "turkish": "Yemek yapmayı bilir misin?", "english": "Can you cook?", "pronunciation": "umyeş gotovaç", "example": "Umiesz gotować? – Tylko jajecznicę.", "exampleTranslation": "Yemek yapmayı bilir misin? – Sadece çırpılmış yumurta."},
+    {"code": "a1-pieknie-pachnie", "type": "EXPRESSION", "polish": "Pięknie pachnie!", "turkish": "Çok güzel kokuyor!", "english": "It smells lovely!", "pronunciation": "pyenknye pahnye", "example": "Co gotujesz? Pięknie pachnie!", "exampleTranslation": "Ne pişiriyorsun? Çok güzel kokuyor!"}
+  ]
+}

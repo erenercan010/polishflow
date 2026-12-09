@@ -1,0 +1,22 @@
+{
+  "code": "a1-23-colours",
+  "level": "A1",
+  "sequence": 23,
+  "topic": "CLOTHES",
+  "title": "Renkler",
+  "items": [
+    {"code": "a1-kolor", "type": "WORD", "partOfSpeech": "NOUN", "polish": "kolor", "turkish": "renk", "english": "colour", "pronunciation": "kolor", "example": "Jaki jest twój ulubiony kolor?", "exampleTranslation": "En sevdiğin renk ne?", "gender": "MASCULINE_INANIMATE", "plural": "kolory"},
+    {"code": "a1-bialy", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "biały", "turkish": "beyaz", "english": "white", "pronunciation": "byawı", "example": "Mamy biały samochód.", "exampleTranslation": "Beyaz bir arabamız var."},
+    {"code": "a1-czarny", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "czarny", "turkish": "siyah", "english": "black", "pronunciation": "çarnı", "example": "Piję czarną kawę bez cukru.", "exampleTranslation": "Şekersiz sade kahve içerim.", "usageNote": "\"czarna kawa\" sütsüz (sade) kahve demektir."},
+    {"code": "a1-czerwony", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "czerwony", "turkish": "kırmızı", "english": "red", "pronunciation": "çervonı", "example": "Kupiłam czerwoną sukienkę.", "exampleTranslation": "Kırmızı bir elbise aldım."},
+    {"code": "a1-niebieski", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "niebieski", "turkish": "mavi", "english": "blue", "pronunciation": "nyebyeski", "example": "Niebo jest dziś niebieskie.", "exampleTranslation": "Bugün gökyüzü masmavi.", "usageNote": "Lacivert \"granatowy\", açık mavi \"błękitny\"dir."},
+    {"code": "a1-zielony", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "zielony", "turkish": "yeşil", "english": "green", "pronunciation": "jelonı", "example": "To jabłko jest jeszcze zielone.", "exampleTranslation": "Bu elma henüz yeşil."},
+    {"code": "a1-zolty", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "żółty", "turkish": "sarı", "english": "yellow", "pronunciation": "juwtı", "example": "Jesienią liście są żółte i czerwone.", "exampleTranslation": "Sonbaharda yapraklar sarı ve kırmızı olur."},
+    {"code": "a1-szary", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "szary", "turkish": "gri", "english": "grey", "pronunciation": "şarı", "example": "Mam szary płaszcz.", "exampleTranslation": "Gri bir paltom var."},
+    {"code": "a1-brazowy", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "brązowy", "turkish": "kahverengi", "english": "brown", "pronunciation": "bronzovı", "example": "Ona ma piękne brązowe oczy.", "exampleTranslation": "Onun güzel kahverengi gözleri var."},
+    {"code": "a1-jasny", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "jasny", "turkish": "açık (renk); aydınlık", "english": "light; bright", "pronunciation": "yasnı", "example": "Wolę jasne kolory.", "exampleTranslation": "Açık renkleri tercih ederim.", "usageNote": "Zıt anlamlısı \"ciemny\" (koyu; karanlık)."},
+    {"code": "a1-jaki-to-kolor", "type": "EXPRESSION", "polish": "Jaki to kolor?", "turkish": "Bu ne renk?", "english": "What colour is it?", "pronunciation": "yaki to kolor", "example": "Jaki to kolor? Zielony czy niebieski?", "exampleTranslation": "Bu ne renk? Yeşil mi mavi mi?"},
+    {"code": "a1-czy-jest-w-innym-kolorze", "type": "EXPRESSION", "polish": "Czy jest w innym kolorze?", "turkish": "Başka renkte var mı?", "english": "Is it available in another colour?", "pronunciation": "çı yest f innım koloje", "example": "Ładna kurtka. Czy jest w innym kolorze?", "exampleTranslation": "Güzel mont. Başka renkte var mı?"},
+    {"code": "a1-do-twarzy-ci-w-niebieskim", "type": "EXPRESSION", "polish": "Do twarzy ci w niebieskim.", "turkish": "Mavi sana yakışıyor.", "english": "Blue suits you.", "pronunciation": "do tfajı çi f nyebyeskim", "example": "Do twarzy ci w niebieskim, powinnaś go częściej nosić.", "exampleTranslation": "Mavi sana yakışıyor, daha sık giymelisin."}
+  ]
+}

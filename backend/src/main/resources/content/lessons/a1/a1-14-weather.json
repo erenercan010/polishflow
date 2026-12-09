@@ -1,0 +1,22 @@
+{
+  "code": "a1-14-weather",
+  "level": "A1",
+  "sequence": 14,
+  "topic": "WEATHER",
+  "title": "Hava durumu",
+  "items": [
+    {"code": "a1-pogoda", "type": "WORD", "partOfSpeech": "NOUN", "polish": "pogoda", "turkish": "hava (durumu)", "english": "weather", "pronunciation": "pogoda", "example": "Pogoda jest dziś bardzo zmienna.", "exampleTranslation": "Bugün hava çok değişken.", "gender": "FEMININE", "plural": "pogody"},
+    {"code": "a1-deszcz", "type": "WORD", "partOfSpeech": "NOUN", "polish": "deszcz", "turkish": "yağmur", "english": "rain", "pronunciation": "deşç", "example": "Deszcz pada od samego rana.", "exampleTranslation": "Sabahtan beri yağmur yağıyor.", "gender": "MASCULINE_INANIMATE", "plural": "deszcze"},
+    {"code": "a1-snieg", "type": "WORD", "partOfSpeech": "NOUN", "polish": "śnieg", "turkish": "kar", "english": "snow", "pronunciation": "şnyek", "example": "Dzieci bawią się na śniegu.", "exampleTranslation": "Çocuklar karda oynuyor.", "gender": "MASCULINE_INANIMATE", "plural": "śniegi"},
+    {"code": "a1-slonce", "type": "WORD", "partOfSpeech": "NOUN", "polish": "słońce", "turkish": "güneş", "english": "sun", "pronunciation": "swontse", "example": "Słońce świeci cały dzień.", "exampleTranslation": "Güneş bütün gün parlıyor.", "gender": "NEUTER", "plural": "słońca"},
+    {"code": "a1-wiatr", "type": "WORD", "partOfSpeech": "NOUN", "polish": "wiatr", "turkish": "rüzgâr", "english": "wind", "pronunciation": "vyatr", "example": "Dziś wieje bardzo silny wiatr.", "exampleTranslation": "Bugün çok sert bir rüzgâr esiyor.", "gender": "MASCULINE_INANIMATE", "plural": "wiatry"},
+    {"code": "a1-cieply", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "ciepły", "turkish": "ılık, sıcak", "english": "warm", "pronunciation": "çepwı", "example": "Mam ciepły sweter na zimę.", "exampleTranslation": "Kış için sıcak tutan bir kazağım var.", "usageNote": "Hava için zarf biçimi kullanılır: Jest ciepło (hava ılık)."},
+    {"code": "a1-zimny", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "zimny", "turkish": "soğuk", "english": "cold", "pronunciation": "jimnı", "example": "Wieje zimny wiatr z północy.", "exampleTranslation": "Kuzeyden soğuk bir rüzgâr esiyor.", "usageNote": "Hava için: Jest zimno (hava soğuk). Kişi için: Zimno mi (üşüyorum)."},
+    {"code": "a1-goracy", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "gorący", "turkish": "sıcak (çok)", "english": "hot", "pronunciation": "gorontsı", "example": "To był gorący dzień, ponad trzydzieści stopni.", "exampleTranslation": "Otuz dereceyi aşan sıcak bir gündü.", "usageNote": "Hava için: Jest gorąco (hava sıcak)."},
+    {"code": "a1-padac", "type": "WORD", "partOfSpeech": "VERB", "polish": "padać", "turkish": "yağmak; düşmek", "english": "to fall; to rain, to snow", "pronunciation": "padaç", "example": "W listopadzie często pada.", "exampleTranslation": "Kasımda sık sık yağmur yağar.", "usageNote": "Hava için üçüncü tekil şahıs kullanılır: pada deszcz (yağmur yağıyor), pada śnieg (kar yağıyor).", "aspect": "IMPERFECTIVE", "aspectPair": "upaść; spaść (yağmur, kar)", "conjugation": {"tense": "PRESENT", "ja": "padam", "ty": "padasz", "onOna": "pada", "my": "padamy", "wy": "padacie", "oni": "padają", "pastMasculine": "padał", "pastFeminine": "padała", "imperative": "padaj"}},
+    {"code": "a1-jaka-jest-dzisiaj-pogoda", "type": "EXPRESSION", "polish": "Jaka jest dzisiaj pogoda?", "turkish": "Bugün hava nasıl?", "english": "What's the weather like today?", "pronunciation": "yaka yest cişay pogoda", "example": "Jaka jest dzisiaj pogoda? – Słonecznie, ale zimno.", "exampleTranslation": "Bugün hava nasıl? – Güneşli ama soğuk."},
+    {"code": "a1-jest-zimno", "type": "EXPRESSION", "polish": "Jest zimno.", "turkish": "Hava soğuk.", "english": "It's cold.", "pronunciation": "yest jimno", "example": "Zamknij okno, jest zimno.", "exampleTranslation": "Pencereyi kapat, hava soğuk.", "usageNote": "Kendi hissinizi anlatmak için \"Zimno mi\" (üşüyorum) denir."},
+    {"code": "a1-pada-deszcz", "type": "EXPRESSION", "polish": "Pada deszcz.", "turkish": "Yağmur yağıyor.", "english": "It's raining.", "pronunciation": "pada deşç", "example": "Weź parasol, pada deszcz.", "exampleTranslation": "Şemsiyeni al, yağmur yağıyor."},
+    {"code": "a1-ile-jest-stopni", "type": "EXPRESSION", "polish": "Ile jest stopni?", "turkish": "Kaç derece?", "english": "What's the temperature?", "pronunciation": "ile yest stopni", "example": "Ile jest dziś stopni? – Minus pięć.", "exampleTranslation": "Bugün kaç derece? – Eksi beş."}
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "code": "b1-34-business",
+  "level": "B1",
+  "sequence": 34,
+  "topic": "WORK",
+  "title": "İş dünyası",
+  "items": [
+    {"code": "b1-przedsiebiorstwo", "type": "WORD", "partOfSpeech": "NOUN", "polish": "przedsiębiorstwo", "turkish": "işletme, şirket", "english": "enterprise, company", "example": "Pracuję w dużym przedsiębiorstwie państwowym.", "exampleTranslation": "Büyük bir devlet işletmesinde çalışıyorum.", "gender": "NEUTER", "plural": "przedsiębiorstwa"},
+    {"code": "b1-branza", "type": "WORD", "partOfSpeech": "NOUN", "polish": "branża", "turkish": "sektör", "english": "industry, sector", "example": "W branży turystycznej jest kryzys.", "exampleTranslation": "Turizm sektöründe kriz var.", "gender": "FEMININE", "plural": "branże"},
+    {"code": "b1-konkurencja", "type": "WORD", "partOfSpeech": "NOUN", "polish": "konkurencja", "turkish": "rekabet; rakipler", "english": "competition", "example": "Konkurencja na rynku jest ogromna.", "exampleTranslation": "Piyasada rekabet çok büyük.", "gender": "FEMININE"},
+    {"code": "b1-zysk", "type": "WORD", "partOfSpeech": "NOUN", "polish": "zysk", "turkish": "kâr", "english": "profit", "example": "Firma miała w tym roku rekordowe zyski.", "exampleTranslation": "Şirket bu yıl rekor kâr elde etti.", "gender": "MASCULINE_INANIMATE", "plural": "zyski"},
+    {"code": "b1-strata", "type": "WORD", "partOfSpeech": "NOUN", "polish": "strata", "turkish": "kayıp, zarar", "english": "loss", "example": "Sklep przynosi same straty.", "exampleTranslation": "Dükkân sadece zarar ediyor.", "gender": "FEMININE", "plural": "straty"},
+    {"code": "b1-rynek-pracy", "type": "WORD", "partOfSpeech": "NOUN", "polish": "rynek pracy", "turkish": "iş piyasası", "english": "labour market", "example": "Na rynku pracy brakuje informatyków.", "exampleTranslation": "İş piyasasında bilişimci açığı var.", "gender": "MASCULINE_INANIMATE", "plural": "rynki pracy"},
+    {"code": "b1-inwestycja", "type": "WORD", "partOfSpeech": "NOUN", "polish": "inwestycja", "turkish": "yatırım", "english": "investment", "example": "Mieszkanie to dobra inwestycja.", "exampleTranslation": "Ev iyi bir yatırımdır.", "gender": "FEMININE", "plural": "inwestycje"},
+    {"code": "b1-dzialalnosc-gospodarcza", "type": "WORD", "partOfSpeech": "NOUN", "polish": "działalność gospodarcza", "turkish": "ticari faaliyet, şahıs şirketi", "english": "sole proprietorship, business activity", "example": "Założyłem własną działalność gospodarczą.", "exampleTranslation": "Kendi şahıs şirketimi kurdum.", "gender": "FEMININE", "plural": "działalności gospodarcze"},
+    {"code": "b1-zalozyc", "type": "WORD", "partOfSpeech": "VERB", "polish": "założyć", "turkish": "kurmak; giymek; varsaymak", "english": "to found; to put on; to assume", "example": "Założyła firmę zaraz po studiach.", "exampleTranslation": "Üniversiteden hemen sonra şirket kurdu.", "aspect": "PERFECTIVE", "aspectPair": "zakładać", "conjugation": {"tense": "FUTURE", "ja": "założę", "ty": "założysz", "onOna": "założy", "my": "założymy", "wy": "założycie", "oni": "założą", "pastMasculine": "założył", "pastFeminine": "założyła", "imperative": "załóż"}},
+    {"code": "b1-interes-sie-kreci", "type": "EXPRESSION", "polish": "Interes się kręci.", "turkish": "İşler yolunda.", "english": "Business is going well.", "example": "Otworzyliśmy drugi sklep, interes się kręci.", "exampleTranslation": "İkinci dükkânı açtık, işler yolunda."},
+    {"code": "b1-na-wlasna-reke", "type": "EXPRESSION", "polish": "Na własną rękę", "turkish": "kendi başına", "english": "on one's own", "example": "Postanowiłem działać na własną rękę.", "exampleTranslation": "Kendi başıma iş yapmaya karar verdim."},
+    {"code": "b1-zbankrutowac", "type": "EXPRESSION", "polish": "Zbankrutować", "turkish": "iflas etmek", "english": "to go bankrupt", "example": "Po pandemii wiele restauracji zbankrutowało.", "exampleTranslation": "Pandemiden sonra birçok restoran iflas etti."}
+  ]
+}

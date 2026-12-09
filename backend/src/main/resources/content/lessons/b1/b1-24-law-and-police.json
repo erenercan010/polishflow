@@ -1,0 +1,21 @@
+{
+  "code": "b1-24-law-and-police",
+  "level": "B1",
+  "sequence": 24,
+  "topic": "OFFICIAL_MATTERS",
+  "title": "Hukuk ve polis",
+  "items": [
+    {"code": "b1-prawo", "type": "WORD", "partOfSpeech": "NOUN", "polish": "prawo", "turkish": "hukuk; kanun; hak", "english": "law; right", "example": "Nieznajomość prawa nie zwalnia z odpowiedzialności.", "exampleTranslation": "Kanunu bilmemek sorumluluktan kurtarmaz.", "usageNote": "\"prawo jazdy\" ehliyet, \"mieć prawo\" hakkı olmak demektir.", "gender": "NEUTER", "plural": "prawa"},
+    {"code": "b1-przestepstwo", "type": "WORD", "partOfSpeech": "NOUN", "polish": "przestępstwo", "turkish": "suç", "english": "crime", "example": "Kradzież to przestępstwo.", "exampleTranslation": "Hırsızlık bir suçtur.", "gender": "NEUTER", "plural": "przestępstwa"},
+    {"code": "b1-sad", "type": "WORD", "partOfSpeech": "NOUN", "polish": "sąd", "turkish": "mahkeme", "english": "court", "example": "Sprawa trafiła do sądu.", "exampleTranslation": "Dava mahkemeye taşındı.", "gender": "MASCULINE_INANIMATE", "plural": "sądy"},
+    {"code": "b1-swiadek", "type": "WORD", "partOfSpeech": "NOUN", "polish": "świadek", "turkish": "tanık", "english": "witness", "example": "Byłem świadkiem wypadku.", "exampleTranslation": "Kazaya tanık oldum.", "gender": "MASCULINE_PERSONAL", "plural": "świadkowie"},
+    {"code": "b1-kara", "type": "WORD", "partOfSpeech": "NOUN", "polish": "kara", "turkish": "ceza", "english": "penalty, punishment", "example": "Za jazdę po alkoholu grozi wysoka kara.", "exampleTranslation": "Alkollü araç kullanmanın cezası ağırdır.", "gender": "FEMININE", "plural": "kary"},
+    {"code": "b1-adwokat", "type": "WORD", "partOfSpeech": "NOUN", "polish": "adwokat", "turkish": "avukat", "english": "barrister, defence lawyer", "example": "Nie powiem nic bez adwokata.", "exampleTranslation": "Avukatım olmadan hiçbir şey söylemem.", "gender": "MASCULINE_PERSONAL", "plural": "adwokaci"},
+    {"code": "b1-aresztowac", "type": "WORD", "partOfSpeech": "VERB", "polish": "aresztować", "turkish": "tutuklamak", "english": "to arrest", "example": "Policja aresztowała podejrzanego.", "exampleTranslation": "Polis şüpheliyi tutukladı.", "aspect": "BIASPECTUAL", "conjugation": {"tense": "PRESENT", "ja": "aresztuję", "ty": "aresztujesz", "onOna": "aresztuje", "my": "aresztujemy", "wy": "aresztujecie", "oni": "aresztują", "pastMasculine": "aresztował", "pastFeminine": "aresztowała", "imperative": "aresztuj"}},
+    {"code": "b1-nielegalny", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "nielegalny", "turkish": "yasa dışı", "english": "illegal", "example": "Parkowanie tutaj jest nielegalne.", "exampleTranslation": "Buraya park etmek yasak."},
+    {"code": "b1-dowod", "type": "WORD", "partOfSpeech": "NOUN", "polish": "dowód", "turkish": "kanıt; kimlik", "english": "proof, evidence; ID", "example": "Policja nie ma żadnych dowodów.", "exampleTranslation": "Polisin hiçbir kanıtı yok.", "gender": "MASCULINE_INANIMATE", "plural": "dowody"},
+    {"code": "b1-wezwe-policje", "type": "EXPRESSION", "polish": "Wezwę policję!", "turkish": "Polisi çağıracağım!", "english": "I'll call the police!", "example": "Proszę natychmiast wyjść, bo wezwę policję!", "exampleTranslation": "Lütfen hemen çıkın, yoksa polisi çağıracağım!"},
+    {"code": "b1-mam-prawo-do-tlumacza", "type": "EXPRESSION", "polish": "Mam prawo do tłumacza.", "turkish": "Tercüman hakkım var.", "english": "I have the right to an interpreter.", "example": "Nie rozumiem dobrze po polsku, mam prawo do tłumacza.", "exampleTranslation": "Lehçeyi iyi anlamıyorum, tercüman hakkım var."},
+    {"code": "b1-jestem-niewinny", "type": "EXPRESSION", "polish": "Jestem niewinny.", "turkish": "Masumum. (erkek)", "english": "I'm innocent.", "example": "Nic nie zrobiłem, jestem niewinny!", "exampleTranslation": "Hiçbir şey yapmadım, masumum!", "usageNote": "Kadınlar \"Jestem niewinna\" der."}
+  ]
+}

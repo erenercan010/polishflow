@@ -1,0 +1,139 @@
+L 24 | TRAVEL | Şehir gezisi | sightseeing
+W NOUN | zabytek | tarihî eser | historic monument | Kraków ma wiele cennych zabytków. | Krakow'da birçok değerli tarihî eser var. | mi:zabytki
+W NOUN | zamek | şato, kale; kilit; fermuar | castle; lock; zip | Zamek na Wawelu to symbol Krakowa. | Wawel Şatosu Krakow'un simgesidir. | mi:zamki
+W NOUN | przewodnik | rehber (kişi) | guide | Przewodnik opowiadał bardzo ciekawie. | Rehber çok ilginç anlatıyordu. | mp:przewodnicy | Rehber kitap da "przewodnik"tir; o zaman çoğulu "przewodniki" olur.
+W NOUN | wycieczka | gezi, tur | trip, excursion | W sobotę jedziemy na wycieczkę do Zakopanego. | Cumartesi Zakopane'ye geziye gidiyoruz. | f:wycieczki
+W NOUN | pamiątka | hatıra, hediyelik eşya | souvenir | Kupiłam kilka pamiątek dla rodziny. | Ailem için birkaç hediyelik eşya aldım. | f:pamiątki
+W VERB | zwiedzać | gezmek (görmek için) | to visit, to go sightseeing | Cały dzień zwiedzaliśmy Stare Miasto. | Bütün gün Eski Şehir'i gezdik. | ipf:zwiedzić:zwiedzam,zwiedzasz,zwiedza,zwiedzamy,zwiedzacie,zwiedzają:zwiedzał,zwiedzała:zwiedzaj
+W NOUN | turysta | turist | tourist | Latem w Gdańsku jest pełno turystów. | Yazın Gdańsk turist dolu olur. | mp:turyści | "-a" ile bittiği hâlde eril bir isimdir; kadın turist "turystka"dır.
+W NOUN | informacja turystyczna | turist danışma bürosu | tourist information | Mapę dostaniesz w informacji turystycznej. | Haritayı turist danışma bürosundan alabilirsin. | f:
+W NOUN | wstęp | giriş; önsöz | admission, entry; introduction | Wstęp do muzeum jest bezpłatny w niedzielę. | Müzeye giriş pazar günü ücretsizdir. | mi:wstępy
+E | Co warto zobaczyć w Krakowie? | Krakow'da neyi görmeye değer? | What's worth seeing in Kraków? | Co warto zobaczyć w Krakowie? – Koniecznie Wawel i Kazimierz. | Krakow'da neyi görmeye değer? – Mutlaka Wawel'i ve Kazimierz'i.
+E | Czy można tu robić zdjęcia? | Burada fotoğraf çekilebilir mi? | Can I take photos here? | Przepraszam, czy można tu robić zdjęcia? – Tak, ale bez lampy błyskowej. | Affedersiniz, burada fotoğraf çekilebilir mi? – Evet, ama flaşsız.
+E | Ile kosztuje bilet wstępu? | Giriş bileti ne kadar? | How much is admission? | Ile kosztuje bilet wstępu dla studenta? | Öğrenci için giriş bileti ne kadar?
+
+L 25 | WEATHER | Hava olayları | weather-events
+W NOUN | burza | (gök gürültülü) fırtına | thunderstorm | W nocy była straszna burza. | Gece korkunç bir fırtına vardı. | f:burze
+W NOUN | mgła | sis | fog | Rano była gęsta mgła. | Sabah yoğun sis vardı. | f:mgły
+W NOUN | chmura | bulut | cloud | Niebo jest pełne ciemnych chmur. | Gökyüzü kara bulutlarla dolu. | f:chmury
+W NOUN | upał | bunaltıcı sıcak | heatwave, scorching heat | W lipcu był straszny upał. | Temmuzda korkunç bir sıcak vardı. | mi:upały
+W NOUN | mróz | ayaz, don | frost | W nocy jest mróz, uważaj na drodze. | Gece ayaz var, yolda dikkatli ol. | mi:mrozy
+W NOUN | prognoza pogody | hava durumu tahmini | weather forecast | Według prognozy pogody jutro będzie padać. | Hava tahminine göre yarın yağmur yağacak. | f:prognozy pogody
+W ADVERB | słonecznie | güneşli | sunny | Dziś jest słonecznie i ciepło. | Bugün hava güneşli ve ılık. | -
+W ADVERB | pochmurno | bulutlu | cloudy | Od rana jest pochmurno. | Sabahtan beri hava bulutlu. | -
+W NOUN | stopień | derece; basamak | degree; step | Na zewnątrz jest minus dziesięć stopni. | Dışarıda eksi on derece var. | mi:stopnie
+E | Ale leje! | Bardaktan boşanırcasına yağıyor! | It's pouring! | Ale leje! Nie wychodź bez parasola. | Bardaktan boşanırcasına yağıyor! Şemsiyesiz çıkma.
+E | Zanosi się na deszcz. | Yağmur yağacak gibi. | It looks like rain. | Weź kurtkę, zanosi się na deszcz. | Montunu al, yağmur yağacak gibi.
+E | Jest duszno. | Hava boğucu. | It's stuffy. | Otwórz okno, jest strasznie duszno. | Pencereyi aç, hava çok boğucu.
+
+L 26 | WEATHER | Doğa | nature
+W NOUN | las | orman | forest | W weekend chodzimy do lasu na grzyby. | Hafta sonu mantar toplamaya ormana gideriz. | mi:lasy
+W NOUN | rzeka | nehir | river | Wisła to najdłuższa rzeka w Polsce. | Vistül Polonya'nın en uzun nehridir. | f:rzeki
+W NOUN | jezioro | göl | lake | Latem pływamy w jeziorze. | Yazın gölde yüzeriz. | n:jeziora
+W NOUN | drzewo | ağaç | tree | Przed domem rośnie stare drzewo. | Evin önünde yaşlı bir ağaç var. | n:drzewa
+W NOUN | trawa | çimen, ot | grass | Nie chodź po trawie! | Çimlere basma! | f:trawy
+W NOUN | wieś | köy; kırsal bölge | village; countryside | Dziadkowie mieszkają na wsi. | Büyükannemle büyükbabam köyde yaşıyor. | f:wsie | "na wsi" köyde, "na wieś" köye demektir.
+W NOUN | pole | tarla; alan | field | Za wsią są pola kukurydzy. | Köyün arkasında mısır tarlaları var. | n:pola
+W NOUN | przyroda | doğa | nature | Kocham przyrodę i spokój. | Doğayı ve sessizliği severim. | f:
+W NOUN | kamień | taş | stone | Dzieci rzucają kamienie do wody. | Çocuklar suya taş atıyor. | mi:kamienie
+E | Pojedźmy za miasto. | Şehir dışına çıkalım. | Let's get out of town. | Jest piękna pogoda, pojedźmy za miasto. | Hava çok güzel, şehir dışına çıkalım.
+E | Ale piękny widok! | Ne güzel bir manzara! | What a beautiful view! | Ale piękny widok na góry! | Dağların manzarası ne güzel!
+E | Nie śmieć w lesie. | Ormanı kirletme. | Don't litter in the forest. | Zabierz butelkę ze sobą, nie śmieć w lesie. | Şişeyi yanına al, ormanı kirletme.
+
+L 27 | WEATHER | Hayvanlar | animals
+W NOUN | koń | at | horse | Dziadek ma na wsi dwa konie. | Dedemin köyde iki atı var. | ma:konie
+W NOUN | krowa | inek | cow | Krowy pasą się na łące. | İnekler çayırda otluyor. | f:krowy
+W NOUN | świnia | domuz | pig | Na farmie są świnie i kury. | Çiftlikte domuzlar ve tavuklar var. | f:świnie
+W NOUN | kura | tavuk (canlı hayvan) | hen | Kury znoszą jajka. | Tavuklar yumurtlar. | f:kury | Yemeklik tavuk "kurczak"tır.
+W NOUN | owca | koyun | sheep | W górach widzieliśmy dużo owiec. | Dağlarda çok koyun gördük. | f:owce
+W NOUN | mysz | fare | mouse | W piwnicy jest mysz! | Bodrumda fare var! | f:myszy | Bilgisayar faresi "myszka"dır.
+W NOUN | niedźwiedź | ayı | bear | W Tatrach żyją niedźwiedzie. | Tatra Dağları'nda ayılar yaşar. | ma:niedźwiedzie
+W NOUN | wilk | kurt | wolf | Wilki rzadko atakują ludzi. | Kurtlar insanlara nadiren saldırır. | ma:wilki
+E | Boję się pająków. | Örümceklerden korkuyorum. | I'm afraid of spiders. | Nie lubię schodzić do piwnicy, bo boję się pająków. | Bodruma inmeyi sevmiyorum, çünkü örümceklerden korkuyorum.
+E | Nie karmić zwierząt! | Hayvanlara yem vermeyin! | Do not feed the animals! | W zoo wszędzie wiszą tabliczki: „Nie karmić zwierząt!”. | Hayvanat bahçesinde her yerde tabelalar asılı: "Hayvanlara yem vermeyin!"
+E | Pójdziemy do zoo? | Hayvanat bahçesine gidelim mi? | Shall we go to the zoo? | Pójdziemy w niedzielę z dziećmi do zoo? | Pazar günü çocuklarla hayvanat bahçesine gidelim mi?
+E | Pies szczeka. | Köpek havlıyor. | The dog is barking. | Pies sąsiadów szczeka całą noc. | Komşuların köpeği bütün gece havlıyor.
+
+L 28 | HEALTH | Doktorda | at-the-doctor
+W NOUN | przychodnia | sağlık merkezi, poliklinik | clinic | Przychodnia jest otwarta od ósmej. | Poliklinik saat sekizden itibaren açık. | f:przychodnie
+W NOUN | wizyta | randevu; ziyaret | appointment; visit | Mam wizytę u lekarza o dziesiątej. | Saat onda doktor randevum var. | f:wizyty
+W NOUN | badanie | muayene; tahlil | examination; test | Lekarz skierował mnie na badanie krwi. | Doktor beni kan tahliline gönderdi. | n:badania
+W NOUN | kaszel | öksürük | cough | Od tygodnia męczy mnie kaszel. | Bir haftadır öksürükten bitkinim. | mi:kaszle
+W NOUN | katar | nezle, burun akıntısı | runny nose | Mam katar i trochę kicham. | Burnum akıyor ve biraz hapşırıyorum. | mi:katary
+W NOUN | gardło | boğaz | throat | Boli mnie gardło przy przełykaniu. | Yutkunurken boğazım ağrıyor. | n:gardła
+W NOUN | alergia | alerji | allergy | Mam alergię na orzechy. | Kuruyemişe alerjim var. | f:alergie
+W NOUN | zwolnienie lekarskie | doktor raporu, hastalık izni | sick note | Lekarz dał mi zwolnienie lekarskie na tydzień. | Doktor bana bir haftalık rapor verdi. | n:zwolnienia lekarskie | Günlük dilde eski formun adıyla "L4" de denir.
+W NOUN | pacjent | hasta | patient | Pan doktor przyjmuje dziś dwudziestu pacjentów. | Doktor bugün yirmi hasta bakıyor. | mp:pacjenci | Kadın hasta "pacjentka"dır.
+E | Od kiedy pan to ma? | Bu şikâyet ne zamandan beri var? | How long have you had this? | Od kiedy pan to ma? – Od trzech dni. | Bu şikâyet ne zamandan beri var? – Üç gündür. | Kadın hastaya "Od kiedy pani to ma?" denir.
+E | Proszę głęboko oddychać. | Lütfen derin nefes alın. | Breathe deeply, please. | Proszę zdjąć koszulę i głęboko oddychać. | Lütfen gömleğinizi çıkarın ve derin nefes alın.
+E | Jestem uczulony na penicylinę. | Penisiline alerjim var. (erkek) | I'm allergic to penicillin. | Panie doktorze, jestem uczulony na penicylinę. | Doktor bey, penisiline alerjim var. | Kadınlar "Jestem uczulona" der.
+
+L 29 | HEALTH | Sağlıklı yaşam | healthy-living
+W NOUN | dieta | diyet; beslenme düzeni | diet | Od miesiąca jestem na diecie. | Bir aydır diyetteyim. | f:diety
+W NOUN | waga | kilo, ağırlık; tartı | weight; scales | Muszę kontrolować wagę. | Kilomu kontrol etmem lazım. | f:wagi
+W VERB | ćwiczyć | egzersiz yapmak; alıştırma yapmak | to exercise; to practise | Ćwiczę jogę trzy razy w tygodniu. | Haftada üç kez yoga yapıyorum. | ipf:poćwiczyć:ćwiczę,ćwiczysz,ćwiczy,ćwiczymy,ćwiczycie,ćwiczą:ćwiczył,ćwiczyła:ćwicz
+W VERB | palić | sigara içmek; yakmak | to smoke; to burn | Mój ojciec pali od dwudziestu lat. | Babam yirmi yıldır sigara içiyor. | ipf:zapalić:palę,palisz,pali,palimy,palicie,palą:palił,paliła:pal
+W VERB | rzucić | atmak; (alışkanlığı) bırakmak | to throw; to quit | Brat w końcu rzucił palenie. | Ağabeyim sonunda sigarayı bıraktı. | pf:rzucać:rzucę,rzucisz,rzuci,rzucimy,rzucicie,rzucą:rzucił,rzuciła:rzuć
+W NOUN | stres | stres | stress | Mam w pracy dużo stresu. | İşte çok stresim var. | mi:stresy
+W NOUN | sen | uyku; rüya | sleep; dream | Sen jest bardzo ważny dla zdrowia. | Uyku sağlık için çok önemlidir. | mi:sny
+W NOUN | witamina | vitamin | vitamin | Zimą biorę witaminę D. | Kışın D vitamini alıyorum. | f:witaminy
+W VERB | schudnąć | kilo vermek | to lose weight | Chcę schudnąć pięć kilo przed wakacjami. | Tatilden önce beş kilo vermek istiyorum. | pf:chudnąć:schudnę,schudniesz,schudnie,schudniemy,schudniecie,schudną:schudł,schudła:schudnij | Kilo almak "przytyć"tir.
+E | Muszę więcej się ruszać. | Daha çok hareket etmem lazım. | I need to move more. | Cały dzień siedzę przy biurku, muszę więcej się ruszać. | Bütün gün masa başında oturuyorum, daha çok hareket etmem lazım.
+E | Nie palę. | Sigara içmiyorum. | I don't smoke. | Zapalisz? – Dziękuję, nie palę. | Sigara içer misin? – Teşekkürler, içmiyorum.
+E | Dbam o zdrowie. | Sağlığıma dikkat ediyorum. | I look after my health. | Dbam o zdrowie: dobrze jem i dużo śpię. | Sağlığıma dikkat ediyorum: iyi besleniyor ve yeterince uyuyorum.
+
+L 30 | HEALTH | Acil durumlar | emergencies
+W NOUN | karetka | ambulans | ambulance | Wezwij karetkę, szybko! | Hemen ambulans çağır! | f:karetki
+W NOUN | pogotowie | acil yardım servisi | emergency service | Pogotowie przyjechało po dziesięciu minutach. | Acil yardım on dakika sonra geldi. | n:pogotowia
+W ADJECTIVE | ranny | yaralı | injured | W wypadku dwie osoby zostały ranne. | Kazada iki kişi yaralandı. | -
+W NOUN | krew | kan | blood | Z nosa leci mu krew. | Burnu kanıyor. | f:
+W VERB | złamać | kırmak | to break | Złamałam rękę na lodowisku. | Buz pistinde kolumu kırdım. | pf:łamać:złamię,złamiesz,złamie,złamiemy,złamiecie,złamią:złamał,złamała:złam
+W NOUN | pożar | yangın | fire | W bloku obok wybuchł pożar. | Yandaki apartmanda yangın çıktı. | mi:pożary
+W NOUN | straż pożarna | itfaiye | fire brigade | Straż pożarna przyjechała bardzo szybko. | İtfaiye çok hızlı geldi. | f:straże pożarne
+W ADJECTIVE | niebezpieczny | tehlikeli | dangerous | Ta droga jest niebezpieczna zimą. | Bu yol kışın tehlikelidir. | -
+E | Pomocy! | İmdat! | Help! | Pomocy! Ktoś wpadł do wody! | İmdat! Biri suya düştü!
+E | Proszę dzwonić pod numer 112. | Lütfen 112'yi arayın. | Please call 112. | W razie wypadku proszę dzwonić pod numer 112. | Kaza durumunda lütfen 112'yi arayın. | 112 Avrupa'nın ortak acil durum numarasıdır.
+E | Nic ci nie jest? | Bir şeyin yok ya? | Are you all right? | Przewróciłeś się! Nic ci nie jest? | Düştün! Bir şeyin yok ya?
+E | Uwaga! | Dikkat! | Watch out! | Uwaga! Samochód jedzie! | Dikkat! Araba geliyor!
+
+L 31 | EDUCATION | Okul dersleri | school-subjects
+W NOUN | przedmiot | (okul) ders; nesne | subject; object | Mój ulubiony przedmiot to historia. | En sevdiğim ders tarih. | mi:przedmioty
+W NOUN | matematyka | matematik | mathematics | Matematyka zawsze była dla mnie trudna. | Matematik benim için hep zordu. | f:
+W NOUN | historia | tarih; hikâye | history; story | Interesuję się historią Polski. | Polonya tarihiyle ilgileniyorum. | f:historie
+W NOUN | biologia | biyoloji | biology | Na biologii uczymy się o roślinach. | Biyoloji dersinde bitkileri öğreniyoruz. | f:
+W NOUN | geografia | coğrafya | geography | Z geografii mam piątkę. | Coğrafyadan beş aldım. | f:
+W NOUN | ocena | not; değerlendirme | mark, grade; assessment | Dostałem dobrą ocenę z testu. | Testten iyi bir not aldım. | f:oceny | Polonya okullarında notlar 1 ile 6 arasındadır; 6 en yüksek nottur.
+W NOUN | klasa | sınıf | class; classroom | Mój syn jest w trzeciej klasie. | Oğlum üçüncü sınıfta. | f:klasy
+W NOUN | zadanie domowe | ev ödevi | homework | Najpierw zrób zadanie domowe, potem graj. | Önce ödevini yap, sonra oyna. | n:zadania domowe
+W NOUN | świadectwo | karne; belge | school report; certificate | Na koniec roku dostaliśmy świadectwa. | Yıl sonunda karnelerimizi aldık. | n:świadectwa
+E | Z czego masz egzamin? | Hangi dersten sınavın var? | What's your exam in? | Z czego masz jutro egzamin? – Z chemii. | Yarın hangi dersten sınavın var? – Kimyadan.
+E | Odrobiłeś lekcje? | Ödevlerini yaptın mı? | Have you done your homework? | Odrobiłeś lekcje? – Jeszcze nie, zaraz zrobię. | Ödevlerini yaptın mı? – Daha değil, hemen yapacağım. | "odrabiać lekcje" ödev yapmak demektir.
+E | Jestem dobry z matematyki. | Matematikte iyiyim. | I'm good at maths. | Jestem dobry z matematyki, ale słaby z języków. | Matematikte iyiyim ama dillerde zayıfım. | Kadınlar "Jestem dobra z…" der.
+
+L 32 | EDUCATION | Dil öğrenmek | learning-languages
+W NOUN | gramatyka | dil bilgisi | grammar | Polska gramatyka ma siedem przypadków. | Lehçe dil bilgisinde yedi hâl vardır. | f:
+W NOUN | ćwiczenie | alıştırma; egzersiz | exercise | Zrób ćwiczenie numer trzy na stronie dziesiątej. | Onuncu sayfadaki üç numaralı alıştırmayı yap. | n:ćwiczenia
+W NOUN | błąd | hata | mistake | Robię jeszcze dużo błędów. | Hâlâ çok hata yapıyorum. | mi:błędy
+W NOUN | słownik | sözlük | dictionary | Sprawdź to słowo w słowniku. | Bu kelimeye sözlükte bak. | mi:słowniki
+W NOUN | wymowa | telaffuz | pronunciation | Polska wymowa jest dla mnie trudna. | Lehçe telaffuz benim için zor. | f:
+W VERB | powtarzać | tekrarlamak; tekrar etmek (ders) | to repeat; to revise | Codziennie powtarzam nowe słówka. | Her gün yeni kelimeleri tekrar ediyorum. | ipf:powtórzyć:powtarzam,powtarzasz,powtarza,powtarzamy,powtarzacie,powtarzają:powtarzał,powtarzała:powtarzaj
+W VERB | tłumaczyć | çevirmek; açıklamak | to translate; to explain | Tłumaczę tekst z polskiego na turecki. | Metni Lehçeden Türkçeye çeviriyorum. | ipf:przetłumaczyć:tłumaczę,tłumaczysz,tłumaczy,tłumaczymy,tłumaczycie,tłumaczą:tłumaczył,tłumaczyła:tłumacz | "Açıklamak" anlamında tam hâli "wytłumaczyć"tır.
+W NOUN | kurs | kurs; (döviz) kuru | course; exchange rate | Zapisałam się na kurs polskiego. | Lehçe kursuna yazıldım. | mi:kursy
+W ADVERB | płynnie | akıcı bir şekilde | fluently | Chciałbym mówić płynnie po polsku. | Akıcı bir şekilde Lehçe konuşmak isterim. | -
+E | Proszę mówić wolniej. | Lütfen daha yavaş konuşun. | Please speak more slowly. | Przepraszam, proszę mówić wolniej, jeszcze słabo rozumiem. | Affedersiniz, lütfen daha yavaş konuşun, hâlâ pek anlamıyorum.
+E | Czy możesz mnie poprawiać? | Hatalarımı düzeltir misin? | Can you correct me? | Czy możesz mnie poprawiać, kiedy robię błędy? | Hata yaptığımda beni düzeltir misin?
+E | Mówisz bardzo dobrze po polsku! | Çok iyi Lehçe konuşuyorsun! | Your Polish is very good! | Mówisz bardzo dobrze po polsku! Długo się uczysz? | Çok iyi Lehçe konuşuyorsun! Uzun süredir mi öğreniyorsun?
+
+L 33 | WORK | Ofiste | at-the-office
+W NOUN | drukarka | yazıcı | printer | W drukarce zabrakło papieru. | Yazıcıda kâğıt bitti. | f:drukarki
+W NOUN | dokument | belge | document | Wyślij mi ten dokument mailem. | Bu belgeyi bana e-postayla gönder. | mi:dokumenty
+W NOUN | plik | dosya (bilgisayar) | file | Zapisz plik na pulpicie. | Dosyayı masaüstüne kaydet. | mi:pliki
+W VERB | wysłać | göndermek | to send | Wyślę ci raport jutro rano. | Raporu sana yarın sabah gönderirim. | pf:wysyłać:wyślę,wyślesz,wyśle,wyślemy,wyślecie,wyślą:wysłał,wysłała:wyślij
+W VERB | sprawdzić | kontrol etmek, bakmak | to check | Sprawdzę, czy szef jest w biurze. | Patron ofiste mi, bir bakayım. | pf:sprawdzać:sprawdzę,sprawdzisz,sprawdzi,sprawdzimy,sprawdzicie,sprawdzą:sprawdził,sprawdziła:sprawdź
+W NOUN | biurko | çalışma masası | desk | Na moim biurku jest straszny bałagan. | Masamda korkunç bir dağınıklık var. | n:biurka
+W NOUN | raport | rapor | report | Raport musi być gotowy na piątek. | Rapor cumaya kadar hazır olmalı. | mi:raporty
+W NOUN | zadanie | görev; problem (alıştırma) | task | Mam dziś trzy ważne zadania. | Bugün üç önemli görevim var. | n:zadania
+E | Jestem zajęty. | Meşgulüm. (erkek) | I'm busy. | Przepraszam, teraz jestem zajęty, porozmawiamy później. | Kusura bakma, şu an meşgulüm, sonra konuşuruz. | Kadınlar "Jestem zajęta" der.
+E | Zaraz wracam. | Hemen dönüyorum. | I'll be right back. | Idę po kawę, zaraz wracam. | Kahve almaya gidiyorum, hemen dönüyorum.
+E | W załączniku przesyłam raport. | Raporu ekte gönderiyorum. | Please find the report attached. | Dzień dobry, w załączniku przesyłam raport za maj. | İyi günler, mayıs raporunu ekte gönderiyorum.
+E | Mam spotkanie. | Toplantım var. | I have a meeting. | Nie mogę teraz rozmawiać, mam spotkanie. | Şimdi konuşamam, toplantım var.

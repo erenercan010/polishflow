@@ -1,0 +1,21 @@
+{
+  "code": "b2-94-presenting-data",
+  "level": "B2",
+  "sequence": 94,
+  "topic": "WORK",
+  "title": "Verileri sunmak",
+  "items": [
+    {"code": "b2-wykres", "type": "WORD", "partOfSpeech": "NOUN", "polish": "wykres", "turkish": "grafik", "english": "chart, graph", "example": "Na wykresie widać wyraźny wzrost.", "exampleTranslation": "Grafikte belirgin bir artış görülüyor.", "gender": "MASCULINE_INANIMATE", "plural": "wykresy"},
+    {"code": "b2-tabela", "type": "WORD", "partOfSpeech": "NOUN", "polish": "tabela", "turkish": "tablo", "english": "table", "example": "Dane przedstawiłem w tabeli.", "exampleTranslation": "Verileri tabloda sundum.", "gender": "FEMININE", "plural": "tabele"},
+    {"code": "b2-odsetek", "type": "WORD", "partOfSpeech": "NOUN", "polish": "odsetek", "turkish": "oran, yüzde", "english": "percentage, proportion", "example": "Odsetek osób pracujących zdalnie wzrósł.", "exampleTranslation": "Uzaktan çalışanların oranı arttı.", "gender": "MASCULINE_INANIMATE", "plural": "odsetki"},
+    {"code": "b2-srednia", "type": "WORD", "partOfSpeech": "NOUN", "polish": "średnia", "turkish": "ortalama", "english": "average", "example": "Średnia wieku w zespole to trzydzieści lat.", "exampleTranslation": "Ekipteki yaş ortalaması otuz.", "gender": "FEMININE", "plural": "średnie"},
+    {"code": "b2-wskaznik", "type": "WORD", "partOfSpeech": "NOUN", "polish": "wskaźnik", "turkish": "gösterge, endeks", "english": "indicator, rate", "example": "Wskaźnik bezrobocia spadł do pięciu procent.", "exampleTranslation": "İşsizlik oranı yüzde beşe düştü.", "gender": "MASCULINE_INANIMATE", "plural": "wskaźniki"},
+    {"code": "b2-zestawienie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "zestawienie", "turkish": "döküm, karşılaştırmalı tablo", "english": "summary, breakdown", "example": "Przygotuj zestawienie kosztów za kwartał.", "exampleTranslation": "Çeyreklik maliyet dökümünü hazırla.", "gender": "NEUTER", "plural": "zestawienia"},
+    {"code": "b2-prognoza", "type": "WORD", "partOfSpeech": "NOUN", "polish": "prognoza", "turkish": "tahmin, öngörü", "english": "forecast", "example": "Prognozy na przyszły rok są optymistyczne.", "exampleTranslation": "Gelecek yıl için tahminler iyimser.", "gender": "FEMININE", "plural": "prognozy"},
+    {"code": "b2-kwartal", "type": "WORD", "partOfSpeech": "NOUN", "polish": "kwartał", "turkish": "çeyrek (yıl)", "english": "quarter", "example": "W trzecim kwartale sprzedaż wzrosła.", "exampleTranslation": "Üçüncü çeyrekte satışlar arttı.", "gender": "MASCULINE_INANIMATE", "plural": "kwartały"},
+    {"code": "b2-wzrosnac", "type": "WORD", "partOfSpeech": "VERB", "polish": "wzrosnąć", "turkish": "artmak, yükselmek", "english": "to rise", "example": "Ceny wzrosły o dziesięć procent.", "exampleTranslation": "Fiyatlar yüzde on arttı.", "aspect": "PERFECTIVE", "aspectPair": "wzrastać", "conjugation": {"tense": "FUTURE", "ja": "wzrosnę", "ty": "wzrośniesz", "onOna": "wzrośnie", "my": "wzrośniemy", "wy": "wzrośniecie", "oni": "wzrosną", "pastMasculine": "wzrósł", "pastFeminine": "wzrosła", "imperative": "wzrośnij"}},
+    {"code": "b2-rok-do-roku", "type": "EXPRESSION", "polish": "Rok do roku", "turkish": "yıllık bazda", "english": "year on year", "example": "Przychody rosną o dwadzieścia procent rok do roku.", "exampleTranslation": "Gelirler yıllık bazda yüzde yirmi artıyor."},
+    {"code": "b2-dane-mowia-same-za-siebie", "type": "EXPRESSION", "polish": "Dane mówią same za siebie.", "turkish": "Veriler kendini anlatıyor.", "english": "The data speaks for itself.", "example": "Nie muszę nic dodawać, dane mówią same za siebie.", "exampleTranslation": "Bir şey eklememe gerek yok, veriler kendini anlatıyor."},
+    {"code": "b2-w-ujeciu-procentowym", "type": "EXPRESSION", "polish": "W ujęciu procentowym", "turkish": "yüzde olarak", "english": "in percentage terms", "example": "W ujęciu procentowym to niewielka zmiana.", "exampleTranslation": "Yüzde olarak bu küçük bir değişiklik."}
+  ]
+}

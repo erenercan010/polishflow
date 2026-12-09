@@ -1,0 +1,21 @@
+{
+  "code": "b2-70-life-ceremonies",
+  "level": "B2",
+  "sequence": 70,
+  "topic": "SOCIAL_LIFE",
+  "title": "Yaşam törenleri",
+  "items": [
+    {"code": "b2-chrzest", "type": "WORD", "partOfSpeech": "NOUN", "polish": "chrzest", "turkish": "vaftiz", "english": "baptism, christening", "example": "Chrzest odbył się w małym kościele.", "exampleTranslation": "Vaftiz küçük bir kilisede yapıldı.", "gender": "MASCULINE_INANIMATE", "plural": "chrzty"},
+    {"code": "b2-komunia", "type": "WORD", "partOfSpeech": "NOUN", "polish": "komunia", "turkish": "komünyon (dinî tören)", "english": "First Communion", "example": "Na komunię dzieci dostają drogie prezenty.", "exampleTranslation": "Komünyon töreninde çocuklar pahalı hediyeler alır.", "gender": "FEMININE", "plural": "komunie"},
+    {"code": "b2-zaloba", "type": "WORD", "partOfSpeech": "NOUN", "polish": "żałoba", "turkish": "yas", "english": "mourning", "example": "Cała rodzina jest w żałobie.", "exampleTranslation": "Bütün aile yasta.", "gender": "FEMININE"},
+    {"code": "b2-stypa", "type": "WORD", "partOfSpeech": "NOUN", "polish": "stypa", "turkish": "cenaze yemeği", "english": "wake, funeral reception", "example": "Po pogrzebie była stypa.", "exampleTranslation": "Cenazeden sonra yemek verildi.", "gender": "FEMININE", "plural": "stypy"},
+    {"code": "b2-nekrolog", "type": "WORD", "partOfSpeech": "NOUN", "polish": "nekrolog", "turkish": "ölüm ilanı", "english": "obituary", "example": "Nekrolog ukazał się w lokalnej gazecie.", "exampleTranslation": "Ölüm ilanı yerel gazetede yayımlandı.", "gender": "MASCULINE_INANIMATE", "plural": "nekrologi"},
+    {"code": "b2-cmentarz", "type": "WORD", "partOfSpeech": "NOUN", "polish": "cmentarz", "turkish": "mezarlık", "english": "cemetery", "example": "Na cmentarzu palą się tysiące zniczy.", "exampleTranslation": "Mezarlıkta binlerce mum yanıyor.", "gender": "MASCULINE_INANIMATE", "plural": "cmentarze"},
+    {"code": "b2-znicz", "type": "WORD", "partOfSpeech": "NOUN", "polish": "znicz", "turkish": "mezar mumu", "english": "grave candle", "example": "Zapaliliśmy znicz na grobie dziadka.", "exampleTranslation": "Dedemin mezarına mum yaktık.", "gender": "MASCULINE_INANIMATE", "plural": "znicze"},
+    {"code": "b2-wszystkich-swietych", "type": "WORD", "partOfSpeech": "NOUN", "polish": "Wszystkich Świętych", "turkish": "Azizler Günü (1 Kasım)", "english": "All Saints' Day", "example": "Na Wszystkich Świętych odwiedzamy groby bliskich.", "exampleTranslation": "Azizler Günü'nde yakınlarımızın mezarlarını ziyaret ederiz.", "usageNote": "Polonya'da 1 Kasım resmî tatildir; mezarlıklar mumlarla aydınlanır.", "gender": "NEUTER"},
+    {"code": "b2-chrzestny", "type": "WORD", "partOfSpeech": "NOUN", "polish": "chrzestny", "turkish": "vaftiz babası", "english": "godfather", "example": "Brat został chrzestnym mojej córki.", "exampleTranslation": "Kardeşim kızımın vaftiz babası oldu.", "usageNote": "Vaftiz annesi \"chrzestna\"dır.", "gender": "MASCULINE_PERSONAL", "plural": "chrzestni"},
+    {"code": "b2-skladac-kondolencje", "type": "EXPRESSION", "polish": "Składać kondolencje", "turkish": "taziyelerini sunmak", "english": "to offer condolences", "example": "Przyszli złożyć kondolencje rodzinie.", "exampleTranslation": "Aileye taziyelerini sunmaya geldiler."},
+    {"code": "b2-swietej-pamieci", "type": "EXPRESSION", "polish": "Świętej pamięci", "turkish": "rahmetli", "english": "the late", "example": "Świętej pamięci dziadek był stolarzem.", "exampleTranslation": "Rahmetli dedem marangozdu.", "usageNote": "Yazıda kısaltması \"śp.\"dir."},
+    {"code": "b2-odejsc-na-zawsze", "type": "EXPRESSION", "polish": "Odejść na zawsze", "turkish": "ebediyen aramızdan ayrılmak", "english": "to pass away", "example": "Wczoraj odszedł na zawsze nasz przyjaciel.", "exampleTranslation": "Dün dostumuz ebediyen aramızdan ayrıldı."}
+  ]
+}

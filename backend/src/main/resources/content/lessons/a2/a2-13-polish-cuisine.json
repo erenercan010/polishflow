@@ -1,0 +1,21 @@
+{
+  "code": "a2-13-polish-cuisine",
+  "level": "A2",
+  "sequence": 13,
+  "topic": "FOOD",
+  "title": "Polonya mutfağı",
+  "items": [
+    {"code": "a2-pierog", "type": "WORD", "partOfSpeech": "NOUN", "polish": "pieróg", "turkish": "pierogi (Polonya mantısı)", "english": "dumpling", "example": "Pierogi ruskie są z ziemniakami i serem.", "exampleTranslation": "Pierogi ruskie patatesli ve peynirlidir.", "usageNote": "Neredeyse her zaman çoğul kullanılır: pierogi.", "gender": "MASCULINE_INANIMATE", "plural": "pierogi"},
+    {"code": "a2-bigos", "type": "WORD", "partOfSpeech": "NOUN", "polish": "bigos", "turkish": "bigos (lahanalı ve etli yemek)", "english": "hunter's stew", "example": "Bigos jest najlepszy na drugi dzień.", "exampleTranslation": "Bigos en çok ertesi gün lezzetli olur.", "gender": "MASCULINE_INANIMATE", "plural": "bigosy"},
+    {"code": "a2-zurek", "type": "WORD", "partOfSpeech": "NOUN", "polish": "żurek", "turkish": "żurek (ekşi çavdar çorbası)", "english": "sour rye soup", "example": "Na Wielkanoc jemy żurek z jajkiem.", "exampleTranslation": "Paskalyada yumurtalı żurek yeriz.", "gender": "MASCULINE_INANIMATE", "plural": "żurki"},
+    {"code": "a2-kielbasa", "type": "WORD", "partOfSpeech": "NOUN", "polish": "kiełbasa", "turkish": "sucuk, sosis", "english": "sausage", "example": "Na grillu była kiełbasa i kurczak.", "exampleTranslation": "Mangalda sucuk ve tavuk vardı.", "usageNote": "Polonya'da kiełbasa genellikle domuz etinden yapılır.", "gender": "FEMININE", "plural": "kiełbasy"},
+    {"code": "a2-rosol", "type": "WORD", "partOfSpeech": "NOUN", "polish": "rosół", "turkish": "et suyu çorbası", "english": "clear broth", "example": "W niedzielę babcia zawsze gotuje rosół.", "exampleTranslation": "Pazar günleri büyükannem hep et suyu çorbası pişirir.", "gender": "MASCULINE_INANIMATE", "plural": "rosoły"},
+    {"code": "a2-kotlet", "type": "WORD", "partOfSpeech": "NOUN", "polish": "kotlet", "turkish": "pirzola, pane et", "english": "cutlet", "example": "Kotlet schabowy to klasyka polskiej kuchni.", "exampleTranslation": "Kotlet schabowy Polonya mutfağının klasiğidir.", "gender": "MASCULINE_INANIMATE", "plural": "kotlety"},
+    {"code": "a2-nalesnik", "type": "WORD", "partOfSpeech": "NOUN", "polish": "naleśnik", "turkish": "krep", "english": "pancake, crêpe", "example": "Na deser zrobię naleśniki z dżemem.", "exampleTranslation": "Tatlı olarak reçelli krep yapacağım.", "gender": "MASCULINE_INANIMATE", "plural": "naleśniki"},
+    {"code": "a2-placek", "type": "WORD", "partOfSpeech": "NOUN", "polish": "placek", "turkish": "yassı kek; mücver", "english": "flat cake; fritter", "example": "Placki ziemniaczane jem ze śmietaną.", "exampleTranslation": "Patates mücverini ekşi kremayla yerim.", "gender": "MASCULINE_INANIMATE", "plural": "placki"},
+    {"code": "a2-sernik", "type": "WORD", "partOfSpeech": "NOUN", "polish": "sernik", "turkish": "sernik, peynirli kek", "english": "cheesecake", "example": "Sernik mojej mamy jest najlepszy.", "exampleTranslation": "Annemin sernik'i en iyisidir.", "gender": "MASCULINE_INANIMATE", "plural": "serniki"},
+    {"code": "a2-co-jest-typowe-dla-polskiej-kuchni", "type": "EXPRESSION", "polish": "Co jest typowe dla polskiej kuchni?", "turkish": "Polonya mutfağına özgü olan ne?", "english": "What's typical of Polish cuisine?", "example": "Co jest typowe dla polskiej kuchni? – Pierogi, bigos i żurek.", "exampleTranslation": "Polonya mutfağına özgü olan ne? – Pierogi, bigos ve żurek."},
+    {"code": "a2-czy-to-jest-z-wieprzowina", "type": "EXPRESSION", "polish": "Czy to jest z wieprzowiną?", "turkish": "Bunda domuz eti var mı?", "english": "Does this contain pork?", "example": "Przepraszam, czy to jest z wieprzowiną? Nie jem wieprzowiny.", "exampleTranslation": "Affedersiniz, bunda domuz eti var mı? Domuz eti yemiyorum."},
+    {"code": "a2-poprosze-jeszcze-jedna-porcje", "type": "EXPRESSION", "polish": "Poproszę jeszcze jedną porcję.", "turkish": "Bir porsiyon daha lütfen.", "english": "Another portion, please.", "example": "Pyszne! Poproszę jeszcze jedną porcję.", "exampleTranslation": "Nefis! Bir porsiyon daha lütfen."}
+  ]
+}

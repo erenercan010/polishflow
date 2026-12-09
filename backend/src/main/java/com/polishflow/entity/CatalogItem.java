@@ -12,6 +12,8 @@ import jakarta.persistence.JoinColumn;
 import jakarta.persistence.ManyToOne;
 import jakarta.persistence.Table;
 import org.hibernate.annotations.CreationTimestamp;
+import org.hibernate.annotations.JdbcTypeCode;
+import org.hibernate.type.SqlTypes;
 
 import java.time.Instant;
 
@@ -67,6 +69,25 @@ public class CatalogItem {
 
     @Column(name = "usage_note", length = 1000)
     private String usageNote;
+
+    // Grammar (V7). Each one is null when it does not apply to the word.
+    @Enumerated(EnumType.STRING)
+    @Column(name = "grammatical_gender", length = 30)
+    private GrammaticalGender grammaticalGender;
+
+    @Column(name = "plural_form", length = 200)
+    private String pluralForm;
+
+    @Enumerated(EnumType.STRING)
+    @Column(name = "verb_aspect", length = 20)
+    private VerbAspect verbAspect;
+
+    @Column(name = "aspect_pair", length = 200)
+    private String aspectPair;
+
+    @JdbcTypeCode(SqlTypes.JSON)
+    @Column(name = "verb_conjugation", columnDefinition = "jsonb")
+    private VerbConjugation verbConjugation;
 
     @CreationTimestamp
     @Column(name = "created_at", nullable = false, updatable = false)
@@ -173,6 +194,46 @@ public class CatalogItem {
 
     public void setUsageNote(String usageNote) {
         this.usageNote = usageNote;
+    }
+
+    public GrammaticalGender getGrammaticalGender() {
+        return grammaticalGender;
+    }
+
+    public void setGrammaticalGender(GrammaticalGender grammaticalGender) {
+        this.grammaticalGender = grammaticalGender;
+    }
+
+    public String getPluralForm() {
+        return pluralForm;
+    }
+
+    public void setPluralForm(String pluralForm) {
+        this.pluralForm = pluralForm;
+    }
+
+    public VerbAspect getVerbAspect() {
+        return verbAspect;
+    }
+
+    public void setVerbAspect(VerbAspect verbAspect) {
+        this.verbAspect = verbAspect;
+    }
+
+    public String getAspectPair() {
+        return aspectPair;
+    }
+
+    public void setAspectPair(String aspectPair) {
+        this.aspectPair = aspectPair;
+    }
+
+    public VerbConjugation getVerbConjugation() {
+        return verbConjugation;
+    }
+
+    public void setVerbConjugation(VerbConjugation verbConjugation) {
+        this.verbConjugation = verbConjugation;
     }
 
     public Instant getCreatedAt() {

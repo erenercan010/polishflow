@@ -9,5 +9,17 @@
   {"code": "EDUCATION", "nameTr": "Üniversite ve eğitim", "nameEn": "University and education", "sortOrder": 8},
   {"code": "WORK", "nameTr": "İş ve çalışma", "nameEn": "Work and employment", "sortOrder": 9},
   {"code": "OFFICIAL_MATTERS", "nameTr": "Resmî işlemler", "nameEn": "Official matters", "sortOrder": 10},
-  {"code": "EVERYDAY_CONVERSATION", "nameTr": "Günlük konuşmalar", "nameEn": "Everyday conversations", "sortOrder": 11}
+  {"code": "EVERYDAY_CONVERSATION", "nameTr": "Günlük konuşmalar", "nameEn": "Everyday conversations", "sortOrder": 11},
+  {"code": "FAMILY", "nameTr": "Aile ve ilişkiler", "nameEn": "Family and relationships", "sortOrder": 12},
+  {"code": "FOOD", "nameTr": "Yiyecek ve mutfak", "nameEn": "Food and cooking", "sortOrder": 13},
+  {"code": "HOME", "nameTr": "Ev ve günlük yaşam", "nameEn": "Home and daily life", "sortOrder": 14},
+  {"code": "TIME", "nameTr": "Zaman, sayılar ve takvim", "nameEn": "Time, numbers and dates", "sortOrder": 15},
+  {"code": "WEATHER", "nameTr": "Hava ve doğa", "nameEn": "Weather and nature", "sortOrder": 16},
+  {"code": "CLOTHES", "nameTr": "Giyim ve görünüş", "nameEn": "Clothes and appearance", "sortOrder": 17},
+  {"code": "HOBBIES", "nameTr": "Boş zaman ve spor", "nameEn": "Free time and sport", "sortOrder": 18},
+  {"code": "EMOTIONS", "nameTr": "Duygular ve karakter", "nameEn": "Feelings and character", "sortOrder": 19},
+  {"code": "TECHNOLOGY", "nameTr": "Teknoloji ve iletişim", "nameEn": "Technology and communication", "sortOrder": 20},
+  {"code": "SOCIAL_LIFE", "nameTr": "Sosyal hayat", "nameEn": "Social life", "sortOrder": 21},
+  {"code": "TRAVEL", "nameTr": "Seyahat ve tatil", "nameEn": "Travel and holidays", "sortOrder": 22},
+  {"code": "MEDIA_SOCIETY", "nameTr": "Medya ve toplum", "nameEn": "Media and society", "sortOrder": 23}
 ]

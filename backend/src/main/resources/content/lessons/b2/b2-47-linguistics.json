@@ -1,0 +1,21 @@
+{
+  "code": "b2-47-linguistics",
+  "level": "B2",
+  "sequence": 47,
+  "topic": "EDUCATION",
+  "title": "Dil bilimi",
+  "items": [
+    {"code": "b2-dialekt", "type": "WORD", "partOfSpeech": "NOUN", "polish": "dialekt", "turkish": "lehçe, ağız", "english": "dialect", "example": "Na Śląsku mówi się dialektem śląskim.", "exampleTranslation": "Silezya'da Silezya ağzı konuşulur.", "gender": "MASCULINE_INANIMATE", "plural": "dialekty"},
+    {"code": "b2-gwara", "type": "WORD", "partOfSpeech": "NOUN", "polish": "gwara", "turkish": "yerel ağız", "english": "local dialect", "example": "Dziadek mówi gwarą góralską.", "exampleTranslation": "Dedem dağlı ağzıyla konuşuyor.", "gender": "FEMININE", "plural": "gwary"},
+    {"code": "b2-akcent", "type": "WORD", "partOfSpeech": "NOUN", "polish": "akcent", "turkish": "aksan; vurgu", "english": "accent; stress", "example": "W polskim akcent pada na przedostatnią sylabę.", "exampleTranslation": "Lehçede vurgu sondan bir önceki heceye düşer.", "gender": "MASCULINE_INANIMATE", "plural": "akcenty"},
+    {"code": "b2-zapozyczenie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "zapożyczenie", "turkish": "alıntı kelime", "english": "loanword", "example": "Słowo „komputer” to zapożyczenie z angielskiego.", "exampleTranslation": "\"Komputer\" kelimesi İngilizceden alıntıdır.", "gender": "NEUTER", "plural": "zapożyczenia"},
+    {"code": "b2-ortografia", "type": "WORD", "partOfSpeech": "NOUN", "polish": "ortografia", "turkish": "yazım kuralları", "english": "spelling", "example": "Polska ortografia jest trudna.", "exampleTranslation": "Lehçe yazım kuralları zordur.", "gender": "FEMININE"},
+    {"code": "b2-interpunkcja", "type": "WORD", "partOfSpeech": "NOUN", "polish": "interpunkcja", "turkish": "noktalama", "english": "punctuation", "example": "Zwracaj uwagę na interpunkcję.", "exampleTranslation": "Noktalamaya dikkat et.", "gender": "FEMININE"},
+    {"code": "b2-przypadek", "type": "WORD", "partOfSpeech": "NOUN", "polish": "przypadek", "turkish": "hâl (dilbilgisi); tesadüf", "english": "case; coincidence", "example": "Język polski ma siedem przypadków.", "exampleTranslation": "Lehçede yedi hâl vardır.", "gender": "MASCULINE_INANIMATE", "plural": "przypadki"},
+    {"code": "b2-odmiana", "type": "WORD", "partOfSpeech": "NOUN", "polish": "odmiana", "turkish": "çekim; çeşit", "english": "inflection; variety", "example": "Odmiana czasowników sprawia mi trudność.", "exampleTranslation": "Fiil çekimi bana zor geliyor.", "gender": "FEMININE", "plural": "odmiany"},
+    {"code": "b2-jezyk-ojczysty", "type": "WORD", "partOfSpeech": "NOUN", "polish": "język ojczysty", "turkish": "ana dil", "english": "mother tongue", "example": "Moim językiem ojczystym jest turecki.", "exampleTranslation": "Ana dilim Türkçe.", "gender": "MASCULINE_INANIMATE", "plural": "języki ojczyste"},
+    {"code": "b2-mowic-z-akcentem", "type": "EXPRESSION", "polish": "Mówić z akcentem", "turkish": "aksanla konuşmak", "english": "to speak with an accent", "example": "Mówisz z lekkim akcentem, ale bardzo poprawnie.", "exampleTranslation": "Hafif bir aksanla ama çok doğru konuşuyorsun."},
+    {"code": "b2-przejezyczyc-sie", "type": "EXPRESSION", "polish": "Przejęzyczyć się", "turkish": "dil sürçmek", "english": "to make a slip of the tongue", "example": "Przepraszam, przejęzyczyłem się.", "exampleTranslation": "Özür dilerim, dilim sürçtü."},
+    {"code": "b2-lamaniec-jezykowy", "type": "EXPRESSION", "polish": "Łamaniec językowy", "turkish": "tekerleme", "english": "tongue twister", "example": "„W Szczebrzeszynie chrząszcz brzmi w trzcinie” to znany łamaniec językowy.", "exampleTranslation": "\"W Szczebrzeszynie chrząszcz brzmi w trzcinie\" ünlü bir tekerlemedir."}
+  ]
+}

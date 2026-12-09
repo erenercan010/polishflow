@@ -1,0 +1,22 @@
+{
+  "code": "a1-15-home-rooms",
+  "level": "A1",
+  "sequence": 15,
+  "topic": "HOME",
+  "title": "Ev ve odalar",
+  "items": [
+    {"code": "a1-dom", "type": "WORD", "partOfSpeech": "NOUN", "polish": "dom", "turkish": "ev", "english": "house; home", "pronunciation": "dom", "example": "Wracam do domu o szóstej.", "exampleTranslation": "Altıda eve dönüyorum.", "usageNote": "\"do domu\" eve, \"w domu\" evde demektir.", "gender": "MASCULINE_INANIMATE", "plural": "domy"},
+    {"code": "a1-mieszkanie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "mieszkanie", "turkish": "daire, ev", "english": "flat, apartment", "pronunciation": "myeşkanye", "example": "Nasze mieszkanie ma trzy pokoje.", "exampleTranslation": "Dairemiz üç odalı.", "gender": "NEUTER", "plural": "mieszkania"},
+    {"code": "a1-pokoj", "type": "WORD", "partOfSpeech": "NOUN", "polish": "pokój", "turkish": "oda; barış", "english": "room; peace", "pronunciation": "pokuy", "example": "Mój pokój jest mały, ale jasny.", "exampleTranslation": "Odam küçük ama aydınlık.", "gender": "MASCULINE_INANIMATE", "plural": "pokoje"},
+    {"code": "a1-kuchnia", "type": "WORD", "partOfSpeech": "NOUN", "polish": "kuchnia", "turkish": "mutfak", "english": "kitchen", "pronunciation": "kuhnya", "example": "Mama jest w kuchni.", "exampleTranslation": "Annem mutfakta.", "usageNote": "Bir ülkenin yemek kültürü için de kullanılır: kuchnia polska (Polonya mutfağı).", "gender": "FEMININE", "plural": "kuchnie"},
+    {"code": "a1-lazienka", "type": "WORD", "partOfSpeech": "NOUN", "polish": "łazienka", "turkish": "banyo", "english": "bathroom", "pronunciation": "wajenka", "example": "W łazience jest wanna i prysznic.", "exampleTranslation": "Banyoda küvet ve duş var.", "gender": "FEMININE", "plural": "łazienki"},
+    {"code": "a1-sypialnia", "type": "WORD", "partOfSpeech": "NOUN", "polish": "sypialnia", "turkish": "yatak odası", "english": "bedroom", "pronunciation": "sıpyalnya", "example": "W sypialni mamy duże okno.", "exampleTranslation": "Yatak odamızda büyük bir pencere var.", "gender": "FEMININE", "plural": "sypialnie"},
+    {"code": "a1-balkon", "type": "WORD", "partOfSpeech": "NOUN", "polish": "balkon", "turkish": "balkon", "english": "balcony", "pronunciation": "balkon", "example": "Latem jemy śniadanie na balkonie.", "exampleTranslation": "Yazın kahvaltıyı balkonda yaparız.", "gender": "MASCULINE_INANIMATE", "plural": "balkony"},
+    {"code": "a1-pietro", "type": "WORD", "partOfSpeech": "NOUN", "polish": "piętro", "turkish": "kat", "english": "floor, storey", "pronunciation": "pyentro", "example": "Mieszkam na trzecim piętrze w bloku bez windy.", "exampleTranslation": "Asansörsüz bir apartmanda üçüncü katta oturuyorum.", "usageNote": "Zemin kat \"parter\"dir; \"pierwsze piętro\" Türkçedeki birinci kattır.", "gender": "NEUTER", "plural": "piętra"},
+    {"code": "a1-okno", "type": "WORD", "partOfSpeech": "NOUN", "polish": "okno", "turkish": "pencere", "english": "window", "pronunciation": "okno", "example": "Proszę, otwórz okno.", "exampleTranslation": "Lütfen pencereyi aç.", "gender": "NEUTER", "plural": "okna"},
+    {"code": "a1-drzwi", "type": "WORD", "partOfSpeech": "NOUN", "polish": "drzwi", "turkish": "kapı", "english": "door", "pronunciation": "djvi", "example": "Zamknij drzwi na klucz.", "exampleTranslation": "Kapıyı kilitle.", "usageNote": "Her zaman çoğul çekilir: Te drzwi są otwarte (Bu kapı açık).", "gender": "PLURAL_ONLY"},
+    {"code": "a1-gdzie-jest-lazienka", "type": "EXPRESSION", "polish": "Gdzie jest łazienka?", "turkish": "Banyo nerede?", "english": "Where is the bathroom?", "pronunciation": "gce yest wajenka", "example": "Przepraszam, gdzie jest łazienka? – Na końcu korytarza.", "exampleTranslation": "Affedersiniz, banyo nerede? – Koridorun sonunda."},
+    {"code": "a1-czuj-sie-jak-u-siebie-w-domu", "type": "EXPRESSION", "polish": "Czuj się jak u siebie w domu.", "turkish": "Kendi evindeymiş gibi rahat ol.", "english": "Make yourself at home.", "pronunciation": "çuy şe yak u şebye f domu", "example": "Wejdź, czuj się jak u siebie w domu.", "exampleTranslation": "İçeri gel, kendi evindeymiş gibi rahat ol."},
+    {"code": "a1-jestem-w-domu", "type": "EXPRESSION", "polish": "Jestem w domu.", "turkish": "Evdeyim.", "english": "I'm at home.", "pronunciation": "yestem f domu", "example": "Dzisiaj cały dzień jestem w domu.", "exampleTranslation": "Bugün bütün gün evdeyim."}
+  ]
+}

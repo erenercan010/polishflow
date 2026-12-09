@@ -1,0 +1,21 @@
+{
+  "code": "b1-39-mountains-and-sea",
+  "level": "B1",
+  "sequence": 39,
+  "topic": "TRAVEL",
+  "title": "Dağ ve deniz tatili",
+  "items": [
+    {"code": "b1-szlak", "type": "WORD", "partOfSpeech": "NOUN", "polish": "szlak", "turkish": "(yürüyüş) parkur, rota", "english": "trail", "example": "Ten szlak prowadzi na Giewont.", "exampleTranslation": "Bu parkur Giewont'a çıkıyor.", "gender": "MASCULINE_INANIMATE", "plural": "szlaki"},
+    {"code": "b1-szczyt", "type": "WORD", "partOfSpeech": "NOUN", "polish": "szczyt", "turkish": "zirve; doruk", "english": "peak, summit", "example": "Weszliśmy na szczyt w cztery godziny.", "exampleTranslation": "Zirveye dört saatte çıktık.", "gender": "MASCULINE_INANIMATE", "plural": "szczyty"},
+    {"code": "b1-opalac-sie", "type": "WORD", "partOfSpeech": "VERB", "polish": "opalać się", "turkish": "güneşlenmek", "english": "to sunbathe", "example": "Całe dnie opalaliśmy się na plaży.", "exampleTranslation": "Bütün gün plajda güneşlendik.", "aspect": "IMPERFECTIVE", "aspectPair": "opalić się", "conjugation": {"tense": "PRESENT", "ja": "opalam się", "ty": "opalasz się", "onOna": "opala się", "my": "opalamy się", "wy": "opalacie się", "oni": "opalają się", "pastMasculine": "opalał się", "pastFeminine": "opalała się", "imperative": "opalaj się"}},
+    {"code": "b1-kapielisko", "type": "WORD", "partOfSpeech": "NOUN", "polish": "kąpielisko", "turkish": "(gözetimli) yüzme alanı", "english": "bathing area", "example": "Pływaj tylko na strzeżonym kąpielisku.", "exampleTranslation": "Sadece cankurtaranlı yüzme alanında yüz.", "gender": "NEUTER", "plural": "kąpieliska"},
+    {"code": "b1-ratownik", "type": "WORD", "partOfSpeech": "NOUN", "polish": "ratownik", "turkish": "cankurtaran", "english": "lifeguard", "example": "Ratownik wyciągnął chłopca z wody.", "exampleTranslation": "Cankurtaran çocuğu sudan çıkardı.", "gender": "MASCULINE_PERSONAL", "plural": "ratownicy"},
+    {"code": "b1-krem-z-filtrem", "type": "WORD", "partOfSpeech": "NOUN", "polish": "krem z filtrem", "turkish": "güneş kremi", "english": "sunscreen", "example": "Nie zapomnij kremu z filtrem!", "exampleTranslation": "Güneş kremini unutma!", "gender": "MASCULINE_INANIMATE", "plural": "kremy z filtrem"},
+    {"code": "b1-fala", "type": "WORD", "partOfSpeech": "NOUN", "polish": "fala", "turkish": "dalga", "english": "wave", "example": "Dziś są wysokie fale, uważaj.", "exampleTranslation": "Bugün dalgalar yüksek, dikkat et.", "gender": "FEMININE", "plural": "fale"},
+    {"code": "b1-wybrzeze", "type": "WORD", "partOfSpeech": "NOUN", "polish": "wybrzeże", "turkish": "kıyı, sahil", "english": "coast", "example": "Wakacje spędzamy na wybrzeżu Bałtyku.", "exampleTranslation": "Tatili Baltık kıyısında geçiriyoruz.", "gender": "NEUTER", "plural": "wybrzeża"},
+    {"code": "b1-plecak", "type": "WORD", "partOfSpeech": "NOUN", "polish": "plecak", "turkish": "sırt çantası", "english": "backpack", "example": "Spakowałem plecak na wycieczkę w góry.", "exampleTranslation": "Dağ gezisi için sırt çantamı hazırladım.", "gender": "MASCULINE_INANIMATE", "plural": "plecaki"},
+    {"code": "b1-wybierac-sie-w-gory", "type": "EXPRESSION", "polish": "Wybierać się w góry", "turkish": "dağa gitmeye niyetlenmek", "english": "to head for the mountains", "example": "W lipcu wybieramy się w góry.", "exampleTranslation": "Temmuzda dağa gitmeyi düşünüyoruz."},
+    {"code": "b1-spalilem-sie-na-sloncu", "type": "EXPRESSION", "polish": "Spaliłem się na słońcu.", "turkish": "Güneşte yandım. (erkek)", "english": "I got sunburnt.", "example": "Zasnąłem na plaży i spaliłem się na słońcu.", "exampleTranslation": "Plajda uyuyakaldım ve güneşte yandım.", "usageNote": "Kadınlar \"Spaliłam się\" der."},
+    {"code": "b1-nad-morzem", "type": "EXPRESSION", "polish": "Nad morzem", "turkish": "deniz kenarında", "english": "at the seaside", "example": "Każde lato spędzamy nad morzem.", "exampleTranslation": "Her yazı deniz kenarında geçiririz."}
+  ]
+}

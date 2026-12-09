@@ -1,0 +1,21 @@
+{
+  "code": "a1-28-body",
+  "level": "A1",
+  "sequence": 28,
+  "topic": "HEALTH",
+  "title": "Vücudumuz",
+  "items": [
+    {"code": "a1-glowa", "type": "WORD", "partOfSpeech": "NOUN", "polish": "głowa", "turkish": "baş, kafa", "english": "head", "pronunciation": "gwova", "example": "Załóż czapkę na głowę.", "exampleTranslation": "Başına bere tak.", "gender": "FEMININE", "plural": "głowy"},
+    {"code": "a1-reka", "type": "WORD", "partOfSpeech": "NOUN", "polish": "ręka", "turkish": "el; kol", "english": "hand; arm", "pronunciation": "renka", "example": "Podnieś rękę, jeśli znasz odpowiedź.", "exampleTranslation": "Cevabı biliyorsan elini kaldır.", "usageNote": "Çoğulu düzensizdir: ręce.", "gender": "FEMININE", "plural": "ręce"},
+    {"code": "a1-noga", "type": "WORD", "partOfSpeech": "NOUN", "polish": "noga", "turkish": "bacak; ayak", "english": "leg; foot", "pronunciation": "noga", "example": "Złamałem nogę na nartach.", "exampleTranslation": "Kayak yaparken bacağımı kırdım.", "gender": "FEMININE", "plural": "nogi"},
+    {"code": "a1-oko", "type": "WORD", "partOfSpeech": "NOUN", "polish": "oko", "turkish": "göz", "english": "eye", "pronunciation": "oko", "example": "Mam coś w oku.", "exampleTranslation": "Gözüme bir şey kaçtı.", "usageNote": "Çoğulu düzensizdir: oczy.", "gender": "NEUTER", "plural": "oczy"},
+    {"code": "a1-ucho", "type": "WORD", "partOfSpeech": "NOUN", "polish": "ucho", "turkish": "kulak", "english": "ear", "pronunciation": "uho", "example": "Od rana boli mnie ucho.", "exampleTranslation": "Sabahtan beri kulağım ağrıyor.", "usageNote": "Çoğulu düzensizdir: uszy.", "gender": "NEUTER", "plural": "uszy"},
+    {"code": "a1-brzuch", "type": "WORD", "partOfSpeech": "NOUN", "polish": "brzuch", "turkish": "karın", "english": "belly, stomach", "pronunciation": "bjuh", "example": "Po obiedzie boli mnie brzuch.", "exampleTranslation": "Yemekten sonra karnım ağrıyor.", "gender": "MASCULINE_INANIMATE", "plural": "brzuchy"},
+    {"code": "a1-zab", "type": "WORD", "partOfSpeech": "NOUN", "polish": "ząb", "turkish": "diş", "english": "tooth", "pronunciation": "zomp", "example": "Muszę iść do dentysty, boli mnie ząb.", "exampleTranslation": "Dişçiye gitmem lazım, dişim ağrıyor.", "gender": "MASCULINE_INANIMATE", "plural": "zęby"},
+    {"code": "a1-plecy", "type": "WORD", "partOfSpeech": "NOUN", "polish": "plecy", "turkish": "sırt", "english": "back", "pronunciation": "pletsı", "example": "Po pracy w ogrodzie bolą mnie plecy.", "exampleTranslation": "Bahçede çalıştıktan sonra sırtım ağrıyor.", "usageNote": "Her zaman çoğuldur, bu yüzden fiil de çoğul olur: bolą mnie plecy.", "gender": "PLURAL_ONLY"},
+    {"code": "a1-serce", "type": "WORD", "partOfSpeech": "NOUN", "polish": "serce", "turkish": "kalp", "english": "heart", "pronunciation": "sertse", "example": "Serce bije mi bardzo szybko.", "exampleTranslation": "Kalbim çok hızlı atıyor.", "gender": "NEUTER", "plural": "serca"},
+    {"code": "a1-bola-mnie-nogi", "type": "EXPRESSION", "polish": "Bolą mnie nogi.", "turkish": "Bacaklarım ağrıyor.", "english": "My legs hurt.", "pronunciation": "bolon mnye nogi", "example": "Cały dzień chodziłem po mieście i bolą mnie nogi.", "exampleTranslation": "Bütün gün şehirde yürüdüm, bacaklarım ağrıyor.", "usageNote": "Ağrıyan yer çoğulsa fiil de çoğul olur: bolą mnie nogi. Tekilse: boli mnie głowa."},
+    {"code": "a1-co-cie-boli", "type": "EXPRESSION", "polish": "Co cię boli?", "turkish": "Neren ağrıyor?", "english": "What hurts?", "pronunciation": "tso çe boli", "example": "Co cię boli? – Gardło i ucho.", "exampleTranslation": "Neren ağrıyor? – Boğazım ve kulağım."},
+    {"code": "a1-jestem-chory", "type": "EXPRESSION", "polish": "Jestem chory.", "turkish": "Hastayım. (erkek)", "english": "I'm ill.", "pronunciation": "yestem horı", "example": "Nie przyjdę dziś do pracy, jestem chory.", "exampleTranslation": "Bugün işe gelmeyeceğim, hastayım.", "usageNote": "Kadınlar \"Jestem chora\" der."}
+  ]
+}

@@ -18,6 +18,11 @@ export function catalogItem(id: number, polishText: string, type: CatalogItem['t
     topicCode: 'SHOPPING',
     topicName: 'Alışveriş',
     lessonTitle: 'Markette alışveriş',
+    grammaticalGender: null,
+    pluralForm: null,
+    verbAspect: null,
+    aspectPair: null,
+    verbConjugation: null,
   }
 }
 

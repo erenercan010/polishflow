@@ -1,0 +1,139 @@
+L 54 | WORK | İş yazışmaları | business-emails
+W NOUN | temat | konu | subject, topic | W temacie maila wpisz numer zamówienia. | E-postanın konusuna sipariş numarasını yaz. | mi:tematy
+W NOUN | odpowiedź | cevap, yanıt | answer, reply | Czekam na odpowiedź od klienta. | Müşteriden cevap bekliyorum. | f:odpowiedzi
+W VERB | przekazać | iletmek, aktarmak | to pass on, to forward | Przekażę twoją wiadomość szefowi. | Mesajını patrona ileteceğim. | pf:przekazywać:przekażę,przekażesz,przekaże,przekażemy,przekażecie,przekażą:przekazał,przekazała:przekaż
+W VERB | potwierdzić | onaylamak, teyit etmek | to confirm | Proszę potwierdzić udział w spotkaniu. | Lütfen toplantıya katılımınızı teyit edin. | pf:potwierdzać:potwierdzę,potwierdzisz,potwierdzi,potwierdzimy,potwierdzicie,potwierdzą:potwierdził,potwierdziła:potwierdź
+W NOUN | przypomnienie | hatırlatma | reminder | Wysłałem klientowi przypomnienie o płatności. | Müşteriye ödeme hatırlatması gönderdim. | n:przypomnienia
+W NOUN | odbiorca | alıcı | recipient | Dodaj szefa jako odbiorcę w kopii. | Patronu bilgi olarak alıcılara ekle. | mp:odbiorcy
+W NOUN | skrzynka odbiorcza | gelen kutusu | inbox | Mam w skrzynce odbiorczej sto nieprzeczytanych maili. | Gelen kutumda yüz okunmamış e-posta var. | f:skrzynki odbiorcze
+W NOUN | korespondencja | yazışma | correspondence | Cała korespondencja jest w folderze projektu. | Bütün yazışmalar proje klasöründe. | f:
+W ADJECTIVE | pilny | acil; çalışkan | urgent; diligent | Mam pilną sprawę do pana. | Sizinle acil bir işim var. | -
+E | W nawiązaniu do naszej rozmowy | görüşmemize istinaden | further to our conversation | W nawiązaniu do naszej rozmowy przesyłam ofertę. | Görüşmemize istinaden teklifi gönderiyorum.
+E | Z poważaniem | saygılarımla | yours sincerely | Z poważaniem, Jan Kowalski. | Saygılarımla, Jan Kowalski. | Resmî e-posta ve mektupların sonunda kullanılır.
+E | Szanowni Państwo | Sayın ilgililer | Dear Sir or Madam | Szanowni Państwo, uprzejmie informujemy o zmianie godzin otwarcia. | Sayın ilgililer, çalışma saatlerindeki değişikliği bildiririz.
+
+L 55 | TECHNOLOGY | Yapay zekâ ve gelecek | ai-and-future
+W NOUN | sztuczna inteligencja | yapay zekâ | artificial intelligence | Sztuczna inteligencja zmienia rynek pracy. | Yapay zekâ iş piyasasını değiştiriyor. | f:
+W NOUN | robot | robot | robot | W fabryce pracują roboty. | Fabrikada robotlar çalışıyor. | mi:roboty
+W NOUN | automatyzacja | otomasyon | automation | Automatyzacja zastąpi wiele zawodów. | Otomasyon birçok mesleğin yerini alacak. | f:
+W NOUN | dane | veri | data | Firma zbiera dane o klientach. | Şirket müşteriler hakkında veri topluyor. | pt:
+W NOUN | algorytm | algoritma | algorithm | Algorytm podpowiada mi filmy. | Algoritma bana film öneriyor. | mi:algorytmy
+W NOUN | innowacja | yenilik, inovasyon | innovation | Ta firma stawia na innowacje. | Bu şirket yeniliğe önem veriyor. | f:innowacje
+W NOUN | wynalazek | icat | invention | Internet to największy wynalazek naszych czasów. | İnternet çağımızın en büyük icadıdır. | mi:wynalazki
+W ADJECTIVE | cyfrowy | dijital | digital | Żyjemy w świecie cyfrowym. | Dijital bir dünyada yaşıyoruz. | -
+W NOUN | przyszłość | gelecek | future | Nikt nie wie, co przyniesie przyszłość. | Geleceğin ne getireceğini kimse bilmiyor. | f:
+E | Za kilka lat | birkaç yıl içinde | in a few years | Za kilka lat samochody będą jeździć same. | Birkaç yıl içinde arabalar kendi kendine gidecek.
+E | Iść z duchem czasu | zamana ayak uydurmak | to keep up with the times | Firma musi iść z duchem czasu. | Şirket zamana ayak uydurmak zorunda.
+E | Mieć obawy | endişeleri olmak | to have concerns | Mam obawy, że stracę pracę przez AI. | Yapay zekâ yüzünden işimi kaybetmekten endişeliyim.
+
+L 56 | TRAVEL | Kamp | camping
+W NOUN | namiot | çadır | tent | Rozbiliśmy namiot nad jeziorem. | Çadırı gölün kenarına kurduk. | mi:namioty
+W NOUN | śpiwór | uyku tulumu | sleeping bag | W nocy było zimno nawet w śpiworze. | Gece uyku tulumunda bile soğuktu. | mi:śpiwory
+W NOUN | ognisko | kamp ateşi | campfire | Wieczorem piekliśmy kiełbaski na ognisku. | Akşam kamp ateşinde sosis kızarttık. | n:ogniska
+W NOUN | latarka | el feneri | torch | Weź latarkę, w lesie jest ciemno. | El fenerini al, ormanda karanlık. | f:latarki
+W NOUN | kompas | pusula | compass | Bez kompasu zgubilibyśmy się w lesie. | Pusula olmasa ormanda kaybolurduk. | mi:kompasy
+W NOUN | komar | sivrisinek | mosquito | Nad jeziorem jest pełno komarów. | Göl kenarı sivrisinek dolu. | ma:komary
+W NOUN | biwak | kamp (doğada geceleme) | bivouac, camp | Biwak rozbiliśmy pod lasem. | Kampı ormanın kenarına kurduk. | mi:biwaki
+W NOUN | zapałki | kibrit | matches | Zapomnieliśmy zapałek! | Kibritleri unuttuk! | pt:
+W NOUN | przyczepa kempingowa | karavan | caravan | Podróżujemy po Europie przyczepą kempingową. | Avrupa'yı karavanla geziyoruz. | f:przyczepy kempingowe
+E | Rozbić namiot | çadır kurmak | to pitch a tent | Czy można tu rozbić namiot? | Buraya çadır kurulabilir mi?
+E | Spać pod gołym niebem | açık havada uyumak | to sleep under the stars | Latem lubię spać pod gołym niebem. | Yazın açık havada uyumayı severim.
+E | Blisko natury | doğaya yakın | close to nature | Na biwaku czujemy się blisko natury. | Kampta kendimizi doğaya yakın hissediyoruz.
+
+L 57 | FOOD | Kasapta ve şarküteride | at-the-butchers
+W NOUN | mięso mielone | kıyma | minced meat | Poproszę pół kilo mięsa mielonego. | Yarım kilo kıyma lütfen. | n:
+W NOUN | wędlina | şarküteri ürünü (salam, jambon vb.) | cold meats | Na śniadanie jemy chleb z wędliną. | Kahvaltıda ekmekle şarküteri ürünleri yeriz. | f:wędliny
+W NOUN | filet | fileto | fillet | Usmaż filet z dorsza. | Morina filetosunu kızart. | mi:filety
+W NOUN | pierś z kurczaka | tavuk göğsü | chicken breast | Pierś z kurczaka jest dziś w promocji. | Tavuk göğsü bugün indirimde. | f:piersi z kurczaka
+W NOUN | boczek | domuz pastırması | bacon | Do jajecznicy dodaję boczek. | Yumurtaya domuz pastırması ekliyorum. | mi:boczki
+W NOUN | twaróg | lor peyniri | cottage cheese | Z twarogu robimy pierogi ruskie. | Lor peynirinden pierogi ruskie yapıyoruz. | mi:twarogi
+W NOUN | wołowina | sığır eti | beef | Nie jem wieprzowiny, tylko wołowinę. | Domuz eti yemem, sadece sığır eti yerim. | f:
+W NOUN | wieprzowina | domuz eti | pork | Kotlet schabowy jest z wieprzowiny. | Kotlet schabowy domuz etinden yapılır. | f:
+W NOUN | baranina | kuzu/koyun eti | lamb, mutton | Gdzie można kupić baraninę? | Kuzu eti nereden alınabilir? | f:
+E | W plasterkach czy w kawałku? | Dilimlenmiş mi, parça mı? | Sliced or in one piece? | Szynka w plasterkach czy w kawałku? | Jambon dilimlenmiş mi, parça mı?
+E | Czy to mięso jest halal? | Bu et helal mi? | Is this meat halal? | Przepraszam, czy to mięso jest halal? | Affedersiniz, bu et helal mi?
+E | Trochę więcej, proszę. | Biraz daha fazla lütfen. | A bit more, please. | Wyszło dwadzieścia deko. – Trochę więcej, proszę. | Yirmi dekagram oldu. – Biraz daha fazla lütfen. | Polonya'da dekagram (deko = 10 g) çok kullanılır.
+
+L 58 | EVERYDAY_CONVERSATION | Dedikodu ve sırlar | gossip
+W NOUN | plotka | dedikodu | rumour, gossip | Słyszałeś najnowszą plotkę? | En son dedikoduyu duydun mu? | f:plotki
+W VERB | plotkować | dedikodu yapmak | to gossip | Sąsiadki plotkują na ławce. | Komşu kadınlar bankta dedikodu yapıyor. | ipf::plotkuję,plotkujesz,plotkuje,plotkujemy,plotkujecie,plotkują:plotkował,plotkowała:plotkuj
+W NOUN | tajemnica | sır; gizem | secret; mystery | To musi zostać tajemnicą. | Bu sır olarak kalmalı. | f:tajemnice
+W VERB | zdradzić | ele vermek, ihanet etmek | to betray, to reveal | Nie zdradzę ci jego sekretu. | Onun sırrını sana söylemeyeceğim. | pf:zdradzać:zdradzę,zdradzisz,zdradzi,zdradzimy,zdradzicie,zdradzą:zdradził,zdradziła:zdradź
+W NOUN | sekret | sır | secret | Umiesz dochować sekretu? | Sır tutabilir misin? | mi:sekrety
+W VERB | obgadywać | arkasından konuşmak | to talk behind someone's back | Nie lubię, kiedy ktoś obgaduje innych. | Birinin başkalarının arkasından konuşmasını sevmem. | ipf:obgadać:obgaduję,obgadujesz,obgaduje,obgadujemy,obgadujecie,obgadują:obgadywał,obgadywała:obgaduj
+W ADJECTIVE | ciekawski | meraklı (başkalarının işine) | nosy | Nasza sąsiadka jest strasznie ciekawska. | Komşumuz çok meraklı. | -
+W NOUN | skandal | skandal | scandal | W firmie wybuchł skandal. | Şirkette skandal patlak verdi. | mi:skandale
+W VERB | rozgadać | yaymak, ağzından kaçırmak | to blab | Kto rozgadał, że jestem w ciąży? | Hamile olduğumu kim yaydı? | pf:rozgadywać:rozgadam,rozgadasz,rozgada,rozgadamy,rozgadacie,rozgadają:rozgadał,rozgadała:rozgadaj
+E | Tylko nikomu nie mów! | Sakın kimseye söyleme! | Don't tell anyone! | Powiem ci coś, tylko nikomu nie mów! | Sana bir şey söyleyeceğim, sakın kimseye söyleme!
+E | Nie wierzę! | İnanmıyorum! | I don't believe it! | Rozwodzą się? Nie wierzę! | Boşanıyorlar mı? İnanmıyorum!
+E | Słyszałem to z drugiej ręki. | Bunu başkasından duydum. | I heard it second-hand. | Nie wiem, czy to prawda, słyszałem to z drugiej ręki. | Doğru mu bilmiyorum, bunu başkasından duydum.
+
+L 59 | HEALTH | Dişçide ve göz doktorunda | dentist-and-optician
+W NOUN | plomba | (diş) dolgu | filling | Wypadła mi plomba. | Dolgum düştü. | f:plomby
+W NOUN | aparat na zęby | diş teli | braces | Córka nosi aparat na zęby. | Kızım diş teli takıyor. | mi:aparaty na zęby
+W NOUN | okulista | göz doktoru | ophthalmologist | Okulista przepisał mi nowe okulary. | Göz doktoru bana yeni gözlük yazdı. | mp:okuliści
+W NOUN | soczewki kontaktowe | kontakt lens | contact lenses | Noszę soczewki kontaktowe. | Kontakt lens takıyorum. | pt:
+W NOUN | wzrok | görme; bakış | eyesight; gaze | Mam słaby wzrok. | Gözlerim iyi görmüyor. | mi:
+W NOUN | ból zęba | diş ağrısı | toothache | Całą noc nie spałem przez ból zęba. | Diş ağrısı yüzünden bütün gece uyumadım. | mi:bóle zębów
+W VERB | znieczulić | uyuşturmak (anestezi) | to anaesthetise | Dentysta znieczulił mi ząb. | Dişçi dişimi uyuşturdu. | pf:znieczulać:znieczulę,znieczulisz,znieczuli,znieczulimy,znieczulicie,znieczulą:znieczulił,znieczuliła:znieczul
+W VERB | wyrwać | (diş) çekmek; koparmak | to pull out | Muszę wyrwać ząb mądrości. | Yirmilik dişimi çektirmem lazım. | pf:wyrywać:wyrwę,wyrwiesz,wyrwie,wyrwiemy,wyrwiecie,wyrwą:wyrwał,wyrwała:wyrwij
+W NOUN | dziąsło | diş eti | gum | Krwawią mi dziąsła. | Diş etlerim kanıyor. | n:dziąsła
+E | Proszę szeroko otworzyć. | Lütfen ağzınızı iyice açın. | Open wide, please. | Proszę szeroko otworzyć i powiedzieć „a”. | Lütfen ağzınızı iyice açın ve "a" deyin.
+E | Źle widzę z daleka. | Uzağı iyi göremiyorum. | I can't see well at a distance. | Panie doktorze, źle widzę z daleka. | Doktor bey, uzağı iyi göremiyorum.
+E | Boję się dentysty. | Dişçiden korkuyorum. | I'm afraid of the dentist. | Od dziecka boję się dentysty. | Çocukluğumdan beri dişçiden korkarım.
+
+L 60 | MEDIA_SOCIETY | Tarih | history
+W NOUN | wojna | savaş | war | Dziadek pamięta wojnę. | Dedem savaşı hatırlıyor. | f:wojny
+W NOUN | traktat | antlaşma | treaty | Po wojnie podpisano traktat pokojowy. | Savaştan sonra barış antlaşması imzalandı. | mi:traktaty
+W NOUN | powstanie | ayaklanma; ortaya çıkış | uprising; emergence | Powstanie Warszawskie wybuchło w 1944 roku. | Varşova Ayaklanması 1944'te başladı. | n:powstania
+W NOUN | niepodległość | bağımsızlık | independence | Polska odzyskała niepodległość w 1918 roku. | Polonya bağımsızlığını 1918'de yeniden kazandı. | f:
+W NOUN | rocznica | yıl dönümü | anniversary | Dziś jest rocznica naszego ślubu. | Bugün evlilik yıl dönümümüz. | f:rocznice
+W NOUN | pomnik | anıt, heykel | monument | Pomnik Kopernika stoi w centrum Warszawy. | Kopernik anıtı Varşova'nın merkezinde duruyor. | mi:pomniki
+W NOUN | król | kral | king | Król Kazimierz Wielki zbudował wiele zamków. | Büyük Kral Kazimierz birçok kale inşa etti. | mp:królowie
+W NOUN | wiek średni | Orta Çağ | Middle Ages | Ten zamek pochodzi z wieków średnich. | Bu kale Orta Çağ'dan kalma. | pt: | Genellikle çoğul kullanılır: w wiekach średnich, średniowiecze.
+W NOUN | epoka | çağ, devir | era, epoch | To była epoka wielkich odkryć. | O, büyük keşifler çağıydı. | f:epoki
+E | Przed naszą erą | milattan önce | BC | Miasto założono w III wieku przed naszą erą. | Şehir milattan önce III. yüzyılda kuruldu. | Kısaltması "p.n.e."dir.
+E | Za czasów komunizmu | komünizm döneminde | under communism | Za czasów komunizmu brakowało wszystkiego. | Komünizm döneminde her şey kıttı.
+E | Historia lubi się powtarzać. | Tarih tekerrür eder. | History repeats itself. | Uważaj, historia lubi się powtarzać. | Dikkat et, tarih tekerrür eder.
+
+L 61 | SOCIAL_LIFE | Komşuluk | neighbours
+W NOUN | sąsiedztwo | komşuluk; civar | neighbourhood; vicinity | W sąsiedztwie otworzono nową piekarnię. | Civarda yeni bir fırın açıldı. | n:
+W NOUN | wspólnota mieszkaniowa | kat malikleri yönetimi | residents' association | Wspólnota mieszkaniowa zdecydowała o remoncie dachu. | Kat malikleri yönetimi çatı tadilatına karar verdi. | f:wspólnoty mieszkaniowe
+W VERB | skarżyć się | şikâyet etmek | to complain | Sąsiedzi skarżą się na naszego psa. | Komşular köpeğimizden şikâyet ediyor. | ipf:poskarżyć się:skarżę się,skarżysz się,skarży się,skarżymy się,skarżycie się,skarżą się:skarżył się,skarżyła się:skarż się
+W NOUN | cisza nocna | gece sessizliği (saatleri) | quiet hours | Cisza nocna obowiązuje od dwudziestej drugiej. | Gece sessizliği saat yirmi ikiden itibaren geçerlidir. | f:
+W VERB | hałasować | gürültü yapmak | to make noise | Dzieci z góry hałasują do późna. | Üst kattaki çocuklar geç saate kadar gürültü yapıyor. | ipf::hałasuję,hałasujesz,hałasuje,hałasujemy,hałasujecie,hałasują:hałasował,hałasowała:hałasuj
+W NOUN | klatka schodowa | merdiven boşluğu | staircase | Na klatce schodowej nie ma światła. | Merdiven boşluğunda ışık yok. | f:klatki schodowe
+W NOUN | domofon | diyafon | intercom | Domofon nie działa, zadzwoń na komórkę. | Diyafon çalışmıyor, cep telefonunu ara. | mi:domofony
+W ADJECTIVE | uciążliwy | rahatsız edici, can sıkıcı | troublesome | Mamy bardzo uciążliwego sąsiada. | Çok rahatsız edici bir komşumuz var. | -
+W VERB | pożyczać | ödünç vermek/almak | to lend; to borrow | Sąsiedzi często pożyczają nam narzędzia. | Komşular bize sık sık alet ödünç veriyor. | ipf:pożyczyć:pożyczam,pożyczasz,pożycza,pożyczamy,pożyczacie,pożyczają:pożyczał,pożyczała:pożyczaj
+E | Czy mogłabym pożyczyć szklankę cukru? | Bir bardak şeker ödünç alabilir miyim? (kadın) | Could I borrow a cup of sugar? | Dzień dobry, czy mogłabym pożyczyć szklankę cukru? | İyi günler, bir bardak şeker ödünç alabilir miyim?
+E | Proszę ściszyć muzykę. | Lütfen müziğin sesini kısın. | Please turn the music down. | Jest północ, proszę ściszyć muzykę. | Gece yarısı oldu, lütfen müziğin sesini kısın.
+E | Dobry sąsiad to skarb. | İyi komşu bir hazinedir. | A good neighbour is a treasure. | Pani Ania podlewa nam kwiaty. Dobry sąsiad to skarb! | Ania Hanım çiçeklerimizi suluyor. İyi komşu bir hazinedir!
+
+L 62 | TIME | Zamanı yönetmek | time-management
+W VERB | zaplanować | planlamak | to plan | Zaplanowałem cały tydzień. | Bütün haftayı planladım. | pf:planować:zaplanuję,zaplanujesz,zaplanuje,zaplanujemy,zaplanujecie,zaplanują:zaplanował,zaplanowała:zaplanuj
+W VERB | odkładać | ertelemek; biriktirmek | to put off; to save | Ciągle odkładam wizytę u dentysty. | Dişçi randevusunu sürekli erteliyorum. | ipf:odłożyć:odkładam,odkładasz,odkłada,odkładamy,odkładacie,odkładają:odkładał,odkładała:odkładaj
+W VERB | zdążyć | yetişmek, vaktinde yapmak | to make it in time | Nie zdążyłem na autobus. | Otobüse yetişemedim. | pf:zdążać:zdążę,zdążysz,zdąży,zdążymy,zdążycie,zdążą:zdążył,zdążyła:zdąż
+W ADJECTIVE | punktualny | dakik | punctual | Niemcy są bardzo punktualni. | Almanlar çok dakiktir. | -
+W NOUN | priorytet | öncelik | priority | Zdrowie jest dla mnie priorytetem. | Sağlık benim için önceliktir. | mi:priorytety
+W NOUN | lista zadań | yapılacaklar listesi | to-do list | Codziennie rano piszę listę zadań. | Her sabah yapılacaklar listesi yazarım. | f:listy zadań
+W NOUN | pośpiech | acele | hurry, rush | W pośpiechu zapomniałem telefonu. | Aceleyle telefonumu unuttum. | mi:
+W NOUN | wolny czas | boş zaman | free time | W wolnym czasie czytam książki. | Boş zamanımda kitap okurum. | mi:
+W ADVERB | na bieżąco | güncel olarak, anında | on an ongoing basis | Odpowiadam na maile na bieżąco. | E-postalara anında cevap veririm. | -
+E | Z wyprzedzeniem | önceden | in advance | Bilety trzeba kupić z wyprzedzeniem. | Biletleri önceden almak gerekir.
+E | Nie mam na nic czasu. | Hiçbir şeye vaktim yok. | I don't have time for anything. | Od kiedy mam dziecko, nie mam na nic czasu. | Çocuğum olduğundan beri hiçbir şeye vaktim yok.
+E | Czas leci! | Zaman uçup gidiyor! | Time flies! | Już grudzień? Ale czas leci! | Aralık mı oldu bile? Zaman ne çabuk geçiyor!
+
+L 63 | HOBBIES | Fotoğraf ve sanat | photography-and-art
+W NOUN | aparat fotograficzny | fotoğraf makinesi | camera | Kupiłem używany aparat fotograficzny. | İkinci el bir fotoğraf makinesi aldım. | mi:aparaty fotograficzne
+W NOUN | obiektyw | objektif | lens | Ten obiektyw robi piękne portrety. | Bu objektif güzel portreler çekiyor. | mi:obiektywy
+W NOUN | galeria | galeri | gallery | W galerii jest nowa wystawa fotografii. | Galeride yeni bir fotoğraf sergisi var. | f:galerie
+W NOUN | rzeźba | heykel | sculpture | W parku stoi nowoczesna rzeźba. | Parkta modern bir heykel duruyor. | f:rzeźby
+W NOUN | artysta | sanatçı | artist | Mój dziadek był artystą malarzem. | Dedem ressamdı. | mp:artyści
+W NOUN | malarz | ressam; boyacı | painter | Jan Matejko to słynny polski malarz. | Jan Matejko ünlü bir Polonyalı ressamdır. | mp:malarze
+W NOUN | portret | portre | portrait | Zrobiłem jej portret w świetle zachodzącego słońca. | Batan güneşin ışığında onun portresini çektim. | mi:portrety
+W NOUN | krajobraz | manzara, peyzaj | landscape | Najchętniej fotografuję krajobrazy. | En çok manzara fotoğrafı çekerim. | mi:krajobrazy
+W NOUN | dzieło sztuki | sanat eseri | work of art | To prawdziwe dzieło sztuki! | Bu gerçek bir sanat eseri! | n:dzieła sztuki
+E | Uśmiech, proszę! | Gülümseyin lütfen! | Smile, please! | Stańcie bliżej. Uśmiech, proszę! | Daha yakın durun. Gülümseyin lütfen!
+E | Zdjęcie wyszło nieostre. | Fotoğraf bulanık çıktı. | The photo came out blurry. | Ręka mi drżała i zdjęcie wyszło nieostre. | Elim titredi ve fotoğraf bulanık çıktı.
+E | Na pierwszym planie | ön planda | in the foreground | Na pierwszym planie widać kościół. | Ön planda bir kilise görülüyor.

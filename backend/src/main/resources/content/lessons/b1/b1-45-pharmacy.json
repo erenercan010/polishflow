@@ -1,0 +1,21 @@
+{
+  "code": "b1-45-pharmacy",
+  "level": "B1",
+  "sequence": 45,
+  "topic": "HEALTH",
+  "title": "Eczanede",
+  "items": [
+    {"code": "b1-dawka", "type": "WORD", "partOfSpeech": "NOUN", "polish": "dawka", "turkish": "doz", "english": "dose", "example": "Nie przekraczaj zalecanej dawki.", "exampleTranslation": "Önerilen dozu aşma.", "gender": "FEMININE", "plural": "dawki"},
+    {"code": "b1-skutki-uboczne", "type": "WORD", "partOfSpeech": "NOUN", "polish": "skutki uboczne", "turkish": "yan etkiler", "english": "side effects", "example": "Ten lek może mieć skutki uboczne.", "exampleTranslation": "Bu ilacın yan etkileri olabilir.", "gender": "PLURAL_ONLY"},
+    {"code": "b1-ulotka", "type": "WORD", "partOfSpeech": "NOUN", "polish": "ulotka", "turkish": "prospektüs; el ilanı", "english": "leaflet", "example": "Przeczytaj ulotkę przed użyciem.", "exampleTranslation": "Kullanmadan önce prospektüsü oku.", "gender": "FEMININE", "plural": "ulotki"},
+    {"code": "b1-syrop", "type": "WORD", "partOfSpeech": "NOUN", "polish": "syrop", "turkish": "şurup", "english": "syrup", "example": "Kup syrop na kaszel dla dziecka.", "exampleTranslation": "Çocuk için öksürük şurubu al.", "gender": "MASCULINE_INANIMATE", "plural": "syropy"},
+    {"code": "b1-masc", "type": "WORD", "partOfSpeech": "NOUN", "polish": "maść", "turkish": "merhem", "english": "ointment", "example": "Smaruj kolano maścią dwa razy dziennie.", "exampleTranslation": "Dizine günde iki kez merhem sür.", "gender": "FEMININE", "plural": "maści"},
+    {"code": "b1-przeciwbolowy", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "przeciwbólowy", "turkish": "ağrı kesici", "english": "painkilling", "example": "Wziąłem lek przeciwbólowy.", "exampleTranslation": "Ağrı kesici aldım."},
+    {"code": "b1-plaster", "type": "WORD", "partOfSpeech": "NOUN", "polish": "plaster", "turkish": "yara bandı; dilim", "english": "plaster; slice", "example": "Masz plaster? Skaleczyłem się.", "exampleTranslation": "Yara bandın var mı? Elimi kestim.", "gender": "MASCULINE_INANIMATE", "plural": "plastry"},
+    {"code": "b1-krople", "type": "WORD", "partOfSpeech": "NOUN", "polish": "krople", "turkish": "damla (ilaç)", "english": "drops", "example": "Lekarz przepisał mi krople do oczu.", "exampleTranslation": "Doktor bana göz damlası yazdı.", "gender": "PLURAL_ONLY"},
+    {"code": "b1-bezplatny", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "bezpłatny", "turkish": "ücretsiz", "english": "free of charge", "example": "Ten lek jest bezpłatny dla seniorów.", "exampleTranslation": "Bu ilaç yaşlılar için ücretsiz."},
+    {"code": "b1-bez-recepty", "type": "EXPRESSION", "polish": "Bez recepty", "turkish": "reçetesiz", "english": "over the counter", "example": "Czy ten lek jest dostępny bez recepty?", "exampleTranslation": "Bu ilaç reçetesiz alınabiliyor mu?"},
+    {"code": "b1-trzy-razy-dziennie-po-jedzeniu", "type": "EXPRESSION", "polish": "Trzy razy dziennie po jedzeniu", "turkish": "günde üç kez, yemekten sonra", "english": "three times a day after meals", "example": "Proszę brać tabletki trzy razy dziennie po jedzeniu.", "exampleTranslation": "Lütfen tabletleri günde üç kez yemekten sonra alın."},
+    {"code": "b1-czy-ma-pan-cos-na-bol-glowy", "type": "EXPRESSION", "polish": "Czy ma pan coś na ból głowy?", "turkish": "Baş ağrısı için bir şeyiniz var mı?", "english": "Have you got anything for a headache?", "example": "Dzień dobry, czy ma pan coś na ból głowy?", "exampleTranslation": "İyi günler, baş ağrısı için bir şeyiniz var mı?"}
+  ]
+}

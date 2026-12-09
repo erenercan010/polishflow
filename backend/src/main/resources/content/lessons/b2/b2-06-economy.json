@@ -1,0 +1,21 @@
+{
+  "code": "b2-06-economy",
+  "level": "B2",
+  "sequence": 6,
+  "topic": "MEDIA_SOCIETY",
+  "title": "Ekonomi",
+  "items": [
+    {"code": "b2-gospodarka", "type": "WORD", "partOfSpeech": "NOUN", "polish": "gospodarka", "turkish": "ekonomi", "english": "economy", "example": "Polska gospodarka szybko się rozwija.", "exampleTranslation": "Polonya ekonomisi hızla büyüyor.", "gender": "FEMININE", "plural": "gospodarki"},
+    {"code": "b2-inflacja", "type": "WORD", "partOfSpeech": "NOUN", "polish": "inflacja", "turkish": "enflasyon", "english": "inflation", "example": "Inflacja zjada nasze oszczędności.", "exampleTranslation": "Enflasyon birikimlerimizi eritiyor.", "gender": "FEMININE"},
+    {"code": "b2-recesja", "type": "WORD", "partOfSpeech": "NOUN", "polish": "recesja", "turkish": "durgunluk, resesyon", "english": "recession", "example": "Ekonomiści ostrzegają przed recesją.", "exampleTranslation": "Ekonomistler resesyona karşı uyarıyor.", "gender": "FEMININE", "plural": "recesje"},
+    {"code": "b2-wzrost-gospodarczy", "type": "WORD", "partOfSpeech": "NOUN", "polish": "wzrost gospodarczy", "turkish": "ekonomik büyüme", "english": "economic growth", "example": "Wzrost gospodarczy wyniósł trzy procent.", "exampleTranslation": "Ekonomik büyüme yüzde üç oldu.", "gender": "MASCULINE_INANIMATE"},
+    {"code": "b2-kryzys", "type": "WORD", "partOfSpeech": "NOUN", "polish": "kryzys", "turkish": "kriz", "english": "crisis", "example": "Kryzys dotknął wiele firm.", "exampleTranslation": "Kriz birçok şirketi etkiledi.", "gender": "MASCULINE_INANIMATE", "plural": "kryzysy"},
+    {"code": "b2-stopy-procentowe", "type": "WORD", "partOfSpeech": "NOUN", "polish": "stopy procentowe", "turkish": "faiz oranları", "english": "interest rates", "example": "Bank centralny podniósł stopy procentowe.", "exampleTranslation": "Merkez bankası faiz oranlarını artırdı.", "gender": "PLURAL_ONLY"},
+    {"code": "b2-deficyt", "type": "WORD", "partOfSpeech": "NOUN", "polish": "deficyt", "turkish": "açık", "english": "deficit", "example": "Deficyt budżetowy rośnie.", "exampleTranslation": "Bütçe açığı büyüyor.", "gender": "MASCULINE_INANIMATE", "plural": "deficyty"},
+    {"code": "b2-eksport", "type": "WORD", "partOfSpeech": "NOUN", "polish": "eksport", "turkish": "ihracat", "english": "export", "example": "Eksport mebli to ważna gałąź gospodarki.", "exampleTranslation": "Mobilya ihracatı ekonominin önemli bir dalıdır.", "gender": "MASCULINE_INANIMATE"},
+    {"code": "b2-ceny", "type": "WORD", "partOfSpeech": "NOUN", "polish": "ceny", "turkish": "fiyatlar", "english": "prices", "example": "Ceny energii wzrosły o połowę.", "exampleTranslation": "Enerji fiyatları yarı yarıya arttı.", "gender": "PLURAL_ONLY"},
+    {"code": "b2-zaciskac-pasa", "type": "EXPRESSION", "polish": "Zaciskać pasa", "turkish": "kemerleri sıkmak", "english": "to tighten one's belt", "example": "W czasie kryzysu wszyscy musimy zaciskać pasa.", "exampleTranslation": "Kriz döneminde hepimiz kemerleri sıkmak zorundayız."},
+    {"code": "b2-sila-nabywcza", "type": "EXPRESSION", "polish": "Siła nabywcza", "turkish": "satın alma gücü", "english": "purchasing power", "example": "Inflacja obniża siłę nabywczą pieniądza.", "exampleTranslation": "Enflasyon paranın satın alma gücünü düşürüyor."},
+    {"code": "b2-na-rynku-panuje-niepewnosc", "type": "EXPRESSION", "polish": "Na rynku panuje niepewność.", "turkish": "Piyasada belirsizlik hâkim.", "english": "There is uncertainty in the market.", "example": "Po wyborach na rynku panuje niepewność.", "exampleTranslation": "Seçimlerden sonra piyasada belirsizlik hâkim."}
+  ]
+}

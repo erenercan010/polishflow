@@ -1,0 +1,21 @@
+{
+  "code": "b1-23-buying-a-flat",
+  "level": "B1",
+  "sequence": 23,
+  "topic": "HOUSING",
+  "title": "Ev satın almak",
+  "items": [
+    {"code": "b1-kredyt-hipoteczny", "type": "WORD", "partOfSpeech": "NOUN", "polish": "kredyt hipoteczny", "turkish": "konut kredisi", "english": "mortgage", "example": "Spłacamy kredyt hipoteczny od dziesięciu lat.", "exampleTranslation": "On yıldır konut kredisi ödüyoruz.", "gender": "MASCULINE_INANIMATE", "plural": "kredyty hipoteczne"},
+    {"code": "b1-nieruchomosc", "type": "WORD", "partOfSpeech": "NOUN", "polish": "nieruchomość", "turkish": "gayrimenkul", "english": "property, real estate", "example": "Ceny nieruchomości ciągle rosną.", "exampleTranslation": "Gayrimenkul fiyatları sürekli artıyor.", "gender": "FEMININE", "plural": "nieruchomości"},
+    {"code": "b1-posrednik", "type": "WORD", "partOfSpeech": "NOUN", "polish": "pośrednik", "turkish": "aracı, emlakçı", "english": "agent", "example": "Pośrednik pokazał nam trzy mieszkania.", "exampleTranslation": "Emlakçı bize üç daire gösterdi.", "gender": "MASCULINE_PERSONAL", "plural": "pośrednicy"},
+    {"code": "b1-metraz", "type": "WORD", "partOfSpeech": "NOUN", "polish": "metraż", "turkish": "metrekare (alan)", "english": "floor area", "example": "Jaki jest metraż tego mieszkania?", "exampleTranslation": "Bu dairenin metrekaresi ne kadar?", "gender": "MASCULINE_INANIMATE", "plural": "metraże"},
+    {"code": "b1-lokal", "type": "WORD", "partOfSpeech": "NOUN", "polish": "lokal", "turkish": "mekân; (bağımsız) bölüm", "english": "premises; unit", "example": "Na parterze bloku jest lokal usługowy.", "exampleTranslation": "Binanın zemin katında bir dükkân bölümü var.", "gender": "MASCULINE_INANIMATE", "plural": "lokale"},
+    {"code": "b1-deweloper", "type": "WORD", "partOfSpeech": "NOUN", "polish": "deweloper", "turkish": "müteahhit, konut geliştirici", "english": "developer", "example": "Deweloper buduje tu nowe bloki.", "exampleTranslation": "Müteahhit burada yeni bloklar inşa ediyor.", "gender": "MASCULINE_PERSONAL", "plural": "deweloperzy"},
+    {"code": "b1-kupno", "type": "WORD", "partOfSpeech": "NOUN", "polish": "kupno", "turkish": "satın alma", "english": "purchase", "example": "Kupno mieszkania to wielka decyzja.", "exampleTranslation": "Ev satın almak büyük bir karar.", "gender": "NEUTER"},
+    {"code": "b1-wklad-wlasny", "type": "WORD", "partOfSpeech": "NOUN", "polish": "wkład własny", "turkish": "peşinat", "english": "down payment", "example": "Bank wymaga dwudziestu procent wkładu własnego.", "exampleTranslation": "Banka yüzde yirmi peşinat istiyor.", "gender": "MASCULINE_INANIMATE", "plural": "wkłady własne"},
+    {"code": "b1-sloneczny", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "słoneczny", "turkish": "güneşli, güneş alan", "english": "sunny", "example": "Mieszkanie jest jasne i słoneczne.", "exampleTranslation": "Daire aydınlık ve güneş alıyor."},
+    {"code": "b1-mieszkanie-do-remontu", "type": "EXPRESSION", "polish": "Mieszkanie do remontu", "turkish": "tadilat gerektiren daire", "english": "a flat in need of renovation", "example": "Kupiliśmy tanio mieszkanie do remontu.", "exampleTranslation": "Ucuza tadilat gerektiren bir daire aldık."},
+    {"code": "b1-na-ktorym-pietrze", "type": "EXPRESSION", "polish": "Na którym piętrze?", "turkish": "Kaçıncı katta?", "english": "On which floor?", "example": "Na którym piętrze jest mieszkanie? – Na trzecim, z windą.", "exampleTranslation": "Daire kaçıncı katta? – Üçüncü katta, asansörlü."},
+    {"code": "b1-czy-jest-miejsce-parkingowe", "type": "EXPRESSION", "polish": "Czy jest miejsce parkingowe?", "turkish": "Otopark yeri var mı?", "english": "Is there a parking space?", "example": "Czy do mieszkania jest miejsce parkingowe?", "exampleTranslation": "Dairenin otopark yeri var mı?"}
+  ]
+}

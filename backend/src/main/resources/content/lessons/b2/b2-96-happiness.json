@@ -1,0 +1,21 @@
+{
+  "code": "b2-96-happiness",
+  "level": "B2",
+  "sequence": 96,
+  "topic": "EMOTIONS",
+  "title": "Mutluluk ve doyum",
+  "items": [
+    {"code": "b2-zadowolenie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "zadowolenie", "turkish": "memnuniyet", "english": "satisfaction", "example": "Z zadowoleniem przyjęliśmy tę wiadomość.", "exampleTranslation": "Bu haberi memnuniyetle karşıladık.", "gender": "NEUTER"},
+    {"code": "b2-spelnienie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "spełnienie", "turkish": "tatmin, gerçekleşme", "english": "fulfilment", "example": "W pracy znalazła spełnienie.", "exampleTranslation": "İşinde tatmin buldu.", "gender": "NEUTER"},
+    {"code": "b2-optymizm", "type": "WORD", "partOfSpeech": "NOUN", "polish": "optymizm", "turkish": "iyimserlik", "english": "optimism", "example": "Patrzę w przyszłość z optymizmem.", "exampleTranslation": "Geleceğe iyimserlikle bakıyorum.", "gender": "MASCULINE_INANIMATE"},
+    {"code": "b2-pesymizm", "type": "WORD", "partOfSpeech": "NOUN", "polish": "pesymizm", "turkish": "kötümserlik", "english": "pessimism", "example": "Jego pesymizm mnie męczy.", "exampleTranslation": "Onun kötümserliği beni yoruyor.", "gender": "MASCULINE_INANIMATE"},
+    {"code": "b2-beztroski", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "beztroski", "turkish": "kaygısız", "english": "carefree", "example": "Wspominam beztroskie dzieciństwo.", "exampleTranslation": "Kaygısız çocukluğumu anıyorum."},
+    {"code": "b2-blogi", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "błogi", "turkish": "huzurlu, tatlı", "english": "blissful", "example": "Zapanowała błoga cisza.", "exampleTranslation": "Huzurlu bir sessizlik çöktü."},
+    {"code": "b2-harmonia", "type": "WORD", "partOfSpeech": "NOUN", "polish": "harmonia", "turkish": "uyum", "english": "harmony", "example": "Żyjemy w harmonii z naturą.", "exampleTranslation": "Doğayla uyum içinde yaşıyoruz.", "gender": "FEMININE"},
+    {"code": "b2-wdziek", "type": "WORD", "partOfSpeech": "NOUN", "polish": "wdzięk", "turkish": "zarafet, çekicilik", "english": "charm, grace", "example": "Tańczyła z wielkim wdziękiem.", "exampleTranslation": "Büyük bir zarafetle dans etti.", "gender": "MASCULINE_INANIMATE"},
+    {"code": "b2-radosc-zycia", "type": "WORD", "partOfSpeech": "NOUN", "polish": "radość życia", "turkish": "yaşama sevinci", "english": "joie de vivre", "example": "Mimo choroby nie straciła radości życia.", "exampleTranslation": "Hastalığına rağmen yaşama sevincini kaybetmedi.", "gender": "FEMININE"},
+    {"code": "b2-byc-w-siodmym-niebie", "type": "EXPRESSION", "polish": "Być w siódmym niebie", "turkish": "yedinci kat göklerde olmak", "english": "to be on cloud nine", "example": "Po oświadczynach była w siódmym niebie.", "exampleTranslation": "Evlenme teklifinden sonra havalara uçtu."},
+    {"code": "b2-cieszyc-sie-drobnostkami", "type": "EXPRESSION", "polish": "Cieszyć się drobnostkami", "turkish": "küçük şeylerden mutlu olmak", "english": "to enjoy the little things", "example": "Nauczyłem się cieszyć drobnostkami.", "exampleTranslation": "Küçük şeylerden mutlu olmayı öğrendim."},
+    {"code": "b2-szczescie-w-nieszczesciu", "type": "EXPRESSION", "polish": "Szczęście w nieszczęściu", "turkish": "kötünün iyisi", "english": "a blessing in disguise", "example": "Szczęście w nieszczęściu, że nikt nie ucierpiał.", "exampleTranslation": "Kimsenin zarar görmemesi kötünün iyisi."}
+  ]
+}

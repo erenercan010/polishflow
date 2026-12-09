@@ -1,0 +1,21 @@
+{
+  "code": "b2-41-parenthood",
+  "level": "B2",
+  "sequence": 41,
+  "topic": "FAMILY",
+  "title": "Ebeveynlik ve aile",
+  "items": [
+    {"code": "b2-rodzicielstwo", "type": "WORD", "partOfSpeech": "NOUN", "polish": "rodzicielstwo", "turkish": "ebeveynlik", "english": "parenthood", "example": "Rodzicielstwo to wielka odpowiedzialność.", "exampleTranslation": "Ebeveynlik büyük bir sorumluluk.", "gender": "NEUTER"},
+    {"code": "b2-macierzynstwo", "type": "WORD", "partOfSpeech": "NOUN", "polish": "macierzyństwo", "turkish": "annelik", "english": "motherhood", "example": "Macierzyństwo zmieniło jej priorytety.", "exampleTranslation": "Annelik onun önceliklerini değiştirdi.", "gender": "NEUTER"},
+    {"code": "b2-ojcostwo", "type": "WORD", "partOfSpeech": "NOUN", "polish": "ojcostwo", "turkish": "babalık", "english": "fatherhood", "example": "Ojcostwo daje mu wiele radości.", "exampleTranslation": "Babalık ona çok mutluluk veriyor.", "gender": "NEUTER"},
+    {"code": "b2-adopcja", "type": "WORD", "partOfSpeech": "NOUN", "polish": "adopcja", "turkish": "evlat edinme", "english": "adoption", "example": "Para zdecydowała się na adopcję.", "exampleTranslation": "Çift evlat edinmeye karar verdi.", "gender": "FEMININE", "plural": "adopcje"},
+    {"code": "b2-rodzina-zastepcza", "type": "WORD", "partOfSpeech": "NOUN", "polish": "rodzina zastępcza", "turkish": "koruyucu aile", "english": "foster family", "example": "Dziecko trafiło do rodziny zastępczej.", "exampleTranslation": "Çocuk koruyucu aileye verildi.", "gender": "FEMININE", "plural": "rodziny zastępcze"},
+    {"code": "b2-samodzielnosc", "type": "WORD", "partOfSpeech": "NOUN", "polish": "samodzielność", "turkish": "bağımsızlık, kendi başına yapabilme", "english": "independence, self-reliance", "example": "Uczymy dzieci samodzielności.", "exampleTranslation": "Çocuklara kendi işlerini yapmayı öğretiyoruz.", "gender": "FEMININE"},
+    {"code": "b2-opieka-nad-seniorami", "type": "WORD", "partOfSpeech": "NOUN", "polish": "opieka nad seniorami", "turkish": "yaşlı bakımı", "english": "elderly care", "example": "Opieka nad seniorami spada często na córki.", "exampleTranslation": "Yaşlı bakımı genellikle kızların omzuna düşüyor.", "gender": "FEMININE"},
+    {"code": "b2-konflikt-pokolen", "type": "WORD", "partOfSpeech": "NOUN", "polish": "konflikt pokoleń", "turkish": "kuşak çatışması", "english": "generation gap", "example": "Konflikt pokoleń widać w każdej rodzinie.", "exampleTranslation": "Kuşak çatışması her ailede görülür.", "gender": "MASCULINE_INANIMATE", "plural": "konflikty pokoleń"},
+    {"code": "b2-nadopiekunczy", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "nadopiekuńczy", "turkish": "aşırı korumacı", "english": "overprotective", "example": "Moja mama jest nadopiekuńcza.", "exampleTranslation": "Annem aşırı korumacı."},
+    {"code": "b2-wylatywac-z-gniazda", "type": "EXPRESSION", "polish": "Wylatywać z gniazda", "turkish": "yuvadan uçmak", "english": "to leave the nest", "example": "Dzieci powoli wylatują z gniazda.", "exampleTranslation": "Çocuklar yavaş yavaş yuvadan uçuyor."},
+    {"code": "b2-jaki-ojciec-taki-syn", "type": "EXPRESSION", "polish": "Jaki ojciec, taki syn.", "turkish": "Armut dibine düşer.", "english": "Like father, like son.", "example": "Obaj uwielbiają piłkę. Jaki ojciec, taki syn!", "exampleTranslation": "İkisi de futbola bayılıyor. Armut dibine düşer!"},
+    {"code": "b2-pokolenie-z", "type": "EXPRESSION", "polish": "Pokolenie Z", "turkish": "Z kuşağı", "english": "Generation Z", "example": "Pokolenie Z nie wyobraża sobie życia bez internetu.", "exampleTranslation": "Z kuşağı internetsiz bir hayat düşünemiyor."}
+  ]
+}

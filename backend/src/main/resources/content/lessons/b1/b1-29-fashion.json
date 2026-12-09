@@ -1,0 +1,21 @@
+{
+  "code": "b1-29-fashion",
+  "level": "B1",
+  "sequence": 29,
+  "topic": "CLOTHES",
+  "title": "Moda ve stil",
+  "items": [
+    {"code": "b1-moda", "type": "WORD", "partOfSpeech": "NOUN", "polish": "moda", "turkish": "moda", "english": "fashion", "example": "Nie interesuję się modą.", "exampleTranslation": "Moda ile ilgilenmiyorum.", "gender": "FEMININE", "plural": "mody"},
+    {"code": "b1-styl", "type": "WORD", "partOfSpeech": "NOUN", "polish": "styl", "turkish": "tarz, stil", "english": "style", "example": "Ona ma świetny styl.", "exampleTranslation": "Onun harika bir tarzı var.", "gender": "MASCULINE_INANIMATE", "plural": "style"},
+    {"code": "b1-modny", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "modny", "turkish": "moda olan", "english": "fashionable", "example": "W tym sezonie modne są szerokie spodnie.", "exampleTranslation": "Bu sezon bol pantolonlar moda."},
+    {"code": "b1-elegancki", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "elegancki", "turkish": "şık", "english": "elegant", "example": "Na wesele założę elegancką sukienkę.", "exampleTranslation": "Düğüne şık bir elbise giyeceğim."},
+    {"code": "b1-wygodny", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "wygodny", "turkish": "rahat", "english": "comfortable", "example": "Te buty są brzydkie, ale bardzo wygodne.", "exampleTranslation": "Bu ayakkabılar çirkin ama çok rahat."},
+    {"code": "b1-material", "type": "WORD", "partOfSpeech": "NOUN", "polish": "materiał", "turkish": "kumaş; malzeme", "english": "fabric; material", "example": "Z jakiego materiału jest ta koszula?", "exampleTranslation": "Bu gömlek hangi kumaştan?", "gender": "MASCULINE_INANIMATE", "plural": "materiały"},
+    {"code": "b1-wzor", "type": "WORD", "partOfSpeech": "NOUN", "polish": "wzór", "turkish": "desen; örnek; formül", "english": "pattern; model; formula", "example": "Podoba mi się ten wzór w kwiaty.", "exampleTranslation": "Bu çiçekli desen hoşuma gidiyor.", "gender": "MASCULINE_INANIMATE", "plural": "wzory"},
+    {"code": "b1-lumpeks", "type": "WORD", "partOfSpeech": "NOUN", "polish": "lumpeks", "turkish": "ikinci el giyim dükkânı", "english": "second-hand clothes shop", "example": "Ten płaszcz kupiłam w lumpeksie za grosze.", "exampleTranslation": "Bu paltoyu ikinci el dükkânından üç kuruşa aldım.", "usageNote": "Günlük dildir; resmî adı \"odzież używana\"dır.", "gender": "MASCULINE_INANIMATE", "plural": "lumpeksy"},
+    {"code": "b1-pasowac", "type": "WORD", "partOfSpeech": "VERB", "polish": "pasować", "turkish": "uymak, yakışmak", "english": "to fit, to suit", "example": "Ta torebka pasuje do butów.", "exampleTranslation": "Bu çanta ayakkabılara uyuyor.", "aspect": "IMPERFECTIVE", "aspectPair": "dopasować", "conjugation": {"tense": "PRESENT", "ja": "pasuję", "ty": "pasujesz", "onOna": "pasuje", "my": "pasujemy", "wy": "pasujecie", "oni": "pasują", "pastMasculine": "pasował", "pastFeminine": "pasowała", "imperative": "pasuj"}},
+    {"code": "b1-dobrze-ci-w-tym-kolorze", "type": "EXPRESSION", "polish": "Dobrze ci w tym kolorze.", "turkish": "Bu renk sana yakışıyor.", "english": "That colour suits you.", "example": "Dobrze ci w tym kolorze, kup tę sukienkę.", "exampleTranslation": "Bu renk sana yakışıyor, bu elbiseyi al."},
+    {"code": "b1-to-nie-w-moim-stylu", "type": "EXPRESSION", "polish": "To nie w moim stylu.", "turkish": "Bu benim tarzım değil.", "english": "It's not my style.", "example": "Ładna, ale to nie w moim stylu.", "exampleTranslation": "Güzel ama benim tarzım değil."},
+    {"code": "b1-ubierz-sie-cieplo", "type": "EXPRESSION", "polish": "Ubierz się ciepło.", "turkish": "Kalın giyin.", "english": "Dress warmly.", "example": "Na dworze jest mróz, ubierz się ciepło.", "exampleTranslation": "Dışarıda ayaz var, kalın giyin."}
+  ]
+}

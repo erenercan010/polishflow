@@ -1,0 +1,21 @@
+{
+  "code": "b2-11-energy-policy",
+  "level": "B2",
+  "sequence": 11,
+  "topic": "MEDIA_SOCIETY",
+  "title": "Enerji ve iklim politikası",
+  "items": [
+    {"code": "b2-emisja", "type": "WORD", "partOfSpeech": "NOUN", "polish": "emisja", "turkish": "emisyon; yayın", "english": "emission; broadcast", "example": "Musimy ograniczyć emisję dwutlenku węgla.", "exampleTranslation": "Karbondioksit emisyonunu azaltmamız gerekiyor.", "gender": "FEMININE", "plural": "emisje"},
+    {"code": "b2-odnawialne-zrodla-energii", "type": "WORD", "partOfSpeech": "NOUN", "polish": "odnawialne źródła energii", "turkish": "yenilenebilir enerji kaynakları", "english": "renewable energy sources", "example": "Inwestujemy w odnawialne źródła energii.", "exampleTranslation": "Yenilenebilir enerji kaynaklarına yatırım yapıyoruz.", "gender": "PLURAL_ONLY"},
+    {"code": "b2-slad-weglowy", "type": "WORD", "partOfSpeech": "NOUN", "polish": "ślad węglowy", "turkish": "karbon ayak izi", "english": "carbon footprint", "example": "Latanie zwiększa nasz ślad węglowy.", "exampleTranslation": "Uçmak karbon ayak izimizi artırıyor.", "gender": "MASCULINE_INANIMATE", "plural": "ślady węglowe"},
+    {"code": "b2-smog", "type": "WORD", "partOfSpeech": "NOUN", "polish": "smog", "turkish": "duman, hava kirliliği", "english": "smog", "example": "Zimą w Krakowie jest smog.", "exampleTranslation": "Kışın Krakow'da hava kirliliği olur.", "gender": "MASCULINE_INANIMATE"},
+    {"code": "b2-elektrownia", "type": "WORD", "partOfSpeech": "NOUN", "polish": "elektrownia", "turkish": "elektrik santrali", "english": "power plant", "example": "Elektrownia węglowa zostanie zamknięta.", "exampleTranslation": "Kömürlü santral kapatılacak.", "gender": "FEMININE", "plural": "elektrownie"},
+    {"code": "b2-wegiel", "type": "WORD", "partOfSpeech": "NOUN", "polish": "węgiel", "turkish": "kömür; karbon", "english": "coal; carbon", "example": "Polska wciąż jest uzależniona od węgla.", "exampleTranslation": "Polonya hâlâ kömüre bağımlı.", "gender": "MASCULINE_INANIMATE"},
+    {"code": "b2-zrownowazony-rozwoj", "type": "WORD", "partOfSpeech": "NOUN", "polish": "zrównoważony rozwój", "turkish": "sürdürülebilir kalkınma", "english": "sustainable development", "example": "Firma stawia na zrównoważony rozwój.", "exampleTranslation": "Şirket sürdürülebilir kalkınmaya önem veriyor.", "gender": "MASCULINE_INANIMATE"},
+    {"code": "b2-panel-sloneczny", "type": "WORD", "partOfSpeech": "NOUN", "polish": "panel słoneczny", "turkish": "güneş paneli", "english": "solar panel", "example": "Na dachu zamontowaliśmy panele słoneczne.", "exampleTranslation": "Çatıya güneş panelleri taktık.", "gender": "MASCULINE_INANIMATE", "plural": "panele słoneczne"},
+    {"code": "b2-farma-wiatrowa", "type": "WORD", "partOfSpeech": "NOUN", "polish": "farma wiatrowa", "turkish": "rüzgâr çiftliği", "english": "wind farm", "example": "Na Bałtyku powstanie farma wiatrowa.", "exampleTranslation": "Baltık'ta bir rüzgâr çiftliği kurulacak.", "gender": "FEMININE", "plural": "farmy wiatrowe"},
+    {"code": "b2-transformacja-energetyczna", "type": "EXPRESSION", "polish": "Transformacja energetyczna", "turkish": "enerji dönüşümü", "english": "energy transition", "example": "Transformacja energetyczna wymaga ogromnych inwestycji.", "exampleTranslation": "Enerji dönüşümü büyük yatırımlar gerektiriyor."},
+    {"code": "b2-neutralnosc-klimatyczna", "type": "EXPRESSION", "polish": "Neutralność klimatyczna", "turkish": "iklim nötrlüğü", "english": "climate neutrality", "example": "Unia dąży do neutralności klimatycznej do 2050 roku.", "exampleTranslation": "AB, 2050'ye kadar iklim nötrlüğünü hedefliyor."},
+    {"code": "b2-dzialac-na-rzecz-srodowiska", "type": "EXPRESSION", "polish": "Działać na rzecz środowiska", "turkish": "çevre için çalışmak", "english": "to work for the environment", "example": "Wiele młodych osób działa na rzecz środowiska.", "exampleTranslation": "Birçok genç çevre için çalışıyor."}
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "code": "b1-64-workplace-problems",
+  "level": "B1",
+  "sequence": 64,
+  "topic": "WORK",
+  "title": "İşyerinde sorunlar",
+  "items": [
+    {"code": "b1-wypalenie-zawodowe", "type": "WORD", "partOfSpeech": "NOUN", "polish": "wypalenie zawodowe", "turkish": "tükenmişlik sendromu", "english": "burnout", "example": "Po latach nadgodzin dopadło mnie wypalenie zawodowe.", "exampleTranslation": "Yıllarca fazla mesaiden sonra tükenmişlik sendromu yaşadım.", "gender": "NEUTER"},
+    {"code": "b1-presja", "type": "WORD", "partOfSpeech": "NOUN", "polish": "presja", "turkish": "baskı", "english": "pressure", "example": "Pracujemy pod ogromną presją czasu.", "exampleTranslation": "Büyük bir zaman baskısı altında çalışıyoruz.", "gender": "FEMININE"},
+    {"code": "b1-atmosfera", "type": "WORD", "partOfSpeech": "NOUN", "polish": "atmosfera", "turkish": "atmosfer, ortam", "english": "atmosphere", "example": "W biurze panuje miła atmosfera.", "exampleTranslation": "Ofiste hoş bir ortam var.", "gender": "FEMININE", "plural": "atmosfery"},
+    {"code": "b1-zarzad", "type": "WORD", "partOfSpeech": "NOUN", "polish": "zarząd", "turkish": "yönetim kurulu", "english": "management board", "example": "Zarząd zdecydował o zamknięciu oddziału.", "exampleTranslation": "Yönetim kurulu şubeyi kapatmaya karar verdi.", "gender": "MASCULINE_INANIMATE", "plural": "zarządy"},
+    {"code": "b1-delegacja", "type": "WORD", "partOfSpeech": "NOUN", "polish": "delegacja", "turkish": "iş seyahati; heyet", "english": "business trip; delegation", "example": "W przyszłym tygodniu jadę w delegację do Berlina.", "exampleTranslation": "Gelecek hafta Berlin'e iş seyahatine gidiyorum.", "gender": "FEMININE", "plural": "delegacje"},
+    {"code": "b1-dyrektor", "type": "WORD", "partOfSpeech": "NOUN", "polish": "dyrektor", "turkish": "müdür", "english": "director", "example": "Dyrektor wezwał mnie do gabinetu.", "exampleTranslation": "Müdür beni odasına çağırdı.", "gender": "MASCULINE_PERSONAL", "plural": "dyrektorzy"},
+    {"code": "b1-szkolenie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "szkolenie", "turkish": "eğitim (iş)", "english": "training course", "example": "Firma organizuje szkolenie z obsługi klienta.", "exampleTranslation": "Şirket müşteri hizmetleri eğitimi düzenliyor.", "gender": "NEUTER", "plural": "szkolenia"},
+    {"code": "b1-mobbing", "type": "WORD", "partOfSpeech": "NOUN", "polish": "mobbing", "turkish": "mobbing, işyerinde psikolojik taciz", "english": "workplace bullying", "example": "Mobbing w pracy trzeba zgłosić.", "exampleTranslation": "İşyerindeki mobbing bildirilmelidir.", "gender": "MASCULINE_INANIMATE"},
+    {"code": "b1-obciazenie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "obciążenie", "turkish": "yük, iş yükü", "english": "workload, burden", "example": "Mam za duże obciążenie pracą.", "exampleTranslation": "İş yüküm çok fazla.", "gender": "NEUTER", "plural": "obciążenia"},
+    {"code": "b1-mam-pelne-rece-roboty", "type": "EXPRESSION", "polish": "Mam pełne ręce roboty.", "turkish": "İşim başımdan aşkın.", "english": "I've got my hands full.", "example": "Nie mogę teraz rozmawiać, mam pełne ręce roboty.", "exampleTranslation": "Şimdi konuşamam, işim başımdan aşkın."},
+    {"code": "b1-rzucic-papierami", "type": "EXPRESSION", "polish": "Rzucić papierami", "turkish": "işi bırakıp gitmek", "english": "to quit on the spot", "example": "Miałem dość szefa i rzuciłem papierami.", "exampleTranslation": "Patrondan bıkmıştım ve işi bırakıp gittim."},
+    {"code": "b1-isc-na-zwolnienie", "type": "EXPRESSION", "polish": "Iść na zwolnienie", "turkish": "rapor almak", "english": "to go on sick leave", "example": "Jestem chora, muszę iść na zwolnienie.", "exampleTranslation": "Hastayım, rapor almam lazım."}
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "code": "b2-15-journalism",
+  "level": "B2",
+  "sequence": 15,
+  "topic": "MEDIA_SOCIETY",
+  "title": "Gazetecilik",
+  "items": [
+    {"code": "b2-redakcja", "type": "WORD", "partOfSpeech": "NOUN", "polish": "redakcja", "turkish": "yazı işleri; editörlük", "english": "editorial office; editing", "example": "Redakcja gazety mieści się w centrum.", "exampleTranslation": "Gazetenin yazı işleri merkezde.", "gender": "FEMININE", "plural": "redakcje"},
+    {"code": "b2-redaktor-naczelny", "type": "WORD", "partOfSpeech": "NOUN", "polish": "redaktor naczelny", "turkish": "genel yayın yönetmeni", "english": "editor-in-chief", "example": "Redaktor naczelny podał się do dymisji.", "exampleTranslation": "Genel yayın yönetmeni istifa etti.", "gender": "MASCULINE_PERSONAL", "plural": "redaktorzy naczelni"},
+    {"code": "b2-wywiad", "type": "WORD", "partOfSpeech": "NOUN", "polish": "wywiad", "turkish": "röportaj; istihbarat", "english": "interview; intelligence", "example": "Przeprowadziłem wywiad z ministrem.", "exampleTranslation": "Bakanla röportaj yaptım.", "gender": "MASCULINE_INANIMATE", "plural": "wywiady"},
+    {"code": "b2-felieton", "type": "WORD", "partOfSpeech": "NOUN", "polish": "felieton", "turkish": "köşe yazısı", "english": "column", "example": "Co tydzień czytam jego felietony.", "exampleTranslation": "Her hafta köşe yazılarını okurum.", "gender": "MASCULINE_INANIMATE", "plural": "felietony"},
+    {"code": "b2-reportaz", "type": "WORD", "partOfSpeech": "NOUN", "polish": "reportaż", "turkish": "röportaj (belgesel nitelikli yazı)", "english": "feature story", "example": "Ryszard Kapuściński był mistrzem reportażu.", "exampleTranslation": "Ryszard Kapuściński röportaj yazarlığının ustasıydı.", "gender": "MASCULINE_INANIMATE", "plural": "reportaże"},
+    {"code": "b2-cenzura", "type": "WORD", "partOfSpeech": "NOUN", "polish": "cenzura", "turkish": "sansür", "english": "censorship", "example": "W PRL-u istniała cenzura.", "exampleTranslation": "Polonya Halk Cumhuriyeti döneminde sansür vardı.", "gender": "FEMININE"},
+    {"code": "b2-wolnosc-slowa", "type": "WORD", "partOfSpeech": "NOUN", "polish": "wolność słowa", "turkish": "ifade özgürlüğü", "english": "freedom of speech", "example": "Wolność słowa to fundament demokracji.", "exampleTranslation": "İfade özgürlüğü demokrasinin temelidir.", "gender": "FEMININE"},
+    {"code": "b2-opinia-publiczna", "type": "WORD", "partOfSpeech": "NOUN", "polish": "opinia publiczna", "turkish": "kamuoyu", "english": "public opinion", "example": "Opinia publiczna jest podzielona.", "exampleTranslation": "Kamuoyu bölünmüş durumda.", "gender": "FEMININE"},
+    {"code": "b2-naklad", "type": "WORD", "partOfSpeech": "NOUN", "polish": "nakład", "turkish": "tiraj; harcama", "english": "circulation; outlay", "example": "Nakład gazet ciągle spada.", "exampleTranslation": "Gazete tirajları sürekli düşüyor.", "gender": "MASCULINE_INANIMATE", "plural": "nakłady"},
+    {"code": "b2-z-nieoficjalnych-zrodel", "type": "EXPRESSION", "polish": "Z nieoficjalnych źródeł", "turkish": "gayriresmî kaynaklardan", "english": "from unofficial sources", "example": "Z nieoficjalnych źródeł wiemy, że minister odejdzie.", "exampleTranslation": "Gayriresmî kaynaklardan bakanın ayrılacağını biliyoruz."},
+    {"code": "b2-odmowic-komentarza", "type": "EXPRESSION", "polish": "Odmówić komentarza", "turkish": "yorum yapmayı reddetmek", "english": "to decline to comment", "example": "Rzecznik odmówił komentarza.", "exampleTranslation": "Sözcü yorum yapmayı reddetti."},
+    {"code": "b2-trafic-na-pierwsze-strony-gazet", "type": "EXPRESSION", "polish": "Trafić na pierwsze strony gazet", "turkish": "gazetelerin manşetine çıkmak", "english": "to hit the headlines", "example": "Ta afera trafiła na pierwsze strony gazet.", "exampleTranslation": "Bu skandal gazetelerin manşetlerine çıktı."}
+  ]
+}

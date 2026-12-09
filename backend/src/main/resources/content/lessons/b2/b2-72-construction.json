@@ -1,0 +1,21 @@
+{
+  "code": "b2-72-construction",
+  "level": "B2",
+  "sequence": 72,
+  "topic": "HOUSING",
+  "title": "İnşaat ve tadilat",
+  "items": [
+    {"code": "b2-budowa", "type": "WORD", "partOfSpeech": "NOUN", "polish": "budowa", "turkish": "inşaat", "english": "construction, building site", "example": "Budowa domu trwała dwa lata.", "exampleTranslation": "Evin inşaatı iki yıl sürdü.", "gender": "FEMININE", "plural": "budowy"},
+    {"code": "b2-ekipa-remontowa", "type": "WORD", "partOfSpeech": "NOUN", "polish": "ekipa remontowa", "turkish": "tadilat ekibi", "english": "renovation crew", "example": "Ekipa remontowa wchodzi w poniedziałek.", "exampleTranslation": "Tadilat ekibi pazartesi başlıyor.", "gender": "FEMININE", "plural": "ekipy remontowe"},
+    {"code": "b2-kosztorys", "type": "WORD", "partOfSpeech": "NOUN", "polish": "kosztorys", "turkish": "maliyet tahmini, keşif", "english": "cost estimate", "example": "Kosztorys okazał się za niski.", "exampleTranslation": "Maliyet tahmini çok düşük çıktı.", "gender": "MASCULINE_INANIMATE", "plural": "kosztorysy"},
+    {"code": "b2-fachowiec", "type": "WORD", "partOfSpeech": "NOUN", "polish": "fachowiec", "turkish": "usta, uzman", "english": "tradesman, professional", "example": "Trudno znaleźć dobrego fachowca.", "exampleTranslation": "İyi bir usta bulmak zor.", "gender": "MASCULINE_PERSONAL", "plural": "fachowcy"},
+    {"code": "b2-glazura", "type": "WORD", "partOfSpeech": "NOUN", "polish": "glazura", "turkish": "duvar fayansı", "english": "wall tiles", "example": "W łazience kładziemy nową glazurę.", "exampleTranslation": "Banyoya yeni fayans döşüyoruz.", "gender": "FEMININE"},
+    {"code": "b2-tynk", "type": "WORD", "partOfSpeech": "NOUN", "polish": "tynk", "turkish": "sıva", "english": "plaster", "example": "Tynk odpada ze ściany.", "exampleTranslation": "Duvardan sıva dökülüyor.", "gender": "MASCULINE_INANIMATE", "plural": "tynki"},
+    {"code": "b2-pozwolenie-na-budowe", "type": "WORD", "partOfSpeech": "NOUN", "polish": "pozwolenie na budowę", "turkish": "inşaat ruhsatı", "english": "building permit", "example": "Czekamy na pozwolenie na budowę.", "exampleTranslation": "İnşaat ruhsatını bekliyoruz.", "gender": "NEUTER", "plural": "pozwolenia na budowę"},
+    {"code": "b2-wykonczenie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "wykończenie", "turkish": "(iç) bitirme işleri", "english": "finishing", "example": "Mieszkanie jest w stanie deweloperskim, bez wykończenia.", "exampleTranslation": "Daire müteahhit teslim, iç bitirme işleri yapılmamış.", "gender": "NEUTER", "plural": "wykończenia"},
+    {"code": "b2-materialy-budowlane", "type": "WORD", "partOfSpeech": "NOUN", "polish": "materiały budowlane", "turkish": "inşaat malzemeleri", "english": "building materials", "example": "Ceny materiałów budowlanych poszły w górę.", "exampleTranslation": "İnşaat malzemelerinin fiyatları arttı.", "gender": "PLURAL_ONLY"},
+    {"code": "b2-pod-klucz", "type": "EXPRESSION", "polish": "Pod klucz", "turkish": "anahtar teslim", "english": "turnkey", "example": "Kupiliśmy mieszkanie wykończone pod klucz.", "exampleTranslation": "Anahtar teslim bitmiş bir daire aldık."},
+    {"code": "b2-remont-sie-przedluza", "type": "EXPRESSION", "polish": "Remont się przedłuża.", "turkish": "Tadilat uzuyor.", "english": "The renovation is dragging on.", "example": "Remont się przedłuża, a koszty rosną.", "exampleTranslation": "Tadilat uzuyor, maliyetler de artıyor."},
+    {"code": "b2-na-budowie", "type": "EXPRESSION", "polish": "Na budowie", "turkish": "şantiyede", "english": "on the building site", "example": "Pracuje na budowie od świtu do nocy.", "exampleTranslation": "Şantiyede sabahtan akşama kadar çalışıyor."}
+  ]
+}

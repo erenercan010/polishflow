@@ -1,0 +1,21 @@
+{
+  "code": "b2-05-administrative-procedures",
+  "level": "B2",
+  "sequence": 5,
+  "topic": "OFFICIAL_MATTERS",
+  "title": "İdari süreçler",
+  "items": [
+    {"code": "b2-odwolanie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "odwołanie", "turkish": "itiraz; iptal", "english": "appeal; cancellation", "example": "Złożyłem odwołanie od decyzji urzędu.", "exampleTranslation": "Dairenin kararına itiraz ettim.", "gender": "NEUTER", "plural": "odwołania"},
+    {"code": "b2-decyzja-administracyjna", "type": "WORD", "partOfSpeech": "NOUN", "polish": "decyzja administracyjna", "turkish": "idari karar", "english": "administrative decision", "example": "Decyzja administracyjna jest ostateczna.", "exampleTranslation": "İdari karar kesindir.", "gender": "FEMININE", "plural": "decyzje administracyjne"},
+    {"code": "b2-uzasadnienie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "uzasadnienie", "turkish": "gerekçe", "english": "justification", "example": "Decyzja nie ma uzasadnienia.", "exampleTranslation": "Kararın gerekçesi yok.", "gender": "NEUTER", "plural": "uzasadnienia"},
+    {"code": "b2-rozpatrzyc", "type": "WORD", "partOfSpeech": "VERB", "polish": "rozpatrzyć", "turkish": "incelemek, değerlendirmek", "english": "to consider, to examine", "example": "Urząd rozpatrzy wniosek w ciągu miesiąca.", "exampleTranslation": "Daire başvuruyu bir ay içinde değerlendirecek.", "aspect": "PERFECTIVE", "aspectPair": "rozpatrywać", "conjugation": {"tense": "FUTURE", "ja": "rozpatrzę", "ty": "rozpatrzysz", "onOna": "rozpatrzy", "my": "rozpatrzymy", "wy": "rozpatrzycie", "oni": "rozpatrzą", "pastMasculine": "rozpatrzył", "pastFeminine": "rozpatrzyła", "imperative": "rozpatrz"}},
+    {"code": "b2-pelnomocnik", "type": "WORD", "partOfSpeech": "NOUN", "polish": "pełnomocnik", "turkish": "vekil", "english": "proxy, attorney", "example": "Sprawę załatwi mój pełnomocnik.", "exampleTranslation": "İşi vekilim halledecek.", "gender": "MASCULINE_PERSONAL", "plural": "pełnomocnicy"},
+    {"code": "b2-rozporzadzenie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "rozporządzenie", "turkish": "yönetmelik, kararname", "english": "regulation, ordinance", "example": "Nowe rozporządzenie wchodzi w życie od stycznia.", "exampleTranslation": "Yeni yönetmelik ocaktan itibaren yürürlüğe giriyor.", "gender": "NEUTER", "plural": "rozporządzenia"},
+    {"code": "b2-wymog", "type": "WORD", "partOfSpeech": "NOUN", "polish": "wymóg", "turkish": "gereklilik, şart", "english": "requirement", "example": "Znajomość polskiego to wymóg formalny.", "exampleTranslation": "Lehçe bilmek resmî bir şarttır.", "gender": "MASCULINE_INANIMATE", "plural": "wymogi"},
+    {"code": "b2-poswiadczenie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "poświadczenie", "turkish": "onay, tasdik", "english": "certification", "example": "Potrzebuję poświadczenia tłumaczenia.", "exampleTranslation": "Çevirinin tasdikine ihtiyacım var.", "gender": "NEUTER", "plural": "poświadczenia"},
+    {"code": "b2-uprawniony", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "uprawniony", "turkish": "yetkili, hak sahibi", "english": "entitled, authorised", "example": "Tylko osoba uprawniona może odebrać dokument.", "exampleTranslation": "Belgeyi sadece yetkili kişi alabilir."},
+    {"code": "b2-w-trybie-pilnym", "type": "EXPRESSION", "polish": "W trybie pilnym", "turkish": "acil olarak", "english": "urgently, as a matter of urgency", "example": "Wniosek został rozpatrzony w trybie pilnym.", "exampleTranslation": "Başvuru acil olarak değerlendirildi."},
+    {"code": "b2-zgodnie-z-przepisami", "type": "EXPRESSION", "polish": "Zgodnie z przepisami", "turkish": "yönetmeliklere uygun olarak", "english": "in accordance with regulations", "example": "Wszystko zostało zrobione zgodnie z przepisami.", "exampleTranslation": "Her şey yönetmeliklere uygun yapıldı."},
+    {"code": "b2-przysluguje-panu-prawo-do-odwolania", "type": "EXPRESSION", "polish": "Przysługuje panu prawo do odwołania.", "turkish": "İtiraz hakkınız var.", "english": "You have the right to appeal.", "example": "Od tej decyzji przysługuje panu prawo do odwołania.", "exampleTranslation": "Bu karara karşı itiraz hakkınız var."}
+  ]
+}

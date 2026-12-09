@@ -1,0 +1,21 @@
+{
+  "code": "b1-53-garden",
+  "level": "B1",
+  "sequence": 53,
+  "topic": "HOME",
+  "title": "Bahçe",
+  "items": [
+    {"code": "b1-roslina", "type": "WORD", "partOfSpeech": "NOUN", "polish": "roślina", "turkish": "bitki", "english": "plant", "example": "Na balkonie mam dużo roślin.", "exampleTranslation": "Balkonda çok bitkim var.", "gender": "FEMININE", "plural": "rośliny"},
+    {"code": "b1-podlewac", "type": "WORD", "partOfSpeech": "VERB", "polish": "podlewać", "turkish": "sulamak", "english": "to water", "example": "Podlewam kwiaty co drugi dzień.", "exampleTranslation": "Çiçekleri iki günde bir suluyorum.", "aspect": "IMPERFECTIVE", "aspectPair": "podlać", "conjugation": {"tense": "PRESENT", "ja": "podlewam", "ty": "podlewasz", "onOna": "podlewa", "my": "podlewamy", "wy": "podlewacie", "oni": "podlewają", "pastMasculine": "podlewał", "pastFeminine": "podlewała", "imperative": "podlewaj"}},
+    {"code": "b1-kosic", "type": "WORD", "partOfSpeech": "VERB", "polish": "kosić", "turkish": "biçmek", "english": "to mow", "example": "W sobotę koszę trawę.", "exampleTranslation": "Cumartesi çim biçiyorum.", "aspect": "IMPERFECTIVE", "aspectPair": "skosić", "conjugation": {"tense": "PRESENT", "ja": "koszę", "ty": "kosisz", "onOna": "kosi", "my": "kosimy", "wy": "kosicie", "oni": "koszą", "pastMasculine": "kosił", "pastFeminine": "kosiła", "imperative": "koś"}},
+    {"code": "b1-grzadka", "type": "WORD", "partOfSpeech": "NOUN", "polish": "grządka", "turkish": "tarh, sebze yatağı", "english": "vegetable bed", "example": "Na grządce rosną pomidory i ogórki.", "exampleTranslation": "Tarhta domates ve salatalık yetişiyor.", "gender": "FEMININE", "plural": "grządki"},
+    {"code": "b1-nasiona", "type": "WORD", "partOfSpeech": "NOUN", "polish": "nasiona", "turkish": "tohumlar", "english": "seeds", "example": "Wiosną sieję nasiona w doniczkach.", "exampleTranslation": "İlkbaharda saksılara tohum ekiyorum.", "gender": "PLURAL_ONLY"},
+    {"code": "b1-sadzic", "type": "WORD", "partOfSpeech": "VERB", "polish": "sadzić", "turkish": "dikmek", "english": "to plant", "example": "Dziadek sadzi drzewa owocowe.", "exampleTranslation": "Dedem meyve ağaçları dikiyor.", "aspect": "IMPERFECTIVE", "aspectPair": "posadzić", "conjugation": {"tense": "PRESENT", "ja": "sadzę", "ty": "sadzisz", "onOna": "sadzi", "my": "sadzimy", "wy": "sadzicie", "oni": "sadzą", "pastMasculine": "sadził", "pastFeminine": "sadziła", "imperative": "sadź"}},
+    {"code": "b1-dzialka", "type": "WORD", "partOfSpeech": "NOUN", "polish": "działka", "turkish": "bahçeli küçük arsa; hobi bahçesi", "english": "allotment", "example": "W weekendy jeździmy na działkę.", "exampleTranslation": "Hafta sonları hobi bahçemize gideriz.", "gender": "FEMININE", "plural": "działki"},
+    {"code": "b1-doniczka", "type": "WORD", "partOfSpeech": "NOUN", "polish": "doniczka", "turkish": "saksı", "english": "flowerpot", "example": "Kot zrzucił doniczkę z parapetu.", "exampleTranslation": "Kedi saksıyı pencere pervazından düşürdü.", "gender": "FEMININE", "plural": "doniczki"},
+    {"code": "b1-chwast", "type": "WORD", "partOfSpeech": "NOUN", "polish": "chwast", "turkish": "yabani ot", "english": "weed", "example": "Cały dzień wyrywałam chwasty.", "exampleTranslation": "Bütün gün yabani ot yolup durdum.", "gender": "MASCULINE_INANIMATE", "plural": "chwasty"},
+    {"code": "b1-miec-reke-do-roslin", "type": "EXPRESSION", "polish": "Mieć rękę do roślin", "turkish": "bitkilerle arası iyi olmak", "english": "to have green fingers", "example": "Mama ma rękę do roślin, wszystko jej rośnie.", "exampleTranslation": "Annemin bitkilerle arası çok iyi, her şey yetişiyor."},
+    {"code": "b1-zbierac-plony", "type": "EXPRESSION", "polish": "Zbierać plony", "turkish": "hasat toplamak", "english": "to harvest", "example": "W sierpniu zbieramy plony z działki.", "exampleTranslation": "Ağustosta bahçeden hasat topluyoruz."},
+    {"code": "b1-kwiaty-uschly", "type": "EXPRESSION", "polish": "Kwiaty uschły.", "turkish": "Çiçekler kurudu.", "english": "The flowers have withered.", "example": "Nie podlewałem przez tydzień i kwiaty uschły.", "exampleTranslation": "Bir hafta sulamadım ve çiçekler kurudu."}
+  ]
+}

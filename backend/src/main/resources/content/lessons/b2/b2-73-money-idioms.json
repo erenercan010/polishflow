@@ -1,0 +1,21 @@
+{
+  "code": "b2-73-money-idioms",
+  "level": "B2",
+  "sequence": 73,
+  "topic": "EVERYDAY_CONVERSATION",
+  "title": "Para üzerine deyimler",
+  "items": [
+    {"code": "b2-oszczedny", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "oszczędny", "turkish": "tutumlu", "english": "thrifty", "example": "Moja babcia była bardzo oszczędna.", "exampleTranslation": "Büyükannem çok tutumluydu."},
+    {"code": "b2-skapy", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "skąpy", "turkish": "cimri", "english": "stingy", "example": "Nie bądź taki skąpy!", "exampleTranslation": "Bu kadar cimri olma!"},
+    {"code": "b2-rozrzutny", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "rozrzutny", "turkish": "savurgan", "english": "extravagant", "example": "Jest rozrzutny i wszystko wydaje.", "exampleTranslation": "Savurgan biri, her şeyi harcıyor."},
+    {"code": "b2-hojny", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "hojny", "turkish": "cömert", "english": "generous", "example": "Wujek jest bardzo hojny dla dzieci.", "exampleTranslation": "Amcam çocuklara karşı çok cömert."},
+    {"code": "b2-zamozny", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "zamożny", "turkish": "varlıklı", "english": "wealthy", "example": "Pochodzi z zamożnej rodziny.", "exampleTranslation": "Varlıklı bir aileden geliyor."},
+    {"code": "b2-bogactwo", "type": "WORD", "partOfSpeech": "NOUN", "polish": "bogactwo", "turkish": "zenginlik", "english": "wealth", "example": "Bogactwo nie daje szczęścia.", "exampleTranslation": "Zenginlik mutluluk getirmez.", "gender": "NEUTER", "plural": "bogactwa"},
+    {"code": "b2-bieda", "type": "WORD", "partOfSpeech": "NOUN", "polish": "bieda", "turkish": "yoksulluk, sefalet", "english": "poverty", "example": "Po wojnie panowała straszna bieda.", "exampleTranslation": "Savaştan sonra korkunç bir yoksulluk vardı.", "gender": "FEMININE"},
+    {"code": "b2-miec-weza-w-kieszeni", "type": "EXPRESSION", "polish": "Mieć węża w kieszeni", "turkish": "eli sıkı olmak", "english": "to be tight-fisted", "example": "Nigdy nie stawia, ma węża w kieszeni.", "exampleTranslation": "Asla ısmarlamaz, eli çok sıkıdır."},
+    {"code": "b2-zyc-ponad-stan", "type": "EXPRESSION", "polish": "Żyć ponad stan", "turkish": "gelirinin üstünde yaşamak", "english": "to live beyond one's means", "example": "Żyją ponad stan i mają długi.", "exampleTranslation": "Gelirlerinin üstünde yaşıyorlar ve borçları var."},
+    {"code": "b2-grosz-do-grosza", "type": "EXPRESSION", "polish": "Grosz do grosza", "turkish": "damlaya damlaya göl olur", "english": "penny by penny", "example": "Grosz do grosza i uzbierałam na wakacje.", "exampleTranslation": "Damlaya damlaya tatil parasını biriktirdim."},
+    {"code": "b2-zarabiac-krocie", "type": "EXPRESSION", "polish": "Zarabiać krocie", "turkish": "çok para kazanmak", "english": "to earn a fortune", "example": "Programiści zarabiają krocie.", "exampleTranslation": "Yazılımcılar çok para kazanıyor."},
+    {"code": "b2-bulka-z-maslem", "type": "EXPRESSION", "polish": "Bułka z masłem", "turkish": "çocuk oyuncağı", "english": "a piece of cake", "example": "Ten egzamin to bułka z masłem.", "exampleTranslation": "Bu sınav çocuk oyuncağı."}
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "code": "b1-22-travel-problems",
+  "level": "B1",
+  "sequence": 22,
+  "topic": "TRAVEL",
+  "title": "Yolculukta sorunlar",
+  "items": [
+    {"code": "b1-opozniony", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "opóźniony", "turkish": "rötarlı, gecikmiş", "english": "delayed", "example": "Nasz pociąg jest opóźniony o godzinę.", "exampleTranslation": "Trenimiz bir saat rötarlı."},
+    {"code": "b1-odwolany", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "odwołany", "turkish": "iptal edilmiş", "english": "cancelled", "example": "Nasz lot jest odwołany.", "exampleTranslation": "Uçuşumuz iptal edildi."},
+    {"code": "b1-odszkodowanie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "odszkodowanie", "turkish": "tazminat", "english": "compensation", "example": "Za opóźniony lot należy się odszkodowanie.", "exampleTranslation": "Rötarlı uçuş için tazminat hakkı vardır.", "gender": "NEUTER", "plural": "odszkodowania"},
+    {"code": "b1-ambasada", "type": "WORD", "partOfSpeech": "NOUN", "polish": "ambasada", "turkish": "büyükelçilik", "english": "embassy", "example": "Musiałem pójść do ambasady po nowy paszport.", "exampleTranslation": "Yeni pasaport için büyükelçiliğe gitmek zorunda kaldım.", "gender": "FEMININE", "plural": "ambasady"},
+    {"code": "b1-konsulat", "type": "WORD", "partOfSpeech": "NOUN", "polish": "konsulat", "turkish": "konsolosluk", "english": "consulate", "example": "Konsulat jest czynny od poniedziałku do piątku.", "exampleTranslation": "Konsolosluk pazartesiden cumaya açık.", "gender": "MASCULINE_INANIMATE", "plural": "konsulaty"},
+    {"code": "b1-zaginac", "type": "WORD", "partOfSpeech": "VERB", "polish": "zaginąć", "turkish": "kaybolmak", "english": "to go missing", "example": "Mój bagaż zaginął podczas przesiadki.", "exampleTranslation": "Bavulum aktarma sırasında kayboldu.", "aspect": "PERFECTIVE", "aspectPair": "ginąć", "conjugation": {"tense": "FUTURE", "ja": "zaginę", "ty": "zaginiesz", "onOna": "zaginie", "my": "zaginiemy", "wy": "zaginiecie", "oni": "zaginą", "pastMasculine": "zaginął", "pastFeminine": "zaginęła", "imperative": "zagiń"}},
+    {"code": "b1-strajk", "type": "WORD", "partOfSpeech": "NOUN", "polish": "strajk", "turkish": "grev", "english": "strike", "example": "Z powodu strajku pociągi nie jeżdżą.", "exampleTranslation": "Grev yüzünden trenler çalışmıyor.", "gender": "MASCULINE_INANIMATE", "plural": "strajki"},
+    {"code": "b1-kieszonkowiec", "type": "WORD", "partOfSpeech": "NOUN", "polish": "kieszonkowiec", "turkish": "yankesici", "english": "pickpocket", "example": "Uważaj na kieszonkowców w tramwaju.", "exampleTranslation": "Tramvayda yankesicilere dikkat et.", "gender": "MASCULINE_PERSONAL", "plural": "kieszonkowcy"},
+    {"code": "b1-zmiana-planow", "type": "WORD", "partOfSpeech": "NOUN", "polish": "zmiana planów", "turkish": "plan değişikliği", "english": "change of plans", "example": "Mamy zmianę planów, nocujemy w Poznaniu.", "exampleTranslation": "Plan değişikliği var, geceyi Poznań'da geçiriyoruz.", "gender": "FEMININE", "plural": "zmiany planów"},
+    {"code": "b1-spoznilem-sie-na-pociag", "type": "EXPRESSION", "polish": "Spóźniłem się na pociąg.", "turkish": "Treni kaçırdım. (erkek)", "english": "I missed the train.", "example": "Spóźniłem się na pociąg i musiałem czekać godzinę.", "exampleTranslation": "Treni kaçırdım ve bir saat beklemek zorunda kaldım.", "usageNote": "Kadınlar \"Spóźniłam się\" der."},
+    {"code": "b1-co-mam-teraz-zrobic", "type": "EXPRESSION", "polish": "Co mam teraz zrobić?", "turkish": "Şimdi ne yapmalıyım?", "english": "What should I do now?", "example": "Mój lot jest odwołany. Co mam teraz zrobić?", "exampleTranslation": "Uçuşum iptal edildi. Şimdi ne yapmalıyım?"},
+    {"code": "b1-czy-ktos-mowi-po-angielsku", "type": "EXPRESSION", "polish": "Czy ktoś mówi po angielsku?", "turkish": "İngilizce konuşan biri var mı?", "english": "Does anyone speak English?", "example": "Przepraszam, czy ktoś tu mówi po angielsku?", "exampleTranslation": "Affedersiniz, burada İngilizce konuşan biri var mı?"}
+  ]
+}

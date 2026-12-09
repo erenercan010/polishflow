@@ -1,0 +1,21 @@
+{
+  "code": "b2-60-public-speaking",
+  "level": "B2",
+  "sequence": 60,
+  "topic": "SOCIAL_LIFE",
+  "title": "Topluluk önünde konuşma",
+  "items": [
+    {"code": "b2-wystapienie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "wystąpienie", "turkish": "konuşma, sunum", "english": "speech, appearance", "example": "Jego wystąpienie zrobiło na wszystkich wrażenie.", "exampleTranslation": "Konuşması herkesi etkiledi.", "gender": "NEUTER", "plural": "wystąpienia"},
+    {"code": "b2-mowca", "type": "WORD", "partOfSpeech": "NOUN", "polish": "mówca", "turkish": "konuşmacı", "english": "speaker", "example": "Mówca zaczął od żartu.", "exampleTranslation": "Konuşmacı bir espriyle başladı.", "gender": "MASCULINE_PERSONAL", "plural": "mówcy"},
+    {"code": "b2-slajd", "type": "WORD", "partOfSpeech": "NOUN", "polish": "slajd", "turkish": "slayt", "english": "slide", "example": "Na następnym slajdzie widzicie wykres.", "exampleTranslation": "Bir sonraki slaytta grafiği görüyorsunuz.", "gender": "MASCULINE_INANIMATE", "plural": "slajdy"},
+    {"code": "b2-trema", "type": "WORD", "partOfSpeech": "NOUN", "polish": "trema", "turkish": "sahne korkusu", "english": "stage fright", "example": "Przed wystąpieniem zawsze mam tremę.", "exampleTranslation": "Konuşmadan önce hep sahne korkusu yaşarım.", "gender": "FEMININE"},
+    {"code": "b2-przemowienie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "przemówienie", "turkish": "nutuk, konuşma", "english": "speech", "example": "Prezydent wygłosił przemówienie.", "exampleTranslation": "Cumhurbaşkanı bir konuşma yaptı.", "gender": "NEUTER", "plural": "przemówienia"},
+    {"code": "b2-retoryka", "type": "WORD", "partOfSpeech": "NOUN", "polish": "retoryka", "turkish": "hitabet, retorik", "english": "rhetoric", "example": "Zna wszystkie triki retoryki.", "exampleTranslation": "Retoriğin bütün inceliklerini biliyor.", "gender": "FEMININE"},
+    {"code": "b2-perswazja", "type": "WORD", "partOfSpeech": "NOUN", "polish": "perswazja", "turkish": "ikna", "english": "persuasion", "example": "Sztuka perswazji przydaje się w biznesie.", "exampleTranslation": "İkna sanatı iş hayatında işe yarar.", "gender": "FEMININE"},
+    {"code": "b2-przekonujacy", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "przekonujący", "turkish": "ikna edici", "english": "convincing", "example": "Jej argumenty były przekonujące.", "exampleTranslation": "Argümanları ikna ediciydi."},
+    {"code": "b2-wyglosic", "type": "WORD", "partOfSpeech": "VERB", "polish": "wygłosić", "turkish": "(konuşma) yapmak, sunmak", "english": "to deliver (a speech)", "example": "Wygłosiłem referat po polsku.", "exampleTranslation": "Bildirimi Lehçe sundum.", "aspect": "PERFECTIVE", "aspectPair": "wygłaszać", "conjugation": {"tense": "FUTURE", "ja": "wygłoszę", "ty": "wygłosisz", "onOna": "wygłosi", "my": "wygłosimy", "wy": "wygłosicie", "oni": "wygłoszą", "pastMasculine": "wygłosił", "pastFeminine": "wygłosiła", "imperative": "wygłoś"}},
+    {"code": "b2-mowic-z-kartki", "type": "EXPRESSION", "polish": "Mówić z kartki", "turkish": "kâğıttan okumak", "english": "to read from notes", "example": "Nie mów z kartki, mów naturalnie.", "exampleTranslation": "Kâğıttan okuma, doğal konuş."},
+    {"code": "b2-zlapac-kontakt-z-publicznoscia", "type": "EXPRESSION", "polish": "Złapać kontakt z publicznością", "turkish": "dinleyicilerle bağ kurmak", "english": "to connect with the audience", "example": "Dobry mówca szybko łapie kontakt z publicznością.", "exampleTranslation": "İyi bir konuşmacı dinleyicilerle hızla bağ kurar."},
+    {"code": "b2-dziekuje-za-uwage", "type": "EXPRESSION", "polish": "Dziękuję za uwagę.", "turkish": "Dinlediğiniz için teşekkürler.", "english": "Thank you for your attention.", "example": "To wszystko, dziękuję za uwagę.", "exampleTranslation": "Hepsi bu, dinlediğiniz için teşekkürler."}
+  ]
+}

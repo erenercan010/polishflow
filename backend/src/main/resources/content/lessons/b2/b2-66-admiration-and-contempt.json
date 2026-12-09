@@ -1,0 +1,21 @@
+{
+  "code": "b2-66-admiration-and-contempt",
+  "level": "B2",
+  "sequence": 66,
+  "topic": "EMOTIONS",
+  "title": "Hayranlık ve küçümseme",
+  "items": [
+    {"code": "b2-podziw", "type": "WORD", "partOfSpeech": "NOUN", "polish": "podziw", "turkish": "hayranlık", "english": "admiration", "example": "Patrzę na nią z podziwem.", "exampleTranslation": "Ona hayranlıkla bakıyorum.", "gender": "MASCULINE_INANIMATE"},
+    {"code": "b2-pogarda", "type": "WORD", "partOfSpeech": "NOUN", "polish": "pogarda", "turkish": "küçümseme, aşağılama", "english": "contempt", "example": "Mówił o nas z pogardą.", "exampleTranslation": "Bizden küçümseyerek bahsetti.", "gender": "FEMININE"},
+    {"code": "b2-zawisc", "type": "WORD", "partOfSpeech": "NOUN", "polish": "zawiść", "turkish": "haset", "english": "envy", "example": "Zawiść niszczy przyjaźnie.", "exampleTranslation": "Haset dostlukları yok eder.", "gender": "FEMININE"},
+    {"code": "b2-wdziecznosc", "type": "WORD", "partOfSpeech": "NOUN", "polish": "wdzięczność", "turkish": "minnettarlık", "english": "gratitude", "example": "Z wdzięczności przyniosłem kwiaty.", "exampleTranslation": "Minnettarlığımı göstermek için çiçek getirdim.", "gender": "FEMININE"},
+    {"code": "b2-uraza", "type": "WORD", "partOfSpeech": "NOUN", "polish": "uraza", "turkish": "kırgınlık, kin", "english": "grudge", "example": "Nie chowam do ciebie urazy.", "exampleTranslation": "Sana kin beslemiyorum.", "gender": "FEMININE", "plural": "urazy"},
+    {"code": "b2-sympatia", "type": "WORD", "partOfSpeech": "NOUN", "polish": "sympatia", "turkish": "sempati; sevgili", "english": "liking; girlfriend/boyfriend", "example": "Od razu poczułem do niego sympatię.", "exampleTranslation": "Ona hemen sempati duydum.", "gender": "FEMININE", "plural": "sympatie"},
+    {"code": "b2-niechec", "type": "WORD", "partOfSpeech": "NOUN", "polish": "niechęć", "turkish": "isteksizlik, antipati", "english": "dislike, reluctance", "example": "Czuję niechęć do tłumów.", "exampleTranslation": "Kalabalıklardan hoşlanmıyorum.", "gender": "FEMININE"},
+    {"code": "b2-zachwyt", "type": "WORD", "partOfSpeech": "NOUN", "polish": "zachwyt", "turkish": "hayranlık, coşku", "english": "delight", "example": "Dzieci krzyczały z zachwytu.", "exampleTranslation": "Çocuklar coşkuyla bağırdı.", "gender": "MASCULINE_INANIMATE"},
+    {"code": "b2-wspolczucie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "współczucie", "turkish": "şefkat, acıma", "english": "compassion", "example": "Okazała mi dużo współczucia.", "exampleTranslation": "Bana büyük bir şefkat gösterdi.", "gender": "NEUTER"},
+    {"code": "b2-patrzec-na-kogos-z-gory", "type": "EXPRESSION", "polish": "Patrzeć na kogoś z góry", "turkish": "birine tepeden bakmak", "english": "to look down on someone", "example": "Nie lubię, kiedy ktoś patrzy na mnie z góry.", "exampleTranslation": "Birinin bana tepeden bakmasından hoşlanmıyorum."},
+    {"code": "b2-chylic-czola", "type": "EXPRESSION", "polish": "Chylić czoła", "turkish": "saygıyla eğilmek", "english": "to take one's hat off to", "example": "Chylę czoła przed twoją odwagą.", "exampleTranslation": "Cesaretin karşısında saygıyla eğiliyorum."},
+    {"code": "b2-zzerac-kogos-z-zazdrosci", "type": "EXPRESSION", "polish": "Zżerać kogoś z zazdrości", "turkish": "kıskançlıktan çatlamak", "english": "to be eaten up with envy", "example": "Sąsiada zżera zazdrość o nasz nowy samochód.", "exampleTranslation": "Komşu yeni arabamızı kıskançlıktan çatlıyor."}
+  ]
+}

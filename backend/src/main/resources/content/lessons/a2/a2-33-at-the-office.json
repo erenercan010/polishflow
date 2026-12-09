@@ -1,0 +1,21 @@
+{
+  "code": "a2-33-at-the-office",
+  "level": "A2",
+  "sequence": 33,
+  "topic": "WORK",
+  "title": "Ofiste",
+  "items": [
+    {"code": "a2-drukarka", "type": "WORD", "partOfSpeech": "NOUN", "polish": "drukarka", "turkish": "yazıcı", "english": "printer", "example": "W drukarce zabrakło papieru.", "exampleTranslation": "Yazıcıda kâğıt bitti.", "gender": "FEMININE", "plural": "drukarki"},
+    {"code": "a2-dokument", "type": "WORD", "partOfSpeech": "NOUN", "polish": "dokument", "turkish": "belge", "english": "document", "example": "Wyślij mi ten dokument mailem.", "exampleTranslation": "Bu belgeyi bana e-postayla gönder.", "gender": "MASCULINE_INANIMATE", "plural": "dokumenty"},
+    {"code": "a2-plik", "type": "WORD", "partOfSpeech": "NOUN", "polish": "plik", "turkish": "dosya (bilgisayar)", "english": "file", "example": "Zapisz plik na pulpicie.", "exampleTranslation": "Dosyayı masaüstüne kaydet.", "gender": "MASCULINE_INANIMATE", "plural": "pliki"},
+    {"code": "a2-wyslac", "type": "WORD", "partOfSpeech": "VERB", "polish": "wysłać", "turkish": "göndermek", "english": "to send", "example": "Wyślę ci raport jutro rano.", "exampleTranslation": "Raporu sana yarın sabah gönderirim.", "aspect": "PERFECTIVE", "aspectPair": "wysyłać", "conjugation": {"tense": "FUTURE", "ja": "wyślę", "ty": "wyślesz", "onOna": "wyśle", "my": "wyślemy", "wy": "wyślecie", "oni": "wyślą", "pastMasculine": "wysłał", "pastFeminine": "wysłała", "imperative": "wyślij"}},
+    {"code": "a2-sprawdzic", "type": "WORD", "partOfSpeech": "VERB", "polish": "sprawdzić", "turkish": "kontrol etmek, bakmak", "english": "to check", "example": "Sprawdzę, czy szef jest w biurze.", "exampleTranslation": "Patron ofiste mi, bir bakayım.", "aspect": "PERFECTIVE", "aspectPair": "sprawdzać", "conjugation": {"tense": "FUTURE", "ja": "sprawdzę", "ty": "sprawdzisz", "onOna": "sprawdzi", "my": "sprawdzimy", "wy": "sprawdzicie", "oni": "sprawdzą", "pastMasculine": "sprawdził", "pastFeminine": "sprawdziła", "imperative": "sprawdź"}},
+    {"code": "a2-biurko", "type": "WORD", "partOfSpeech": "NOUN", "polish": "biurko", "turkish": "çalışma masası", "english": "desk", "example": "Na moim biurku jest straszny bałagan.", "exampleTranslation": "Masamda korkunç bir dağınıklık var.", "gender": "NEUTER", "plural": "biurka"},
+    {"code": "a2-raport", "type": "WORD", "partOfSpeech": "NOUN", "polish": "raport", "turkish": "rapor", "english": "report", "example": "Raport musi być gotowy na piątek.", "exampleTranslation": "Rapor cumaya kadar hazır olmalı.", "gender": "MASCULINE_INANIMATE", "plural": "raporty"},
+    {"code": "a2-zadanie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "zadanie", "turkish": "görev; problem (alıştırma)", "english": "task", "example": "Mam dziś trzy ważne zadania.", "exampleTranslation": "Bugün üç önemli görevim var.", "gender": "NEUTER", "plural": "zadania"},
+    {"code": "a2-jestem-zajety", "type": "EXPRESSION", "polish": "Jestem zajęty.", "turkish": "Meşgulüm. (erkek)", "english": "I'm busy.", "example": "Przepraszam, teraz jestem zajęty, porozmawiamy później.", "exampleTranslation": "Kusura bakma, şu an meşgulüm, sonra konuşuruz.", "usageNote": "Kadınlar \"Jestem zajęta\" der."},
+    {"code": "a2-zaraz-wracam", "type": "EXPRESSION", "polish": "Zaraz wracam.", "turkish": "Hemen dönüyorum.", "english": "I'll be right back.", "example": "Idę po kawę, zaraz wracam.", "exampleTranslation": "Kahve almaya gidiyorum, hemen dönüyorum."},
+    {"code": "a2-w-zalaczniku-przesylam-raport", "type": "EXPRESSION", "polish": "W załączniku przesyłam raport.", "turkish": "Raporu ekte gönderiyorum.", "english": "Please find the report attached.", "example": "Dzień dobry, w załączniku przesyłam raport za maj.", "exampleTranslation": "İyi günler, mayıs raporunu ekte gönderiyorum."},
+    {"code": "a2-mam-spotkanie", "type": "EXPRESSION", "polish": "Mam spotkanie.", "turkish": "Toplantım var.", "english": "I have a meeting.", "example": "Nie mogę teraz rozmawiać, mam spotkanie.", "exampleTranslation": "Şimdi konuşamam, toplantım var."}
+  ]
+}

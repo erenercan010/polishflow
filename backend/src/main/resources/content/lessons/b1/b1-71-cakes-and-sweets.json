@@ -1,0 +1,21 @@
+{
+  "code": "b1-71-cakes-and-sweets",
+  "level": "B1",
+  "sequence": 71,
+  "topic": "FOOD",
+  "title": "Pasta ve tatlılar",
+  "items": [
+    {"code": "b1-lukier", "type": "WORD", "partOfSpeech": "NOUN", "polish": "lukier", "turkish": "şeker kaplaması, glaze", "english": "icing", "example": "Pączki z lukrem są najsłodsze.", "exampleTranslation": "Şeker kaplamalı pączki'ler en tatlısıdır.", "gender": "MASCULINE_INANIMATE"},
+    {"code": "b1-makowiec", "type": "WORD", "partOfSpeech": "NOUN", "polish": "makowiec", "turkish": "haşhaşlı rulo kek", "english": "poppy-seed cake", "example": "Na święta zawsze jest makowiec.", "exampleTranslation": "Bayramlarda her zaman haşhaşlı kek olur.", "gender": "MASCULINE_INANIMATE", "plural": "makowce"},
+    {"code": "b1-szarlotka", "type": "WORD", "partOfSpeech": "NOUN", "polish": "szarlotka", "turkish": "elmalı turta", "english": "apple pie", "example": "Szarlotka najlepiej smakuje na ciepło.", "exampleTranslation": "Elmalı turta en iyi sıcak yenir.", "gender": "FEMININE", "plural": "szarlotki"},
+    {"code": "b1-paczek", "type": "WORD", "partOfSpeech": "NOUN", "polish": "pączek", "turkish": "pączek (reçelli lokma tatlısı); tomurcuk", "english": "doughnut; bud", "example": "W tłusty czwartek zjadłem pięć pączków.", "exampleTranslation": "Yağlı perşembe günü beş pączek yedim.", "usageNote": "\"Tłusty czwartek\" Polonya'da pączek yeme günüdür.", "gender": "MASCULINE_INANIMATE", "plural": "pączki"},
+    {"code": "b1-ciasteczko", "type": "WORD", "partOfSpeech": "NOUN", "polish": "ciasteczko", "turkish": "kurabiye", "english": "biscuit, cookie", "example": "Dzieci upiekły ciasteczka z babcią.", "exampleTranslation": "Çocuklar büyükanneleriyle kurabiye yaptı.", "gender": "NEUTER", "plural": "ciasteczka"},
+    {"code": "b1-cynamon", "type": "WORD", "partOfSpeech": "NOUN", "polish": "cynamon", "turkish": "tarçın", "english": "cinnamon", "example": "Do szarlotki dodaj cynamon.", "exampleTranslation": "Elmalı turtaya tarçın ekle.", "gender": "MASCULINE_INANIMATE"},
+    {"code": "b1-wanilia", "type": "WORD", "partOfSpeech": "NOUN", "polish": "wanilia", "turkish": "vanilya", "english": "vanilla", "example": "Lody waniliowe to klasyka.", "exampleTranslation": "Vanilyalı dondurma bir klasiktir.", "gender": "FEMININE"},
+    {"code": "b1-kruszonka", "type": "WORD", "partOfSpeech": "NOUN", "polish": "kruszonka", "turkish": "kurabiye kırıntısı (kek üstü)", "english": "crumble topping", "example": "Ciasto drożdżowe z kruszonką to mój ulubiony deser.", "exampleTranslation": "Kurabiye kırıntılı mayalı kek en sevdiğim tatlı.", "gender": "FEMININE", "plural": "kruszonki"},
+    {"code": "b1-slodycze", "type": "WORD", "partOfSpeech": "NOUN", "polish": "słodycze", "turkish": "tatlılar, şekerlemeler", "english": "sweets", "example": "Staram się nie jeść słodyczy.", "exampleTranslation": "Tatlı yememeye çalışıyorum.", "gender": "PLURAL_ONLY"},
+    {"code": "b1-miec-slabosc-do-slodyczy", "type": "EXPRESSION", "polish": "Mieć słabość do słodyczy", "turkish": "tatlıya zaafı olmak", "english": "to have a sweet tooth", "example": "Mam słabość do słodyczy, zwłaszcza do czekolady.", "exampleTranslation": "Tatlıya zaafım var, özellikle çikolataya."},
+    {"code": "b1-palce-lizac", "type": "EXPRESSION", "polish": "Palce lizać!", "turkish": "Parmak yedirten!", "english": "Finger-licking good!", "example": "Ten sernik jest palce lizać!", "exampleTranslation": "Bu cheesecake parmak yedirtiyor!"},
+    {"code": "b1-ciasto-wyroslo", "type": "EXPRESSION", "polish": "Ciasto wyrosło.", "turkish": "Hamur kabardı.", "english": "The dough has risen.", "example": "Po godzinie ciasto wyrosło i można piec.", "exampleTranslation": "Bir saat sonra hamur kabardı ve pişirilebilir."}
+  ]
+}

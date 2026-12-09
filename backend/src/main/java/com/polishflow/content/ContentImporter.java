@@ -89,6 +89,11 @@ public class ContentImporter {
                 item.setExampleTranslation(itemSource.exampleTranslation());
                 item.setPronunciation(itemSource.pronunciation());
                 item.setUsageNote(itemSource.usageNote());
+                item.setGrammaticalGender(itemSource.gender());
+                item.setPluralForm(itemSource.plural());
+                item.setVerbAspect(itemSource.aspect());
+                item.setAspectPair(itemSource.aspectPair());
+                item.setVerbConjugation(itemSource.conjugation());
                 catalogItemRepository.save(item);
                 itemCount++;
             }

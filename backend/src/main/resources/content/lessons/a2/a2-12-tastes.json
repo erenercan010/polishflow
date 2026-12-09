@@ -1,0 +1,21 @@
+{
+  "code": "a2-12-tastes",
+  "level": "A2",
+  "sequence": 12,
+  "topic": "FOOD",
+  "title": "Tatlar",
+  "items": [
+    {"code": "a2-slodki", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "słodki", "turkish": "tatlı", "english": "sweet", "example": "Ten sok jest za słodki.", "exampleTranslation": "Bu meyve suyu fazla tatlı."},
+    {"code": "a2-slony", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "słony", "turkish": "tuzlu", "english": "salty", "example": "Lubię słone przekąski.", "exampleTranslation": "Tuzlu atıştırmalıkları severim."},
+    {"code": "a2-kwasny", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "kwaśny", "turkish": "ekşi", "english": "sour", "example": "Cytryna jest bardzo kwaśna.", "exampleTranslation": "Limon çok ekşidir."},
+    {"code": "a2-gorzki", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "gorzki", "turkish": "acı (tat)", "english": "bitter", "example": "Ta kawa jest bardzo gorzka.", "exampleTranslation": "Bu kahve çok acı.", "usageNote": "Biber gibi yakan acılık için \"ostry\" kullanılır."},
+    {"code": "a2-pyszny", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "pyszny", "turkish": "nefis, çok lezzetli", "english": "delicious", "example": "Obiad był pyszny, dziękuję!", "exampleTranslation": "Yemek nefisti, teşekkürler!"},
+    {"code": "a2-tlusty", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "tłusty", "turkish": "yağlı", "english": "fatty, greasy", "example": "Staram się nie jeść tłustego jedzenia.", "exampleTranslation": "Yağlı yiyecekler yememeye çalışıyorum."},
+    {"code": "a2-smak", "type": "WORD", "partOfSpeech": "NOUN", "polish": "smak", "turkish": "tat, lezzet", "english": "taste, flavour", "example": "Jaki smak lodów wybierasz?", "exampleTranslation": "Dondurmanın hangi tadını seçiyorsun?", "gender": "MASCULINE_INANIMATE", "plural": "smaki"},
+    {"code": "a2-smakowac", "type": "WORD", "partOfSpeech": "VERB", "polish": "smakować", "turkish": "tadı olmak; (yemek) hoşa gitmek", "english": "to taste; to be tasty", "example": "Jak ci smakuje zupa?", "exampleTranslation": "Çorbayı beğendin mi?", "usageNote": "\"Smakuje mi\" = (yemek) hoşuma gidiyor. Beğenen kişi -mi/-ci gibi zamirlerle (datif) söylenir.", "aspect": "IMPERFECTIVE", "aspectPair": "posmakować", "conjugation": {"tense": "PRESENT", "ja": "smakuję", "ty": "smakujesz", "onOna": "smakuje", "my": "smakujemy", "wy": "smakujecie", "oni": "smakują", "pastMasculine": "smakował", "pastFeminine": "smakowała", "imperative": "smakuj"}},
+    {"code": "a2-przyprawa", "type": "WORD", "partOfSpeech": "NOUN", "polish": "przyprawa", "turkish": "baharat", "english": "spice", "example": "W tej kuchni używa się dużo przypraw.", "exampleTranslation": "Bu mutfakta çok baharat kullanılır.", "gender": "FEMININE", "plural": "przyprawy"},
+    {"code": "a2-bardzo-mi-smakowalo", "type": "EXPRESSION", "polish": "Bardzo mi smakowało.", "turkish": "Çok beğendim. (yemeği)", "english": "I really enjoyed it.", "example": "Dziękuję za obiad, bardzo mi smakowało.", "exampleTranslation": "Yemek için teşekkürler, çok beğendim."},
+    {"code": "a2-za-malo-soli", "type": "EXPRESSION", "polish": "Za mało soli.", "turkish": "Tuzu az.", "english": "Not enough salt.", "example": "Spróbuj sosu. Chyba za mało soli.", "exampleTranslation": "Sosun tadına bak. Galiba tuzu az."},
+    {"code": "a2-sprobuj", "type": "EXPRESSION", "polish": "Spróbuj!", "turkish": "Tadına bak!", "english": "Taste it!", "example": "Spróbuj, to polski żurek.", "exampleTranslation": "Tadına bak, bu Polonya'nın żurek çorbası."}
+  ]
+}

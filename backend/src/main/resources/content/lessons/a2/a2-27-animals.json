@@ -1,0 +1,21 @@
+{
+  "code": "a2-27-animals",
+  "level": "A2",
+  "sequence": 27,
+  "topic": "WEATHER",
+  "title": "Hayvanlar",
+  "items": [
+    {"code": "a2-kon", "type": "WORD", "partOfSpeech": "NOUN", "polish": "koń", "turkish": "at", "english": "horse", "example": "Dziadek ma na wsi dwa konie.", "exampleTranslation": "Dedemin köyde iki atı var.", "gender": "MASCULINE_ANIMATE", "plural": "konie"},
+    {"code": "a2-krowa", "type": "WORD", "partOfSpeech": "NOUN", "polish": "krowa", "turkish": "inek", "english": "cow", "example": "Krowy pasą się na łące.", "exampleTranslation": "İnekler çayırda otluyor.", "gender": "FEMININE", "plural": "krowy"},
+    {"code": "a2-swinia", "type": "WORD", "partOfSpeech": "NOUN", "polish": "świnia", "turkish": "domuz", "english": "pig", "example": "Na farmie są świnie i kury.", "exampleTranslation": "Çiftlikte domuzlar ve tavuklar var.", "gender": "FEMININE", "plural": "świnie"},
+    {"code": "a2-kura", "type": "WORD", "partOfSpeech": "NOUN", "polish": "kura", "turkish": "tavuk (canlı hayvan)", "english": "hen", "example": "Kury znoszą jajka.", "exampleTranslation": "Tavuklar yumurtlar.", "usageNote": "Yemeklik tavuk \"kurczak\"tır.", "gender": "FEMININE", "plural": "kury"},
+    {"code": "a2-owca", "type": "WORD", "partOfSpeech": "NOUN", "polish": "owca", "turkish": "koyun", "english": "sheep", "example": "W górach widzieliśmy dużo owiec.", "exampleTranslation": "Dağlarda çok koyun gördük.", "gender": "FEMININE", "plural": "owce"},
+    {"code": "a2-mysz", "type": "WORD", "partOfSpeech": "NOUN", "polish": "mysz", "turkish": "fare", "english": "mouse", "example": "W piwnicy jest mysz!", "exampleTranslation": "Bodrumda fare var!", "usageNote": "Bilgisayar faresi \"myszka\"dır.", "gender": "FEMININE", "plural": "myszy"},
+    {"code": "a2-niedzwiedz", "type": "WORD", "partOfSpeech": "NOUN", "polish": "niedźwiedź", "turkish": "ayı", "english": "bear", "example": "W Tatrach żyją niedźwiedzie.", "exampleTranslation": "Tatra Dağları'nda ayılar yaşar.", "gender": "MASCULINE_ANIMATE", "plural": "niedźwiedzie"},
+    {"code": "a2-wilk", "type": "WORD", "partOfSpeech": "NOUN", "polish": "wilk", "turkish": "kurt", "english": "wolf", "example": "Wilki rzadko atakują ludzi.", "exampleTranslation": "Kurtlar insanlara nadiren saldırır.", "gender": "MASCULINE_ANIMATE", "plural": "wilki"},
+    {"code": "a2-boje-sie-pajakow", "type": "EXPRESSION", "polish": "Boję się pająków.", "turkish": "Örümceklerden korkuyorum.", "english": "I'm afraid of spiders.", "example": "Nie lubię schodzić do piwnicy, bo boję się pająków.", "exampleTranslation": "Bodruma inmeyi sevmiyorum, çünkü örümceklerden korkuyorum."},
+    {"code": "a2-nie-karmic-zwierzat", "type": "EXPRESSION", "polish": "Nie karmić zwierząt!", "turkish": "Hayvanlara yem vermeyin!", "english": "Do not feed the animals!", "example": "W zoo wszędzie wiszą tabliczki: „Nie karmić zwierząt!”.", "exampleTranslation": "Hayvanat bahçesinde her yerde tabelalar asılı: \"Hayvanlara yem vermeyin!\""},
+    {"code": "a2-pojdziemy-do-zoo", "type": "EXPRESSION", "polish": "Pójdziemy do zoo?", "turkish": "Hayvanat bahçesine gidelim mi?", "english": "Shall we go to the zoo?", "example": "Pójdziemy w niedzielę z dziećmi do zoo?", "exampleTranslation": "Pazar günü çocuklarla hayvanat bahçesine gidelim mi?"},
+    {"code": "a2-pies-szczeka", "type": "EXPRESSION", "polish": "Pies szczeka.", "turkish": "Köpek havlıyor.", "english": "The dog is barking.", "example": "Pies sąsiadów szczeka całą noc.", "exampleTranslation": "Komşuların köpeği bütün gece havlıyor."}
+  ]
+}

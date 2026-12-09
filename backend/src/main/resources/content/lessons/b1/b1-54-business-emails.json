@@ -1,0 +1,21 @@
+{
+  "code": "b1-54-business-emails",
+  "level": "B1",
+  "sequence": 54,
+  "topic": "WORK",
+  "title": "İş yazışmaları",
+  "items": [
+    {"code": "b1-temat", "type": "WORD", "partOfSpeech": "NOUN", "polish": "temat", "turkish": "konu", "english": "subject, topic", "example": "W temacie maila wpisz numer zamówienia.", "exampleTranslation": "E-postanın konusuna sipariş numarasını yaz.", "gender": "MASCULINE_INANIMATE", "plural": "tematy"},
+    {"code": "b1-odpowiedz", "type": "WORD", "partOfSpeech": "NOUN", "polish": "odpowiedź", "turkish": "cevap, yanıt", "english": "answer, reply", "example": "Czekam na odpowiedź od klienta.", "exampleTranslation": "Müşteriden cevap bekliyorum.", "gender": "FEMININE", "plural": "odpowiedzi"},
+    {"code": "b1-przekazac", "type": "WORD", "partOfSpeech": "VERB", "polish": "przekazać", "turkish": "iletmek, aktarmak", "english": "to pass on, to forward", "example": "Przekażę twoją wiadomość szefowi.", "exampleTranslation": "Mesajını patrona ileteceğim.", "aspect": "PERFECTIVE", "aspectPair": "przekazywać", "conjugation": {"tense": "FUTURE", "ja": "przekażę", "ty": "przekażesz", "onOna": "przekaże", "my": "przekażemy", "wy": "przekażecie", "oni": "przekażą", "pastMasculine": "przekazał", "pastFeminine": "przekazała", "imperative": "przekaż"}},
+    {"code": "b1-potwierdzic", "type": "WORD", "partOfSpeech": "VERB", "polish": "potwierdzić", "turkish": "onaylamak, teyit etmek", "english": "to confirm", "example": "Proszę potwierdzić udział w spotkaniu.", "exampleTranslation": "Lütfen toplantıya katılımınızı teyit edin.", "aspect": "PERFECTIVE", "aspectPair": "potwierdzać", "conjugation": {"tense": "FUTURE", "ja": "potwierdzę", "ty": "potwierdzisz", "onOna": "potwierdzi", "my": "potwierdzimy", "wy": "potwierdzicie", "oni": "potwierdzą", "pastMasculine": "potwierdził", "pastFeminine": "potwierdziła", "imperative": "potwierdź"}},
+    {"code": "b1-przypomnienie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "przypomnienie", "turkish": "hatırlatma", "english": "reminder", "example": "Wysłałem klientowi przypomnienie o płatności.", "exampleTranslation": "Müşteriye ödeme hatırlatması gönderdim.", "gender": "NEUTER", "plural": "przypomnienia"},
+    {"code": "b1-odbiorca", "type": "WORD", "partOfSpeech": "NOUN", "polish": "odbiorca", "turkish": "alıcı", "english": "recipient", "example": "Dodaj szefa jako odbiorcę w kopii.", "exampleTranslation": "Patronu bilgi olarak alıcılara ekle.", "gender": "MASCULINE_PERSONAL", "plural": "odbiorcy"},
+    {"code": "b1-skrzynka-odbiorcza", "type": "WORD", "partOfSpeech": "NOUN", "polish": "skrzynka odbiorcza", "turkish": "gelen kutusu", "english": "inbox", "example": "Mam w skrzynce odbiorczej sto nieprzeczytanych maili.", "exampleTranslation": "Gelen kutumda yüz okunmamış e-posta var.", "gender": "FEMININE", "plural": "skrzynki odbiorcze"},
+    {"code": "b1-korespondencja", "type": "WORD", "partOfSpeech": "NOUN", "polish": "korespondencja", "turkish": "yazışma", "english": "correspondence", "example": "Cała korespondencja jest w folderze projektu.", "exampleTranslation": "Bütün yazışmalar proje klasöründe.", "gender": "FEMININE"},
+    {"code": "b1-pilny", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "pilny", "turkish": "acil; çalışkan", "english": "urgent; diligent", "example": "Mam pilną sprawę do pana.", "exampleTranslation": "Sizinle acil bir işim var."},
+    {"code": "b1-w-nawiazaniu-do-naszej-rozmowy", "type": "EXPRESSION", "polish": "W nawiązaniu do naszej rozmowy", "turkish": "görüşmemize istinaden", "english": "further to our conversation", "example": "W nawiązaniu do naszej rozmowy przesyłam ofertę.", "exampleTranslation": "Görüşmemize istinaden teklifi gönderiyorum."},
+    {"code": "b1-z-powazaniem", "type": "EXPRESSION", "polish": "Z poważaniem", "turkish": "saygılarımla", "english": "yours sincerely", "example": "Z poważaniem, Jan Kowalski.", "exampleTranslation": "Saygılarımla, Jan Kowalski.", "usageNote": "Resmî e-posta ve mektupların sonunda kullanılır."},
+    {"code": "b1-szanowni-panstwo", "type": "EXPRESSION", "polish": "Szanowni Państwo", "turkish": "Sayın ilgililer", "english": "Dear Sir or Madam", "example": "Szanowni Państwo, uprzejmie informujemy o zmianie godzin otwarcia.", "exampleTranslation": "Sayın ilgililer, çalışma saatlerindeki değişikliği bildiririz."}
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "code": "b1-69-science",
+  "level": "B1",
+  "sequence": 69,
+  "topic": "EDUCATION",
+  "title": "Bilim",
+  "items": [
+    {"code": "b1-nauka", "type": "WORD", "partOfSpeech": "NOUN", "polish": "nauka", "turkish": "bilim; öğrenme", "english": "science; learning", "example": "Nauka rozwija się bardzo szybko.", "exampleTranslation": "Bilim çok hızlı gelişiyor.", "gender": "FEMININE", "plural": "nauki"},
+    {"code": "b1-naukowiec", "type": "WORD", "partOfSpeech": "NOUN", "polish": "naukowiec", "turkish": "bilim insanı", "english": "scientist", "example": "Polscy naukowcy odkryli nowy lek.", "exampleTranslation": "Polonyalı bilim insanları yeni bir ilaç keşfetti.", "gender": "MASCULINE_PERSONAL", "plural": "naukowcy"},
+    {"code": "b1-eksperyment", "type": "WORD", "partOfSpeech": "NOUN", "polish": "eksperyment", "turkish": "deney", "english": "experiment", "example": "Eksperyment się nie udał.", "exampleTranslation": "Deney başarısız oldu.", "gender": "MASCULINE_INANIMATE", "plural": "eksperymenty"},
+    {"code": "b1-odkrycie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "odkrycie", "turkish": "keşif", "english": "discovery", "example": "To odkrycie zmieniło medycynę.", "exampleTranslation": "Bu keşif tıbbı değiştirdi.", "gender": "NEUTER", "plural": "odkrycia"},
+    {"code": "b1-teoria", "type": "WORD", "partOfSpeech": "NOUN", "polish": "teoria", "turkish": "teori, kuram", "english": "theory", "example": "Teoria względności to dzieło Einsteina.", "exampleTranslation": "Görelilik teorisi Einstein'ın eseridir.", "gender": "FEMININE", "plural": "teorie"},
+    {"code": "b1-laboratorium", "type": "WORD", "partOfSpeech": "NOUN", "polish": "laboratorium", "turkish": "laboratuvar", "english": "laboratory", "example": "Pracuję w laboratorium chemicznym.", "exampleTranslation": "Kimya laboratuvarında çalışıyorum.", "usageNote": "Tekilde çekimde değişmez: w laboratorium.", "gender": "NEUTER", "plural": "laboratoria"},
+    {"code": "b1-fizyka", "type": "WORD", "partOfSpeech": "NOUN", "polish": "fizyka", "turkish": "fizik", "english": "physics", "example": "Maria Skłodowska-Curie zdobyła Nobla z fizyki.", "exampleTranslation": "Maria Skłodowska-Curie fizik dalında Nobel kazandı.", "gender": "FEMININE"},
+    {"code": "b1-chemia", "type": "WORD", "partOfSpeech": "NOUN", "polish": "chemia", "turkish": "kimya; (günlük dil) temizlik ürünleri", "english": "chemistry; cleaning products", "example": "Chemia była moim najsłabszym przedmiotem.", "exampleTranslation": "Kimya en zayıf dersimdi.", "gender": "FEMININE"},
+    {"code": "b1-udowodnic", "type": "WORD", "partOfSpeech": "VERB", "polish": "udowodnić", "turkish": "kanıtlamak", "english": "to prove", "example": "Naukowcy udowodnili, że sen poprawia pamięć.", "exampleTranslation": "Bilim insanları uykunun hafızayı güçlendirdiğini kanıtladı.", "aspect": "PERFECTIVE", "aspectPair": "udowadniać", "conjugation": {"tense": "FUTURE", "ja": "udowodnię", "ty": "udowodnisz", "onOna": "udowodni", "my": "udowodnimy", "wy": "udowodnicie", "oni": "udowodnią", "pastMasculine": "udowodnił", "pastFeminine": "udowodniła", "imperative": "udowodnij"}},
+    {"code": "b1-prowadzic-badania", "type": "EXPRESSION", "polish": "Prowadzić badania", "turkish": "araştırma yapmak", "english": "to conduct research", "example": "Prowadzę badania nad nowymi materiałami.", "exampleTranslation": "Yeni malzemeler üzerine araştırma yapıyorum."},
+    {"code": "b1-z-naukowego-punktu-widzenia", "type": "EXPRESSION", "polish": "Z naukowego punktu widzenia", "turkish": "bilimsel açıdan", "english": "from a scientific point of view", "example": "Z naukowego punktu widzenia to niemożliwe.", "exampleTranslation": "Bilimsel açıdan bu imkânsız."},
+    {"code": "b1-metoda-prob-i-bledow", "type": "EXPRESSION", "polish": "Metodą prób i błędów", "turkish": "deneme yanılma yoluyla", "english": "by trial and error", "example": "Nauczyłem się gotować metodą prób i błędów.", "exampleTranslation": "Yemek yapmayı deneme yanılma yoluyla öğrendim."},
+    {"code": "b1-nagroda-nobla", "type": "EXPRESSION", "polish": "Nagroda Nobla", "turkish": "Nobel Ödülü", "english": "Nobel Prize", "example": "Wisława Szymborska dostała Nagrodę Nobla w 1996 roku.", "exampleTranslation": "Wisława Szymborska 1996'da Nobel Ödülü aldı."}
+  ]
+}

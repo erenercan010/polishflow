@@ -1,0 +1,21 @@
+{
+  "code": "b2-08-academic-writing",
+  "level": "B2",
+  "sequence": 8,
+  "topic": "EDUCATION",
+  "title": "Akademik yazım",
+  "items": [
+    {"code": "b2-praca-magisterska", "type": "WORD", "partOfSpeech": "NOUN", "polish": "praca magisterska", "turkish": "yüksek lisans tezi", "english": "master's thesis", "example": "Piszę pracę magisterską o migracji.", "exampleTranslation": "Göç üzerine yüksek lisans tezi yazıyorum.", "gender": "FEMININE", "plural": "prace magisterskie"},
+    {"code": "b2-promotor", "type": "WORD", "partOfSpeech": "NOUN", "polish": "promotor", "turkish": "tez danışmanı", "english": "supervisor", "example": "Promotor poprawił mój pierwszy rozdział.", "exampleTranslation": "Danışmanım ilk bölümümü düzeltti.", "gender": "MASCULINE_PERSONAL", "plural": "promotorzy"},
+    {"code": "b2-bibliografia", "type": "WORD", "partOfSpeech": "NOUN", "polish": "bibliografia", "turkish": "kaynakça", "english": "bibliography", "example": "Bibliografia musi mieć co najmniej trzydzieści pozycji.", "exampleTranslation": "Kaynakçada en az otuz kaynak olmalı.", "gender": "FEMININE", "plural": "bibliografie"},
+    {"code": "b2-przypis", "type": "WORD", "partOfSpeech": "NOUN", "polish": "przypis", "turkish": "dipnot", "english": "footnote", "example": "Źródło podaj w przypisie.", "exampleTranslation": "Kaynağı dipnotta belirt.", "gender": "MASCULINE_INANIMATE", "plural": "przypisy"},
+    {"code": "b2-cytat", "type": "WORD", "partOfSpeech": "NOUN", "polish": "cytat", "turkish": "alıntı", "english": "quotation", "example": "Zacznij esej od cytatu.", "exampleTranslation": "Denemeye bir alıntıyla başla.", "gender": "MASCULINE_INANIMATE", "plural": "cytaty"},
+    {"code": "b2-plagiat", "type": "WORD", "partOfSpeech": "NOUN", "polish": "plagiat", "turkish": "intihal", "english": "plagiarism", "example": "Za plagiat można stracić dyplom.", "exampleTranslation": "İntihal yüzünden diploma kaybedilebilir.", "gender": "MASCULINE_INANIMATE", "plural": "plagiaty"},
+    {"code": "b2-streszczenie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "streszczenie", "turkish": "özet", "english": "summary, abstract", "example": "Do artykułu dołącz streszczenie po angielsku.", "exampleTranslation": "Makaleye İngilizce bir özet ekle.", "gender": "NEUTER", "plural": "streszczenia"},
+    {"code": "b2-recenzent", "type": "WORD", "partOfSpeech": "NOUN", "polish": "recenzent", "turkish": "hakem, eleştirmen", "english": "reviewer", "example": "Recenzent ocenił pracę bardzo wysoko.", "exampleTranslation": "Hakem çalışmayı çok yüksek değerlendirdi.", "gender": "MASCULINE_PERSONAL", "plural": "recenzenci"},
+    {"code": "b2-obrona", "type": "WORD", "partOfSpeech": "NOUN", "polish": "obrona", "turkish": "savunma", "english": "defence", "example": "Obrona pracy odbędzie się w czerwcu.", "exampleTranslation": "Tez savunması haziranda yapılacak.", "gender": "FEMININE", "plural": "obrony"},
+    {"code": "b2-bronic-pracy", "type": "EXPRESSION", "polish": "Bronić pracy", "turkish": "tez savunmak", "english": "to defend a thesis", "example": "W przyszłym tygodniu bronię pracy magisterskiej.", "exampleTranslation": "Gelecek hafta yüksek lisans tezimi savunuyorum."},
+    {"code": "b2-przeglad-literatury", "type": "EXPRESSION", "polish": "Przegląd literatury", "turkish": "literatür taraması", "english": "literature review", "example": "Pierwszy rozdział to przegląd literatury.", "exampleTranslation": "İlk bölüm literatür taraması."},
+    {"code": "b2-na-podstawie-badan", "type": "EXPRESSION", "polish": "Na podstawie badań", "turkish": "araştırmalara dayanarak", "english": "based on research", "example": "Na podstawie badań można stwierdzić, że…", "exampleTranslation": "Araştırmalara dayanarak şu söylenebilir ki…"}
+  ]
+}

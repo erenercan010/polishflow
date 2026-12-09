@@ -1,0 +1,21 @@
+{
+  "code": "b1-27-smartphones",
+  "level": "B1",
+  "sequence": 27,
+  "topic": "TECHNOLOGY",
+  "title": "Akıllı telefonlar ve uygulamalar",
+  "items": [
+    {"code": "b1-smartfon", "type": "WORD", "partOfSpeech": "NOUN", "polish": "smartfon", "turkish": "akıllı telefon", "english": "smartphone", "example": "Kupiłem nowy smartfon na raty.", "exampleTranslation": "Taksitle yeni bir akıllı telefon aldım.", "gender": "MASCULINE_INANIMATE", "plural": "smartfony"},
+    {"code": "b1-powiadomienie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "powiadomienie", "turkish": "bildirim", "english": "notification", "example": "Wyłączyłem powiadomienia na noc.", "exampleTranslation": "Gece için bildirimleri kapattım.", "gender": "NEUTER", "plural": "powiadomienia"},
+    {"code": "b1-wiadomosc-glosowa", "type": "WORD", "partOfSpeech": "NOUN", "polish": "wiadomość głosowa", "turkish": "sesli mesaj", "english": "voice message", "example": "Zostawiłem ci wiadomość głosową.", "exampleTranslation": "Sana sesli mesaj bıraktım.", "gender": "FEMININE", "plural": "wiadomości głosowe"},
+    {"code": "b1-zrzut-ekranu", "type": "WORD", "partOfSpeech": "NOUN", "polish": "zrzut ekranu", "turkish": "ekran görüntüsü", "english": "screenshot", "example": "Zrób zrzut ekranu i mi wyślij.", "exampleTranslation": "Ekran görüntüsü al ve bana gönder.", "gender": "MASCULINE_INANIMATE", "plural": "zrzuty ekranu"},
+    {"code": "b1-profil", "type": "WORD", "partOfSpeech": "NOUN", "polish": "profil", "turkish": "profil", "english": "profile", "example": "Zaktualizuj swój profil w aplikacji.", "exampleTranslation": "Uygulamada profilini güncelle.", "gender": "MASCULINE_INANIMATE", "plural": "profile"},
+    {"code": "b1-przewijac", "type": "WORD", "partOfSpeech": "VERB", "polish": "przewijać", "turkish": "kaydırmak; (video) ileri-geri sarmak", "english": "to scroll; to rewind", "example": "Godzinami przewijam media społecznościowe.", "exampleTranslation": "Saatlerce sosyal medyada kaydırıyorum.", "aspect": "IMPERFECTIVE", "aspectPair": "przewinąć", "conjugation": {"tense": "PRESENT", "ja": "przewijam", "ty": "przewijasz", "onOna": "przewija", "my": "przewijamy", "wy": "przewijacie", "oni": "przewijają", "pastMasculine": "przewijał", "pastFeminine": "przewijała", "imperative": "przewijaj"}},
+    {"code": "b1-wyciszyc", "type": "WORD", "partOfSpeech": "VERB", "polish": "wyciszyć", "turkish": "sessize almak", "english": "to mute", "example": "Wycisz telefon w kinie.", "exampleTranslation": "Sinemada telefonunu sessize al.", "aspect": "PERFECTIVE", "aspectPair": "wyciszać", "conjugation": {"tense": "FUTURE", "ja": "wyciszę", "ty": "wyciszysz", "onOna": "wyciszy", "my": "wyciszymy", "wy": "wyciszycie", "oni": "wyciszą", "pastMasculine": "wyciszył", "pastFeminine": "wyciszyła", "imperative": "wycisz"}},
+    {"code": "b1-prywatnosc", "type": "WORD", "partOfSpeech": "NOUN", "polish": "prywatność", "turkish": "gizlilik", "english": "privacy", "example": "Dbaj o swoją prywatność w internecie.", "exampleTranslation": "İnternette gizliliğine dikkat et.", "gender": "FEMININE"},
+    {"code": "b1-uzalezniony", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "uzależniony", "turkish": "bağımlı", "english": "addicted", "example": "Jestem uzależniony od telefonu.", "exampleTranslation": "Telefona bağımlıyım."},
+    {"code": "b1-wysle-ci-lokalizacje", "type": "EXPRESSION", "polish": "Wyślę ci lokalizację.", "turkish": "Sana konum göndereyim.", "english": "I'll send you my location.", "example": "Nie mogę znaleźć restauracji. – Wyślę ci lokalizację.", "exampleTranslation": "Restoranı bulamıyorum. – Sana konum göndereyim."},
+    {"code": "b1-odezwe-sie-pozniej", "type": "EXPRESSION", "polish": "Odezwę się później.", "turkish": "Sonra yazarım / ararım.", "english": "I'll get back to you later.", "example": "Teraz jestem zajęta, odezwę się później.", "exampleTranslation": "Şu an meşgulüm, sonra yazarım."},
+    {"code": "b1-masz-ladowarke-do-iphone-a", "type": "EXPRESSION", "polish": "Masz ładowarkę do iPhone'a?", "turkish": "iPhone şarj aletin var mı?", "english": "Have you got an iPhone charger?", "example": "Masz może ładowarkę do iPhone'a? Bateria mi siada.", "exampleTranslation": "iPhone şarj aletin var mı acaba? Şarjım bitiyor."}
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "code": "b2-18-education-policy",
+  "level": "B2",
+  "sequence": 18,
+  "topic": "EDUCATION",
+  "title": "Eğitim politikası",
+  "items": [
+    {"code": "b2-reforma", "type": "WORD", "partOfSpeech": "NOUN", "polish": "reforma", "turkish": "reform", "english": "reform", "example": "Reforma edukacji wywołała protesty nauczycieli.", "exampleTranslation": "Eğitim reformu öğretmenlerin protestolarına yol açtı.", "gender": "FEMININE", "plural": "reformy"},
+    {"code": "b2-program-nauczania", "type": "WORD", "partOfSpeech": "NOUN", "polish": "program nauczania", "turkish": "müfredat", "english": "curriculum", "example": "Program nauczania jest przeładowany.", "exampleTranslation": "Müfredat aşırı yüklü.", "gender": "MASCULINE_INANIMATE", "plural": "programy nauczania"},
+    {"code": "b2-nierownosc", "type": "WORD", "partOfSpeech": "NOUN", "polish": "nierówność", "turkish": "eşitsizlik", "english": "inequality", "example": "Nierówności edukacyjne rosną.", "exampleTranslation": "Eğitimdeki eşitsizlikler artıyor.", "gender": "FEMININE", "plural": "nierówności"},
+    {"code": "b2-ksztalcenie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "kształcenie", "turkish": "eğitim, öğrenim", "english": "education, training", "example": "Kształcenie zawodowe jest niedoceniane.", "exampleTranslation": "Mesleki eğitim yeterince değer görmüyor.", "gender": "NEUTER"},
+    {"code": "b2-szkolnictwo-wyzsze", "type": "WORD", "partOfSpeech": "NOUN", "polish": "szkolnictwo wyższe", "turkish": "yükseköğretim", "english": "higher education", "example": "Szkolnictwo wyższe w Polsce jest bezpłatne.", "exampleTranslation": "Polonya'da yükseköğretim ücretsizdir.", "gender": "NEUTER"},
+    {"code": "b2-korepetycje", "type": "WORD", "partOfSpeech": "NOUN", "polish": "korepetycje", "turkish": "özel ders", "english": "private tutoring", "example": "Syn chodzi na korepetycje z matematyki.", "exampleTranslation": "Oğlum matematik özel dersine gidiyor.", "gender": "PLURAL_ONLY"},
+    {"code": "b2-dyscyplina", "type": "WORD", "partOfSpeech": "NOUN", "polish": "dyscyplina", "turkish": "disiplin; dal", "english": "discipline; field", "example": "W szkole brakuje dyscypliny.", "exampleTranslation": "Okulda disiplin eksik.", "gender": "FEMININE", "plural": "dyscypliny"},
+    {"code": "b2-uczelnia", "type": "WORD", "partOfSpeech": "NOUN", "polish": "uczelnia", "turkish": "yükseköğretim kurumu, üniversite", "english": "university, college", "example": "Wybrałem uczelnię techniczną.", "exampleTranslation": "Teknik bir üniversite seçtim.", "gender": "FEMININE", "plural": "uczelnie"},
+    {"code": "b2-obowiazkowy", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "obowiązkowy", "turkish": "zorunlu", "english": "compulsory", "example": "Nauka jest obowiązkowa do osiemnastego roku życia.", "exampleTranslation": "Eğitim on sekiz yaşına kadar zorunludur."},
+    {"code": "b2-ksztalcenie-ustawiczne", "type": "EXPRESSION", "polish": "Kształcenie ustawiczne", "turkish": "yaşam boyu öğrenme", "english": "lifelong learning", "example": "Kształcenie ustawiczne to dziś konieczność.", "exampleTranslation": "Yaşam boyu öğrenme bugün bir zorunluluktur."},
+    {"code": "b2-wyrownywac-szanse", "type": "EXPRESSION", "polish": "Wyrównywać szanse", "turkish": "fırsat eşitliği sağlamak", "english": "to level the playing field", "example": "Stypendia pomagają wyrównywać szanse.", "exampleTranslation": "Burslar fırsat eşitliği sağlamaya yardımcı olur."},
+    {"code": "b2-uczyc-sie-pod-klucz", "type": "EXPRESSION", "polish": "Uczyć się pod klucz", "turkish": "sınava yönelik ezber çalışmak", "english": "to teach to the test", "example": "Uczniowie uczą się pod klucz, a nie myślą.", "exampleTranslation": "Öğrenciler düşünmek yerine sınava yönelik ezber yapıyor."}
+  ]
+}

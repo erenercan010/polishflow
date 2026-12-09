@@ -1,0 +1,21 @@
+{
+  "code": "b2-71-e-mobility",
+  "level": "B2",
+  "sequence": 71,
+  "topic": "TECHNOLOGY",
+  "title": "Elektrikli ulaşım",
+  "items": [
+    {"code": "b2-samochod-elektryczny", "type": "WORD", "partOfSpeech": "NOUN", "polish": "samochód elektryczny", "turkish": "elektrikli araba", "english": "electric car", "example": "Kupiliśmy samochód elektryczny.", "exampleTranslation": "Elektrikli araba aldık.", "gender": "MASCULINE_INANIMATE", "plural": "samochody elektryczne"},
+    {"code": "b2-stacja-ladowania", "type": "WORD", "partOfSpeech": "NOUN", "polish": "stacja ładowania", "turkish": "şarj istasyonu", "english": "charging station", "example": "Na parkingu są dwie stacje ładowania.", "exampleTranslation": "Otoparkta iki şarj istasyonu var.", "gender": "FEMININE", "plural": "stacje ładowania"},
+    {"code": "b2-hybryda", "type": "WORD", "partOfSpeech": "NOUN", "polish": "hybryda", "turkish": "hibrit (araç)", "english": "hybrid", "example": "Hybryda pali mniej w mieście.", "exampleTranslation": "Hibrit araç şehirde daha az yakıyor.", "gender": "FEMININE", "plural": "hybrydy"},
+    {"code": "b2-zasieg", "type": "WORD", "partOfSpeech": "NOUN", "polish": "zasięg", "turkish": "menzil; kapsama alanı", "english": "range; coverage", "example": "Zasięg tego auta to czterysta kilometrów.", "exampleTranslation": "Bu arabanın menzili dört yüz kilometre.", "gender": "MASCULINE_INANIMATE", "plural": "zasięgi"},
+    {"code": "b2-autonomiczny", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "autonomiczny", "turkish": "otonom, sürücüsüz", "english": "autonomous", "example": "Testują autonomiczne autobusy.", "exampleTranslation": "Sürücüsüz otobüsleri test ediyorlar."},
+    {"code": "b2-car-sharing", "type": "WORD", "partOfSpeech": "NOUN", "polish": "car sharing", "turkish": "araç paylaşımı", "english": "car sharing", "example": "W mieście korzystam z car sharingu.", "exampleTranslation": "Şehirde araç paylaşımını kullanıyorum.", "gender": "MASCULINE_INANIMATE"},
+    {"code": "b2-hulajnoga-elektryczna", "type": "WORD", "partOfSpeech": "NOUN", "polish": "hulajnoga elektryczna", "turkish": "elektrikli scooter", "english": "e-scooter", "example": "Hulajnogi elektryczne stoją na każdym rogu.", "exampleTranslation": "Elektrikli scooterlar her köşede duruyor.", "gender": "FEMININE", "plural": "hulajnogi elektryczne"},
+    {"code": "b2-strefa-czystego-transportu", "type": "WORD", "partOfSpeech": "NOUN", "polish": "strefa czystego transportu", "turkish": "düşük emisyon bölgesi", "english": "clean transport zone", "example": "W centrum wprowadzono strefę czystego transportu.", "exampleTranslation": "Merkezde düşük emisyon bölgesi uygulamaya kondu.", "gender": "FEMININE", "plural": "strefy czystego transportu"},
+    {"code": "b2-silnik-spalinowy", "type": "WORD", "partOfSpeech": "NOUN", "polish": "silnik spalinowy", "turkish": "içten yanmalı motor", "english": "combustion engine", "example": "Unia zakaże sprzedaży aut z silnikiem spalinowym.", "exampleTranslation": "AB içten yanmalı motorlu araç satışını yasaklayacak.", "gender": "MASCULINE_INANIMATE", "plural": "silniki spalinowe"},
+    {"code": "b2-lek-przed-brakiem-zasiegu", "type": "EXPRESSION", "polish": "Lęk przed brakiem zasięgu", "turkish": "menzil kaygısı", "english": "range anxiety", "example": "Lęk przed brakiem zasięgu zniechęca kierowców.", "exampleTranslation": "Menzil kaygısı sürücülerin hevesini kırıyor."},
+    {"code": "b2-ladowac-auto-w-nocy", "type": "EXPRESSION", "polish": "Ładować auto w nocy", "turkish": "arabayı gece şarj etmek", "english": "to charge the car overnight", "example": "Najtaniej jest ładować auto w nocy.", "exampleTranslation": "Arabayı gece şarj etmek en ucuzu."},
+    {"code": "b2-mobilnosc-miejska", "type": "EXPRESSION", "polish": "Mobilność miejska", "turkish": "kentsel hareketlilik", "english": "urban mobility", "example": "Mobilność miejska szybko się zmienia.", "exampleTranslation": "Kentsel hareketlilik hızla değişiyor."}
+  ]
+}

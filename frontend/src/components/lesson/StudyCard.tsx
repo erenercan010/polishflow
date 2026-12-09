@@ -1,6 +1,7 @@
 import { AiExplanationPanel } from '../ai/AiExplanationPanel'
 import { tr } from '../../i18n/tr'
 import type { CatalogItem } from '../../types/catalog'
+import { GrammarInfo } from '../GrammarInfo'
 import { SpeakButton } from '../SpeakButton'
 
 /** One word or expression shown large, the way it is studied during a lesson. */
@@ -25,6 +26,7 @@ export function StudyCard({ item }: { item: CatalogItem }) {
 
       <p className="mt-4 text-xl text-slate-800">{item.turkishTranslation}</p>
       {item.englishTranslation && <p className="text-slate-400">{item.englishTranslation}</p>}
+      <GrammarInfo item={item} className="mt-2" />
 
       {item.exampleSentence && (
         <div className="mt-6 rounded-2xl bg-slate-50 p-4">

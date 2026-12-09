@@ -1,0 +1,139 @@
+L 34 | WORK | Toplantı yönetimi | meetings
+W NOUN | porządek obrad | gündem | agenda | Pierwszy punkt porządku obrad to budżet. | Gündemin ilk maddesi bütçe. | mi:porządki obrad
+W NOUN | protokół | tutanak; protokol | minutes; protocol | Kto dziś pisze protokół? | Bugün tutanağı kim yazıyor? | mi:protokoły
+W NOUN | głosowanie | oylama | vote | Wynik głosowania był jednogłośny. | Oylama sonucu oybirliğiyle çıktı. | n:głosowania
+W NOUN | burza mózgów | beyin fırtınası | brainstorming | Zróbmy burzę mózgów na temat kampanii. | Kampanya hakkında beyin fırtınası yapalım. | f:burze mózgów
+W NOUN | podsumowanie | özet, değerlendirme | summary | Na koniec krótkie podsumowanie. | Son olarak kısa bir özet. | n:podsumowania
+W NOUN | ustalenia | kararlar, varılan sonuçlar | findings, arrangements | Prześlę wszystkim ustalenia ze spotkania. | Toplantıda alınan kararları herkese göndereceğim. | pt:
+W NOUN | moderator | moderatör | moderator | Moderator udzielił głosu kolejnej osobie. | Moderatör sözü bir sonraki kişiye verdi. | mp:moderatorzy
+W NOUN | punkt | madde; nokta; puan | item; point | Przejdźmy do następnego punktu. | Bir sonraki maddeye geçelim. | mi:punkty
+W VERB | przedyskutować | enine boyuna konuşmak | to discuss | Musimy to jeszcze przedyskutować z zespołem. | Bunu ekiple bir daha konuşmamız gerekiyor. | pf:dyskutować:przedyskutuję,przedyskutujesz,przedyskutuje,przedyskutujemy,przedyskutujecie,przedyskutują:przedyskutował,przedyskutowała:przedyskutuj
+E | Oddaję głos… | Sözü …'e veriyorum. | I'll hand over to… | Dziękuję, a teraz oddaję głos Annie. | Teşekkürler, şimdi sözü Anna'ya veriyorum.
+E | Wracając do tematu | konuya dönecek olursak | coming back to the topic | Wracając do tematu: kiedy zaczynamy? | Konuya dönecek olursak: ne zaman başlıyoruz?
+E | Czy są jakieś pytania? | Sorusu olan var mı? | Are there any questions? | To wszystko z mojej strony. Czy są jakieś pytania? | Benden bu kadar. Sorusu olan var mı?
+
+L 35 | MEDIA_SOCIETY | Nüfus ve demografi | demography
+W NOUN | demografia | demografi | demography | Demografia to wyzwanie dla systemu emerytalnego. | Demografi emeklilik sistemi için bir zorluktur. | f:
+W NOUN | dzietność | doğurganlık | fertility rate | Dzietność w Polsce jest bardzo niska. | Polonya'da doğurganlık çok düşük. | f:
+W NOUN | przyrost naturalny | doğal nüfus artışı | natural increase | Przyrost naturalny jest ujemny. | Doğal nüfus artışı negatif. | mi:
+W NOUN | ludność | nüfus, halk | population | Ludność miasta maleje. | Şehrin nüfusu azalıyor. | f:
+W NOUN | spis powszechny | nüfus sayımı | census | Spis powszechny odbywa się co dziesięć lat. | Nüfus sayımı on yılda bir yapılır. | mi:spisy powszechne
+W NOUN | średnia długość życia | ortalama yaşam süresi | life expectancy | Średnia długość życia ciągle rośnie. | Ortalama yaşam süresi sürekli artıyor. | f:
+W NOUN | gęstość zaludnienia | nüfus yoğunluğu | population density | Gęstość zaludnienia jest największa w miastach. | Nüfus yoğunluğu en çok şehirlerde. | f:
+W NOUN | senior | yaşlı, kıdemli | senior citizen | Miasto organizuje zajęcia dla seniorów. | Şehir yaşlılar için etkinlikler düzenliyor. | mp:seniorzy
+W VERB | wyludniać się | nüfusu azalmak, boşalmak | to become depopulated | Małe miasteczka się wyludniają. | Küçük kasabaların nüfusu azalıyor. | ipf:wyludnić się:wyludniam się,wyludniasz się,wyludnia się,wyludniamy się,wyludniacie się,wyludniają się:wyludniał się,wyludniała się:wyludniaj się
+E | Starzenie się społeczeństwa | toplumun yaşlanması | population ageing | Starzenie się społeczeństwa to problem całej Europy. | Toplumun yaşlanması bütün Avrupa'nın sorunu.
+E | Wyż demograficzny | nüfus patlaması | baby boom | Urodziłem się w czasie wyżu demograficznego. | Nüfus patlaması döneminde doğdum.
+E | Według danych GUS | TÜİK'in (GUS) verilerine göre | according to Statistics Poland | Według danych GUS w Polsce mieszka 37 milionów osób. | GUS verilerine göre Polonya'da 37 milyon kişi yaşıyor. | GUS, Polonya'nın resmî istatistik kurumudur.
+
+L 36 | EMOTIONS | Stres ve dayanıklılık | resilience
+W NOUN | odporność psychiczna | psikolojik dayanıklılık | resilience | Sport buduje odporność psychiczną. | Spor psikolojik dayanıklılık kazandırır. | f:
+W ADJECTIVE | przytłoczony | bunalmış | overwhelmed | Czuję się przytłoczony obowiązkami. | Sorumluluklardan bunalmış hissediyorum. | -
+W NOUN | frustracja | hayal kırıklığı, öfke, engellenmişlik | frustration | Rosnąca frustracja prowadzi do konfliktów. | Artan öfke çatışmalara yol açıyor. | f:frustracje
+W NOUN | napięcie | gerginlik; voltaj | tension; voltage | W domu czuć napięcie. | Evde gerginlik hissediliyor. | n:napięcia
+W VERB | przezwyciężyć | üstesinden gelmek | to overcome | Przezwyciężyła lęk przed wystąpieniami publicznymi. | Topluluk önünde konuşma korkusunun üstesinden geldi. | pf:przezwyciężać:przezwyciężę,przezwyciężysz,przezwycięży,przezwyciężymy,przezwyciężycie,przezwyciężą:przezwyciężył,przezwyciężyła:przezwycięż
+W NOUN | regeneracja | yenilenme, toparlanma | recovery, regeneration | Organizm potrzebuje czasu na regenerację. | Vücudun toparlanmak için zamana ihtiyacı var. | f:
+W NOUN | uważność | farkındalık, bilinçli farkındalık | mindfulness | Ćwiczenia uważności pomagają się wyciszyć. | Farkındalık egzersizleri sakinleşmeye yardımcı olur. | f:
+W NOUN | przeciążenie | aşırı yük | overload | Przeciążenie pracą prowadzi do chorób. | Aşırı iş yükü hastalıklara yol açar. | n:przeciążenia
+W ADJECTIVE | wyczerpany | tükenmiş, bitkin | exhausted | Po tym projekcie jestem kompletnie wyczerpany. | Bu projeden sonra tamamen tükendim. | -
+E | Złapać oddech | soluklanmak | to catch one's breath | Muszę wyjechać na weekend i złapać oddech. | Hafta sonu bir yere gidip soluklanmam lazım.
+E | Stanąć na nogi | ayağa kalkmak, toparlanmak | to get back on one's feet | Po rozwodzie długo stawała na nogi. | Boşandıktan sonra uzun süre toparlanmaya çalıştı.
+E | Co nas nie zabije, to nas wzmocni. | Bizi öldürmeyen şey güçlendirir. | What doesn't kill us makes us stronger. | Głowa do góry, co nas nie zabije, to nas wzmocni. | Başını kaldır, bizi öldürmeyen şey güçlendirir.
+
+L 37 | EDUCATION | Akademik dünya | academia
+W NOUN | rektor | rektör | rector, vice-chancellor | Rektor otworzył nowy rok akademicki. | Rektör yeni akademik yılı açtı. | mp:rektorzy
+W NOUN | dziekan | dekan | dean | Muszę złożyć podanie do dziekana. | Dekana dilekçe vermem lazım. | mp:dziekani
+W NOUN | doktorat | doktora | doctorate | Robi doktorat z socjologii. | Sosyoloji doktorası yapıyor. | mi:doktoraty
+W NOUN | grant | araştırma hibesi | research grant | Nasz zespół dostał grant na badania. | Ekibimiz araştırma için hibe aldı. | mi:granty
+W NOUN | publikacja | yayın | publication | Ma na koncie trzydzieści publikacji naukowych. | Otuz bilimsel yayını var. | f:publikacje
+W NOUN | konferencja | konferans | conference | Wygłosiłem referat na konferencji w Pradze. | Prag'daki konferansta bildiri sundum. | f:konferencje
+W NOUN | sesja egzaminacyjna | sınav dönemi | exam session | W styczniu zaczyna się sesja egzaminacyjna. | Ocakta sınav dönemi başlıyor. | f:sesje egzaminacyjne
+W NOUN | referat | bildiri; (resmî) birim | paper, talk; section | Referat trwał dwadzieścia minut. | Bildiri yirmi dakika sürdü. | mi:referaty
+W NOUN | pracownik naukowy | akademisyen | academic, researcher | Jest pracownikiem naukowym na uniwersytecie. | Üniversitede akademisyen. | mp:pracownicy naukowi
+E | Rok akademicki | akademik yıl | academic year | Rok akademicki w Polsce zaczyna się w październiku. | Polonya'da akademik yıl ekimde başlar.
+E | Zdać sesję | sınav dönemini geçmek | to pass all one's exams | Udało mi się zdać sesję w pierwszym terminie. | Sınav dönemini ilk denemede geçmeyi başardım.
+E | Mieć warunek | dersi şartlı geçmek, alttan almak | to repeat a module | Mam warunek z ekonomii. | Ekonomiyi alttan alıyorum.
+
+L 38 | TRANSPORT | Ulaşım altyapısı | transport-infrastructure
+W NOUN | przewoźnik | taşıyıcı firma | carrier, operator | Przewoźnik odwołał wszystkie loty. | Taşıyıcı firma bütün uçuşları iptal etti. | mp:przewoźnicy
+W NOUN | obwodnica | çevre yolu | ring road, bypass | Obwodnica odciążyła centrum miasta. | Çevre yolu şehir merkezini rahatlattı. | f:obwodnice
+W NOUN | droga ekspresowa | ekspres yol | expressway | Droga ekspresowa skróciła podróż o godzinę. | Ekspres yol yolculuğu bir saat kısalttı. | f:drogi ekspresowe
+W NOUN | kolej dużych prędkości | hızlı tren hattı | high-speed rail | Polska planuje budowę kolei dużych prędkości. | Polonya hızlı tren hattı yapmayı planlıyor. | f:koleje dużych prędkości
+W NOUN | punktualność | dakiklik | punctuality | Punktualność pociągów się poprawiła. | Trenlerin dakikliği arttı. | f:
+W ADJECTIVE | bezpośredni | doğrudan, aktarmasız | direct | Czy jest bezpośrednie połączenie do Gdańska? | Gdańsk'a aktarmasız bağlantı var mı? | -
+W NOUN | przepustowość | kapasite (yol, hat) | capacity, throughput | Przepustowość tej drogi jest za mała. | Bu yolun kapasitesi çok düşük. | f:
+W NOUN | węzeł komunikacyjny | ulaşım düğüm noktası | transport hub | Warszawa to największy węzeł komunikacyjny w kraju. | Varşova ülkenin en büyük ulaşım merkezidir. | mi:węzły komunikacyjne
+W NOUN | wykluczenie komunikacyjne | ulaşımdan yoksunluk | transport exclusion | Wiele wsi cierpi na wykluczenie komunikacyjne. | Birçok köy ulaşım imkânından yoksun. | n:
+E | Utrudnienia w ruchu | trafikte aksamalar | traffic disruption | Z powodu remontu mogą wystąpić utrudnienia w ruchu. | Yol çalışması nedeniyle trafikte aksamalar olabilir.
+E | W godzinach szczytu i poza nimi | yoğun saatlerde ve dışında | at peak and off-peak times | Tramwaje kursują częściej w godzinach szczytu niż poza nimi. | Tramvaylar yoğun saatlerde, yoğun olmayan saatlere göre daha sık çalışır.
+E | Przesiąść się z samochodu na rower | arabayı bırakıp bisiklete geçmek | to switch from car to bike | Coraz więcej ludzi przesiada się z samochodu na rower. | Giderek daha fazla insan arabayı bırakıp bisiklete geçiyor.
+
+L 39 | OFFICIAL_MATTERS | Vergiler | taxes
+W NOUN | zeznanie podatkowe | vergi beyannamesi | tax return | Zeznanie podatkowe trzeba złożyć do końca kwietnia. | Vergi beyannamesi nisan sonuna kadar verilmeli. | n:zeznania podatkowe
+W NOUN | ulga podatkowa | vergi indirimi | tax relief | Rodzice mają ulgę podatkową na dzieci. | Ebeveynlerin çocuklar için vergi indirimi var. | f:ulgi podatkowe
+W NOUN | odliczenie | (vergiden) düşme | deduction | Darowizny podlegają odliczeniu. | Bağışlar vergiden düşülebilir. | n:odliczenia
+W NOUN | rozliczenie | hesaplaşma; vergi beyanı | settlement; tax filing | Rozliczenie z mężem jest korzystniejsze. | Eşimle ortak vergi beyanı daha avantajlı. | n:rozliczenia
+W NOUN | faktura | fatura | invoice | Proszę wystawić fakturę na firmę. | Lütfen faturayı şirket adına kesin. | f:faktury
+W NOUN | podatnik | vergi mükellefi | taxpayer | Każdy podatnik ma swój numer. | Her vergi mükellefinin kendi numarası vardır. | mp:podatnicy
+W NOUN | zwrot podatku | vergi iadesi | tax refund | Czekam na zwrot podatku. | Vergi iademi bekliyorum. | mi:zwroty podatku
+W NOUN | VAT | KDV | VAT | Cena zawiera dwadzieścia trzy procent VAT-u. | Fiyata yüzde yirmi üç KDV dahil. | mi:
+W VERB | rozliczyć się | hesaplaşmak; vergi beyan etmek | to settle up; to file taxes | Rozliczyłem się z urzędem skarbowym przez internet. | Vergi beyanımı internetten yaptım. | pf:rozliczać się:rozliczę się,rozliczysz się,rozliczy się,rozliczymy się,rozliczycie się,rozliczą się:rozliczył się,rozliczyła się:rozlicz się
+E | Brutto i netto | brüt ve net | gross and net | Ile to jest netto, a ile brutto? | Bu net ne kadar, brüt ne kadar?
+E | Działać w szarej strefie | kayıt dışı çalışmak | to operate in the grey economy | Niektóre firmy działają w szarej strefie. | Bazı şirketler kayıt dışı çalışıyor.
+E | Odliczyć od podatku | vergiden düşmek | to deduct from tax | Koszty dojazdu można odliczyć od podatku. | Ulaşım masrafları vergiden düşülebilir.
+
+L 40 | HEALTH | Beslenme bilimi | nutrition-science
+W NOUN | metabolizm | metabolizma | metabolism | Z wiekiem metabolizm zwalnia. | Yaş ilerledikçe metabolizma yavaşlar. | mi:
+W NOUN | błonnik | lif (besin) | fibre | Warzywa są bogate w błonnik. | Sebzeler lif açısından zengindir. | mi:
+W NOUN | cholesterol | kolesterol | cholesterol | Mam za wysoki cholesterol. | Kolesterolüm çok yüksek. | mi:
+W NOUN | suplement | takviye | supplement | Nie wszystkie suplementy są potrzebne. | Bütün takviyeler gerekli değildir. | mi:suplementy
+W NOUN | niedobór | eksiklik | deficiency | Badanie wykazało niedobór żelaza. | Tahlil demir eksikliği gösterdi. | mi:niedobory
+W NOUN | odporność | bağışıklık; dayanıklılık | immunity; resistance | Zimą trzeba dbać o odporność. | Kışın bağışıklığa dikkat etmek gerekir. | f:
+W NOUN | nawodnienie | sıvı alımı, hidrasyon | hydration | Odpowiednie nawodnienie jest kluczowe w upały. | Sıcaklarda yeterli sıvı alımı çok önemlidir. | n:
+W NOUN | glukoza | glikoz | glucose | Lekarz zbadał mi poziom glukozy. | Doktor glikoz seviyemi ölçtü. | f:
+W ADJECTIVE | pożywny | besleyici | nutritious | Owsianka to pożywne śniadanie. | Yulaf lapası besleyici bir kahvaltıdır. | -
+E | Zdrowe nawyki żywieniowe | sağlıklı beslenme alışkanlıkları | healthy eating habits | Zdrowe nawyki żywieniowe kształtują się w dzieciństwie. | Sağlıklı beslenme alışkanlıkları çocuklukta oluşur.
+E | Podjadać między posiłkami | öğün aralarında atıştırmak | to snack between meals | Staram się nie podjadać między posiłkami. | Öğün aralarında atıştırmamaya çalışıyorum.
+E | Efekt jo-jo | yoyo etkisi | yo-yo effect | Po drastycznej diecie pojawił się efekt jo-jo. | Sert bir diyetten sonra yoyo etkisi ortaya çıktı.
+
+L 41 | FAMILY | Ebeveynlik ve aile | parenthood
+W NOUN | rodzicielstwo | ebeveynlik | parenthood | Rodzicielstwo to wielka odpowiedzialność. | Ebeveynlik büyük bir sorumluluk. | n:
+W NOUN | macierzyństwo | annelik | motherhood | Macierzyństwo zmieniło jej priorytety. | Annelik onun önceliklerini değiştirdi. | n:
+W NOUN | ojcostwo | babalık | fatherhood | Ojcostwo daje mu wiele radości. | Babalık ona çok mutluluk veriyor. | n:
+W NOUN | adopcja | evlat edinme | adoption | Para zdecydowała się na adopcję. | Çift evlat edinmeye karar verdi. | f:adopcje
+W NOUN | rodzina zastępcza | koruyucu aile | foster family | Dziecko trafiło do rodziny zastępczej. | Çocuk koruyucu aileye verildi. | f:rodziny zastępcze
+W NOUN | samodzielność | bağımsızlık, kendi başına yapabilme | independence, self-reliance | Uczymy dzieci samodzielności. | Çocuklara kendi işlerini yapmayı öğretiyoruz. | f:
+W NOUN | opieka nad seniorami | yaşlı bakımı | elderly care | Opieka nad seniorami spada często na córki. | Yaşlı bakımı genellikle kızların omzuna düşüyor. | f:
+W NOUN | konflikt pokoleń | kuşak çatışması | generation gap | Konflikt pokoleń widać w każdej rodzinie. | Kuşak çatışması her ailede görülür. | mi:konflikty pokoleń
+W ADJECTIVE | nadopiekuńczy | aşırı korumacı | overprotective | Moja mama jest nadopiekuńcza. | Annem aşırı korumacı. | -
+E | Wylatywać z gniazda | yuvadan uçmak | to leave the nest | Dzieci powoli wylatują z gniazda. | Çocuklar yavaş yavaş yuvadan uçuyor.
+E | Jaki ojciec, taki syn. | Armut dibine düşer. | Like father, like son. | Obaj uwielbiają piłkę. Jaki ojciec, taki syn! | İkisi de futbola bayılıyor. Armut dibine düşer!
+E | Pokolenie Z | Z kuşağı | Generation Z | Pokolenie Z nie wyobraża sobie życia bez internetu. | Z kuşağı internetsiz bir hayat düşünemiyor.
+
+L 42 | EVERYDAY_CONVERSATION | Mizah ve deyimler | humour-and-idioms
+W NOUN | ironia | ironi | irony | Nie wyczuł ironii w moim głosie. | Sesimdeki ironiyi sezmedi. | f:
+W NOUN | sarkazm | iğneleme, alay | sarcasm | Jego sarkazm bywa męczący. | Onun alaycılığı bazen yorucu oluyor. | mi:
+W NOUN | dowcip | fıkra; espri | joke | Opowiedz jakiś dowcip! | Bir fıkra anlat! | mi:dowcipy
+W NOUN | anegdota | anekdot | anecdote | Profesor zawsze zaczyna od anegdoty. | Profesör her zaman bir anekdotla başlar. | f:anegdoty
+W NOUN | puenta | fıkranın can alıcı noktası | punchline | Nie zrozumiałem puenty. | Fıkranın esprisini anlamadım. | f:puenty
+W ADJECTIVE | dowcipny | esprili | witty | To bardzo dowcipny człowiek. | Çok esprili bir insan. | -
+W ADJECTIVE | ironiczny | ironik | ironic | Powiedział to ironicznym tonem. | Bunu ironik bir tonla söyledi. | -
+E | Mieć muchy w nosie | keyifsiz, huysuz olmak | to be in a huff | Szef ma dziś muchy w nosie, nie pytaj go o urlop. | Patron bugün huysuz, ona izni sorma.
+E | Jak słoń w składzie porcelany | züccaciye dükkânındaki fil gibi | like a bull in a china shop | Wszedł do kuchni jak słoń w składzie porcelany. | Mutfağa züccaciye dükkânındaki fil gibi girdi.
+E | Robić z igły widły | pireyi deve yapmak | to make a mountain out of a molehill | Nie rób z igły wideł, to drobiazg. | Pireyi deve yapma, önemsiz bir şey.
+E | Wiedzieć, co w trawie piszczy | olup biteni bilmek | to know what's going on | Sąsiadka zawsze wie, co w trawie piszczy. | Komşu her zaman olup biteni bilir.
+E | Nie mój cyrk, nie moje małpy. | Benim sorunum değil. | Not my circus, not my monkeys. | Kłócą się? Nie mój cyrk, nie moje małpy. | Kavga mı ediyorlar? Benim sorunum değil.
+
+L 43 | TECHNOLOGY | Uzay ve evren | space
+W NOUN | kosmos | uzay | space, cosmos | Marzę o locie w kosmos. | Uzaya uçmanın hayalini kuruyorum. | mi:
+W NOUN | wszechświat | evren | universe | Wszechświat ciągle się rozszerza. | Evren sürekli genişliyor. | mi:
+W NOUN | planeta | gezegen | planet | Mars to czwarta planeta od Słońca. | Mars, Güneş'e uzaklık bakımından dördüncü gezegendir. | f:planety
+W NOUN | satelita | uydu | satellite | Satelita przesyła zdjęcia Ziemi. | Uydu Dünya'nın fotoğraflarını gönderiyor. | mi:satelity | "-a" ile bittiği hâlde eril bir isimdir.
+W NOUN | astronauta | astronot | astronaut | Polski astronauta poleciał na stację kosmiczną. | Polonyalı astronot uzay istasyonuna gitti. | mp:astronauci
+W NOUN | orbita | yörünge | orbit | Stacja krąży po orbicie wokół Ziemi. | İstasyon Dünya'nın etrafında yörüngede dönüyor. | f:orbity
+W NOUN | teleskop | teleskop | telescope | Przez teleskop widać pierścienie Saturna. | Teleskopla Satürn'ün halkaları görülüyor. | mi:teleskopy
+W NOUN | galaktyka | galaksi | galaxy | Nasza galaktyka to Droga Mleczna. | Bizim galaksimiz Samanyolu'dur. | f:galaktyki
+W NOUN | gwiazda | yıldız; ünlü | star; celebrity | W nocy na wsi widać tysiące gwiazd. | Gece köyde binlerce yıldız görünür. | f:gwiazdy
+E | Rakieta wystartowała. | Roket fırlatıldı. | The rocket has launched. | Po odliczaniu rakieta wystartowała. | Geri sayımın ardından roket fırlatıldı.
+E | Życie na innych planetach | başka gezegenlerde yaşam | life on other planets | Czy wierzysz w życie na innych planetach? | Başka gezegenlerde yaşam olduğuna inanıyor musun?
+E | Bujać w obłokach | hayal dünyasında yaşamak | to have one's head in the clouds | Przestań bujać w obłokach i weź się do pracy. | Hayal dünyasında yaşamayı bırak ve işe koyul.

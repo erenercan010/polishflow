@@ -1,0 +1,21 @@
+{
+  "code": "b2-91-diversity",
+  "level": "B2",
+  "sequence": 91,
+  "topic": "SOCIAL_LIFE",
+  "title": "Eşitlik ve çeşitlilik",
+  "items": [
+    {"code": "b2-roznorodnosc", "type": "WORD", "partOfSpeech": "NOUN", "polish": "różnorodność", "turkish": "çeşitlilik", "english": "diversity", "example": "Firma promuje różnorodność w zespołach.", "exampleTranslation": "Şirket ekiplerde çeşitliliği teşvik ediyor.", "gender": "FEMININE"},
+    {"code": "b2-rownouprawnienie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "równouprawnienie", "turkish": "eşit haklar", "english": "equal rights", "example": "Kobiety walczyły o równouprawnienie.", "exampleTranslation": "Kadınlar eşit haklar için mücadele etti.", "gender": "NEUTER"},
+    {"code": "b2-stereotyp", "type": "WORD", "partOfSpeech": "NOUN", "polish": "stereotyp", "turkish": "kalıp yargı, stereotip", "english": "stereotype", "example": "To krzywdzący stereotyp.", "exampleTranslation": "Bu incitici bir kalıp yargı.", "gender": "MASCULINE_INANIMATE", "plural": "stereotypy"},
+    {"code": "b2-uprzedzenie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "uprzedzenie", "turkish": "ön yargı", "english": "prejudice", "example": "Musimy walczyć z uprzedzeniami.", "exampleTranslation": "Ön yargılarla mücadele etmeliyiz.", "gender": "NEUTER", "plural": "uprzedzenia"},
+    {"code": "b2-mniejszosc", "type": "WORD", "partOfSpeech": "NOUN", "polish": "mniejszość", "turkish": "azınlık", "english": "minority", "example": "Mniejszości narodowe mają swoje szkoły.", "exampleTranslation": "Ulusal azınlıkların kendi okulları var.", "gender": "FEMININE", "plural": "mniejszości"},
+    {"code": "b2-tolerancja", "type": "WORD", "partOfSpeech": "NOUN", "polish": "tolerancja", "turkish": "hoşgörü", "english": "tolerance", "example": "Uczymy dzieci tolerancji.", "exampleTranslation": "Çocuklara hoşgörüyü öğretiyoruz.", "gender": "FEMININE"},
+    {"code": "b2-wlaczenie-spoleczne", "type": "WORD", "partOfSpeech": "NOUN", "polish": "włączenie społeczne", "turkish": "sosyal içerme", "english": "social inclusion", "example": "Projekt wspiera włączenie społeczne osób z niepełnosprawnościami.", "exampleTranslation": "Proje engellilerin sosyal içermesini destekliyor.", "gender": "NEUTER"},
+    {"code": "b2-parytet", "type": "WORD", "partOfSpeech": "NOUN", "polish": "parytet", "turkish": "kota (eşit temsil)", "english": "quota, parity", "example": "Na listach wyborczych obowiązuje parytet płci.", "exampleTranslation": "Seçim listelerinde cinsiyet kotası uygulanıyor.", "gender": "MASCULINE_INANIMATE", "plural": "parytety"},
+    {"code": "b2-luka-placowa", "type": "WORD", "partOfSpeech": "NOUN", "polish": "luka płacowa", "turkish": "ücret uçurumu", "english": "pay gap", "example": "Luka płacowa między kobietami a mężczyznami wciąż istnieje.", "exampleTranslation": "Kadınlarla erkekler arasındaki ücret uçurumu hâlâ var.", "gender": "FEMININE", "plural": "luki płacowe"},
+    {"code": "b2-szklany-sufit", "type": "EXPRESSION", "polish": "Szklany sufit", "turkish": "cam tavan", "english": "glass ceiling", "example": "Wiele kobiet wciąż natrafia na szklany sufit.", "exampleTranslation": "Birçok kadın hâlâ cam tavana takılıyor."},
+    {"code": "b2-wrzucac-wszystkich-do-jednego-worka", "type": "EXPRESSION", "polish": "Wrzucać wszystkich do jednego worka", "turkish": "herkesi aynı kefeye koymak", "english": "to lump everyone together", "example": "Nie wrzucaj wszystkich do jednego worka.", "exampleTranslation": "Herkesi aynı kefeye koyma."},
+    {"code": "b2-rowne-szanse", "type": "EXPRESSION", "polish": "Równe szanse", "turkish": "fırsat eşitliği", "english": "equal opportunities", "example": "Wszyscy powinni mieć równe szanse.", "exampleTranslation": "Herkesin eşit fırsatlara sahip olması gerekir."}
+  ]
+}

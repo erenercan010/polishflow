@@ -1,0 +1,21 @@
+{
+  "code": "b2-38-transport-infrastructure",
+  "level": "B2",
+  "sequence": 38,
+  "topic": "TRANSPORT",
+  "title": "Ulaşım altyapısı",
+  "items": [
+    {"code": "b2-przewoznik", "type": "WORD", "partOfSpeech": "NOUN", "polish": "przewoźnik", "turkish": "taşıyıcı firma", "english": "carrier, operator", "example": "Przewoźnik odwołał wszystkie loty.", "exampleTranslation": "Taşıyıcı firma bütün uçuşları iptal etti.", "gender": "MASCULINE_PERSONAL", "plural": "przewoźnicy"},
+    {"code": "b2-obwodnica", "type": "WORD", "partOfSpeech": "NOUN", "polish": "obwodnica", "turkish": "çevre yolu", "english": "ring road, bypass", "example": "Obwodnica odciążyła centrum miasta.", "exampleTranslation": "Çevre yolu şehir merkezini rahatlattı.", "gender": "FEMININE", "plural": "obwodnice"},
+    {"code": "b2-droga-ekspresowa", "type": "WORD", "partOfSpeech": "NOUN", "polish": "droga ekspresowa", "turkish": "ekspres yol", "english": "expressway", "example": "Droga ekspresowa skróciła podróż o godzinę.", "exampleTranslation": "Ekspres yol yolculuğu bir saat kısalttı.", "gender": "FEMININE", "plural": "drogi ekspresowe"},
+    {"code": "b2-kolej-duzych-predkosci", "type": "WORD", "partOfSpeech": "NOUN", "polish": "kolej dużych prędkości", "turkish": "hızlı tren hattı", "english": "high-speed rail", "example": "Polska planuje budowę kolei dużych prędkości.", "exampleTranslation": "Polonya hızlı tren hattı yapmayı planlıyor.", "gender": "FEMININE", "plural": "koleje dużych prędkości"},
+    {"code": "b2-punktualnosc", "type": "WORD", "partOfSpeech": "NOUN", "polish": "punktualność", "turkish": "dakiklik", "english": "punctuality", "example": "Punktualność pociągów się poprawiła.", "exampleTranslation": "Trenlerin dakikliği arttı.", "gender": "FEMININE"},
+    {"code": "b2-bezposredni", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "bezpośredni", "turkish": "doğrudan, aktarmasız", "english": "direct", "example": "Czy jest bezpośrednie połączenie do Gdańska?", "exampleTranslation": "Gdańsk'a aktarmasız bağlantı var mı?"},
+    {"code": "b2-przepustowosc", "type": "WORD", "partOfSpeech": "NOUN", "polish": "przepustowość", "turkish": "kapasite (yol, hat)", "english": "capacity, throughput", "example": "Przepustowość tej drogi jest za mała.", "exampleTranslation": "Bu yolun kapasitesi çok düşük.", "gender": "FEMININE"},
+    {"code": "b2-wezel-komunikacyjny", "type": "WORD", "partOfSpeech": "NOUN", "polish": "węzeł komunikacyjny", "turkish": "ulaşım düğüm noktası", "english": "transport hub", "example": "Warszawa to największy węzeł komunikacyjny w kraju.", "exampleTranslation": "Varşova ülkenin en büyük ulaşım merkezidir.", "gender": "MASCULINE_INANIMATE", "plural": "węzły komunikacyjne"},
+    {"code": "b2-wykluczenie-komunikacyjne", "type": "WORD", "partOfSpeech": "NOUN", "polish": "wykluczenie komunikacyjne", "turkish": "ulaşımdan yoksunluk", "english": "transport exclusion", "example": "Wiele wsi cierpi na wykluczenie komunikacyjne.", "exampleTranslation": "Birçok köy ulaşım imkânından yoksun.", "gender": "NEUTER"},
+    {"code": "b2-utrudnienia-w-ruchu", "type": "EXPRESSION", "polish": "Utrudnienia w ruchu", "turkish": "trafikte aksamalar", "english": "traffic disruption", "example": "Z powodu remontu mogą wystąpić utrudnienia w ruchu.", "exampleTranslation": "Yol çalışması nedeniyle trafikte aksamalar olabilir."},
+    {"code": "b2-w-godzinach-szczytu-i-poza-nimi", "type": "EXPRESSION", "polish": "W godzinach szczytu i poza nimi", "turkish": "yoğun saatlerde ve dışında", "english": "at peak and off-peak times", "example": "Tramwaje kursują częściej w godzinach szczytu niż poza nimi.", "exampleTranslation": "Tramvaylar yoğun saatlerde, yoğun olmayan saatlere göre daha sık çalışır."},
+    {"code": "b2-przesiasc-sie-z-samochodu-na-rower", "type": "EXPRESSION", "polish": "Przesiąść się z samochodu na rower", "turkish": "arabayı bırakıp bisiklete geçmek", "english": "to switch from car to bike", "example": "Coraz więcej ludzi przesiada się z samochodu na rower.", "exampleTranslation": "Giderek daha fazla insan arabayı bırakıp bisiklete geçiyor."}
+  ]
+}

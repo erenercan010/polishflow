@@ -1,0 +1,21 @@
+{
+  "code": "b1-52-fake-news",
+  "level": "B1",
+  "sequence": 52,
+  "topic": "MEDIA_SOCIETY",
+  "title": "Haber ve dezenformasyon",
+  "items": [
+    {"code": "b1-zrodlo", "type": "WORD", "partOfSpeech": "NOUN", "polish": "źródło", "turkish": "kaynak", "english": "source", "example": "Zawsze sprawdzaj źródło informacji.", "exampleTranslation": "Bilginin kaynağını her zaman kontrol et.", "gender": "NEUTER", "plural": "źródła"},
+    {"code": "b1-wiarygodny", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "wiarygodny", "turkish": "güvenilir", "english": "reliable, credible", "example": "To nie jest wiarygodna strona.", "exampleTranslation": "Bu güvenilir bir site değil."},
+    {"code": "b1-naglowek", "type": "WORD", "partOfSpeech": "NOUN", "polish": "nagłówek", "turkish": "manşet, başlık", "english": "headline", "example": "Nagłówek był bardzo sensacyjny.", "exampleTranslation": "Manşet çok sansasyoneldi.", "gender": "MASCULINE_INANIMATE", "plural": "nagłówki"},
+    {"code": "b1-komentarz", "type": "WORD", "partOfSpeech": "NOUN", "polish": "komentarz", "turkish": "yorum", "english": "comment", "example": "Nie czytam komentarzy pod artykułami.", "exampleTranslation": "Makalelerin altındaki yorumları okumam.", "gender": "MASCULINE_INANIMATE", "plural": "komentarze"},
+    {"code": "b1-hejt", "type": "WORD", "partOfSpeech": "NOUN", "polish": "hejt", "turkish": "nefret söylemi, linç", "english": "online hate", "example": "Po wywiadzie spadła na nią fala hejtu.", "exampleTranslation": "Röportajdan sonra ona bir nefret dalgası yöneldi.", "gender": "MASCULINE_INANIMATE"},
+    {"code": "b1-dezinformacja", "type": "WORD", "partOfSpeech": "NOUN", "polish": "dezinformacja", "turkish": "dezenformasyon", "english": "disinformation", "example": "Dezinformacja szybko rozprzestrzenia się w sieci.", "exampleTranslation": "Dezenformasyon internette hızla yayılıyor.", "gender": "FEMININE"},
+    {"code": "b1-influencer", "type": "WORD", "partOfSpeech": "NOUN", "polish": "influencer", "turkish": "fenomen, influencer", "english": "influencer", "example": "Ten influencer ma milion obserwujących.", "exampleTranslation": "Bu fenomenin bir milyon takipçisi var.", "gender": "MASCULINE_PERSONAL", "plural": "influencerzy"},
+    {"code": "b1-subskrypcja", "type": "WORD", "partOfSpeech": "NOUN", "polish": "subskrypcja", "turkish": "abonelik", "english": "subscription", "example": "Wykupiłem subskrypcję gazety online.", "exampleTranslation": "Çevrimiçi gazeteye abone oldum.", "gender": "FEMININE", "plural": "subskrypcje"},
+    {"code": "b1-rozpowszechniac", "type": "WORD", "partOfSpeech": "VERB", "polish": "rozpowszechniać", "turkish": "yaymak", "english": "to spread", "example": "Nie rozpowszechniaj niesprawdzonych informacji.", "exampleTranslation": "Doğrulanmamış bilgileri yayma.", "aspect": "IMPERFECTIVE", "aspectPair": "rozpowszechnić", "conjugation": {"tense": "PRESENT", "ja": "rozpowszechniam", "ty": "rozpowszechniasz", "onOna": "rozpowszechnia", "my": "rozpowszechniamy", "wy": "rozpowszechniacie", "oni": "rozpowszechniają", "pastMasculine": "rozpowszechniał", "pastFeminine": "rozpowszechniała", "imperative": "rozpowszechniaj"}},
+    {"code": "b1-gdzie-to-przeczytales", "type": "EXPRESSION", "polish": "Gdzie to przeczytałeś?", "turkish": "Bunu nerede okudun?", "english": "Where did you read that?", "example": "To nieprawda. Gdzie to przeczytałeś?", "exampleTranslation": "Bu doğru değil. Bunu nerede okudun?"},
+    {"code": "b1-wedlug-mediow", "type": "EXPRESSION", "polish": "Według mediów", "turkish": "medyaya göre", "english": "according to the media", "example": "Według mediów wybory wygrała opozycja.", "exampleTranslation": "Medyaya göre seçimleri muhalefet kazandı."},
+    {"code": "b1-wyrwane-z-kontekstu", "type": "EXPRESSION", "polish": "Wyrwane z kontekstu", "turkish": "bağlamından koparılmış", "english": "taken out of context", "example": "Jego słowa zostały wyrwane z kontekstu.", "exampleTranslation": "Sözleri bağlamından koparıldı."}
+  ]
+}

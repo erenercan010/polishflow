@@ -1,0 +1,21 @@
+{
+  "code": "b2-49-film-industry",
+  "level": "B2",
+  "sequence": 49,
+  "topic": "HOBBIES",
+  "title": "Sinema ve tiyatro dünyası",
+  "items": [
+    {"code": "b2-scenariusz", "type": "WORD", "partOfSpeech": "NOUN", "polish": "scenariusz", "turkish": "senaryo", "english": "screenplay, script", "example": "Scenariusz napisał znany pisarz.", "exampleTranslation": "Senaryoyu ünlü bir yazar yazdı.", "gender": "MASCULINE_INANIMATE", "plural": "scenariusze"},
+    {"code": "b2-obsada", "type": "WORD", "partOfSpeech": "NOUN", "polish": "obsada", "turkish": "oyuncu kadrosu", "english": "cast", "example": "Film ma świetną obsadę.", "exampleTranslation": "Filmin harika bir oyuncu kadrosu var.", "gender": "FEMININE", "plural": "obsady"},
+    {"code": "b2-premiera", "type": "WORD", "partOfSpeech": "NOUN", "polish": "premiera", "turkish": "gala, ilk gösterim", "english": "premiere", "example": "Premiera filmu odbędzie się w Gdyni.", "exampleTranslation": "Filmin galası Gdynia'da yapılacak.", "gender": "FEMININE", "plural": "premiery"},
+    {"code": "b2-scenografia", "type": "WORD", "partOfSpeech": "NOUN", "polish": "scenografia", "turkish": "sahne tasarımı", "english": "set design", "example": "Scenografia była skromna, ale pomysłowa.", "exampleTranslation": "Sahne tasarımı sade ama yaratıcıydı.", "gender": "FEMININE", "plural": "scenografie"},
+    {"code": "b2-dubbing", "type": "WORD", "partOfSpeech": "NOUN", "polish": "dubbing", "turkish": "dublaj", "english": "dubbing", "example": "Wolę filmy z napisami niż z dubbingiem.", "exampleTranslation": "Dublajlı filmlerden çok altyazılıları tercih ederim.", "gender": "MASCULINE_INANIMATE"},
+    {"code": "b2-napisy", "type": "WORD", "partOfSpeech": "NOUN", "polish": "napisy", "turkish": "altyazı", "english": "subtitles", "example": "Oglądam polskie seriale z napisami.", "exampleTranslation": "Polonya dizilerini altyazılı izliyorum.", "gender": "PLURAL_ONLY"},
+    {"code": "b2-krytyk", "type": "WORD", "partOfSpeech": "NOUN", "polish": "krytyk", "turkish": "eleştirmen", "english": "critic", "example": "Krytycy byli zachwyceni spektaklem.", "exampleTranslation": "Eleştirmenler oyuna hayran kaldı.", "gender": "MASCULINE_PERSONAL", "plural": "krytycy"},
+    {"code": "b2-spektakl", "type": "WORD", "partOfSpeech": "NOUN", "polish": "spektakl", "turkish": "oyun, gösteri (sahne)", "english": "performance, show", "example": "Spektakl trwał trzy godziny bez przerwy.", "exampleTranslation": "Oyun aralıksız üç saat sürdü.", "gender": "MASCULINE_INANIMATE", "plural": "spektakle"},
+    {"code": "b2-ekranizacja-powiesci", "type": "WORD", "partOfSpeech": "NOUN", "polish": "ekranizacja powieści", "turkish": "roman uyarlaması", "english": "film adaptation of a novel", "example": "„Wiedźmin” to ekranizacja powieści Sapkowskiego.", "exampleTranslation": "\"Witcher\", Sapkowski'nin romanlarının uyarlamasıdır.", "gender": "FEMININE", "plural": "ekranizacje powieści"},
+    {"code": "b2-sukces-kasowy", "type": "EXPRESSION", "polish": "Sukces kasowy", "turkish": "gişe başarısı", "english": "box-office hit", "example": "Film okazał się sukcesem kasowym.", "exampleTranslation": "Film gişe başarısı oldu."},
+    {"code": "b2-grac-pierwsze-skrzypce", "type": "EXPRESSION", "polish": "Grać pierwsze skrzypce", "turkish": "başrolde olmak, belirleyici olmak", "english": "to play first fiddle", "example": "W tym filmie pierwsze skrzypce gra muzyka.", "exampleTranslation": "Bu filmde başrolü müzik oynuyor."},
+    {"code": "b2-na-podstawie-prawdziwej-historii", "type": "EXPRESSION", "polish": "Na podstawie prawdziwej historii", "turkish": "gerçek bir hikâyeden uyarlanmış", "english": "based on a true story", "example": "Serial powstał na podstawie prawdziwej historii.", "exampleTranslation": "Dizi gerçek bir hikâyeden uyarlandı."}
+  ]
+}

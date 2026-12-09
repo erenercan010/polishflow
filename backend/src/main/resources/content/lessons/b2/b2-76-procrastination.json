@@ -1,0 +1,21 @@
+{
+  "code": "b2-76-procrastination",
+  "level": "B2",
+  "sequence": 76,
+  "topic": "EMOTIONS",
+  "title": "Motivasyon ve erteleme",
+  "items": [
+    {"code": "b2-zwlekac", "type": "WORD", "partOfSpeech": "VERB", "polish": "zwlekać", "turkish": "oyalanmak, geciktirmek", "english": "to delay, to procrastinate", "example": "Nie zwlekaj z decyzją.", "exampleTranslation": "Kararı geciktirme.", "aspect": "IMPERFECTIVE", "conjugation": {"tense": "PRESENT", "ja": "zwlekam", "ty": "zwlekasz", "onOna": "zwleka", "my": "zwlekamy", "wy": "zwlekacie", "oni": "zwlekają", "pastMasculine": "zwlekał", "pastFeminine": "zwlekała", "imperative": "zwlekaj"}},
+    {"code": "b2-prokrastynacja", "type": "WORD", "partOfSpeech": "NOUN", "polish": "prokrastynacja", "turkish": "erteleme hastalığı", "english": "procrastination", "example": "Prokrastynacja to mój największy problem.", "exampleTranslation": "Erteleme en büyük sorunum.", "gender": "FEMININE"},
+    {"code": "b2-lenistwo", "type": "WORD", "partOfSpeech": "NOUN", "polish": "lenistwo", "turkish": "tembellik", "english": "laziness", "example": "Lenistwo to nie zawsze wada.", "exampleTranslation": "Tembellik her zaman kusur değildir.", "gender": "NEUTER"},
+    {"code": "b2-zapal", "type": "WORD", "partOfSpeech": "NOUN", "polish": "zapał", "turkish": "şevk, heves", "english": "enthusiasm, zeal", "example": "Zaczął pracę z wielkim zapałem.", "exampleTranslation": "İşe büyük bir şevkle başladı.", "gender": "MASCULINE_INANIMATE"},
+    {"code": "b2-determinacja", "type": "WORD", "partOfSpeech": "NOUN", "polish": "determinacja", "turkish": "kararlılık", "english": "determination", "example": "Dzięki determinacji osiągnęła sukces.", "exampleTranslation": "Kararlılığı sayesinde başarıya ulaştı.", "gender": "FEMININE"},
+    {"code": "b2-wytrwalosc", "type": "WORD", "partOfSpeech": "NOUN", "polish": "wytrwałość", "turkish": "azim, sebat", "english": "perseverance", "example": "Nauka języka wymaga wytrwałości.", "exampleTranslation": "Dil öğrenmek azim gerektirir.", "gender": "FEMININE"},
+    {"code": "b2-zniechecenie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "zniechęcenie", "turkish": "hevesin kırılması, bıkkınlık", "english": "discouragement", "example": "Po porażce przyszło zniechęcenie.", "exampleTranslation": "Yenilginin ardından bıkkınlık geldi.", "gender": "NEUTER"},
+    {"code": "b2-nawyk", "type": "WORD", "partOfSpeech": "NOUN", "polish": "nawyk", "turkish": "alışkanlık", "english": "habit", "example": "Codzienne czytanie to dobry nawyk.", "exampleTranslation": "Her gün okumak iyi bir alışkanlıktır.", "gender": "MASCULINE_INANIMATE", "plural": "nawyki"},
+    {"code": "b2-rutyna", "type": "WORD", "partOfSpeech": "NOUN", "polish": "rutyna", "turkish": "rutin", "english": "routine", "example": "Wpadłem w rutynę.", "exampleTranslation": "Rutine kapıldım.", "gender": "FEMININE", "plural": "rutyny"},
+    {"code": "b2-odkladac-na-swiety-nigdy", "type": "EXPRESSION", "polish": "Odkładać na święty nigdy", "turkish": "ölüme kadar ertelemek", "english": "to put off indefinitely", "example": "Nie odkładaj marzeń na święty nigdy.", "exampleTranslation": "Hayallerini ölüme kadar erteleme."},
+    {"code": "b2-wziac-sie-w-garsc", "type": "EXPRESSION", "polish": "Wziąć się w garść", "turkish": "kendini toplamak", "english": "to pull oneself together", "example": "Weź się w garść i zacznij działać.", "exampleTranslation": "Kendini topla ve harekete geç."},
+    {"code": "b2-slomiany-zapal", "type": "EXPRESSION", "polish": "Słomiany zapał", "turkish": "saman alevi", "english": "short-lived enthusiasm", "example": "Jego postanowienia to słomiany zapał.", "exampleTranslation": "Onun kararları saman alevi gibi."}
+  ]
+}

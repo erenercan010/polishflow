@@ -1,0 +1,21 @@
+{
+  "code": "b2-54-marketing",
+  "level": "B2",
+  "sequence": 54,
+  "topic": "WORK",
+  "title": "Pazarlama ve satış",
+  "items": [
+    {"code": "b2-marketing", "type": "WORD", "partOfSpeech": "NOUN", "polish": "marketing", "turkish": "pazarlama", "english": "marketing", "example": "Pracuję w dziale marketingu.", "exampleTranslation": "Pazarlama departmanında çalışıyorum.", "gender": "MASCULINE_INANIMATE"},
+    {"code": "b2-kampania-reklamowa", "type": "WORD", "partOfSpeech": "NOUN", "polish": "kampania reklamowa", "turkish": "reklam kampanyası", "english": "advertising campaign", "example": "Kampania reklamowa przyniosła świetne wyniki.", "exampleTranslation": "Reklam kampanyası harika sonuçlar verdi.", "gender": "FEMININE", "plural": "kampanie reklamowe"},
+    {"code": "b2-grupa-docelowa", "type": "WORD", "partOfSpeech": "NOUN", "polish": "grupa docelowa", "turkish": "hedef kitle", "english": "target group", "example": "Naszą grupą docelową są studenci.", "exampleTranslation": "Hedef kitlemiz öğrenciler.", "gender": "FEMININE", "plural": "grupy docelowe"},
+    {"code": "b2-marka", "type": "WORD", "partOfSpeech": "NOUN", "polish": "marka", "turkish": "marka", "english": "brand", "example": "To znana polska marka kosmetyków.", "exampleTranslation": "Bu tanınmış bir Polonya kozmetik markası.", "gender": "FEMININE", "plural": "marki"},
+    {"code": "b2-wizerunek", "type": "WORD", "partOfSpeech": "NOUN", "polish": "wizerunek", "turkish": "imaj", "english": "image", "example": "Afera zaszkodziła wizerunkowi firmy.", "exampleTranslation": "Skandal şirketin imajına zarar verdi.", "gender": "MASCULINE_INANIMATE", "plural": "wizerunki"},
+    {"code": "b2-sprzedaz", "type": "WORD", "partOfSpeech": "NOUN", "polish": "sprzedaż", "turkish": "satış", "english": "sales", "example": "Sprzedaż wzrosła przed świętami.", "exampleTranslation": "Bayramdan önce satışlar arttı.", "gender": "FEMININE"},
+    {"code": "b2-promowac", "type": "WORD", "partOfSpeech": "VERB", "polish": "promować", "turkish": "tanıtmak", "english": "to promote", "example": "Promujemy produkt w mediach społecznościowych.", "exampleTranslation": "Ürünü sosyal medyada tanıtıyoruz.", "aspect": "IMPERFECTIVE", "aspectPair": "wypromować", "conjugation": {"tense": "PRESENT", "ja": "promuję", "ty": "promujesz", "onOna": "promuje", "my": "promujemy", "wy": "promujecie", "oni": "promują", "pastMasculine": "promował", "pastFeminine": "promowała", "imperative": "promuj"}},
+    {"code": "b2-badanie-rynku", "type": "WORD", "partOfSpeech": "NOUN", "polish": "badanie rynku", "turkish": "pazar araştırması", "english": "market research", "example": "Badanie rynku pokazało duże zainteresowanie.", "exampleTranslation": "Pazar araştırması büyük ilgi gösterdi.", "gender": "NEUTER", "plural": "badania rynku"},
+    {"code": "b2-konsument", "type": "WORD", "partOfSpeech": "NOUN", "polish": "konsument", "turkish": "tüketici", "english": "consumer", "example": "Konsumenci są coraz bardziej świadomi.", "exampleTranslation": "Tüketiciler giderek daha bilinçli.", "gender": "MASCULINE_PERSONAL", "plural": "konsumenci"},
+    {"code": "b2-strzal-w-dziesiatke", "type": "EXPRESSION", "polish": "Strzał w dziesiątkę", "turkish": "tam isabet", "english": "spot on", "example": "Ta reklama to strzał w dziesiątkę.", "exampleTranslation": "Bu reklam tam isabet."},
+    {"code": "b2-dotrzec-do-klienta", "type": "EXPRESSION", "polish": "Dotrzeć do klienta", "turkish": "müşteriye ulaşmak", "english": "to reach customers", "example": "Przez internet łatwiej dotrzeć do młodego klienta.", "exampleTranslation": "İnternet üzerinden genç müşteriye ulaşmak daha kolay."},
+    {"code": "b2-sprzedawac-sie-jak-cieple-buleczki", "type": "EXPRESSION", "polish": "Sprzedawać się jak ciepłe bułeczki", "turkish": "kapış kapış satılmak", "english": "to sell like hot cakes", "example": "Nowe telefony sprzedają się jak ciepłe bułeczki.", "exampleTranslation": "Yeni telefonlar kapış kapış satılıyor."}
+  ]
+}

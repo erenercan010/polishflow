@@ -1,0 +1,21 @@
+{
+  "code": "b2-29-civil-society",
+  "level": "B2",
+  "sequence": 29,
+  "topic": "MEDIA_SOCIETY",
+  "title": "Protesto ve sivil toplum",
+  "items": [
+    {"code": "b2-protest", "type": "WORD", "partOfSpeech": "NOUN", "polish": "protest", "turkish": "protesto", "english": "protest", "example": "Przed Sejmem odbył się protest.", "exampleTranslation": "Meclisin önünde bir protesto düzenlendi.", "gender": "MASCULINE_INANIMATE", "plural": "protesty"},
+    {"code": "b2-demonstracja", "type": "WORD", "partOfSpeech": "NOUN", "polish": "demonstracja", "turkish": "gösteri; tanıtım", "english": "demonstration", "example": "Na demonstrację przyszło sto tysięcy osób.", "exampleTranslation": "Gösteriye yüz bin kişi geldi.", "gender": "FEMININE", "plural": "demonstracje"},
+    {"code": "b2-petycja", "type": "WORD", "partOfSpeech": "NOUN", "polish": "petycja", "turkish": "dilekçe, imza kampanyası", "english": "petition", "example": "Podpisałem petycję w obronie lasu.", "exampleTranslation": "Ormanı korumak için imza kampanyasını imzaladım.", "gender": "FEMININE", "plural": "petycje"},
+    {"code": "b2-sprzeciw", "type": "WORD", "partOfSpeech": "NOUN", "polish": "sprzeciw", "turkish": "itiraz, karşı çıkma", "english": "objection, opposition", "example": "Mieszkańcy wyrazili sprzeciw wobec budowy.", "exampleTranslation": "Sakinler inşaata karşı çıktı.", "gender": "MASCULINE_INANIMATE", "plural": "sprzeciwy"},
+    {"code": "b2-postulat", "type": "WORD", "partOfSpeech": "NOUN", "polish": "postulat", "turkish": "talep", "english": "demand", "example": "Związkowcy przedstawili swoje postulaty.", "exampleTranslation": "Sendikacılar taleplerini sundu.", "gender": "MASCULINE_INANIMATE", "plural": "postulaty"},
+    {"code": "b2-aktywista", "type": "WORD", "partOfSpeech": "NOUN", "polish": "aktywista", "turkish": "aktivist", "english": "activist", "example": "Aktywiści przykuli się do drzew.", "exampleTranslation": "Aktivistler kendilerini ağaçlara zincirledi.", "gender": "MASCULINE_PERSONAL", "plural": "aktywiści"},
+    {"code": "b2-referendum", "type": "WORD", "partOfSpeech": "NOUN", "polish": "referendum", "turkish": "referandum", "english": "referendum", "example": "W referendum Polacy zdecydowali o wejściu do Unii.", "exampleTranslation": "Polonyalılar referandumda AB'ye girmeye karar verdi.", "usageNote": "Tekilde çekimde değişmez.", "gender": "NEUTER", "plural": "referenda"},
+    {"code": "b2-spoleczenstwo-obywatelskie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "społeczeństwo obywatelskie", "turkish": "sivil toplum", "english": "civil society", "example": "Silne społeczeństwo obywatelskie to podstawa demokracji.", "exampleTranslation": "Güçlü bir sivil toplum demokrasinin temelidir.", "gender": "NEUTER"},
+    {"code": "b2-organizacja-pozarzadowa", "type": "WORD", "partOfSpeech": "NOUN", "polish": "organizacja pozarządowa", "turkish": "sivil toplum kuruluşu", "english": "NGO", "example": "Pracuję w organizacji pozarządowej.", "exampleTranslation": "Bir sivil toplum kuruluşunda çalışıyorum.", "gender": "FEMININE", "plural": "organizacje pozarządowe"},
+    {"code": "b2-wyjsc-na-ulice", "type": "EXPRESSION", "polish": "Wyjść na ulice", "turkish": "sokaklara dökülmek", "english": "to take to the streets", "example": "Tysiące ludzi wyszły na ulice.", "exampleTranslation": "Binlerce kişi sokaklara döküldü."},
+    {"code": "b2-zabrac-glos", "type": "EXPRESSION", "polish": "Zabrać głos", "turkish": "söz almak", "english": "to take the floor", "example": "Na zebraniu zabrała głos przedstawicielka mieszkańców.", "exampleTranslation": "Toplantıda sakinlerin temsilcisi söz aldı."},
+    {"code": "b2-inicjatywa-oddolna", "type": "EXPRESSION", "polish": "Inicjatywa oddolna", "turkish": "taban girişimi", "english": "grassroots initiative", "example": "Ogród społeczny to inicjatywa oddolna mieszkańców.", "exampleTranslation": "Toplum bahçesi, sakinlerin taban girişimi."}
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "code": "b2-43-space",
+  "level": "B2",
+  "sequence": 43,
+  "topic": "TECHNOLOGY",
+  "title": "Uzay ve evren",
+  "items": [
+    {"code": "b2-kosmos", "type": "WORD", "partOfSpeech": "NOUN", "polish": "kosmos", "turkish": "uzay", "english": "space, cosmos", "example": "Marzę o locie w kosmos.", "exampleTranslation": "Uzaya uçmanın hayalini kuruyorum.", "gender": "MASCULINE_INANIMATE"},
+    {"code": "b2-wszechswiat", "type": "WORD", "partOfSpeech": "NOUN", "polish": "wszechświat", "turkish": "evren", "english": "universe", "example": "Wszechświat ciągle się rozszerza.", "exampleTranslation": "Evren sürekli genişliyor.", "gender": "MASCULINE_INANIMATE"},
+    {"code": "b2-planeta", "type": "WORD", "partOfSpeech": "NOUN", "polish": "planeta", "turkish": "gezegen", "english": "planet", "example": "Mars to czwarta planeta od Słońca.", "exampleTranslation": "Mars, Güneş'e uzaklık bakımından dördüncü gezegendir.", "gender": "FEMININE", "plural": "planety"},
+    {"code": "b2-satelita", "type": "WORD", "partOfSpeech": "NOUN", "polish": "satelita", "turkish": "uydu", "english": "satellite", "example": "Satelita przesyła zdjęcia Ziemi.", "exampleTranslation": "Uydu Dünya'nın fotoğraflarını gönderiyor.", "usageNote": "\"-a\" ile bittiği hâlde eril bir isimdir.", "gender": "MASCULINE_INANIMATE", "plural": "satelity"},
+    {"code": "b2-astronauta", "type": "WORD", "partOfSpeech": "NOUN", "polish": "astronauta", "turkish": "astronot", "english": "astronaut", "example": "Polski astronauta poleciał na stację kosmiczną.", "exampleTranslation": "Polonyalı astronot uzay istasyonuna gitti.", "gender": "MASCULINE_PERSONAL", "plural": "astronauci"},
+    {"code": "b2-orbita", "type": "WORD", "partOfSpeech": "NOUN", "polish": "orbita", "turkish": "yörünge", "english": "orbit", "example": "Stacja krąży po orbicie wokół Ziemi.", "exampleTranslation": "İstasyon Dünya'nın etrafında yörüngede dönüyor.", "gender": "FEMININE", "plural": "orbity"},
+    {"code": "b2-teleskop", "type": "WORD", "partOfSpeech": "NOUN", "polish": "teleskop", "turkish": "teleskop", "english": "telescope", "example": "Przez teleskop widać pierścienie Saturna.", "exampleTranslation": "Teleskopla Satürn'ün halkaları görülüyor.", "gender": "MASCULINE_INANIMATE", "plural": "teleskopy"},
+    {"code": "b2-galaktyka", "type": "WORD", "partOfSpeech": "NOUN", "polish": "galaktyka", "turkish": "galaksi", "english": "galaxy", "example": "Nasza galaktyka to Droga Mleczna.", "exampleTranslation": "Bizim galaksimiz Samanyolu'dur.", "gender": "FEMININE", "plural": "galaktyki"},
+    {"code": "b2-gwiazda", "type": "WORD", "partOfSpeech": "NOUN", "polish": "gwiazda", "turkish": "yıldız; ünlü", "english": "star; celebrity", "example": "W nocy na wsi widać tysiące gwiazd.", "exampleTranslation": "Gece köyde binlerce yıldız görünür.", "gender": "FEMININE", "plural": "gwiazdy"},
+    {"code": "b2-rakieta-wystartowala", "type": "EXPRESSION", "polish": "Rakieta wystartowała.", "turkish": "Roket fırlatıldı.", "english": "The rocket has launched.", "example": "Po odliczaniu rakieta wystartowała.", "exampleTranslation": "Geri sayımın ardından roket fırlatıldı."},
+    {"code": "b2-zycie-na-innych-planetach", "type": "EXPRESSION", "polish": "Życie na innych planetach", "turkish": "başka gezegenlerde yaşam", "english": "life on other planets", "example": "Czy wierzysz w życie na innych planetach?", "exampleTranslation": "Başka gezegenlerde yaşam olduğuna inanıyor musun?"},
+    {"code": "b2-bujac-w-oblokach", "type": "EXPRESSION", "polish": "Bujać w obłokach", "turkish": "hayal dünyasında yaşamak", "english": "to have one's head in the clouds", "example": "Przestań bujać w obłokach i weź się do pracy.", "exampleTranslation": "Hayal dünyasında yaşamayı bırak ve işe koyul."}
+  ]
+}

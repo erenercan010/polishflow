@@ -1,5 +1,6 @@
 import { tr } from '../../i18n/tr'
 import type { CatalogItem } from '../../types/catalog'
+import { GrammarInfo } from '../GrammarInfo'
 import { SpeakButton } from '../SpeakButton'
 
 interface FlashcardProps {
@@ -27,6 +28,7 @@ export function Flashcard({ item, revealed }: FlashcardProps) {
           <div>
             <p className="text-2xl text-slate-800">{item.turkishTranslation}</p>
             {item.englishTranslation && <p className="text-slate-400">{item.englishTranslation}</p>}
+            <GrammarInfo item={item} className="mt-1" />
           </div>
           {item.exampleSentence && (
             <div className="rounded-2xl bg-slate-50 p-4 text-left">

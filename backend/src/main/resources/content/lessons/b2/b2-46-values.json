@@ -1,0 +1,21 @@
+{
+  "code": "b2-46-values",
+  "level": "B2",
+  "sequence": 46,
+  "topic": "EMOTIONS",
+  "title": "Değerler ve etik",
+  "items": [
+    {"code": "b2-wartosc", "type": "WORD", "partOfSpeech": "NOUN", "polish": "wartość", "turkish": "değer", "english": "value", "example": "Rodzina to dla mnie najważniejsza wartość.", "exampleTranslation": "Aile benim için en önemli değerdir.", "gender": "FEMININE", "plural": "wartości"},
+    {"code": "b2-uczciwosc", "type": "WORD", "partOfSpeech": "NOUN", "polish": "uczciwość", "turkish": "dürüstlük", "english": "honesty", "example": "Cenię uczciwość ponad wszystko.", "exampleTranslation": "Dürüstlüğe her şeyden çok değer veririm.", "gender": "FEMININE"},
+    {"code": "b2-sumienie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "sumienie", "turkish": "vicdan", "english": "conscience", "example": "Mam czyste sumienie.", "exampleTranslation": "Vicdanım rahat.", "gender": "NEUTER", "plural": "sumienia"},
+    {"code": "b2-moralnosc", "type": "WORD", "partOfSpeech": "NOUN", "polish": "moralność", "turkish": "ahlak", "english": "morality", "example": "Polityka i moralność rzadko idą w parze.", "exampleTranslation": "Siyaset ve ahlak nadiren yan yana gider.", "gender": "FEMININE"},
+    {"code": "b2-lojalnosc", "type": "WORD", "partOfSpeech": "NOUN", "polish": "lojalność", "turkish": "sadakat", "english": "loyalty", "example": "Firma ceni lojalność pracowników.", "exampleTranslation": "Şirket çalışanlarının sadakatine değer veriyor.", "gender": "FEMININE"},
+    {"code": "b2-zasada", "type": "WORD", "partOfSpeech": "NOUN", "polish": "zasada", "turkish": "ilke, kural", "english": "principle, rule", "example": "Mam swoje zasady i ich nie zmienię.", "exampleTranslation": "Kendi ilkelerim var ve onları değiştirmem.", "gender": "FEMININE", "plural": "zasady"},
+    {"code": "b2-klamstwo", "type": "WORD", "partOfSpeech": "NOUN", "polish": "kłamstwo", "turkish": "yalan", "english": "lie", "example": "Kłamstwo ma krótkie nogi.", "exampleTranslation": "Yalancının mumu yatsıya kadar yanar.", "gender": "NEUTER", "plural": "kłamstwa"},
+    {"code": "b2-hipokryzja", "type": "WORD", "partOfSpeech": "NOUN", "polish": "hipokryzja", "turkish": "ikiyüzlülük", "english": "hypocrisy", "example": "To czysta hipokryzja!", "exampleTranslation": "Bu düpedüz ikiyüzlülük!", "gender": "FEMININE"},
+    {"code": "b2-godnosc", "type": "WORD", "partOfSpeech": "NOUN", "polish": "godność", "turkish": "onur, haysiyet", "english": "dignity", "example": "Każdy człowiek zasługuje na godność.", "exampleTranslation": "Her insan onurlu bir muameleyi hak eder.", "gender": "FEMININE"},
+    {"code": "b2-miec-cos-na-sumieniu", "type": "EXPRESSION", "polish": "Mieć coś na sumieniu", "turkish": "vicdanında yük olmak", "english": "to have something on one's conscience", "example": "Chyba masz coś na sumieniu, skoro tak się tłumaczysz.", "exampleTranslation": "Bu kadar açıklama yaptığına göre vicdanında bir yük var galiba."},
+    {"code": "b2-isc-na-kompromis-z-samym-soba", "type": "EXPRESSION", "polish": "Iść na kompromis z samym sobą", "turkish": "kendinden ödün vermek", "english": "to compromise one's principles", "example": "Nie pójdę na kompromis z samym sobą.", "exampleTranslation": "Kendimden ödün vermeyeceğim."},
+    {"code": "b2-cel-uswieca-srodki", "type": "EXPRESSION", "polish": "Cel uświęca środki", "turkish": "amaca giden her yol mubahtır", "english": "the end justifies the means", "example": "Nie wierzę, że cel uświęca środki.", "exampleTranslation": "Amaca giden her yolun mubah olduğuna inanmıyorum."}
+  ]
+}

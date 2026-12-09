@@ -1,0 +1,21 @@
+{
+  "code": "b1-30-natural-disasters",
+  "level": "B1",
+  "sequence": 30,
+  "topic": "WEATHER",
+  "title": "Doğal afetler",
+  "items": [
+    {"code": "b1-powodz", "type": "WORD", "partOfSpeech": "NOUN", "polish": "powódź", "turkish": "sel", "english": "flood", "example": "Powódź zniszczyła setki domów.", "exampleTranslation": "Sel yüzlerce evi yıktı.", "gender": "FEMININE", "plural": "powodzie"},
+    {"code": "b1-susza", "type": "WORD", "partOfSpeech": "NOUN", "polish": "susza", "turkish": "kuraklık", "english": "drought", "example": "Latem była susza i rolnicy stracili zbiory.", "exampleTranslation": "Yazın kuraklık oldu ve çiftçiler hasadı kaybetti.", "gender": "FEMININE", "plural": "susze"},
+    {"code": "b1-trzesienie-ziemi", "type": "WORD", "partOfSpeech": "NOUN", "polish": "trzęsienie ziemi", "turkish": "deprem", "english": "earthquake", "example": "W Turcji często zdarzają się trzęsienia ziemi.", "exampleTranslation": "Türkiye'de sık sık deprem olur.", "gender": "NEUTER", "plural": "trzęsienia ziemi"},
+    {"code": "b1-huragan", "type": "WORD", "partOfSpeech": "NOUN", "polish": "huragan", "turkish": "kasırga", "english": "hurricane", "example": "Huragan zerwał dachy z domów.", "exampleTranslation": "Kasırga evlerin çatılarını uçurdu.", "gender": "MASCULINE_INANIMATE", "plural": "huragany"},
+    {"code": "b1-ulewa", "type": "WORD", "partOfSpeech": "NOUN", "polish": "ulewa", "turkish": "sağanak", "english": "downpour", "example": "Po ulewie ulice były zalane.", "exampleTranslation": "Sağanaktan sonra sokakları su bastı.", "gender": "FEMININE", "plural": "ulewy"},
+    {"code": "b1-ofiara", "type": "WORD", "partOfSpeech": "NOUN", "polish": "ofiara", "turkish": "kurban; mağdur", "english": "victim", "example": "Na szczęście nie było ofiar.", "exampleTranslation": "Neyse ki can kaybı olmadı.", "gender": "FEMININE", "plural": "ofiary"},
+    {"code": "b1-ostrzezenie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "ostrzeżenie", "turkish": "uyarı", "english": "warning", "example": "Wydano ostrzeżenie przed silnym wiatrem.", "exampleTranslation": "Şiddetli rüzgâr uyarısı yapıldı.", "gender": "NEUTER", "plural": "ostrzeżenia"},
+    {"code": "b1-ewakuowac", "type": "WORD", "partOfSpeech": "VERB", "polish": "ewakuować", "turkish": "tahliye etmek", "english": "to evacuate", "example": "Mieszkańców ewakuowano z zagrożonych terenów.", "exampleTranslation": "Sakinler tehlikeli bölgelerden tahliye edildi.", "aspect": "BIASPECTUAL", "conjugation": {"tense": "PRESENT", "ja": "ewakuuję", "ty": "ewakuujesz", "onOna": "ewakuuje", "my": "ewakuujemy", "wy": "ewakuujecie", "oni": "ewakuują", "pastMasculine": "ewakuował", "pastFeminine": "ewakuowała", "imperative": "ewakuuj"}},
+    {"code": "b1-zniszczyc", "type": "WORD", "partOfSpeech": "VERB", "polish": "zniszczyć", "turkish": "yok etmek, tahrip etmek", "english": "to destroy", "example": "Burza zniszczyła nam ogród.", "exampleTranslation": "Fırtına bahçemizi mahvetti.", "aspect": "PERFECTIVE", "aspectPair": "niszczyć", "conjugation": {"tense": "FUTURE", "ja": "zniszczę", "ty": "zniszczysz", "onOna": "zniszczy", "my": "zniszczymy", "wy": "zniszczycie", "oni": "zniszczą", "pastMasculine": "zniszczył", "pastFeminine": "zniszczyła", "imperative": "zniszcz"}},
+    {"code": "b1-kleska-zywiolowa", "type": "EXPRESSION", "polish": "Klęska żywiołowa", "turkish": "doğal afet", "english": "natural disaster", "example": "Rząd ogłosił stan klęski żywiołowej.", "exampleTranslation": "Hükümet doğal afet durumu ilan etti."},
+    {"code": "b1-woda-opadla", "type": "EXPRESSION", "polish": "Woda opadła.", "turkish": "Sular çekildi.", "english": "The water has receded.", "example": "Po trzech dniach woda w końcu opadła.", "exampleTranslation": "Üç gün sonra sular nihayet çekildi."},
+    {"code": "b1-jak-grom-z-jasnego-nieba", "type": "EXPRESSION", "polish": "Jak grom z jasnego nieba", "turkish": "durup dururken, beklenmedik şekilde", "english": "like a bolt from the blue", "example": "Ta wiadomość spadła na nas jak grom z jasnego nieba.", "exampleTranslation": "Bu haber başımıza bir yıldırım gibi düştü."}
+  ]
+}

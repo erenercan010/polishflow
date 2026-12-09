@@ -1,0 +1,21 @@
+{
+  "code": "b1-83-dreams-and-goals",
+  "level": "B1",
+  "sequence": 83,
+  "topic": "TIME",
+  "title": "Hayaller ve hedefler",
+  "items": [
+    {"code": "b1-marzenie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "marzenie", "turkish": "hayal", "english": "dream, wish", "example": "Moim marzeniem jest podróż dookoła świata.", "exampleTranslation": "Hayalim dünyayı dolaşmak.", "gender": "NEUTER", "plural": "marzenia"},
+    {"code": "b1-cel", "type": "WORD", "partOfSpeech": "NOUN", "polish": "cel", "turkish": "hedef, amaç", "english": "goal, aim", "example": "Mój cel to zdać egzamin B2.", "exampleTranslation": "Hedefim B2 sınavını geçmek.", "gender": "MASCULINE_INANIMATE", "plural": "cele"},
+    {"code": "b1-osiagnac", "type": "WORD", "partOfSpeech": "VERB", "polish": "osiągnąć", "turkish": "ulaşmak, elde etmek", "english": "to achieve", "example": "Osiągnęła wszystko ciężką pracą.", "exampleTranslation": "Her şeyi sıkı çalışarak elde etti.", "aspect": "PERFECTIVE", "aspectPair": "osiągać", "conjugation": {"tense": "FUTURE", "ja": "osiągnę", "ty": "osiągniesz", "onOna": "osiągnie", "my": "osiągniemy", "wy": "osiągniecie", "oni": "osiągną", "pastMasculine": "osiągnął", "pastFeminine": "osiągnęła", "imperative": "osiągnij"}},
+    {"code": "b1-spelnic", "type": "WORD", "partOfSpeech": "VERB", "polish": "spełnić", "turkish": "yerine getirmek, gerçekleştirmek", "english": "to fulfil", "example": "Spełniłem swoje marzenie i skoczyłem ze spadochronem.", "exampleTranslation": "Hayalimi gerçekleştirip paraşütle atladım.", "aspect": "PERFECTIVE", "aspectPair": "spełniać", "conjugation": {"tense": "FUTURE", "ja": "spełnię", "ty": "spełnisz", "onOna": "spełni", "my": "spełnimy", "wy": "spełnicie", "oni": "spełnią", "pastMasculine": "spełnił", "pastFeminine": "spełniła", "imperative": "spełnij"}},
+    {"code": "b1-postanowienie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "postanowienie", "turkish": "karar; azim", "english": "resolution", "example": "Moje noworoczne postanowienie to rzucić palenie.", "exampleTranslation": "Yeni yıl kararım sigarayı bırakmak.", "gender": "NEUTER", "plural": "postanowienia"},
+    {"code": "b1-zamierzac", "type": "WORD", "partOfSpeech": "VERB", "polish": "zamierzać", "turkish": "niyetinde olmak", "english": "to intend", "example": "Zamierzam zmienić pracę w przyszłym roku.", "exampleTranslation": "Gelecek yıl iş değiştirmeyi düşünüyorum.", "aspect": "IMPERFECTIVE", "conjugation": {"tense": "PRESENT", "ja": "zamierzam", "ty": "zamierzasz", "onOna": "zamierza", "my": "zamierzamy", "wy": "zamierzacie", "oni": "zamierzają", "pastMasculine": "zamierzał", "pastFeminine": "zamierzała"}},
+    {"code": "b1-ambicja", "type": "WORD", "partOfSpeech": "NOUN", "polish": "ambicja", "turkish": "hırs, tutku", "english": "ambition", "example": "Ma wielkie ambicje.", "exampleTranslation": "Büyük hırsları var.", "gender": "FEMININE", "plural": "ambicje"},
+    {"code": "b1-sukces", "type": "WORD", "partOfSpeech": "NOUN", "polish": "sukces", "turkish": "başarı", "english": "success", "example": "Gratuluję sukcesu!", "exampleTranslation": "Başarını tebrik ederim!", "gender": "MASCULINE_INANIMATE", "plural": "sukcesy"},
+    {"code": "b1-motywacja", "type": "WORD", "partOfSpeech": "NOUN", "polish": "motywacja", "turkish": "motivasyon", "english": "motivation", "example": "Brakuje mi motywacji do nauki.", "exampleTranslation": "Ders çalışmak için motivasyonum eksik.", "gender": "FEMININE"},
+    {"code": "b1-marzenia-sie-spelniaja", "type": "EXPRESSION", "polish": "Marzenia się spełniają.", "turkish": "Hayaller gerçek olur.", "english": "Dreams come true.", "example": "Nie poddawaj się, marzenia się spełniają!", "exampleTranslation": "Pes etme, hayaller gerçek olur!"},
+    {"code": "b1-krok-po-kroku", "type": "EXPRESSION", "polish": "Krok po kroku", "turkish": "adım adım", "english": "step by step", "example": "Krok po kroku zbliżam się do celu.", "exampleTranslation": "Adım adım hedefime yaklaşıyorum."},
+    {"code": "b1-chciec-to-moc", "type": "EXPRESSION", "polish": "Chcieć to móc.", "turkish": "İsteyen her şeyi yapar.", "english": "Where there's a will, there's a way.", "example": "Mówisz, że nie dasz rady? Chcieć to móc!", "exampleTranslation": "Başaramayacağını mı söylüyorsun? İsteyen her şeyi yapar!"}
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "code": "a2-09-kitchen-equipment",
+  "level": "A2",
+  "sequence": 9,
+  "topic": "HOME",
+  "title": "Mutfak eşyaları",
+  "items": [
+    {"code": "a2-kuchenka", "type": "WORD", "partOfSpeech": "NOUN", "polish": "kuchenka", "turkish": "ocak", "english": "cooker", "example": "Zupa stoi na kuchence.", "exampleTranslation": "Çorba ocağın üstünde duruyor.", "usageNote": "Mikrodalga fırın \"kuchenka mikrofalowa\"dır.", "gender": "FEMININE", "plural": "kuchenki"},
+    {"code": "a2-piekarnik", "type": "WORD", "partOfSpeech": "NOUN", "polish": "piekarnik", "turkish": "fırın", "english": "oven", "example": "Ciasto piecze się w piekarniku.", "exampleTranslation": "Kek fırında pişiyor.", "gender": "MASCULINE_INANIMATE", "plural": "piekarniki"},
+    {"code": "a2-garnek", "type": "WORD", "partOfSpeech": "NOUN", "polish": "garnek", "turkish": "tencere", "english": "pot", "example": "Wlej wodę do dużego garnka.", "exampleTranslation": "Büyük tencereye su koy.", "gender": "MASCULINE_INANIMATE", "plural": "garnki"},
+    {"code": "a2-patelnia", "type": "WORD", "partOfSpeech": "NOUN", "polish": "patelnia", "turkish": "tava", "english": "frying pan", "example": "Usmaż jajka na patelni.", "exampleTranslation": "Yumurtaları tavada kızart.", "gender": "FEMININE", "plural": "patelnie"},
+    {"code": "a2-czajnik", "type": "WORD", "partOfSpeech": "NOUN", "polish": "czajnik", "turkish": "su ısıtıcısı, çaydanlık", "english": "kettle", "example": "Włącz czajnik, zrobię herbatę.", "exampleTranslation": "Su ısıtıcısını aç, çay yapacağım.", "gender": "MASCULINE_INANIMATE", "plural": "czajniki"},
+    {"code": "a2-lyzka", "type": "WORD", "partOfSpeech": "NOUN", "polish": "łyżka", "turkish": "kaşık", "english": "spoon", "example": "Potrzebuję łyżki do zupy.", "exampleTranslation": "Çorba için bir kaşığa ihtiyacım var.", "gender": "FEMININE", "plural": "łyżki"},
+    {"code": "a2-widelec", "type": "WORD", "partOfSpeech": "NOUN", "polish": "widelec", "turkish": "çatal", "english": "fork", "example": "Brakuje jednego widelca.", "exampleTranslation": "Bir çatal eksik.", "gender": "MASCULINE_INANIMATE", "plural": "widelce"},
+    {"code": "a2-szklanka", "type": "WORD", "partOfSpeech": "NOUN", "polish": "szklanka", "turkish": "bardak", "english": "glass", "example": "Poproszę szklankę wody.", "exampleTranslation": "Bir bardak su lütfen.", "gender": "FEMININE", "plural": "szklanki"},
+    {"code": "a2-kubek", "type": "WORD", "partOfSpeech": "NOUN", "polish": "kubek", "turkish": "kupa", "english": "mug", "example": "To jest mój ulubiony kubek.", "exampleTranslation": "Bu benim en sevdiğim kupa.", "gender": "MASCULINE_INANIMATE", "plural": "kubki"},
+    {"code": "a2-nakryj-do-stolu", "type": "EXPRESSION", "polish": "Nakryj do stołu.", "turkish": "Sofrayı kur.", "english": "Lay the table.", "example": "Nakryj do stołu, obiad jest prawie gotowy.", "exampleTranslation": "Sofrayı kur, yemek neredeyse hazır."},
+    {"code": "a2-uwazaj-gorace", "type": "EXPRESSION", "polish": "Uważaj, gorące!", "turkish": "Dikkat, sıcak!", "english": "Careful, it's hot!", "example": "Uważaj, gorące! Nie dotykaj garnka.", "exampleTranslation": "Dikkat, sıcak! Tencereye dokunma."},
+    {"code": "a2-woda-sie-gotuje", "type": "EXPRESSION", "polish": "Woda się gotuje.", "turkish": "Su kaynıyor.", "english": "The water is boiling.", "example": "Woda się gotuje, możesz wrzucić makaron.", "exampleTranslation": "Su kaynıyor, makarnayı atabilirsin."}
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "code": "b2-22-etiquette",
+  "level": "B2",
+  "sequence": 22,
+  "topic": "SOCIAL_LIFE",
+  "title": "Görgü kuralları",
+  "items": [
+    {"code": "b2-savoir-vivre", "type": "WORD", "partOfSpeech": "NOUN", "polish": "savoir-vivre", "turkish": "görgü kuralları", "english": "etiquette", "example": "Zasady savoir-vivre'u obowiązują także w internecie.", "exampleTranslation": "Görgü kuralları internette de geçerlidir.", "gender": "MASCULINE_INANIMATE"},
+    {"code": "b2-etykieta", "type": "WORD", "partOfSpeech": "NOUN", "polish": "etykieta", "turkish": "etiket, protokol; etiket (ürün)", "english": "etiquette; label", "example": "Na przyjęciu obowiązywała ścisła etykieta.", "exampleTranslation": "Davette sıkı bir protokol uygulanıyordu.", "gender": "FEMININE", "plural": "etykiety"},
+    {"code": "b2-gafa", "type": "WORD", "partOfSpeech": "NOUN", "polish": "gafa", "turkish": "gaf", "english": "gaffe", "example": "Popełniłem straszną gafę.", "exampleTranslation": "Korkunç bir gaf yaptım.", "gender": "FEMININE", "plural": "gafy"},
+    {"code": "b2-nietakt", "type": "WORD", "partOfSpeech": "NOUN", "polish": "nietakt", "turkish": "patavatsızlık", "english": "tactlessness", "example": "Pytanie o wiek było nietaktem.", "exampleTranslation": "Yaşını sormak patavatsızlıktı.", "gender": "MASCULINE_INANIMATE", "plural": "nietakty"},
+    {"code": "b2-zwracac-sie", "type": "WORD", "partOfSpeech": "VERB", "polish": "zwracać się", "turkish": "hitap etmek; başvurmak", "english": "to address; to turn to", "example": "Do profesora zwracamy się „panie profesorze”.", "exampleTranslation": "Profesöre \"profesör bey\" diye hitap ederiz.", "aspect": "IMPERFECTIVE", "aspectPair": "zwrócić się", "conjugation": {"tense": "PRESENT", "ja": "zwracam się", "ty": "zwracasz się", "onOna": "zwraca się", "my": "zwracamy się", "wy": "zwracacie się", "oni": "zwracają się", "pastMasculine": "zwracał się", "pastFeminine": "zwracała się", "imperative": "zwracaj się"}},
+    {"code": "b2-nietaktowny", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "nietaktowny", "turkish": "düşüncesiz, patavatsız", "english": "tactless", "example": "To była nietaktowna uwaga.", "exampleTranslation": "Bu patavatsız bir yorumdu."},
+    {"code": "b2-kultura-osobista", "type": "WORD", "partOfSpeech": "NOUN", "polish": "kultura osobista", "turkish": "görgü", "english": "good manners", "example": "Ma wysoką kulturę osobistą.", "exampleTranslation": "Çok görgülü biri.", "gender": "FEMININE"},
+    {"code": "b2-dress-code", "type": "WORD", "partOfSpeech": "NOUN", "polish": "dress code", "turkish": "kıyafet kuralı", "english": "dress code", "example": "Na gali obowiązuje dress code.", "exampleTranslation": "Galada kıyafet kuralı geçerli.", "gender": "MASCULINE_INANIMATE"},
+    {"code": "b2-wizyta-kurtuazyjna", "type": "WORD", "partOfSpeech": "NOUN", "polish": "wizyta kurtuazyjna", "turkish": "nezaket ziyareti", "english": "courtesy visit", "example": "Ambasador złożył wizytę kurtuazyjną.", "exampleTranslation": "Büyükelçi bir nezaket ziyaretinde bulundu.", "gender": "FEMININE", "plural": "wizyty kurtuazyjne"},
+    {"code": "b2-nie-wypada", "type": "EXPRESSION", "polish": "Nie wypada.", "turkish": "Yakışık almaz.", "english": "It's not done.", "example": "Nie wypada przychodzić na wesele w bieli.", "exampleTranslation": "Düğüne beyaz giyerek gitmek yakışık almaz."},
+    {"code": "b2-prosze-przodem", "type": "EXPRESSION", "polish": "Proszę przodem.", "turkish": "Önden buyurun.", "english": "After you.", "example": "Proszę przodem, pani pierwsza.", "exampleTranslation": "Önden buyurun, önce siz."},
+    {"code": "b2-byc-na-pan-pani", "type": "EXPRESSION", "polish": "Być na pan / pani", "turkish": "\"siz\" diye hitap etmek", "english": "to be on formal terms", "example": "Z szefem jestem wciąż na pan.", "exampleTranslation": "Patronla hâlâ \"siz\" diye konuşuyoruz."}
+  ]
+}

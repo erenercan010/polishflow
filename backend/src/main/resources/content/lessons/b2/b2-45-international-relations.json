@@ -1,0 +1,21 @@
+{
+  "code": "b2-45-international-relations",
+  "level": "B2",
+  "sequence": 45,
+  "topic": "MEDIA_SOCIETY",
+  "title": "Uluslararası ilişkiler",
+  "items": [
+    {"code": "b2-dyplomacja", "type": "WORD", "partOfSpeech": "NOUN", "polish": "dyplomacja", "turkish": "diplomasi", "english": "diplomacy", "example": "Konflikt trzeba rozwiązać drogą dyplomacji.", "exampleTranslation": "Çatışmanın diplomasi yoluyla çözülmesi gerekir.", "gender": "FEMININE"},
+    {"code": "b2-sojusz", "type": "WORD", "partOfSpeech": "NOUN", "polish": "sojusz", "turkish": "ittifak", "english": "alliance", "example": "Polska należy do sojuszu NATO.", "exampleTranslation": "Polonya NATO ittifakına üyedir.", "gender": "MASCULINE_INANIMATE", "plural": "sojusze"},
+    {"code": "b2-sankcje", "type": "WORD", "partOfSpeech": "NOUN", "polish": "sankcje", "turkish": "yaptırımlar", "english": "sanctions", "example": "Unia nałożyła nowe sankcje.", "exampleTranslation": "AB yeni yaptırımlar uyguladı.", "gender": "PLURAL_ONLY"},
+    {"code": "b2-ambasador", "type": "WORD", "partOfSpeech": "NOUN", "polish": "ambasador", "turkish": "büyükelçi", "english": "ambassador", "example": "Ambasador Turcji spotkał się z ministrem.", "exampleTranslation": "Türkiye büyükelçisi bakanla görüştü.", "gender": "MASCULINE_PERSONAL", "plural": "ambasadorowie"},
+    {"code": "b2-konflikt-zbrojny", "type": "WORD", "partOfSpeech": "NOUN", "polish": "konflikt zbrojny", "turkish": "silahlı çatışma", "english": "armed conflict", "example": "Konflikt zbrojny trwa już trzeci rok.", "exampleTranslation": "Silahlı çatışma üçüncü yılına girdi.", "gender": "MASCULINE_INANIMATE", "plural": "konflikty zbrojne"},
+    {"code": "b2-suwerennosc", "type": "WORD", "partOfSpeech": "NOUN", "polish": "suwerenność", "turkish": "egemenlik", "english": "sovereignty", "example": "Każde państwo broni swojej suwerenności.", "exampleTranslation": "Her devlet egemenliğini korur.", "gender": "FEMININE"},
+    {"code": "b2-panstwo-czlonkowskie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "państwo członkowskie", "turkish": "üye devlet", "english": "member state", "example": "Unia liczy dwadzieścia siedem państw członkowskich.", "exampleTranslation": "AB yirmi yedi üye devletten oluşuyor.", "gender": "NEUTER", "plural": "państwa członkowskie"},
+    {"code": "b2-embargo", "type": "WORD", "partOfSpeech": "NOUN", "polish": "embargo", "turkish": "ambargo", "english": "embargo", "example": "Wprowadzono embargo na import ropy.", "exampleTranslation": "Petrol ithalatına ambargo getirildi.", "gender": "NEUTER", "plural": "embarga"},
+    {"code": "b2-stosunki-dyplomatyczne", "type": "WORD", "partOfSpeech": "NOUN", "polish": "stosunki dyplomatyczne", "turkish": "diplomatik ilişkiler", "english": "diplomatic relations", "example": "Oba kraje zerwały stosunki dyplomatyczne.", "exampleTranslation": "İki ülke diplomatik ilişkilerini kesti.", "gender": "PLURAL_ONLY"},
+    {"code": "b2-na-arenie-miedzynarodowej", "type": "EXPRESSION", "polish": "Na arenie międzynarodowej", "turkish": "uluslararası arenada", "english": "on the international stage", "example": "Polska odgrywa coraz większą rolę na arenie międzynarodowej.", "exampleTranslation": "Polonya uluslararası arenada giderek daha büyük bir rol oynuyor."},
+    {"code": "b2-zawieszenie-broni", "type": "EXPRESSION", "polish": "Zawieszenie broni", "turkish": "ateşkes", "english": "ceasefire", "example": "Strony uzgodniły zawieszenie broni.", "exampleTranslation": "Taraflar ateşkes konusunda anlaştı."},
+    {"code": "b2-prowadzic-rozmowy", "type": "EXPRESSION", "polish": "Prowadzić rozmowy", "turkish": "görüşmeler yürütmek", "english": "to hold talks", "example": "Ministrowie prowadzą rozmowy w sprawie handlu.", "exampleTranslation": "Bakanlar ticaret konusunda görüşmeler yürütüyor."}
+  ]
+}

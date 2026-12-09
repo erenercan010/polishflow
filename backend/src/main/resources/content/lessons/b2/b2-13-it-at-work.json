@@ -1,0 +1,21 @@
+{
+  "code": "b2-13-it-at-work",
+  "level": "B2",
+  "sequence": 13,
+  "topic": "TECHNOLOGY",
+  "title": "İşyerinde bilişim",
+  "items": [
+    {"code": "b2-wdrozenie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "wdrożenie", "turkish": "uygulamaya geçirme, devreye alma", "english": "implementation, rollout", "example": "Wdrożenie nowego systemu trwało pół roku.", "exampleTranslation": "Yeni sistemin devreye alınması altı ay sürdü.", "gender": "NEUTER", "plural": "wdrożenia"},
+    {"code": "b2-oprogramowanie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "oprogramowanie", "turkish": "yazılım", "english": "software", "example": "Firma kupiła nowe oprogramowanie księgowe.", "exampleTranslation": "Şirket yeni muhasebe yazılımı aldı.", "gender": "NEUTER", "plural": "oprogramowania"},
+    {"code": "b2-serwer", "type": "WORD", "partOfSpeech": "NOUN", "polish": "serwer", "turkish": "sunucu", "english": "server", "example": "Serwer nie odpowiada.", "exampleTranslation": "Sunucu yanıt vermiyor.", "gender": "MASCULINE_INANIMATE", "plural": "serwery"},
+    {"code": "b2-przetwarzanie-w-chmurze", "type": "WORD", "partOfSpeech": "NOUN", "polish": "przetwarzanie w chmurze", "turkish": "bulut bilişim", "english": "cloud computing", "example": "Przetwarzanie w chmurze obniża koszty firmy.", "exampleTranslation": "Bulut bilişim şirketin maliyetlerini düşürüyor.", "gender": "NEUTER"},
+    {"code": "b2-baza-danych", "type": "WORD", "partOfSpeech": "NOUN", "polish": "baza danych", "turkish": "veri tabanı", "english": "database", "example": "Baza danych zawiera dane klientów.", "exampleTranslation": "Veri tabanı müşteri verilerini içeriyor.", "gender": "FEMININE", "plural": "bazy danych"},
+    {"code": "b2-wsparcie-techniczne", "type": "WORD", "partOfSpeech": "NOUN", "polish": "wsparcie techniczne", "turkish": "teknik destek", "english": "technical support", "example": "Zadzwoń do wsparcia technicznego.", "exampleTranslation": "Teknik desteği ara.", "gender": "NEUTER"},
+    {"code": "b2-kompatybilny", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "kompatybilny", "turkish": "uyumlu", "english": "compatible", "example": "Ta drukarka nie jest kompatybilna z moim laptopem.", "exampleTranslation": "Bu yazıcı dizüstü bilgisayarımla uyumlu değil."},
+    {"code": "b2-zaktualizowac", "type": "WORD", "partOfSpeech": "VERB", "polish": "zaktualizować", "turkish": "güncellemek", "english": "to update", "example": "Zaktualizuj aplikację do najnowszej wersji.", "exampleTranslation": "Uygulamayı en son sürüme güncelle.", "aspect": "PERFECTIVE", "aspectPair": "aktualizować", "conjugation": {"tense": "FUTURE", "ja": "zaktualizuję", "ty": "zaktualizujesz", "onOna": "zaktualizuje", "my": "zaktualizujemy", "wy": "zaktualizujecie", "oni": "zaktualizują", "pastMasculine": "zaktualizował", "pastFeminine": "zaktualizowała", "imperative": "zaktualizuj"}},
+    {"code": "b2-uprawnienia", "type": "WORD", "partOfSpeech": "NOUN", "polish": "uprawnienia", "turkish": "yetkiler", "english": "permissions", "example": "Nie mam uprawnień do tego folderu.", "exampleTranslation": "Bu klasör için yetkim yok.", "gender": "PLURAL_ONLY"},
+    {"code": "b2-awaria-systemu", "type": "EXPRESSION", "polish": "Awaria systemu", "turkish": "sistem arızası", "english": "system failure", "example": "Z powodu awarii systemu nie możemy przyjmować płatności.", "exampleTranslation": "Sistem arızası nedeniyle ödeme alamıyoruz."},
+    {"code": "b2-zglosic-blad", "type": "EXPRESSION", "polish": "Zgłosić błąd", "turkish": "hata bildirmek", "english": "to report a bug", "example": "Jeśli coś nie działa, zgłoś błąd w systemie.", "exampleTranslation": "Bir şey çalışmıyorsa sisteme hata bildir."},
+    {"code": "b2-praca-hybrydowa", "type": "EXPRESSION", "polish": "Praca hybrydowa", "turkish": "hibrit çalışma", "english": "hybrid working", "example": "W naszej firmie obowiązuje praca hybrydowa.", "exampleTranslation": "Şirketimizde hibrit çalışma uygulanıyor."}
+  ]
+}

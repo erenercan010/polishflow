@@ -1,0 +1,21 @@
+{
+  "code": "b2-35-demography",
+  "level": "B2",
+  "sequence": 35,
+  "topic": "MEDIA_SOCIETY",
+  "title": "Nüfus ve demografi",
+  "items": [
+    {"code": "b2-demografia", "type": "WORD", "partOfSpeech": "NOUN", "polish": "demografia", "turkish": "demografi", "english": "demography", "example": "Demografia to wyzwanie dla systemu emerytalnego.", "exampleTranslation": "Demografi emeklilik sistemi için bir zorluktur.", "gender": "FEMININE"},
+    {"code": "b2-dzietnosc", "type": "WORD", "partOfSpeech": "NOUN", "polish": "dzietność", "turkish": "doğurganlık", "english": "fertility rate", "example": "Dzietność w Polsce jest bardzo niska.", "exampleTranslation": "Polonya'da doğurganlık çok düşük.", "gender": "FEMININE"},
+    {"code": "b2-przyrost-naturalny", "type": "WORD", "partOfSpeech": "NOUN", "polish": "przyrost naturalny", "turkish": "doğal nüfus artışı", "english": "natural increase", "example": "Przyrost naturalny jest ujemny.", "exampleTranslation": "Doğal nüfus artışı negatif.", "gender": "MASCULINE_INANIMATE"},
+    {"code": "b2-ludnosc", "type": "WORD", "partOfSpeech": "NOUN", "polish": "ludność", "turkish": "nüfus, halk", "english": "population", "example": "Ludność miasta maleje.", "exampleTranslation": "Şehrin nüfusu azalıyor.", "gender": "FEMININE"},
+    {"code": "b2-spis-powszechny", "type": "WORD", "partOfSpeech": "NOUN", "polish": "spis powszechny", "turkish": "nüfus sayımı", "english": "census", "example": "Spis powszechny odbywa się co dziesięć lat.", "exampleTranslation": "Nüfus sayımı on yılda bir yapılır.", "gender": "MASCULINE_INANIMATE", "plural": "spisy powszechne"},
+    {"code": "b2-srednia-dlugosc-zycia", "type": "WORD", "partOfSpeech": "NOUN", "polish": "średnia długość życia", "turkish": "ortalama yaşam süresi", "english": "life expectancy", "example": "Średnia długość życia ciągle rośnie.", "exampleTranslation": "Ortalama yaşam süresi sürekli artıyor.", "gender": "FEMININE"},
+    {"code": "b2-gestosc-zaludnienia", "type": "WORD", "partOfSpeech": "NOUN", "polish": "gęstość zaludnienia", "turkish": "nüfus yoğunluğu", "english": "population density", "example": "Gęstość zaludnienia jest największa w miastach.", "exampleTranslation": "Nüfus yoğunluğu en çok şehirlerde.", "gender": "FEMININE"},
+    {"code": "b2-senior", "type": "WORD", "partOfSpeech": "NOUN", "polish": "senior", "turkish": "yaşlı, kıdemli", "english": "senior citizen", "example": "Miasto organizuje zajęcia dla seniorów.", "exampleTranslation": "Şehir yaşlılar için etkinlikler düzenliyor.", "gender": "MASCULINE_PERSONAL", "plural": "seniorzy"},
+    {"code": "b2-wyludniac-sie", "type": "WORD", "partOfSpeech": "VERB", "polish": "wyludniać się", "turkish": "nüfusu azalmak, boşalmak", "english": "to become depopulated", "example": "Małe miasteczka się wyludniają.", "exampleTranslation": "Küçük kasabaların nüfusu azalıyor.", "aspect": "IMPERFECTIVE", "aspectPair": "wyludnić się", "conjugation": {"tense": "PRESENT", "ja": "wyludniam się", "ty": "wyludniasz się", "onOna": "wyludnia się", "my": "wyludniamy się", "wy": "wyludniacie się", "oni": "wyludniają się", "pastMasculine": "wyludniał się", "pastFeminine": "wyludniała się", "imperative": "wyludniaj się"}},
+    {"code": "b2-starzenie-sie-spoleczenstwa", "type": "EXPRESSION", "polish": "Starzenie się społeczeństwa", "turkish": "toplumun yaşlanması", "english": "population ageing", "example": "Starzenie się społeczeństwa to problem całej Europy.", "exampleTranslation": "Toplumun yaşlanması bütün Avrupa'nın sorunu."},
+    {"code": "b2-wyz-demograficzny", "type": "EXPRESSION", "polish": "Wyż demograficzny", "turkish": "nüfus patlaması", "english": "baby boom", "example": "Urodziłem się w czasie wyżu demograficznego.", "exampleTranslation": "Nüfus patlaması döneminde doğdum."},
+    {"code": "b2-wedlug-danych-gus", "type": "EXPRESSION", "polish": "Według danych GUS", "turkish": "TÜİK'in (GUS) verilerine göre", "english": "according to Statistics Poland", "example": "Według danych GUS w Polsce mieszka 37 milionów osób.", "exampleTranslation": "GUS verilerine göre Polonya'da 37 milyon kişi yaşıyor.", "usageNote": "GUS, Polonya'nın resmî istatistik kurumudur."}
+  ]
+}

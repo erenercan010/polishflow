@@ -1,6 +1,7 @@
 import { AiExplanationPanel } from '../ai/AiExplanationPanel'
 import { tr } from '../../i18n/tr'
 import type { CatalogItem } from '../../types/catalog'
+import { GrammarInfo } from '../GrammarInfo'
 import { LevelBadge } from '../LevelBadge'
 import { SpeakButton } from '../SpeakButton'
 
@@ -27,6 +28,7 @@ export function CatalogItemCard({ item }: { item: CatalogItem }) {
         {item.turkishTranslation}
         {item.englishTranslation && <span className="text-slate-400"> · {item.englishTranslation}</span>}
       </p>
+      <GrammarInfo item={item} className="mt-1" />
 
       {item.exampleSentence && (
         <div className="mt-3 border-l-2 border-indigo-200 pl-3 text-sm">

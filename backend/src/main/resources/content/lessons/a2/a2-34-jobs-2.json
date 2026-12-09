@@ -1,0 +1,21 @@
+{
+  "code": "a2-34-jobs-2",
+  "level": "A2",
+  "sequence": 34,
+  "topic": "WORK",
+  "title": "Meslekler 2",
+  "items": [
+    {"code": "a2-prawnik", "type": "WORD", "partOfSpeech": "NOUN", "polish": "prawnik", "turkish": "avukat, hukukçu", "english": "lawyer", "example": "Potrzebuję dobrego prawnika.", "exampleTranslation": "İyi bir avukata ihtiyacım var.", "gender": "MASCULINE_PERSONAL", "plural": "prawnicy"},
+    {"code": "a2-inzynier", "type": "WORD", "partOfSpeech": "NOUN", "polish": "inżynier", "turkish": "mühendis", "english": "engineer", "example": "Mój mąż jest inżynierem budownictwa.", "exampleTranslation": "Kocam inşaat mühendisi.", "gender": "MASCULINE_PERSONAL", "plural": "inżynierowie"},
+    {"code": "a2-fryzjer", "type": "WORD", "partOfSpeech": "NOUN", "polish": "fryzjer", "turkish": "kuaför, berber", "english": "hairdresser", "example": "Mój fryzjer ma salon w centrum.", "exampleTranslation": "Kuaförümün merkezde salonu var.", "usageNote": "Kadın kuaför \"fryzjerka\"dır.", "gender": "MASCULINE_PERSONAL", "plural": "fryzjerzy"},
+    {"code": "a2-mechanik", "type": "WORD", "partOfSpeech": "NOUN", "polish": "mechanik", "turkish": "tamirci", "english": "mechanic", "example": "Mechanik naprawił mi samochód w jeden dzień.", "exampleTranslation": "Tamirci arabamı bir günde tamir etti.", "gender": "MASCULINE_PERSONAL", "plural": "mechanicy"},
+    {"code": "a2-ksiegowy", "type": "WORD", "partOfSpeech": "NOUN", "polish": "księgowy", "turkish": "muhasebeci", "english": "accountant", "example": "Nasz księgowy pracuje z domu.", "exampleTranslation": "Muhasebecimiz evden çalışıyor.", "usageNote": "Kadın muhasebeci \"księgowa\"dır.", "gender": "MASCULINE_PERSONAL", "plural": "księgowi"},
+    {"code": "a2-architekt", "type": "WORD", "partOfSpeech": "NOUN", "polish": "architekt", "turkish": "mimar", "english": "architect", "example": "Architekt zaprojektował nasz dom.", "exampleTranslation": "Mimar evimizi tasarladı.", "gender": "MASCULINE_PERSONAL", "plural": "architekci"},
+    {"code": "a2-sprzataczka", "type": "WORD", "partOfSpeech": "NOUN", "polish": "sprzątaczka", "turkish": "temizlikçi (kadın)", "english": "cleaner", "example": "Sprzątaczka przychodzi do biura wieczorem.", "exampleTranslation": "Temizlikçi ofise akşam gelir.", "gender": "FEMININE", "plural": "sprzątaczki"},
+    {"code": "a2-budowlaniec", "type": "WORD", "partOfSpeech": "NOUN", "polish": "budowlaniec", "turkish": "inşaat işçisi", "english": "construction worker", "example": "Budowlańcy pracują od szóstej rano.", "exampleTranslation": "İnşaat işçileri sabah altıdan itibaren çalışıyor.", "gender": "MASCULINE_PERSONAL", "plural": "budowlańcy"},
+    {"code": "a2-listonosz", "type": "WORD", "partOfSpeech": "NOUN", "polish": "listonosz", "turkish": "postacı", "english": "postman", "example": "Listonosz przynosi pocztę około południa.", "exampleTranslation": "Postacı postayı öğleye doğru getirir.", "gender": "MASCULINE_PERSONAL", "plural": "listonosze"},
+    {"code": "a2-kim-jestes-z-zawodu", "type": "EXPRESSION", "polish": "Kim jesteś z zawodu?", "turkish": "Mesleğin ne?", "english": "What do you do for a living?", "example": "Kim jesteś z zawodu? – Jestem fryzjerką.", "exampleTranslation": "Mesleğin ne? – Kuaförüm."},
+    {"code": "a2-pracuje-na-wlasny-rachunek", "type": "EXPRESSION", "polish": "Pracuję na własny rachunek.", "turkish": "Kendi hesabıma çalışıyorum.", "english": "I'm self-employed.", "example": "Nie mam szefa, pracuję na własny rachunek.", "exampleTranslation": "Patronum yok, kendi hesabıma çalışıyorum."},
+    {"code": "a2-lubie-swoja-prace", "type": "EXPRESSION", "polish": "Lubię swoją pracę.", "turkish": "İşimi seviyorum.", "english": "I like my job.", "example": "Mało zarabiam, ale lubię swoją pracę.", "exampleTranslation": "Az kazanıyorum ama işimi seviyorum."}
+  ]
+}

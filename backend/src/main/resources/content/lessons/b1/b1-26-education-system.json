@@ -1,0 +1,21 @@
+{
+  "code": "b1-26-education-system",
+  "level": "B1",
+  "sequence": 26,
+  "topic": "EDUCATION",
+  "title": "Eğitim sistemi",
+  "items": [
+    {"code": "b1-szkola-podstawowa", "type": "WORD", "partOfSpeech": "NOUN", "polish": "szkoła podstawowa", "turkish": "ilkokul", "english": "primary school", "example": "Moja córka chodzi do szkoły podstawowej.", "exampleTranslation": "Kızım ilkokula gidiyor.", "gender": "FEMININE", "plural": "szkoły podstawowe"},
+    {"code": "b1-liceum", "type": "WORD", "partOfSpeech": "NOUN", "polish": "liceum", "turkish": "lise", "english": "secondary school", "example": "Po liceum chcę studiować medycynę.", "exampleTranslation": "Liseden sonra tıp okumak istiyorum.", "usageNote": "Tekilde çekimde değişmez: w liceum, do liceum.", "gender": "NEUTER", "plural": "licea"},
+    {"code": "b1-matura", "type": "WORD", "partOfSpeech": "NOUN", "polish": "matura", "turkish": "lise bitirme sınavı", "english": "secondary school leaving exam", "example": "W maju zdaję maturę.", "exampleTranslation": "Mayısta lise bitirme sınavına giriyorum.", "gender": "FEMININE", "plural": "matury"},
+    {"code": "b1-przedszkole", "type": "WORD", "partOfSpeech": "NOUN", "polish": "przedszkole", "turkish": "anaokulu", "english": "kindergarten", "example": "Syn chodzi do przedszkola obok domu.", "exampleTranslation": "Oğlum evin yanındaki anaokuluna gidiyor.", "gender": "NEUTER", "plural": "przedszkola"},
+    {"code": "b1-dyplom", "type": "WORD", "partOfSpeech": "NOUN", "polish": "dyplom", "turkish": "diploma", "english": "diploma, degree", "example": "Mój dyplom jest uznawany w Polsce.", "exampleTranslation": "Diplomam Polonya'da tanınıyor.", "gender": "MASCULINE_INANIMATE", "plural": "dyplomy"},
+    {"code": "b1-kierunek", "type": "WORD", "partOfSpeech": "NOUN", "polish": "kierunek", "turkish": "bölüm (üniversite); yön", "english": "field of study; direction", "example": "Na jakim kierunku studiujesz?", "exampleTranslation": "Hangi bölümde okuyorsun?", "gender": "MASCULINE_INANIMATE", "plural": "kierunki"},
+    {"code": "b1-absolwent", "type": "WORD", "partOfSpeech": "NOUN", "polish": "absolwent", "turkish": "mezun", "english": "graduate", "example": "Jestem absolwentem politechniki.", "exampleTranslation": "Teknik üniversite mezunuyum.", "gender": "MASCULINE_PERSONAL", "plural": "absolwenci"},
+    {"code": "b1-nauczanie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "nauczanie", "turkish": "öğretim, eğitim", "english": "teaching", "example": "Nauczanie zdalne było trudne dla wszystkich.", "exampleTranslation": "Uzaktan eğitim herkes için zordu.", "gender": "NEUTER"},
+    {"code": "b1-zapisac-sie", "type": "WORD", "partOfSpeech": "VERB", "polish": "zapisać się", "turkish": "kaydolmak", "english": "to sign up", "example": "Zapisałem się na kurs tańca.", "exampleTranslation": "Dans kursuna kaydoldum.", "aspect": "PERFECTIVE", "aspectPair": "zapisywać się", "conjugation": {"tense": "FUTURE", "ja": "zapiszę się", "ty": "zapiszesz się", "onOna": "zapisze się", "my": "zapiszemy się", "wy": "zapiszecie się", "oni": "zapiszą się", "pastMasculine": "zapisał się", "pastFeminine": "zapisała się", "imperative": "zapisz się"}},
+    {"code": "b1-ucze-sie-do-egzaminu", "type": "EXPRESSION", "polish": "Uczę się do egzaminu.", "turkish": "Sınava çalışıyorum.", "english": "I'm studying for an exam.", "example": "Nie mogę wyjść, uczę się do egzaminu.", "exampleTranslation": "Dışarı çıkamam, sınava çalışıyorum."},
+    {"code": "b1-oblalem-egzamin", "type": "EXPRESSION", "polish": "Oblałem egzamin.", "turkish": "Sınavdan kaldım. (erkek)", "english": "I failed the exam.", "example": "Oblałem egzamin z fizyki i muszę go poprawiać.", "exampleTranslation": "Fizik sınavından kaldım ve bütünlemeye girmem lazım.", "usageNote": "Günlük dildir; kadınlar \"Oblałam\" der."},
+    {"code": "b1-sciagac-na-egzaminie", "type": "EXPRESSION", "polish": "Ściągać na egzaminie", "turkish": "sınavda kopya çekmek", "english": "to cheat in an exam", "example": "Nauczyciel złapał go na ściąganiu na egzaminie.", "exampleTranslation": "Öğretmen onu sınavda kopya çekerken yakaladı."}
+  ]
+}

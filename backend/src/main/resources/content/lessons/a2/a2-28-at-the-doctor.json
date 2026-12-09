@@ -1,0 +1,21 @@
+{
+  "code": "a2-28-at-the-doctor",
+  "level": "A2",
+  "sequence": 28,
+  "topic": "HEALTH",
+  "title": "Doktorda",
+  "items": [
+    {"code": "a2-przychodnia", "type": "WORD", "partOfSpeech": "NOUN", "polish": "przychodnia", "turkish": "sağlık merkezi, poliklinik", "english": "clinic", "example": "Przychodnia jest otwarta od ósmej.", "exampleTranslation": "Poliklinik saat sekizden itibaren açık.", "gender": "FEMININE", "plural": "przychodnie"},
+    {"code": "a2-wizyta", "type": "WORD", "partOfSpeech": "NOUN", "polish": "wizyta", "turkish": "randevu; ziyaret", "english": "appointment; visit", "example": "Mam wizytę u lekarza o dziesiątej.", "exampleTranslation": "Saat onda doktor randevum var.", "gender": "FEMININE", "plural": "wizyty"},
+    {"code": "a2-badanie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "badanie", "turkish": "muayene; tahlil", "english": "examination; test", "example": "Lekarz skierował mnie na badanie krwi.", "exampleTranslation": "Doktor beni kan tahliline gönderdi.", "gender": "NEUTER", "plural": "badania"},
+    {"code": "a2-kaszel", "type": "WORD", "partOfSpeech": "NOUN", "polish": "kaszel", "turkish": "öksürük", "english": "cough", "example": "Od tygodnia męczy mnie kaszel.", "exampleTranslation": "Bir haftadır öksürükten bitkinim.", "gender": "MASCULINE_INANIMATE", "plural": "kaszle"},
+    {"code": "a2-katar", "type": "WORD", "partOfSpeech": "NOUN", "polish": "katar", "turkish": "nezle, burun akıntısı", "english": "runny nose", "example": "Mam katar i trochę kicham.", "exampleTranslation": "Burnum akıyor ve biraz hapşırıyorum.", "gender": "MASCULINE_INANIMATE", "plural": "katary"},
+    {"code": "a2-gardlo", "type": "WORD", "partOfSpeech": "NOUN", "polish": "gardło", "turkish": "boğaz", "english": "throat", "example": "Boli mnie gardło przy przełykaniu.", "exampleTranslation": "Yutkunurken boğazım ağrıyor.", "gender": "NEUTER", "plural": "gardła"},
+    {"code": "a2-alergia", "type": "WORD", "partOfSpeech": "NOUN", "polish": "alergia", "turkish": "alerji", "english": "allergy", "example": "Mam alergię na orzechy.", "exampleTranslation": "Kuruyemişe alerjim var.", "gender": "FEMININE", "plural": "alergie"},
+    {"code": "a2-zwolnienie-lekarskie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "zwolnienie lekarskie", "turkish": "doktor raporu, hastalık izni", "english": "sick note", "example": "Lekarz dał mi zwolnienie lekarskie na tydzień.", "exampleTranslation": "Doktor bana bir haftalık rapor verdi.", "usageNote": "Günlük dilde eski formun adıyla \"L4\" de denir.", "gender": "NEUTER", "plural": "zwolnienia lekarskie"},
+    {"code": "a2-pacjent", "type": "WORD", "partOfSpeech": "NOUN", "polish": "pacjent", "turkish": "hasta", "english": "patient", "example": "Pan doktor przyjmuje dziś dwudziestu pacjentów.", "exampleTranslation": "Doktor bugün yirmi hasta bakıyor.", "usageNote": "Kadın hasta \"pacjentka\"dır.", "gender": "MASCULINE_PERSONAL", "plural": "pacjenci"},
+    {"code": "a2-od-kiedy-pan-to-ma", "type": "EXPRESSION", "polish": "Od kiedy pan to ma?", "turkish": "Bu şikâyet ne zamandan beri var?", "english": "How long have you had this?", "example": "Od kiedy pan to ma? – Od trzech dni.", "exampleTranslation": "Bu şikâyet ne zamandan beri var? – Üç gündür.", "usageNote": "Kadın hastaya \"Od kiedy pani to ma?\" denir."},
+    {"code": "a2-prosze-gleboko-oddychac", "type": "EXPRESSION", "polish": "Proszę głęboko oddychać.", "turkish": "Lütfen derin nefes alın.", "english": "Breathe deeply, please.", "example": "Proszę zdjąć koszulę i głęboko oddychać.", "exampleTranslation": "Lütfen gömleğinizi çıkarın ve derin nefes alın."},
+    {"code": "a2-jestem-uczulony-na-penicyline", "type": "EXPRESSION", "polish": "Jestem uczulony na penicylinę.", "turkish": "Penisiline alerjim var. (erkek)", "english": "I'm allergic to penicillin.", "example": "Panie doktorze, jestem uczulony na penicylinę.", "exampleTranslation": "Doktor bey, penisiline alerjim var.", "usageNote": "Kadınlar \"Jestem uczulona\" der."}
+  ]
+}

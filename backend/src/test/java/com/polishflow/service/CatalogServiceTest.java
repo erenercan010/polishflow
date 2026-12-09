@@ -4,6 +4,7 @@ import com.polishflow.dto.CatalogItemResponse;
 import com.polishflow.dto.PageResponse;
 import com.polishflow.entity.CatalogItem;
 import com.polishflow.entity.CefrLevel;
+import com.polishflow.entity.GrammaticalGender;
 import com.polishflow.entity.ItemType;
 import com.polishflow.entity.Lesson;
 import com.polishflow.entity.PartOfSpeech;
@@ -55,6 +56,9 @@ class CatalogServiceTest {
         assertThat(item.topicCode()).isEqualTo("SHOPPING");
         assertThat(item.topicName()).isEqualTo("Alışveriş");
         assertThat(item.lessonTitle()).isEqualTo("Markette alışveriş");
+        assertThat(item.grammaticalGender()).isEqualTo(GrammaticalGender.MASCULINE_INANIMATE);
+        assertThat(item.pluralForm()).isEqualTo("chleby");
+        assertThat(item.verbConjugation()).isNull();
     }
 
     @Test
@@ -102,6 +106,8 @@ class CatalogServiceTest {
         item.setPartOfSpeech(PartOfSpeech.NOUN);
         item.setPolishText("chleb");
         item.setTurkishTranslation("ekmek");
+        item.setGrammaticalGender(GrammaticalGender.MASCULINE_INANIMATE);
+        item.setPluralForm("chleby");
         return item;
     }
 }

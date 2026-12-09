@@ -1,0 +1,21 @@
+{
+  "code": "b1-13-teamwork",
+  "level": "B1",
+  "sequence": 13,
+  "topic": "WORK",
+  "title": "Ekip çalışması",
+  "items": [
+    {"code": "b1-zebranie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "zebranie", "turkish": "toplantı", "english": "meeting", "example": "Zebranie zespołu jest w poniedziałek.", "exampleTranslation": "Ekip toplantısı pazartesi.", "gender": "NEUTER", "plural": "zebrania"},
+    {"code": "b1-zespol", "type": "WORD", "partOfSpeech": "NOUN", "polish": "zespół", "turkish": "ekip; grup (müzik)", "english": "team; band", "example": "Pracuję w małym zespole.", "exampleTranslation": "Küçük bir ekipte çalışıyorum.", "gender": "MASCULINE_INANIMATE", "plural": "zespoły"},
+    {"code": "b1-wspolpraca", "type": "WORD", "partOfSpeech": "NOUN", "polish": "współpraca", "turkish": "iş birliği", "english": "cooperation", "example": "Dziękuję za dobrą współpracę.", "exampleTranslation": "İyi iş birliği için teşekkürler.", "gender": "FEMININE"},
+    {"code": "b1-prezentacja", "type": "WORD", "partOfSpeech": "NOUN", "polish": "prezentacja", "turkish": "sunum", "english": "presentation", "example": "Jutro mam prezentację dla klienta.", "exampleTranslation": "Yarın müşteriye sunumum var.", "gender": "FEMININE", "plural": "prezentacje"},
+    {"code": "b1-projekt", "type": "WORD", "partOfSpeech": "NOUN", "polish": "projekt", "turkish": "proje", "english": "project", "example": "Projekt musi być gotowy do końca roku.", "exampleTranslation": "Proje yıl sonuna kadar hazır olmalı.", "gender": "MASCULINE_INANIMATE", "plural": "projekty"},
+    {"code": "b1-przygotowac", "type": "WORD", "partOfSpeech": "VERB", "polish": "przygotować", "turkish": "hazırlamak", "english": "to prepare", "example": "Przygotuję prezentację na jutro.", "exampleTranslation": "Sunumu yarına hazırlayacağım.", "aspect": "PERFECTIVE", "aspectPair": "przygotowywać", "conjugation": {"tense": "FUTURE", "ja": "przygotuję", "ty": "przygotujesz", "onOna": "przygotuje", "my": "przygotujemy", "wy": "przygotujecie", "oni": "przygotują", "pastMasculine": "przygotował", "pastFeminine": "przygotowała", "imperative": "przygotuj"}},
+    {"code": "b1-wspolpracownik", "type": "WORD", "partOfSpeech": "NOUN", "polish": "współpracownik", "turkish": "iş arkadaşı", "english": "co-worker", "example": "Moi współpracownicy są bardzo pomocni.", "exampleTranslation": "İş arkadaşlarım çok yardımsever.", "gender": "MASCULINE_PERSONAL", "plural": "współpracownicy"},
+    {"code": "b1-ustalic", "type": "WORD", "partOfSpeech": "VERB", "polish": "ustalić", "turkish": "kararlaştırmak, belirlemek", "english": "to agree on, to establish", "example": "Musimy ustalić datę spotkania.", "exampleTranslation": "Toplantı tarihini belirlememiz lazım.", "aspect": "PERFECTIVE", "aspectPair": "ustalać", "conjugation": {"tense": "FUTURE", "ja": "ustalę", "ty": "ustalisz", "onOna": "ustali", "my": "ustalimy", "wy": "ustalicie", "oni": "ustalą", "pastMasculine": "ustalił", "pastFeminine": "ustaliła", "imperative": "ustal"}},
+    {"code": "b1-harmonogram", "type": "WORD", "partOfSpeech": "NOUN", "polish": "harmonogram", "turkish": "takvim, program", "english": "schedule", "example": "Harmonogram projektu jest bardzo napięty.", "exampleTranslation": "Projenin takvimi çok sıkışık.", "gender": "MASCULINE_INANIMATE", "plural": "harmonogramy"},
+    {"code": "b1-kto-sie-tym-zajmie", "type": "EXPRESSION", "polish": "Kto się tym zajmie?", "turkish": "Bununla kim ilgilenecek?", "english": "Who will deal with this?", "example": "Mamy nowe zlecenie. Kto się tym zajmie?", "exampleTranslation": "Yeni bir siparişimiz var. Bununla kim ilgilenecek?"},
+    {"code": "b1-wrocmy-do-tematu", "type": "EXPRESSION", "polish": "Wróćmy do tematu.", "turkish": "Konuya dönelim.", "english": "Let's get back to the point.", "example": "Wróćmy do tematu, mamy mało czasu.", "exampleTranslation": "Konuya dönelim, vaktimiz az."},
+    {"code": "b1-jestesmy-w-kontakcie", "type": "EXPRESSION", "polish": "Jesteśmy w kontakcie.", "turkish": "Haberleşiriz.", "english": "We'll be in touch.", "example": "Dziękuję za spotkanie, jesteśmy w kontakcie.", "exampleTranslation": "Görüşme için teşekkürler, haberleşiriz."}
+  ]
+}

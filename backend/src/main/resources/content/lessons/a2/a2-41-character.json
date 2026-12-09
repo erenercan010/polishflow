@@ -1,0 +1,21 @@
+{
+  "code": "a2-41-character",
+  "level": "A2",
+  "sequence": 41,
+  "topic": "EMOTIONS",
+  "title": "Karakter",
+  "items": [
+    {"code": "a2-cierpliwy", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "cierpliwy", "turkish": "sabırlı", "english": "patient", "example": "Nauczyciel musi być cierpliwy.", "exampleTranslation": "Öğretmen sabırlı olmalı."},
+    {"code": "a2-leniwy", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "leniwy", "turkish": "tembel", "english": "lazy", "example": "W niedzielę jestem bardzo leniwy.", "exampleTranslation": "Pazar günleri çok tembel olurum."},
+    {"code": "a2-pracowity", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "pracowity", "turkish": "çalışkan", "english": "hard-working", "example": "Nowy kolega jest bardzo pracowity.", "exampleTranslation": "Yeni iş arkadaşımız çok çalışkan."},
+    {"code": "a2-niesmialy", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "nieśmiały", "turkish": "utangaç", "english": "shy", "example": "Jako dziecko byłem bardzo nieśmiały.", "exampleTranslation": "Çocukken çok utangaçtım."},
+    {"code": "a2-wesoly", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "wesoły", "turkish": "neşeli", "english": "cheerful", "example": "Babcia jest zawsze wesoła.", "exampleTranslation": "Büyükannem hep neşelidir."},
+    {"code": "a2-uprzejmy", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "uprzejmy", "turkish": "kibar", "english": "polite", "example": "Pani w urzędzie była bardzo uprzejma.", "exampleTranslation": "Dairedeki hanım çok kibardı."},
+    {"code": "a2-szczery", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "szczery", "turkish": "samimi, dürüst", "english": "sincere, honest", "example": "Bądź ze mną szczery.", "exampleTranslation": "Bana karşı dürüst ol."},
+    {"code": "a2-uparty", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "uparty", "turkish": "inatçı", "english": "stubborn", "example": "Mój brat jest uparty jak osioł.", "exampleTranslation": "Kardeşim keçi gibi inatçıdır.", "usageNote": "Lehçede inatçılık eşekle anlatılır: uparty jak osioł (eşek gibi inatçı)."},
+    {"code": "a2-odpowiedzialny", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "odpowiedzialny", "turkish": "sorumlu; sorumluluk sahibi", "english": "responsible", "example": "To bardzo odpowiedzialna praca.", "exampleTranslation": "Bu çok sorumluluk isteyen bir iş."},
+    {"code": "a2-ma-poczucie-humoru", "type": "EXPRESSION", "polish": "Ma poczucie humoru.", "turkish": "Espri anlayışı var.", "english": "He has a sense of humour.", "example": "Lubię go, bo ma świetne poczucie humoru.", "exampleTranslation": "Ondan hoşlanıyorum, çünkü harika bir espri anlayışı var."},
+    {"code": "a2-jaki-on-jest", "type": "EXPRESSION", "polish": "Jaki on jest?", "turkish": "O nasıl biri? (karakter olarak)", "english": "What's he like?", "example": "Znasz nowego szefa? Jaki on jest? – Wymagający, ale sprawiedliwy.", "exampleTranslation": "Yeni patronu tanıyor musun? Nasıl biri? – Talepkâr ama adil.", "usageNote": "Görünüşü sormak için \"Jak on wygląda?\" denir."},
+    {"code": "a2-nie-badz-taki", "type": "EXPRESSION", "polish": "Nie bądź taki!", "turkish": "Öyle yapma!", "english": "Don't be like that!", "example": "Nie bądź taki, pożycz mi samochód na jeden dzień.", "exampleTranslation": "Öyle yapma, arabanı bir günlüğüne ödünç ver."}
+  ]
+}

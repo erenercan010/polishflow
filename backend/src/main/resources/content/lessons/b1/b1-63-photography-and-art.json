@@ -1,0 +1,21 @@
+{
+  "code": "b1-63-photography-and-art",
+  "level": "B1",
+  "sequence": 63,
+  "topic": "HOBBIES",
+  "title": "Fotoğraf ve sanat",
+  "items": [
+    {"code": "b1-aparat-fotograficzny", "type": "WORD", "partOfSpeech": "NOUN", "polish": "aparat fotograficzny", "turkish": "fotoğraf makinesi", "english": "camera", "example": "Kupiłem używany aparat fotograficzny.", "exampleTranslation": "İkinci el bir fotoğraf makinesi aldım.", "gender": "MASCULINE_INANIMATE", "plural": "aparaty fotograficzne"},
+    {"code": "b1-obiektyw", "type": "WORD", "partOfSpeech": "NOUN", "polish": "obiektyw", "turkish": "objektif", "english": "lens", "example": "Ten obiektyw robi piękne portrety.", "exampleTranslation": "Bu objektif güzel portreler çekiyor.", "gender": "MASCULINE_INANIMATE", "plural": "obiektywy"},
+    {"code": "b1-galeria", "type": "WORD", "partOfSpeech": "NOUN", "polish": "galeria", "turkish": "galeri", "english": "gallery", "example": "W galerii jest nowa wystawa fotografii.", "exampleTranslation": "Galeride yeni bir fotoğraf sergisi var.", "gender": "FEMININE", "plural": "galerie"},
+    {"code": "b1-rzezba", "type": "WORD", "partOfSpeech": "NOUN", "polish": "rzeźba", "turkish": "heykel", "english": "sculpture", "example": "W parku stoi nowoczesna rzeźba.", "exampleTranslation": "Parkta modern bir heykel duruyor.", "gender": "FEMININE", "plural": "rzeźby"},
+    {"code": "b1-artysta", "type": "WORD", "partOfSpeech": "NOUN", "polish": "artysta", "turkish": "sanatçı", "english": "artist", "example": "Mój dziadek był artystą malarzem.", "exampleTranslation": "Dedem ressamdı.", "gender": "MASCULINE_PERSONAL", "plural": "artyści"},
+    {"code": "b1-malarz", "type": "WORD", "partOfSpeech": "NOUN", "polish": "malarz", "turkish": "ressam; boyacı", "english": "painter", "example": "Jan Matejko to słynny polski malarz.", "exampleTranslation": "Jan Matejko ünlü bir Polonyalı ressamdır.", "gender": "MASCULINE_PERSONAL", "plural": "malarze"},
+    {"code": "b1-portret", "type": "WORD", "partOfSpeech": "NOUN", "polish": "portret", "turkish": "portre", "english": "portrait", "example": "Zrobiłem jej portret w świetle zachodzącego słońca.", "exampleTranslation": "Batan güneşin ışığında onun portresini çektim.", "gender": "MASCULINE_INANIMATE", "plural": "portrety"},
+    {"code": "b1-krajobraz", "type": "WORD", "partOfSpeech": "NOUN", "polish": "krajobraz", "turkish": "manzara, peyzaj", "english": "landscape", "example": "Najchętniej fotografuję krajobrazy.", "exampleTranslation": "En çok manzara fotoğrafı çekerim.", "gender": "MASCULINE_INANIMATE", "plural": "krajobrazy"},
+    {"code": "b1-dzielo-sztuki", "type": "WORD", "partOfSpeech": "NOUN", "polish": "dzieło sztuki", "turkish": "sanat eseri", "english": "work of art", "example": "To prawdziwe dzieło sztuki!", "exampleTranslation": "Bu gerçek bir sanat eseri!", "gender": "NEUTER", "plural": "dzieła sztuki"},
+    {"code": "b1-usmiech-prosze", "type": "EXPRESSION", "polish": "Uśmiech, proszę!", "turkish": "Gülümseyin lütfen!", "english": "Smile, please!", "example": "Stańcie bliżej. Uśmiech, proszę!", "exampleTranslation": "Daha yakın durun. Gülümseyin lütfen!"},
+    {"code": "b1-zdjecie-wyszlo-nieostre", "type": "EXPRESSION", "polish": "Zdjęcie wyszło nieostre.", "turkish": "Fotoğraf bulanık çıktı.", "english": "The photo came out blurry.", "example": "Ręka mi drżała i zdjęcie wyszło nieostre.", "exampleTranslation": "Elim titredi ve fotoğraf bulanık çıktı."},
+    {"code": "b1-na-pierwszym-planie", "type": "EXPRESSION", "polish": "Na pierwszym planie", "turkish": "ön planda", "english": "in the foreground", "example": "Na pierwszym planie widać kościół.", "exampleTranslation": "Ön planda bir kilise görülüyor."}
+  ]
+}

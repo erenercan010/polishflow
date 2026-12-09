@@ -1,0 +1,21 @@
+{
+  "code": "b2-16-relationship-psychology",
+  "level": "B2",
+  "sequence": 16,
+  "topic": "EMOTIONS",
+  "title": "İlişkilerin psikolojisi",
+  "items": [
+    {"code": "b2-bliskosc", "type": "WORD", "partOfSpeech": "NOUN", "polish": "bliskość", "turkish": "yakınlık", "english": "closeness, intimacy", "example": "Potrzebuję bliskości i czułości.", "exampleTranslation": "Yakınlığa ve şefkate ihtiyacım var.", "gender": "FEMININE"},
+    {"code": "b2-wiez", "type": "WORD", "partOfSpeech": "NOUN", "polish": "więź", "turkish": "bağ", "english": "bond", "example": "Między nimi jest silna więź.", "exampleTranslation": "Aralarında güçlü bir bağ var.", "gender": "FEMININE", "plural": "więzi"},
+    {"code": "b2-samoocena", "type": "WORD", "partOfSpeech": "NOUN", "polish": "samoocena", "turkish": "özsaygı, özgüven", "english": "self-esteem", "example": "Krytyka obniżyła jej samoocenę.", "exampleTranslation": "Eleştiri onun özgüvenini düşürdü.", "gender": "FEMININE"},
+    {"code": "b2-poczucie-winy", "type": "WORD", "partOfSpeech": "NOUN", "polish": "poczucie winy", "turkish": "suçluluk duygusu", "english": "sense of guilt", "example": "Męczy mnie poczucie winy.", "exampleTranslation": "Suçluluk duygusu içimi kemiriyor.", "gender": "NEUTER"},
+    {"code": "b2-empatia", "type": "WORD", "partOfSpeech": "NOUN", "polish": "empatia", "turkish": "empati", "english": "empathy", "example": "Lekarzowi potrzebna jest empatia.", "exampleTranslation": "Doktorun empatiye ihtiyacı vardır.", "gender": "FEMININE"},
+    {"code": "b2-granica", "type": "WORD", "partOfSpeech": "NOUN", "polish": "granica", "turkish": "sınır", "english": "boundary, border", "example": "Trzeba umieć stawiać granice.", "exampleTranslation": "Sınır koymayı bilmek gerekir.", "gender": "FEMININE", "plural": "granice"},
+    {"code": "b2-manipulacja", "type": "WORD", "partOfSpeech": "NOUN", "polish": "manipulacja", "turkish": "manipülasyon", "english": "manipulation", "example": "To była zwykła manipulacja.", "exampleTranslation": "Bu düpedüz manipülasyondu.", "gender": "FEMININE", "plural": "manipulacje"},
+    {"code": "b2-toksyczny", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "toksyczny", "turkish": "toksik, zehirli", "english": "toxic", "example": "Wreszcie zakończyła toksyczny związek.", "exampleTranslation": "Sonunda toksik ilişkisini bitirdi."},
+    {"code": "b2-wsparcie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "wsparcie", "turkish": "destek", "english": "support", "example": "Dziękuję za wsparcie w trudnych chwilach.", "exampleTranslation": "Zor anlarda verdiğin destek için teşekkürler.", "gender": "NEUTER"},
+    {"code": "b2-nadawac-na-tych-samych-falach", "type": "EXPRESSION", "polish": "Nadawać na tych samych falach", "turkish": "aynı frekansta olmak", "english": "to be on the same wavelength", "example": "Od razu poczuliśmy, że nadajemy na tych samych falach.", "exampleTranslation": "Aynı frekansta olduğumuzu hemen hissettik."},
+    {"code": "b2-wylewac-swoje-zale", "type": "EXPRESSION", "polish": "Wylewać swoje żale", "turkish": "dertlerini dökmek", "english": "to pour one's heart out", "example": "Wylewała przed nami swoje żale.", "exampleTranslation": "Bize dertlerini döktü."},
+    {"code": "b2-ranic-czyjes-uczucia", "type": "EXPRESSION", "polish": "Ranić czyjeś uczucia", "turkish": "birinin duygularını incitmek", "english": "to hurt someone's feelings", "example": "Nie chciałem ranić twoich uczuć.", "exampleTranslation": "Duygularını incitmek istemedim."}
+  ]
+}

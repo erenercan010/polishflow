@@ -1,0 +1,21 @@
+{
+  "code": "a2-31-school-subjects",
+  "level": "A2",
+  "sequence": 31,
+  "topic": "EDUCATION",
+  "title": "Okul dersleri",
+  "items": [
+    {"code": "a2-przedmiot", "type": "WORD", "partOfSpeech": "NOUN", "polish": "przedmiot", "turkish": "(okul) ders; nesne", "english": "subject; object", "example": "Mój ulubiony przedmiot to historia.", "exampleTranslation": "En sevdiğim ders tarih.", "gender": "MASCULINE_INANIMATE", "plural": "przedmioty"},
+    {"code": "a2-matematyka", "type": "WORD", "partOfSpeech": "NOUN", "polish": "matematyka", "turkish": "matematik", "english": "mathematics", "example": "Matematyka zawsze była dla mnie trudna.", "exampleTranslation": "Matematik benim için hep zordu.", "gender": "FEMININE"},
+    {"code": "a2-historia", "type": "WORD", "partOfSpeech": "NOUN", "polish": "historia", "turkish": "tarih; hikâye", "english": "history; story", "example": "Interesuję się historią Polski.", "exampleTranslation": "Polonya tarihiyle ilgileniyorum.", "gender": "FEMININE", "plural": "historie"},
+    {"code": "a2-biologia", "type": "WORD", "partOfSpeech": "NOUN", "polish": "biologia", "turkish": "biyoloji", "english": "biology", "example": "Na biologii uczymy się o roślinach.", "exampleTranslation": "Biyoloji dersinde bitkileri öğreniyoruz.", "gender": "FEMININE"},
+    {"code": "a2-geografia", "type": "WORD", "partOfSpeech": "NOUN", "polish": "geografia", "turkish": "coğrafya", "english": "geography", "example": "Z geografii mam piątkę.", "exampleTranslation": "Coğrafyadan beş aldım.", "gender": "FEMININE"},
+    {"code": "a2-ocena", "type": "WORD", "partOfSpeech": "NOUN", "polish": "ocena", "turkish": "not; değerlendirme", "english": "mark, grade; assessment", "example": "Dostałem dobrą ocenę z testu.", "exampleTranslation": "Testten iyi bir not aldım.", "usageNote": "Polonya okullarında notlar 1 ile 6 arasındadır; 6 en yüksek nottur.", "gender": "FEMININE", "plural": "oceny"},
+    {"code": "a2-klasa", "type": "WORD", "partOfSpeech": "NOUN", "polish": "klasa", "turkish": "sınıf", "english": "class; classroom", "example": "Mój syn jest w trzeciej klasie.", "exampleTranslation": "Oğlum üçüncü sınıfta.", "gender": "FEMININE", "plural": "klasy"},
+    {"code": "a2-zadanie-domowe", "type": "WORD", "partOfSpeech": "NOUN", "polish": "zadanie domowe", "turkish": "ev ödevi", "english": "homework", "example": "Najpierw zrób zadanie domowe, potem graj.", "exampleTranslation": "Önce ödevini yap, sonra oyna.", "gender": "NEUTER", "plural": "zadania domowe"},
+    {"code": "a2-swiadectwo", "type": "WORD", "partOfSpeech": "NOUN", "polish": "świadectwo", "turkish": "karne; belge", "english": "school report; certificate", "example": "Na koniec roku dostaliśmy świadectwa.", "exampleTranslation": "Yıl sonunda karnelerimizi aldık.", "gender": "NEUTER", "plural": "świadectwa"},
+    {"code": "a2-z-czego-masz-egzamin", "type": "EXPRESSION", "polish": "Z czego masz egzamin?", "turkish": "Hangi dersten sınavın var?", "english": "What's your exam in?", "example": "Z czego masz jutro egzamin? – Z chemii.", "exampleTranslation": "Yarın hangi dersten sınavın var? – Kimyadan."},
+    {"code": "a2-odrobiles-lekcje", "type": "EXPRESSION", "polish": "Odrobiłeś lekcje?", "turkish": "Ödevlerini yaptın mı?", "english": "Have you done your homework?", "example": "Odrobiłeś lekcje? – Jeszcze nie, zaraz zrobię.", "exampleTranslation": "Ödevlerini yaptın mı? – Daha değil, hemen yapacağım.", "usageNote": "\"odrabiać lekcje\" ödev yapmak demektir."},
+    {"code": "a2-jestem-dobry-z-matematyki", "type": "EXPRESSION", "polish": "Jestem dobry z matematyki.", "turkish": "Matematikte iyiyim.", "english": "I'm good at maths.", "example": "Jestem dobry z matematyki, ale słaby z języków.", "exampleTranslation": "Matematikte iyiyim ama dillerde zayıfım.", "usageNote": "Kadınlar \"Jestem dobra z…\" der."}
+  ]
+}

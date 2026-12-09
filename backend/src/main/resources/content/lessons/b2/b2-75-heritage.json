@@ -1,0 +1,21 @@
+{
+  "code": "b2-75-heritage",
+  "level": "B2",
+  "sequence": 75,
+  "topic": "MEDIA_SOCIETY",
+  "title": "Kültürel miras",
+  "items": [
+    {"code": "b2-dziedzictwo", "type": "WORD", "partOfSpeech": "NOUN", "polish": "dziedzictwo", "turkish": "miras", "english": "heritage", "example": "Musimy chronić dziedzictwo kulturowe.", "exampleTranslation": "Kültürel mirası korumamız gerekiyor.", "gender": "NEUTER"},
+    {"code": "b2-folklor", "type": "WORD", "partOfSpeech": "NOUN", "polish": "folklor", "turkish": "folklor", "english": "folklore", "example": "Folklor góralski jest bardzo żywy.", "exampleTranslation": "Dağlıların folkloru hâlâ çok canlı.", "gender": "MASCULINE_INANIMATE"},
+    {"code": "b2-rzemioslo", "type": "WORD", "partOfSpeech": "NOUN", "polish": "rzemiosło", "turkish": "zanaat", "english": "craft", "example": "Tradycyjne rzemiosło powoli zanika.", "exampleTranslation": "Geleneksel zanaatlar yavaş yavaş yok oluyor.", "gender": "NEUTER", "plural": "rzemiosła"},
+    {"code": "b2-obrzed", "type": "WORD", "partOfSpeech": "NOUN", "polish": "obrzęd", "turkish": "ayin, gelenek", "english": "ritual", "example": "Topienie Marzanny to dawny obrzęd wiosenny.", "exampleTranslation": "Marzanna'yı suda boğmak eski bir bahar geleneğidir.", "gender": "MASCULINE_INANIMATE", "plural": "obrzędy"},
+    {"code": "b2-ludowy", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "ludowy", "turkish": "halk (ile ilgili), folklorik", "english": "folk", "example": "Na festiwalu grały zespoły ludowe.", "exampleTranslation": "Festivalde halk müziği grupları çaldı."},
+    {"code": "b2-skansen", "type": "WORD", "partOfSpeech": "NOUN", "polish": "skansen", "turkish": "açık hava müzesi", "english": "open-air museum", "example": "W skansenie zobaczysz dawne chaty.", "exampleTranslation": "Açık hava müzesinde eski köy evlerini görebilirsin.", "gender": "MASCULINE_INANIMATE", "plural": "skanseny"},
+    {"code": "b2-stroj-ludowy", "type": "WORD", "partOfSpeech": "NOUN", "polish": "strój ludowy", "turkish": "yöresel kıyafet", "english": "folk costume", "example": "Tancerze mieli na sobie stroje ludowe.", "exampleTranslation": "Dansçılar yöresel kıyafetler giymişti.", "gender": "MASCULINE_INANIMATE", "plural": "stroje ludowe"},
+    {"code": "b2-zabytek-klasy-zerowej", "type": "WORD", "partOfSpeech": "NOUN", "polish": "zabytek klasy zerowej", "turkish": "birinci derece tarihî eser", "english": "landmark of the highest class", "example": "Kopalnia soli w Wieliczce to zabytek klasy zerowej.", "exampleTranslation": "Wieliczka Tuz Madeni birinci derece tarihî eserdir.", "gender": "MASCULINE_INANIMATE", "plural": "zabytki klasy zerowej"},
+    {"code": "b2-wpis-na-liste-unesco", "type": "WORD", "partOfSpeech": "NOUN", "polish": "wpis na listę UNESCO", "turkish": "UNESCO listesine girme", "english": "UNESCO listing", "example": "Stare Miasto doczekało się wpisu na listę UNESCO.", "exampleTranslation": "Eski Şehir UNESCO listesine girdi.", "gender": "MASCULINE_INANIMATE", "plural": "wpisy na listę UNESCO"},
+    {"code": "b2-kultywowac-tradycje", "type": "EXPRESSION", "polish": "Kultywować tradycję", "turkish": "geleneği yaşatmak", "english": "to cultivate a tradition", "example": "Na wsi wciąż kultywuje się dawne tradycje.", "exampleTranslation": "Köyde eski gelenekler hâlâ yaşatılıyor."},
+    {"code": "b2-przekazywac-z-pokolenia-na-pokolenie", "type": "EXPRESSION", "polish": "Przekazywać z pokolenia na pokolenie", "turkish": "kuşaktan kuşağa aktarmak", "english": "to pass down from generation to generation", "example": "Przepis przekazywany jest z pokolenia na pokolenie.", "exampleTranslation": "Tarif kuşaktan kuşağa aktarılıyor."},
+    {"code": "b2-dobro-narodowe", "type": "EXPRESSION", "polish": "Dobro narodowe", "turkish": "ulusal değer", "english": "national treasure", "example": "Chopin to nasze dobro narodowe.", "exampleTranslation": "Chopin bizim ulusal değerimizdir."}
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "code": "b1-16-books-and-films",
+  "level": "B1",
+  "sequence": 16,
+  "topic": "HOBBIES",
+  "title": "Kitaplar ve filmler",
+  "items": [
+    {"code": "b1-powiesc", "type": "WORD", "partOfSpeech": "NOUN", "polish": "powieść", "turkish": "roman", "english": "novel", "example": "Czytam nową powieść Olgi Tokarczuk.", "exampleTranslation": "Olga Tokarczuk'un yeni romanını okuyorum.", "gender": "FEMININE", "plural": "powieści"},
+    {"code": "b1-autor", "type": "WORD", "partOfSpeech": "NOUN", "polish": "autor", "turkish": "yazar", "english": "author", "example": "Autor podpisywał książki w księgarni.", "exampleTranslation": "Yazar kitapçıda kitap imzalıyordu.", "gender": "MASCULINE_PERSONAL", "plural": "autorzy"},
+    {"code": "b1-bohater", "type": "WORD", "partOfSpeech": "NOUN", "polish": "bohater", "turkish": "kahraman", "english": "hero; main character", "example": "Główny bohater filmu to młody lekarz.", "exampleTranslation": "Filmin ana kahramanı genç bir doktor.", "gender": "MASCULINE_PERSONAL", "plural": "bohaterowie"},
+    {"code": "b1-fabula", "type": "WORD", "partOfSpeech": "NOUN", "polish": "fabuła", "turkish": "olay örgüsü", "english": "plot", "example": "Fabuła jest prosta, ale wciągająca.", "exampleTranslation": "Olay örgüsü basit ama sürükleyici.", "gender": "FEMININE", "plural": "fabuły"},
+    {"code": "b1-rezyser", "type": "WORD", "partOfSpeech": "NOUN", "polish": "reżyser", "turkish": "yönetmen", "english": "director", "example": "Ten reżyser zdobył Oscara.", "exampleTranslation": "Bu yönetmen Oscar kazandı.", "gender": "MASCULINE_PERSONAL", "plural": "reżyserzy"},
+    {"code": "b1-ekranizacja", "type": "WORD", "partOfSpeech": "NOUN", "polish": "ekranizacja", "turkish": "(kitaptan) film uyarlaması", "english": "screen adaptation", "example": "Ekranizacja jest gorsza od książki.", "exampleTranslation": "Film uyarlaması kitaptan daha kötü.", "gender": "FEMININE", "plural": "ekranizacje"},
+    {"code": "b1-recenzja", "type": "WORD", "partOfSpeech": "NOUN", "polish": "recenzja", "turkish": "eleştiri yazısı", "english": "review", "example": "Film dostał świetne recenzje.", "exampleTranslation": "Film harika eleştiriler aldı.", "gender": "FEMININE", "plural": "recenzje"},
+    {"code": "b1-kryminal", "type": "WORD", "partOfSpeech": "NOUN", "polish": "kryminał", "turkish": "polisiye (roman, film)", "english": "crime novel; crime film", "example": "Wieczorem lubię czytać kryminały.", "exampleTranslation": "Akşamları polisiye okumayı severim.", "gender": "MASCULINE_INANIMATE", "plural": "kryminały"},
+    {"code": "b1-polecac", "type": "WORD", "partOfSpeech": "VERB", "polish": "polecać", "turkish": "tavsiye etmek", "english": "to recommend", "example": "Polecam ten film, jest świetny.", "exampleTranslation": "Bu filmi tavsiye ederim, harika.", "aspect": "IMPERFECTIVE", "aspectPair": "polecić", "conjugation": {"tense": "PRESENT", "ja": "polecam", "ty": "polecasz", "onOna": "poleca", "my": "polecamy", "wy": "polecacie", "oni": "polecają", "pastMasculine": "polecał", "pastFeminine": "polecała", "imperative": "polecaj"}},
+    {"code": "b1-o-czym-jest-ta-ksiazka", "type": "EXPRESSION", "polish": "O czym jest ta książka?", "turkish": "Bu kitap ne hakkında?", "english": "What is this book about?", "example": "O czym jest ta książka? – O wojnie i miłości.", "exampleTranslation": "Bu kitap ne hakkında? – Savaş ve aşk hakkında."},
+    {"code": "b1-nie-zdradzaj-zakonczenia", "type": "EXPRESSION", "polish": "Nie zdradzaj zakończenia!", "turkish": "Sonunu söyleme!", "english": "No spoilers!", "example": "Nie zdradzaj zakończenia, jeszcze nie oglądałem!", "exampleTranslation": "Sonunu söyleme, daha izlemedim!"},
+    {"code": "b1-film-oparty-na-faktach", "type": "EXPRESSION", "polish": "Film oparty na faktach", "turkish": "gerçek olaylara dayanan film", "english": "a film based on true events", "example": "To film oparty na faktach z czasów wojny.", "exampleTranslation": "Bu, savaş dönemindeki gerçek olaylara dayanan bir film."}
+  ]
+}

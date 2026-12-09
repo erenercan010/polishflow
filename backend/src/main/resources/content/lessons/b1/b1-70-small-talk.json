@@ -1,0 +1,21 @@
+{
+  "code": "b1-70-small-talk",
+  "level": "B1",
+  "sequence": 70,
+  "topic": "MEETING_PEOPLE",
+  "title": "Tanışma ve sohbet",
+  "items": [
+    {"code": "b1-rozmowca", "type": "WORD", "partOfSpeech": "NOUN", "polish": "rozmówca", "turkish": "sohbet ettiği kişi, muhatap", "english": "interlocutor", "example": "Patrz rozmówcy w oczy.", "exampleTranslation": "Konuştuğun kişinin gözlerine bak.", "gender": "MASCULINE_PERSONAL", "plural": "rozmówcy"},
+    {"code": "b1-pogawedka", "type": "WORD", "partOfSpeech": "NOUN", "polish": "pogawędka", "turkish": "sohbet, laflama", "english": "chat", "example": "Zatrzymaliśmy się na krótką pogawędkę.", "exampleTranslation": "Kısa bir sohbet için durduk.", "gender": "FEMININE", "plural": "pogawędki"},
+    {"code": "b1-wizytowka", "type": "WORD", "partOfSpeech": "NOUN", "polish": "wizytówka", "turkish": "kartvizit", "english": "business card", "example": "Proszę, oto moja wizytówka.", "exampleTranslation": "Buyurun, kartvizitim.", "gender": "FEMININE", "plural": "wizytówki"},
+    {"code": "b1-znajomosc", "type": "WORD", "partOfSpeech": "NOUN", "polish": "znajomość", "turkish": "tanışıklık; bilgi (dil vb.)", "english": "acquaintance; knowledge", "example": "Nasza znajomość zaczęła się na studiach.", "exampleTranslation": "Tanışıklığımız üniversitede başladı.", "gender": "FEMININE", "plural": "znajomości"},
+    {"code": "b1-poznac-sie", "type": "WORD", "partOfSpeech": "VERB", "polish": "poznać się", "turkish": "tanışmak", "english": "to meet (for the first time)", "example": "Poznaliśmy się na weselu u znajomych.", "exampleTranslation": "Arkadaşlarımızın düğününde tanıştık.", "aspect": "PERFECTIVE", "aspectPair": "poznawać się", "conjugation": {"tense": "FUTURE", "ja": "poznam się", "ty": "poznasz się", "onOna": "pozna się", "my": "poznamy się", "wy": "poznacie się", "oni": "poznają się", "pastMasculine": "poznał się", "pastFeminine": "poznała się", "imperative": "poznaj się"}},
+    {"code": "b1-towarzyski", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "towarzyski", "turkish": "girişken, sosyal", "english": "sociable", "example": "Jest bardzo towarzyska i ma wielu przyjaciół.", "exampleTranslation": "Çok sosyal biri ve birçok arkadaşı var."},
+    {"code": "b1-kontakt", "type": "WORD", "partOfSpeech": "NOUN", "polish": "kontakt", "turkish": "iletişim, temas", "english": "contact", "example": "Jesteśmy w stałym kontakcie.", "exampleTranslation": "Sürekli iletişim halindeyiz.", "gender": "MASCULINE_INANIMATE", "plural": "kontakty"},
+    {"code": "b1-sympatyczny", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "sympatyczny", "turkish": "sevimli, cana yakın", "english": "nice, likeable", "example": "Twój kolega jest bardzo sympatyczny.", "exampleTranslation": "Arkadaşın çok cana yakın."},
+    {"code": "b1-niezreczna-cisza", "type": "WORD", "partOfSpeech": "NOUN", "polish": "niezręczna cisza", "turkish": "tuhaf sessizlik", "english": "awkward silence", "example": "Zapadła niezręczna cisza.", "exampleTranslation": "Tuhaf bir sessizlik oldu.", "gender": "FEMININE"},
+    {"code": "b1-skad-sie-znacie", "type": "EXPRESSION", "polish": "Skąd się znacie?", "turkish": "Nereden tanışıyorsunuz?", "english": "How do you know each other?", "example": "Skąd się znacie z Markiem? – Z pracy.", "exampleTranslation": "Marek'le nereden tanışıyorsunuz? – İşten."},
+    {"code": "b1-milo-bylo-cie-poznac", "type": "EXPRESSION", "polish": "Miło było cię poznać.", "turkish": "Seninle tanışmak güzeldi.", "english": "It was nice meeting you.", "example": "Muszę już iść. Miło było cię poznać!", "exampleTranslation": "Artık gitmem lazım. Seninle tanışmak güzeldi!"},
+    {"code": "b1-przejdzmy-na-ty", "type": "EXPRESSION", "polish": "Przejdźmy na ty.", "turkish": "Senli benli konuşalım.", "english": "Let's use first names.", "example": "Jesteśmy w podobnym wieku, przejdźmy na ty.", "exampleTranslation": "Yaşlarımız yakın, senli benli konuşalım.", "usageNote": "Polonya'da \"pan/pani\" yerine \"ty\" kullanmayı genelde yaşça büyük olan önerir."}
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "code": "b1-66-love-and-longing",
+  "level": "B1",
+  "sequence": 66,
+  "topic": "EMOTIONS",
+  "title": "Aşk ve özlem",
+  "items": [
+    {"code": "b1-tesknic", "type": "WORD", "partOfSpeech": "VERB", "polish": "tęsknić", "turkish": "özlemek", "english": "to miss", "example": "Bardzo tęsknię za rodziną.", "exampleTranslation": "Ailemi çok özlüyorum.", "usageNote": "Özlenen kişi \"za\" ile söylenir: tęsknię za tobą.", "aspect": "IMPERFECTIVE", "aspectPair": "zatęsknić", "conjugation": {"tense": "PRESENT", "ja": "tęsknię", "ty": "tęsknisz", "onOna": "tęskni", "my": "tęsknimy", "wy": "tęsknicie", "oni": "tęsknią", "pastMasculine": "tęsknił", "pastFeminine": "tęskniła", "imperative": "tęsknij"}},
+    {"code": "b1-tesknota", "type": "WORD", "partOfSpeech": "NOUN", "polish": "tęsknota", "turkish": "özlem", "english": "longing", "example": "Tęsknota za domem jest najgorsza wieczorem.", "exampleTranslation": "Ev özlemi en çok akşamları ağır gelir.", "gender": "FEMININE", "plural": "tęsknoty"},
+    {"code": "b1-zakochany", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "zakochany", "turkish": "âşık", "english": "in love", "example": "Są w sobie zakochani jak nastolatki.", "exampleTranslation": "Birbirlerine ergenler gibi âşıklar."},
+    {"code": "b1-pocalunek", "type": "WORD", "partOfSpeech": "NOUN", "polish": "pocałunek", "turkish": "öpücük", "english": "kiss", "example": "Pamiętam nasz pierwszy pocałunek.", "exampleTranslation": "İlk öpücüğümüzü hatırlıyorum.", "gender": "MASCULINE_INANIMATE", "plural": "pocałunki"},
+    {"code": "b1-przytulic", "type": "WORD", "partOfSpeech": "VERB", "polish": "przytulić", "turkish": "sarılmak", "english": "to hug", "example": "Przytul mnie mocno.", "exampleTranslation": "Bana sıkıca sarıl.", "aspect": "PERFECTIVE", "aspectPair": "przytulać", "conjugation": {"tense": "FUTURE", "ja": "przytulę", "ty": "przytulisz", "onOna": "przytuli", "my": "przytulimy", "wy": "przytulicie", "oni": "przytulą", "pastMasculine": "przytulił", "pastFeminine": "przytuliła", "imperative": "przytul"}},
+    {"code": "b1-zdrada", "type": "WORD", "partOfSpeech": "NOUN", "polish": "zdrada", "turkish": "aldatma; ihanet", "english": "infidelity; betrayal", "example": "Nie potrafiła wybaczyć zdrady.", "exampleTranslation": "Aldatılmayı affedemedi.", "gender": "FEMININE", "plural": "zdrady"},
+    {"code": "b1-zazdrosc", "type": "WORD", "partOfSpeech": "NOUN", "polish": "zazdrość", "turkish": "kıskançlık", "english": "jealousy", "example": "Zazdrość zniszczyła ich związek.", "exampleTranslation": "Kıskançlık ilişkilerini mahvetti.", "gender": "FEMININE"},
+    {"code": "b1-czulosc", "type": "WORD", "partOfSpeech": "NOUN", "polish": "czułość", "turkish": "şefkat", "english": "tenderness", "example": "Patrzył na nią z czułością.", "exampleTranslation": "Ona şefkatle bakıyordu.", "gender": "FEMININE"},
+    {"code": "b1-kochac", "type": "WORD", "partOfSpeech": "VERB", "polish": "kochać", "turkish": "sevmek", "english": "to love", "example": "Kocham cię nad życie.", "exampleTranslation": "Seni canımdan çok seviyorum.", "aspect": "IMPERFECTIVE", "aspectPair": "pokochać", "conjugation": {"tense": "PRESENT", "ja": "kocham", "ty": "kochasz", "onOna": "kocha", "my": "kochamy", "wy": "kochacie", "oni": "kochają", "pastMasculine": "kochał", "pastFeminine": "kochała", "imperative": "kochaj"}},
+    {"code": "b1-zwiazek-na-odleglosc", "type": "EXPRESSION", "polish": "Związek na odległość", "turkish": "uzak mesafe ilişkisi", "english": "long-distance relationship", "example": "Związek na odległość to duże wyzwanie.", "exampleTranslation": "Uzak mesafe ilişkisi büyük bir zorluktur."},
+    {"code": "b1-tesknie-za-toba", "type": "EXPRESSION", "polish": "Tęsknię za tobą.", "turkish": "Seni özlüyorum.", "english": "I miss you.", "example": "Wracaj szybko, tęsknię za tobą.", "exampleTranslation": "Çabuk dön, seni özlüyorum."},
+    {"code": "b1-milosc-od-pierwszego-wejrzenia", "type": "EXPRESSION", "polish": "Miłość od pierwszego wejrzenia", "turkish": "ilk görüşte aşk", "english": "love at first sight", "example": "Wierzysz w miłość od pierwszego wejrzenia?", "exampleTranslation": "İlk görüşte aşka inanır mısın?"},
+    {"code": "b1-zlamac-komus-serce", "type": "EXPRESSION", "polish": "Złamać komuś serce", "turkish": "birinin kalbini kırmak", "english": "to break someone's heart", "example": "Złamał jej serce i wyjechał.", "exampleTranslation": "Onun kalbini kırıp gitti."}
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "code": "b2-89-coffee-and-wine",
+  "level": "B2",
+  "sequence": 89,
+  "topic": "HOBBIES",
+  "title": "Kahve ve şarap kültürü",
+  "items": [
+    {"code": "b2-palarnia-kawy", "type": "WORD", "partOfSpeech": "NOUN", "polish": "palarnia kawy", "turkish": "kahve kavurma evi", "english": "coffee roastery", "example": "W naszej palarni kawy pachnie wspaniale.", "exampleTranslation": "Kahve kavurma evimiz harika kokuyor.", "gender": "FEMININE", "plural": "palarnie kawy"},
+    {"code": "b2-barista", "type": "WORD", "partOfSpeech": "NOUN", "polish": "barista", "turkish": "barista", "english": "barista", "example": "Barista zrobił mi piękne latte art.", "exampleTranslation": "Barista bana güzel bir latte art yaptı.", "gender": "MASCULINE_PERSONAL", "plural": "bariści"},
+    {"code": "b2-ziarno", "type": "WORD", "partOfSpeech": "NOUN", "polish": "ziarno", "turkish": "tane; çekirdek", "english": "grain; bean", "example": "Kupuję kawę w ziarnach.", "exampleTranslation": "Kahveyi çekirdek olarak alıyorum.", "gender": "NEUTER", "plural": "ziarna"},
+    {"code": "b2-winnica", "type": "WORD", "partOfSpeech": "NOUN", "polish": "winnica", "turkish": "bağ", "english": "vineyard", "example": "Na Podkarpaciu jest coraz więcej winnic.", "exampleTranslation": "Podkarpacie'de giderek daha fazla bağ var.", "gender": "FEMININE", "plural": "winnice"},
+    {"code": "b2-sommelier", "type": "WORD", "partOfSpeech": "NOUN", "polish": "sommelier", "turkish": "şarap uzmanı", "english": "sommelier", "example": "Sommelier polecił nam białe wino.", "exampleTranslation": "Şarap uzmanı bize beyaz şarap önerdi.", "gender": "MASCULINE_PERSONAL", "plural": "sommelierzy"},
+    {"code": "b2-rocznik", "type": "WORD", "partOfSpeech": "NOUN", "polish": "rocznik", "turkish": "rekolte yılı; sınıf (mezun)", "english": "vintage; year group", "example": "To wino z dobrego rocznika.", "exampleTranslation": "Bu iyi bir rekolte yılının şarabı.", "gender": "MASCULINE_INANIMATE", "plural": "roczniki"},
+    {"code": "b2-aromat", "type": "WORD", "partOfSpeech": "NOUN", "polish": "aromat", "turkish": "aroma", "english": "aroma", "example": "Ta kawa ma aromat czekolady.", "exampleTranslation": "Bu kahvede çikolata aroması var.", "gender": "MASCULINE_INANIMATE", "plural": "aromaty"},
+    {"code": "b2-wytrawny", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "wytrawny", "turkish": "sek (şarap)", "english": "dry (of wine)", "example": "Wolę wino wytrawne niż słodkie.", "exampleTranslation": "Tatlı şaraptan çok sek şarabı tercih ederim."},
+    {"code": "b2-parzenie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "parzenie", "turkish": "demleme", "english": "brewing", "example": "Parzenie kawy w dripie to cała ceremonia.", "exampleTranslation": "Kahveyi drip ile demlemek bir ritüeldir.", "gender": "NEUTER"},
+    {"code": "b2-wino-z-zakaska", "type": "EXPRESSION", "polish": "Wino z zakąską", "turkish": "mezeli şarap", "english": "wine with nibbles", "example": "Wieczorem wino z zakąską na balkonie.", "exampleTranslation": "Akşam balkonda mezeli şarap."},
+    {"code": "b2-mala-czarna", "type": "EXPRESSION", "polish": "Mała czarna", "turkish": "sade kahve (küçük)", "english": "a small black coffee", "example": "Poproszę małą czarną.", "exampleTranslation": "Küçük bir sade kahve lütfen."},
+    {"code": "b2-rozsmakowac-sie-w-czyms", "type": "EXPRESSION", "polish": "Rozsmakować się w czymś", "turkish": "bir şeyin tadına varmak", "english": "to develop a taste for something", "example": "Rozsmakowałem się w polskich nalewkach.", "exampleTranslation": "Polonya likörlerinin tadına vardım."}
+  ]
+}

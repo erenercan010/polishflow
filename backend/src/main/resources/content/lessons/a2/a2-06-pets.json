@@ -1,0 +1,21 @@
+{
+  "code": "a2-06-pets",
+  "level": "A2",
+  "sequence": 6,
+  "topic": "HOME",
+  "title": "Evcil hayvanlar",
+  "items": [
+    {"code": "a2-pies", "type": "WORD", "partOfSpeech": "NOUN", "polish": "pies", "turkish": "köpek", "english": "dog", "example": "Codziennie wychodzę z psem na spacer.", "exampleTranslation": "Her gün köpekle yürüyüşe çıkıyorum.", "gender": "MASCULINE_ANIMATE", "plural": "psy"},
+    {"code": "a2-kot", "type": "WORD", "partOfSpeech": "NOUN", "polish": "kot", "turkish": "kedi", "english": "cat", "example": "Nasz kot śpi prawie cały dzień.", "exampleTranslation": "Kedimiz neredeyse bütün gün uyuyor.", "gender": "MASCULINE_ANIMATE", "plural": "koty"},
+    {"code": "a2-zwierze", "type": "WORD", "partOfSpeech": "NOUN", "polish": "zwierzę", "turkish": "hayvan", "english": "animal", "example": "Czy w tym mieszkaniu można mieć zwierzęta?", "exampleTranslation": "Bu dairede hayvan beslemek serbest mi?", "gender": "NEUTER", "plural": "zwierzęta"},
+    {"code": "a2-ptak", "type": "WORD", "partOfSpeech": "NOUN", "polish": "ptak", "turkish": "kuş", "english": "bird", "example": "Rano słyszę ptaki za oknem.", "exampleTranslation": "Sabahları pencerenin dışında kuşları duyuyorum.", "gender": "MASCULINE_ANIMATE", "plural": "ptaki"},
+    {"code": "a2-chomik", "type": "WORD", "partOfSpeech": "NOUN", "polish": "chomik", "turkish": "hamster", "english": "hamster", "example": "Dzieci dostały chomika na urodziny.", "exampleTranslation": "Çocuklara doğum günlerinde hamster hediye edildi.", "gender": "MASCULINE_ANIMATE", "plural": "chomiki"},
+    {"code": "a2-weterynarz", "type": "WORD", "partOfSpeech": "NOUN", "polish": "weterynarz", "turkish": "veteriner", "english": "vet", "example": "Pies jest chory, musimy iść do weterynarza.", "exampleTranslation": "Köpek hasta, veterinere gitmemiz lazım.", "gender": "MASCULINE_PERSONAL", "plural": "weterynarze"},
+    {"code": "a2-karmic", "type": "WORD", "partOfSpeech": "VERB", "polish": "karmić", "turkish": "beslemek, yem vermek", "english": "to feed", "example": "Kto dziś karmi kota?", "exampleTranslation": "Bugün kediyi kim besliyor?", "aspect": "IMPERFECTIVE", "aspectPair": "nakarmić", "conjugation": {"tense": "PRESENT", "ja": "karmię", "ty": "karmisz", "onOna": "karmi", "my": "karmimy", "wy": "karmicie", "oni": "karmią", "pastMasculine": "karmił", "pastFeminine": "karmiła", "imperative": "karm"}},
+    {"code": "a2-smycz", "type": "WORD", "partOfSpeech": "NOUN", "polish": "smycz", "turkish": "tasma", "english": "lead, leash", "example": "W parku pies musi być na smyczy.", "exampleTranslation": "Parkta köpek tasmalı olmalı.", "gender": "FEMININE", "plural": "smycze"},
+    {"code": "a2-mam-psa", "type": "EXPRESSION", "polish": "Mam psa.", "turkish": "Bir köpeğim var.", "english": "I have a dog.", "example": "Mam psa i dwa koty.", "exampleTranslation": "Bir köpeğim ve iki kedim var.", "usageNote": "Canlı eril isimler belirtme hâlinde -a eki alır: mam psa, mam kota."},
+    {"code": "a2-czy-on-gryzie", "type": "EXPRESSION", "polish": "Czy on gryzie?", "turkish": "Isırır mı?", "english": "Does he bite?", "example": "Ładny pies! Czy on gryzie? – Nie, jest bardzo łagodny.", "exampleTranslation": "Güzel köpek! Isırır mı? – Hayır, çok uysal."},
+    {"code": "a2-uwaga-zly-pies", "type": "EXPRESSION", "polish": "Uwaga, zły pies!", "turkish": "Dikkat, köpek var!", "english": "Beware of the dog!", "example": "Na bramie wisi tabliczka: „Uwaga, zły pies!”.", "exampleTranslation": "Kapıda bir tabela asılı: \"Dikkat, köpek var!\""},
+    {"code": "a2-wyprowadzam-psa", "type": "EXPRESSION", "polish": "Wyprowadzam psa.", "turkish": "Köpeği gezdiriyorum.", "english": "I'm walking the dog.", "example": "Zadzwonię za chwilę, teraz wyprowadzam psa.", "exampleTranslation": "Birazdan ararım, şu an köpeği gezdiriyorum."}
+  ]
+}

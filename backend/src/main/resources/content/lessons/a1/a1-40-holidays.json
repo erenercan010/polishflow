@@ -1,0 +1,20 @@
+{
+  "code": "a1-40-holidays",
+  "level": "A1",
+  "sequence": 40,
+  "topic": "TRAVEL",
+  "title": "Tatil",
+  "items": [
+    {"code": "a1-wakacje", "type": "WORD", "partOfSpeech": "NOUN", "polish": "wakacje", "turkish": "tatil (yaz tatili)", "english": "holidays", "pronunciation": "vakatsye", "example": "Na wakacje jedziemy do Turcji.", "exampleTranslation": "Tatile Türkiye'ye gidiyoruz.", "usageNote": "Her zaman çoğuldur. Çalışanların yıllık izni ise \"urlop\"tur.", "gender": "PLURAL_ONLY"},
+    {"code": "a1-hotel", "type": "WORD", "partOfSpeech": "NOUN", "polish": "hotel", "turkish": "otel", "english": "hotel", "pronunciation": "hotel", "example": "Hotel jest tuż przy plaży.", "exampleTranslation": "Otel plajın hemen yanında.", "gender": "MASCULINE_INANIMATE", "plural": "hotele"},
+    {"code": "a1-morze", "type": "WORD", "partOfSpeech": "NOUN", "polish": "morze", "turkish": "deniz", "english": "sea", "pronunciation": "moje", "example": "Morze było dziś bardzo zimne.", "exampleTranslation": "Deniz bugün çok soğuktu.", "usageNote": "\"nad morze\" denize (tatile), \"nad morzem\" deniz kenarında demektir.", "gender": "NEUTER", "plural": "morza"},
+    {"code": "a1-gora", "type": "WORD", "partOfSpeech": "NOUN", "polish": "góra", "turkish": "dağ", "english": "mountain", "pronunciation": "gura", "example": "Zimą jeździmy w góry na narty.", "exampleTranslation": "Kışın kayak yapmak için dağlara gideriz.", "gender": "FEMININE", "plural": "góry"},
+    {"code": "a1-plaza", "type": "WORD", "partOfSpeech": "NOUN", "polish": "plaża", "turkish": "plaj", "english": "beach", "pronunciation": "plaja", "example": "Cały dzień leżeliśmy na plaży.", "exampleTranslation": "Bütün gün plajda uzandık.", "gender": "FEMININE", "plural": "plaże"},
+    {"code": "a1-walizka", "type": "WORD", "partOfSpeech": "NOUN", "polish": "walizka", "turkish": "bavul", "english": "suitcase", "pronunciation": "valiska", "example": "Moja walizka jest za ciężka.", "exampleTranslation": "Bavulum çok ağır.", "gender": "FEMININE", "plural": "walizki"},
+    {"code": "a1-paszport", "type": "WORD", "partOfSpeech": "NOUN", "polish": "paszport", "turkish": "pasaport", "english": "passport", "pronunciation": "paşport", "example": "Nie zapomnij paszportu!", "exampleTranslation": "Pasaportunu unutma!", "gender": "MASCULINE_INANIMATE", "plural": "paszporty"},
+    {"code": "a1-podroz", "type": "WORD", "partOfSpeech": "NOUN", "polish": "podróż", "turkish": "yolculuk, seyahat", "english": "journey, trip", "pronunciation": "podruş", "example": "Podróż trwała dziesięć godzin.", "exampleTranslation": "Yolculuk on saat sürdü.", "gender": "FEMININE", "plural": "podróże"},
+    {"code": "a1-szczesliwej-podrozy", "type": "EXPRESSION", "polish": "Szczęśliwej podróży!", "turkish": "İyi yolculuklar!", "english": "Have a good trip!", "pronunciation": "şçenşlivey podrujı", "example": "Do zobaczenia za tydzień. Szczęśliwej podróży!", "exampleTranslation": "Bir hafta sonra görüşürüz. İyi yolculuklar!"},
+    {"code": "a1-mam-rezerwacje", "type": "EXPRESSION", "polish": "Mam rezerwację.", "turkish": "Rezervasyonum var.", "english": "I have a reservation.", "pronunciation": "mam rezervatsye", "example": "Dzień dobry, mam rezerwację na nazwisko Demir.", "exampleTranslation": "İyi günler, Demir adına rezervasyonum var."},
+    {"code": "a1-gdzie-byles-na-wakacjach", "type": "EXPRESSION", "polish": "Gdzie byłeś na wakacjach?", "turkish": "Tatilde neredeydin?", "english": "Where were you on holiday?", "pronunciation": "gce bıweş na vakatsyah", "example": "Gdzie byłeś na wakacjach? – W Grecji.", "exampleTranslation": "Tatilde neredeydin? – Yunanistan'da.", "usageNote": "Bir kadına \"Gdzie byłaś na wakacjach?\" diye sorulur."}
+  ]
+}

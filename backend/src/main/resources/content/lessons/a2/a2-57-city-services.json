@@ -1,0 +1,21 @@
+{
+  "code": "a2-57-city-services",
+  "level": "A2",
+  "sequence": 57,
+  "topic": "DIRECTIONS",
+  "title": "Şehirdeki hizmetler",
+  "items": [
+    {"code": "a2-biblioteka", "type": "WORD", "partOfSpeech": "NOUN", "polish": "biblioteka", "turkish": "kütüphane", "english": "library", "example": "Biblioteka jest otwarta do dwudziestej.", "exampleTranslation": "Kütüphane saat yirmiye kadar açık.", "gender": "FEMININE", "plural": "biblioteki"},
+    {"code": "a2-pralnia", "type": "WORD", "partOfSpeech": "NOUN", "polish": "pralnia", "turkish": "çamaşırhane; kuru temizleme", "english": "laundry; dry cleaner's", "example": "Oddałem garnitur do pralni.", "exampleTranslation": "Takım elbisemi kuru temizlemeye verdim.", "gender": "FEMININE", "plural": "pralnie"},
+    {"code": "a2-warsztat", "type": "WORD", "partOfSpeech": "NOUN", "polish": "warsztat", "turkish": "atölye; tamirhane", "english": "workshop; garage", "example": "Warsztat samochodowy jest za stacją benzynową.", "exampleTranslation": "Oto tamirhanesi benzin istasyonunun arkasında.", "gender": "MASCULINE_INANIMATE", "plural": "warsztaty"},
+    {"code": "a2-kwiaciarnia", "type": "WORD", "partOfSpeech": "NOUN", "polish": "kwiaciarnia", "turkish": "çiçekçi", "english": "florist", "example": "Kupiłem róże w kwiaciarni na rogu.", "exampleTranslation": "Gülleri köşedeki çiçekçiden aldım.", "gender": "FEMININE", "plural": "kwiaciarnie"},
+    {"code": "a2-piekarnia", "type": "WORD", "partOfSpeech": "NOUN", "polish": "piekarnia", "turkish": "fırın (ekmek)", "english": "bakery", "example": "Z piekarni pachnie świeżym chlebem.", "exampleTranslation": "Fırından taze ekmek kokusu geliyor.", "gender": "FEMININE", "plural": "piekarnie"},
+    {"code": "a2-cukiernia", "type": "WORD", "partOfSpeech": "NOUN", "polish": "cukiernia", "turkish": "pastane", "english": "cake shop", "example": "W tej cukierni są najlepsze pączki w mieście.", "exampleTranslation": "Şehrin en iyi pączki'leri bu pastanede.", "gender": "FEMININE", "plural": "cukiernie"},
+    {"code": "a2-ksiegarnia", "type": "WORD", "partOfSpeech": "NOUN", "polish": "księgarnia", "turkish": "kitapçı", "english": "bookshop", "example": "Kupiłam słownik w księgarni.", "exampleTranslation": "Sözlüğü kitapçıdan aldım.", "gender": "FEMININE", "plural": "księgarnie"},
+    {"code": "a2-plac", "type": "WORD", "partOfSpeech": "NOUN", "polish": "plac", "turkish": "meydan", "english": "square", "example": "Spotkajmy się na placu przed ratuszem.", "exampleTranslation": "Belediye binasının önündeki meydanda buluşalım.", "gender": "MASCULINE_INANIMATE", "plural": "place"},
+    {"code": "a2-ratusz", "type": "WORD", "partOfSpeech": "NOUN", "polish": "ratusz", "turkish": "belediye binası", "english": "town hall", "example": "Ratusz to najstarszy budynek w mieście.", "exampleTranslation": "Belediye binası şehrin en eski yapısıdır.", "gender": "MASCULINE_INANIMATE", "plural": "ratusze"},
+    {"code": "a2-do-ktorej-jest-otwarte", "type": "EXPRESSION", "polish": "Do której jest otwarte?", "turkish": "Saat kaça kadar açık?", "english": "Until what time is it open?", "example": "Do której jest otwarte to centrum? – Do dwudziestej pierwszej.", "exampleTranslation": "Bu merkez saat kaça kadar açık? – Yirmi bire kadar."},
+    {"code": "a2-czy-jest-tu-gdzies-apteka", "type": "EXPRESSION", "polish": "Czy jest tu gdzieś apteka?", "turkish": "Buralarda bir eczane var mı?", "english": "Is there a pharmacy around here?", "example": "Przepraszam, czy jest tu gdzieś apteka?", "exampleTranslation": "Affedersiniz, buralarda bir eczane var mı?"},
+    {"code": "a2-czy-jest-czynne-w-niedziele", "type": "EXPRESSION", "polish": "Czy jest czynne w niedzielę?", "turkish": "Pazar günü açık mı?", "english": "Is it open on Sunday?", "example": "Czy muzeum jest czynne w niedzielę? – Tak, do szesnastej.", "exampleTranslation": "Müze pazar günü açık mı? – Evet, on altıya kadar.", "usageNote": "\"czynny\" (açık, faaliyette) daha çok resmî tabelalarda kullanılır."}
+  ]
+}

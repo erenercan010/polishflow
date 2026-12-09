@@ -1,0 +1,21 @@
+{
+  "code": "b2-62-interior-design",
+  "level": "B2",
+  "sequence": 62,
+  "topic": "HOME",
+  "title": "İç mimari",
+  "items": [
+    {"code": "b2-wystroj-wnetrz", "type": "WORD", "partOfSpeech": "NOUN", "polish": "wystrój wnętrz", "turkish": "iç dekorasyon", "english": "interior decor", "example": "Wystrój wnętrz zaprojektowała architektka.", "exampleTranslation": "İç dekorasyonu bir mimar tasarladı.", "gender": "MASCULINE_INANIMATE", "plural": "wystroje wnętrz"},
+    {"code": "b2-aranzacja", "type": "WORD", "partOfSpeech": "NOUN", "polish": "aranżacja", "turkish": "düzenleme, tasarım", "english": "arrangement, design", "example": "Podoba mi się aranżacja salonu.", "exampleTranslation": "Salonun düzenlemesi hoşuma gidiyor.", "gender": "FEMININE", "plural": "aranżacje"},
+    {"code": "b2-oswietlenie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "oświetlenie", "turkish": "aydınlatma", "english": "lighting", "example": "Ciepłe oświetlenie tworzy nastrój.", "exampleTranslation": "Sıcak aydınlatma hoş bir atmosfer yaratır.", "gender": "NEUTER"},
+    {"code": "b2-zaslony", "type": "WORD", "partOfSpeech": "NOUN", "polish": "zasłony", "turkish": "perdeler (kalın)", "english": "curtains", "example": "Zasłony są za długie.", "exampleTranslation": "Perdeler çok uzun.", "gender": "PLURAL_ONLY"},
+    {"code": "b2-tapeta", "type": "WORD", "partOfSpeech": "NOUN", "polish": "tapeta", "turkish": "duvar kâğıdı", "english": "wallpaper", "example": "W sypialni położyliśmy tapetę w kwiaty.", "exampleTranslation": "Yatak odasına çiçekli duvar kâğıdı yapıştırdık.", "gender": "FEMININE", "plural": "tapety"},
+    {"code": "b2-minimalistyczny", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "minimalistyczny", "turkish": "minimalist", "english": "minimalist", "example": "Lubię minimalistyczne wnętrza.", "exampleTranslation": "Minimalist iç mekânları severim."},
+    {"code": "b2-przytulny", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "przytulny", "turkish": "rahat, sıcacık", "english": "cosy", "example": "Mieszkanie jest małe, ale przytulne.", "exampleTranslation": "Daire küçük ama sıcacık."},
+    {"code": "b2-dodatki", "type": "WORD", "partOfSpeech": "NOUN", "polish": "dodatki", "turkish": "aksesuarlar (dekorasyon)", "english": "accessories", "example": "Dodatki ożywiają każde wnętrze.", "exampleTranslation": "Aksesuarlar her mekânı canlandırır.", "gender": "PLURAL_ONLY"},
+    {"code": "b2-parkiet", "type": "WORD", "partOfSpeech": "NOUN", "polish": "parkiet", "turkish": "parke", "english": "parquet floor", "example": "W salonie jest dębowy parkiet.", "exampleTranslation": "Salonda meşe parke var.", "gender": "MASCULINE_INANIMATE", "plural": "parkiety"},
+    {"code": "b2-odswiezyc-wnetrze", "type": "EXPRESSION", "polish": "Odświeżyć wnętrze", "turkish": "iç mekânı yenilemek", "english": "to refresh the interior", "example": "Nowe zasłony wystarczą, żeby odświeżyć wnętrze.", "exampleTranslation": "Mekânı yenilemek için yeni perdeler yeterli."},
+    {"code": "b2-styl-skandynawski", "type": "EXPRESSION", "polish": "Styl skandynawski", "turkish": "İskandinav tarzı", "english": "Scandinavian style", "example": "Urządziliśmy mieszkanie w stylu skandynawskim.", "exampleTranslation": "Daireyi İskandinav tarzında döşedik."},
+    {"code": "b2-gra-swiatla-i-cienia", "type": "EXPRESSION", "polish": "Gra światła i cienia", "turkish": "ışık gölge oyunu", "english": "interplay of light and shadow", "example": "Architekt wykorzystał grę światła i cienia.", "exampleTranslation": "Mimar ışık gölge oyunundan yararlandı."}
+  ]
+}

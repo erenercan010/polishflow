@@ -1,0 +1,21 @@
+{
+  "code": "b2-17-therapy",
+  "level": "B2",
+  "sequence": 17,
+  "topic": "HEALTH",
+  "title": "Psikoloji ve terapi",
+  "items": [
+    {"code": "b2-terapia", "type": "WORD", "partOfSpeech": "NOUN", "polish": "terapia", "turkish": "terapi", "english": "therapy", "example": "Chodzę na terapię od roku.", "exampleTranslation": "Bir yıldır terapiye gidiyorum.", "gender": "FEMININE", "plural": "terapie"},
+    {"code": "b2-terapeuta", "type": "WORD", "partOfSpeech": "NOUN", "polish": "terapeuta", "turkish": "terapist", "english": "therapist", "example": "Terapeuta pomógł mi zrozumieć siebie.", "exampleTranslation": "Terapist kendimi anlamama yardım etti.", "gender": "MASCULINE_PERSONAL", "plural": "terapeuci"},
+    {"code": "b2-lek", "type": "WORD", "partOfSpeech": "NOUN", "polish": "lęk", "turkish": "korku, kaygı", "english": "anxiety, fear", "example": "Cierpi na lęk przed lataniem.", "exampleTranslation": "Uçma korkusu çekiyor.", "gender": "MASCULINE_INANIMATE", "plural": "lęki"},
+    {"code": "b2-trauma", "type": "WORD", "partOfSpeech": "NOUN", "polish": "trauma", "turkish": "travma", "english": "trauma", "example": "Wojna zostawiła w nim traumę.", "exampleTranslation": "Savaş onda travma bıraktı.", "gender": "FEMININE", "plural": "traumy"},
+    {"code": "b2-uzaleznienie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "uzależnienie", "turkish": "bağımlılık", "english": "addiction", "example": "Uzależnienie od hazardu zniszczyło mu życie.", "exampleTranslation": "Kumar bağımlılığı hayatını mahvetti.", "gender": "NEUTER", "plural": "uzależnienia"},
+    {"code": "b2-nalog", "type": "WORD", "partOfSpeech": "NOUN", "polish": "nałóg", "turkish": "kötü alışkanlık, bağımlılık", "english": "addiction, habit", "example": "Udało mu się wyjść z nałogu.", "exampleTranslation": "Bağımlılıktan kurtulmayı başardı.", "gender": "MASCULINE_INANIMATE", "plural": "nałogi"},
+    {"code": "b2-zaburzenie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "zaburzenie", "turkish": "bozukluk", "english": "disorder", "example": "Ma zaburzenia odżywiania.", "exampleTranslation": "Yeme bozukluğu var.", "gender": "NEUTER", "plural": "zaburzenia"},
+    {"code": "b2-psychiatra", "type": "WORD", "partOfSpeech": "NOUN", "polish": "psychiatra", "turkish": "psikiyatrist", "english": "psychiatrist", "example": "Psychiatra przepisał mu leki.", "exampleTranslation": "Psikiyatrist ona ilaç yazdı.", "gender": "MASCULINE_PERSONAL", "plural": "psychiatrzy"},
+    {"code": "b2-atak-paniki", "type": "WORD", "partOfSpeech": "NOUN", "polish": "atak paniki", "turkish": "panik atak", "english": "panic attack", "example": "W metrze dostałem ataku paniki.", "exampleTranslation": "Metroda panik atak geçirdim.", "gender": "MASCULINE_INANIMATE", "plural": "ataki paniki"},
+    {"code": "b2-szukac-pomocy", "type": "EXPRESSION", "polish": "Szukać pomocy", "turkish": "yardım aramak", "english": "to seek help", "example": "Nie wstydź się szukać pomocy u specjalisty.", "exampleTranslation": "Bir uzmandan yardım istemekten utanma."},
+    {"code": "b2-wyjsc-na-prosta", "type": "EXPRESSION", "polish": "Wyjść na prostą", "turkish": "yoluna girmek, düze çıkmak", "english": "to get back on track", "example": "Po trudnym roku wreszcie wyszedłem na prostą.", "exampleTranslation": "Zor bir yılın ardından nihayet düze çıktım."},
+    {"code": "b2-zdrowie-psychiczne", "type": "EXPRESSION", "polish": "Zdrowie psychiczne", "turkish": "ruh sağlığı", "english": "mental health", "example": "O zdrowie psychiczne trzeba dbać tak samo jak o fizyczne.", "exampleTranslation": "Ruh sağlığına fiziksel sağlık kadar özen göstermek gerekir."}
+  ]
+}

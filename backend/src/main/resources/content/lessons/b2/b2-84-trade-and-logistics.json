@@ -1,0 +1,21 @@
+{
+  "code": "b2-84-trade-and-logistics",
+  "level": "B2",
+  "sequence": 84,
+  "topic": "WORK",
+  "title": "Ticaret ve lojistik",
+  "items": [
+    {"code": "b2-logistyka", "type": "WORD", "partOfSpeech": "NOUN", "polish": "logistyka", "turkish": "lojistik", "english": "logistics", "example": "Pracuję w logistyce od dziesięciu lat.", "exampleTranslation": "On yıldır lojistik sektöründe çalışıyorum.", "gender": "FEMININE"},
+    {"code": "b2-lancuch-dostaw", "type": "WORD", "partOfSpeech": "NOUN", "polish": "łańcuch dostaw", "turkish": "tedarik zinciri", "english": "supply chain", "example": "Pandemia przerwała łańcuchy dostaw.", "exampleTranslation": "Pandemi tedarik zincirlerini kesintiye uğrattı.", "gender": "MASCULINE_INANIMATE", "plural": "łańcuchy dostaw"},
+    {"code": "b2-magazyn", "type": "WORD", "partOfSpeech": "NOUN", "polish": "magazyn", "turkish": "depo; dergi", "english": "warehouse; magazine", "example": "Towar leży w magazynie pod Łodzią.", "exampleTranslation": "Mallar Łódź yakınlarındaki depoda.", "gender": "MASCULINE_INANIMATE", "plural": "magazyny"},
+    {"code": "b2-clo", "type": "WORD", "partOfSpeech": "NOUN", "polish": "cło", "turkish": "gümrük vergisi", "english": "customs duty", "example": "Za towary spoza Unii trzeba zapłacić cło.", "exampleTranslation": "AB dışından gelen mallar için gümrük vergisi ödemek gerekir.", "gender": "NEUTER", "plural": "cła"},
+    {"code": "b2-import", "type": "WORD", "partOfSpeech": "NOUN", "polish": "import", "turkish": "ithalat", "english": "import", "example": "Import z Chin wciąż rośnie.", "exampleTranslation": "Çin'den ithalat artmaya devam ediyor.", "gender": "MASCULINE_INANIMATE"},
+    {"code": "b2-dostawca", "type": "WORD", "partOfSpeech": "NOUN", "polish": "dostawca", "turkish": "tedarikçi", "english": "supplier", "example": "Zmieniliśmy dostawcę na tańszego.", "exampleTranslation": "Tedarikçiyi daha ucuz biriyle değiştirdik.", "gender": "MASCULINE_PERSONAL", "plural": "dostawcy"},
+    {"code": "b2-hurtownia", "type": "WORD", "partOfSpeech": "NOUN", "polish": "hurtownia", "turkish": "toptancı", "english": "wholesaler", "example": "Restauracja zaopatruje się w hurtowni.", "exampleTranslation": "Restoran ihtiyacını toptancıdan karşılıyor.", "gender": "FEMININE", "plural": "hurtownie"},
+    {"code": "b2-spedycja", "type": "WORD", "partOfSpeech": "NOUN", "polish": "spedycja", "turkish": "nakliye, sevkiyat", "english": "freight forwarding", "example": "Firma spedycyjna zajmie się transportem.", "exampleTranslation": "Nakliye firması taşımayla ilgilenecek.", "gender": "FEMININE", "plural": "spedycje"},
+    {"code": "b2-partia-towaru", "type": "WORD", "partOfSpeech": "NOUN", "polish": "partia towaru", "turkish": "mal partisi", "english": "batch of goods", "example": "Kolejna partia towaru dotrze w piątek.", "exampleTranslation": "Bir sonraki mal partisi cuma günü ulaşacak.", "gender": "FEMININE", "plural": "partie towaru"},
+    {"code": "b2-na-czas-i-w-calosci", "type": "EXPRESSION", "polish": "Na czas i w całości", "turkish": "zamanında ve eksiksiz", "english": "on time and in full", "example": "Przesyłka dotarła na czas i w całości.", "exampleTranslation": "Gönderi zamanında ve eksiksiz ulaştı."},
+    {"code": "b2-waskie-gardlo", "type": "EXPRESSION", "polish": "Wąskie gardło", "turkish": "darboğaz", "english": "bottleneck", "example": "Port stał się wąskim gardłem całego systemu.", "exampleTranslation": "Liman bütün sistemin darboğazı hâline geldi."},
+    {"code": "b2-odprawa-celna", "type": "EXPRESSION", "polish": "Odprawa celna", "turkish": "gümrük işlemleri", "english": "customs clearance", "example": "Odprawa celna trwała dwa dni.", "exampleTranslation": "Gümrük işlemleri iki gün sürdü."}
+  ]
+}

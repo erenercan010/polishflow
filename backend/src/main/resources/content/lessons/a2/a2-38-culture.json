@@ -1,0 +1,21 @@
+{
+  "code": "a2-38-culture",
+  "level": "A2",
+  "sequence": 38,
+  "topic": "HOBBIES",
+  "title": "Kültür ve sanat",
+  "items": [
+    {"code": "a2-teatr", "type": "WORD", "partOfSpeech": "NOUN", "polish": "teatr", "turkish": "tiyatro", "english": "theatre", "example": "W sobotę idziemy do teatru na komedię.", "exampleTranslation": "Cumartesi bir komedi izlemek için tiyatroya gidiyoruz.", "gender": "MASCULINE_INANIMATE", "plural": "teatry"},
+    {"code": "a2-koncert", "type": "WORD", "partOfSpeech": "NOUN", "polish": "koncert", "turkish": "konser", "english": "concert", "example": "Koncert zaczyna się o dwudziestej.", "exampleTranslation": "Konser saat yirmide başlıyor.", "gender": "MASCULINE_INANIMATE", "plural": "koncerty"},
+    {"code": "a2-wystawa", "type": "WORD", "partOfSpeech": "NOUN", "polish": "wystawa", "turkish": "sergi; vitrin", "english": "exhibition; shop window", "example": "Byliśmy na wystawie sztuki współczesnej.", "exampleTranslation": "Çağdaş sanat sergisine gittik.", "gender": "FEMININE", "plural": "wystawy"},
+    {"code": "a2-sztuka", "type": "WORD", "partOfSpeech": "NOUN", "polish": "sztuka", "turkish": "sanat; (tiyatro) oyun; adet", "english": "art; play; piece", "example": "Ta sztuka była bardzo wzruszająca.", "exampleTranslation": "Bu oyun çok dokunaklıydı.", "gender": "FEMININE", "plural": "sztuki"},
+    {"code": "a2-obraz", "type": "WORD", "partOfSpeech": "NOUN", "polish": "obraz", "turkish": "tablo; görüntü", "english": "painting; picture", "example": "W salonie wisi stary obraz.", "exampleTranslation": "Salonda eski bir tablo asılı.", "gender": "MASCULINE_INANIMATE", "plural": "obrazy"},
+    {"code": "a2-aktor", "type": "WORD", "partOfSpeech": "NOUN", "polish": "aktor", "turkish": "oyuncu, aktör", "english": "actor", "example": "Ten aktor gra w wielu polskich filmach.", "exampleTranslation": "Bu aktör birçok Polonya filminde oynuyor.", "usageNote": "Kadın oyuncu \"aktorka\"dır.", "gender": "MASCULINE_PERSONAL", "plural": "aktorzy"},
+    {"code": "a2-piosenka", "type": "WORD", "partOfSpeech": "NOUN", "polish": "piosenka", "turkish": "şarkı", "english": "song", "example": "Znasz tę piosenkę?", "exampleTranslation": "Bu şarkıyı biliyor musun?", "gender": "FEMININE", "plural": "piosenki"},
+    {"code": "a2-spiewac", "type": "WORD", "partOfSpeech": "VERB", "polish": "śpiewać", "turkish": "şarkı söylemek", "english": "to sing", "example": "Moja siostra pięknie śpiewa.", "exampleTranslation": "Kız kardeşim çok güzel şarkı söyler.", "aspect": "IMPERFECTIVE", "aspectPair": "zaśpiewać", "conjugation": {"tense": "PRESENT", "ja": "śpiewam", "ty": "śpiewasz", "onOna": "śpiewa", "my": "śpiewamy", "wy": "śpiewacie", "oni": "śpiewają", "pastMasculine": "śpiewał", "pastFeminine": "śpiewała", "imperative": "śpiewaj"}},
+    {"code": "a2-jak-ci-sie-podobal-film", "type": "EXPRESSION", "polish": "Jak ci się podobał film?", "turkish": "Filmi nasıl buldun?", "english": "How did you like the film?", "example": "Jak ci się podobał film? – Był świetny!", "exampleTranslation": "Filmi nasıl buldun? – Harikaydı!"},
+    {"code": "a2-podoba-mi-sie", "type": "EXPRESSION", "polish": "Podoba mi się.", "turkish": "Hoşuma gidiyor.", "english": "I like it.", "example": "Podoba mi się ten obraz, kto go namalował?", "exampleTranslation": "Bu tablo hoşuma gitti, kim yapmış?", "usageNote": "Beğenilen şey cümlenin öznesidir: Podobają mi się te buty (Bu ayakkabılar hoşuma gidiyor)."},
+    {"code": "a2-czy-sa-jeszcze-bilety", "type": "EXPRESSION", "polish": "Czy są jeszcze bilety?", "turkish": "Hâlâ bilet var mı?", "english": "Are there any tickets left?", "example": "Czy są jeszcze bilety na sobotni koncert?", "exampleTranslation": "Cumartesi konserine hâlâ bilet var mı?"},
+    {"code": "a2-bylo-super", "type": "EXPRESSION", "polish": "Było super!", "turkish": "Süperdi!", "english": "It was great!", "example": "Jak było na koncercie? – Było super!", "exampleTranslation": "Konser nasıldı? – Süperdi!"}
+  ]
+}

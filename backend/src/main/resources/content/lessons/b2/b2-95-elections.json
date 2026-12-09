@@ -1,0 +1,21 @@
+{
+  "code": "b2-95-elections",
+  "level": "B2",
+  "sequence": 95,
+  "topic": "MEDIA_SOCIETY",
+  "title": "Seçimler ve siyasi sistem",
+  "items": [
+    {"code": "b2-kampania-wyborcza", "type": "WORD", "partOfSpeech": "NOUN", "polish": "kampania wyborcza", "turkish": "seçim kampanyası", "english": "election campaign", "example": "Kampania wyborcza była bardzo brutalna.", "exampleTranslation": "Seçim kampanyası çok sert geçti.", "gender": "FEMININE", "plural": "kampanie wyborcze"},
+    {"code": "b2-kandydowac", "type": "WORD", "partOfSpeech": "VERB", "polish": "kandydować", "turkish": "aday olmak", "english": "to run (for office)", "example": "Zamierza kandydować na prezydenta miasta.", "exampleTranslation": "Belediye başkanlığına aday olmayı düşünüyor.", "aspect": "IMPERFECTIVE", "conjugation": {"tense": "PRESENT", "ja": "kandyduję", "ty": "kandydujesz", "onOna": "kandyduje", "my": "kandydujemy", "wy": "kandydujecie", "oni": "kandydują", "pastMasculine": "kandydował", "pastFeminine": "kandydowała", "imperative": "kandyduj"}},
+    {"code": "b2-frekwencja", "type": "WORD", "partOfSpeech": "NOUN", "polish": "frekwencja", "turkish": "katılım oranı", "english": "turnout", "example": "Frekwencja w wyborach była rekordowa.", "exampleTranslation": "Seçimlere katılım rekor düzeydeydi.", "gender": "FEMININE"},
+    {"code": "b2-koalicja", "type": "WORD", "partOfSpeech": "NOUN", "polish": "koalicja", "turkish": "koalisyon", "english": "coalition", "example": "Partie utworzyły koalicję rządową.", "exampleTranslation": "Partiler hükümet koalisyonu kurdu.", "gender": "FEMININE", "plural": "koalicje"},
+    {"code": "b2-opozycja", "type": "WORD", "partOfSpeech": "NOUN", "polish": "opozycja", "turkish": "muhalefet", "english": "opposition", "example": "Opozycja krytykuje budżet.", "exampleTranslation": "Muhalefet bütçeyi eleştiriyor.", "gender": "FEMININE", "plural": "opozycje"},
+    {"code": "b2-sondaz", "type": "WORD", "partOfSpeech": "NOUN", "polish": "sondaż", "turkish": "anket (kamuoyu)", "english": "opinion poll", "example": "Według sondażu partia ma trzydzieści procent poparcia.", "exampleTranslation": "Ankete göre partinin yüzde otuz desteği var.", "gender": "MASCULINE_INANIMATE", "plural": "sondaże"},
+    {"code": "b2-kadencja", "type": "WORD", "partOfSpeech": "NOUN", "polish": "kadencja", "turkish": "görev süresi, dönem", "english": "term of office", "example": "Kadencja Sejmu trwa cztery lata.", "exampleTranslation": "Meclisin görev süresi dört yıldır.", "gender": "FEMININE", "plural": "kadencje"},
+    {"code": "b2-okreg-wyborczy", "type": "WORD", "partOfSpeech": "NOUN", "polish": "okręg wyborczy", "turkish": "seçim bölgesi", "english": "constituency", "example": "Startuje z okręgu wyborczego w Gdańsku.", "exampleTranslation": "Gdańsk seçim bölgesinden aday.", "gender": "MASCULINE_INANIMATE", "plural": "okręgi wyborcze"},
+    {"code": "b2-poparcie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "poparcie", "turkish": "destek", "english": "support", "example": "Projekt cieszy się szerokim poparciem.", "exampleTranslation": "Proje geniş bir destek görüyor.", "gender": "NEUTER"},
+    {"code": "b2-pojsc-do-urn", "type": "EXPRESSION", "polish": "Pójść do urn", "turkish": "sandığa gitmek", "english": "to go to the polls", "example": "W niedzielę Polacy pójdą do urn.", "exampleTranslation": "Pazar günü Polonyalılar sandığa gidecek."},
+    {"code": "b2-cisza-wyborcza", "type": "EXPRESSION", "polish": "Cisza wyborcza", "turkish": "seçim yasağı", "english": "electoral silence", "example": "W czasie ciszy wyborczej nie wolno prowadzić kampanii.", "exampleTranslation": "Seçim yasağı süresince kampanya yapılamaz."},
+    {"code": "b2-druga-tura", "type": "EXPRESSION", "polish": "Druga tura", "turkish": "ikinci tur", "english": "second round", "example": "O wyniku zdecyduje druga tura.", "exampleTranslation": "Sonucu ikinci tur belirleyecek."}
+  ]
+}

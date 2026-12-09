@@ -1,0 +1,21 @@
+{
+  "code": "b1-35-politics",
+  "level": "B1",
+  "sequence": 35,
+  "topic": "MEDIA_SOCIETY",
+  "title": "Siyaset",
+  "items": [
+    {"code": "b1-rzad", "type": "WORD", "partOfSpeech": "NOUN", "polish": "rząd", "turkish": "hükümet; sıra", "english": "government; row", "example": "Rząd wprowadził nowe przepisy.", "exampleTranslation": "Hükümet yeni düzenlemeler getirdi.", "gender": "MASCULINE_INANIMATE", "plural": "rządy"},
+    {"code": "b1-minister", "type": "WORD", "partOfSpeech": "NOUN", "polish": "minister", "turkish": "bakan", "english": "minister", "example": "Minister zdrowia udzielił wywiadu.", "exampleTranslation": "Sağlık bakanı röportaj verdi.", "gender": "MASCULINE_PERSONAL", "plural": "ministrowie"},
+    {"code": "b1-partia", "type": "WORD", "partOfSpeech": "NOUN", "polish": "partia", "turkish": "parti", "english": "party", "example": "Na którą partię głosowałeś?", "exampleTranslation": "Hangi partiye oy verdin?", "gender": "FEMININE", "plural": "partie"},
+    {"code": "b1-posel", "type": "WORD", "partOfSpeech": "NOUN", "polish": "poseł", "turkish": "milletvekili", "english": "member of parliament", "example": "Poseł odpowiadał na pytania dziennikarzy.", "exampleTranslation": "Milletvekili gazetecilerin sorularını yanıtladı.", "gender": "MASCULINE_PERSONAL", "plural": "posłowie"},
+    {"code": "b1-demokracja", "type": "WORD", "partOfSpeech": "NOUN", "polish": "demokracja", "turkish": "demokrasi", "english": "democracy", "example": "Wolne media są ważne dla demokracji.", "exampleTranslation": "Özgür medya demokrasi için önemlidir.", "gender": "FEMININE", "plural": "demokracje"},
+    {"code": "b1-glosowac", "type": "WORD", "partOfSpeech": "VERB", "polish": "głosować", "turkish": "oy vermek", "english": "to vote", "example": "Zawsze głosuję w wyborach.", "exampleTranslation": "Seçimlerde her zaman oy veririm.", "aspect": "IMPERFECTIVE", "aspectPair": "zagłosować", "conjugation": {"tense": "PRESENT", "ja": "głosuję", "ty": "głosujesz", "onOna": "głosuje", "my": "głosujemy", "wy": "głosujecie", "oni": "głosują", "pastMasculine": "głosował", "pastFeminine": "głosowała", "imperative": "głosuj"}},
+    {"code": "b1-prezydent", "type": "WORD", "partOfSpeech": "NOUN", "polish": "prezydent", "turkish": "cumhurbaşkanı", "english": "president", "example": "Prezydent spotkał się z premierem.", "exampleTranslation": "Cumhurbaşkanı başbakanla görüştü.", "gender": "MASCULINE_PERSONAL", "plural": "prezydenci"},
+    {"code": "b1-ustawa", "type": "WORD", "partOfSpeech": "NOUN", "polish": "ustawa", "turkish": "kanun", "english": "act, statute", "example": "Sejm przyjął nową ustawę.", "exampleTranslation": "Meclis yeni bir kanun kabul etti.", "gender": "FEMININE", "plural": "ustawy"},
+    {"code": "b1-obywatel", "type": "WORD", "partOfSpeech": "NOUN", "polish": "obywatel", "turkish": "vatandaş", "english": "citizen", "example": "Każdy obywatel ma prawo głosu.", "exampleTranslation": "Her vatandaşın oy hakkı vardır.", "gender": "MASCULINE_PERSONAL", "plural": "obywatele"},
+    {"code": "b1-miec-prawo-glosu", "type": "EXPRESSION", "polish": "Mieć prawo głosu", "turkish": "oy hakkına sahip olmak", "english": "to have the right to vote", "example": "Cudzoziemcy z UE mają prawo głosu w wyborach lokalnych.", "exampleTranslation": "AB'li yabancıların yerel seçimlerde oy hakkı vardır."},
+    {"code": "b1-nie-interesuje-sie-polityka", "type": "EXPRESSION", "polish": "Nie interesuję się polityką.", "turkish": "Siyasetle ilgilenmiyorum.", "english": "I'm not interested in politics.", "example": "Szczerze mówiąc, nie interesuję się polityką.", "exampleTranslation": "Açıkçası siyasetle ilgilenmiyorum."},
+    {"code": "b1-po-stronie", "type": "EXPRESSION", "polish": "Po stronie", "turkish": "tarafında", "english": "on the side of", "example": "Jestem po stronie pracowników.", "exampleTranslation": "Ben çalışanların tarafındayım."}
+  ]
+}

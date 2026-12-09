@@ -1,0 +1,21 @@
+{
+  "code": "b2-33-fashion-industry",
+  "level": "B2",
+  "sequence": 33,
+  "topic": "CLOTHES",
+  "title": "Moda sektörü",
+  "items": [
+    {"code": "b2-odziez", "type": "WORD", "partOfSpeech": "NOUN", "polish": "odzież", "turkish": "giyim", "english": "clothing", "example": "Sklep sprzedaje odzież sportową.", "exampleTranslation": "Mağaza spor giyim satıyor.", "gender": "FEMININE"},
+    {"code": "b2-projektant", "type": "WORD", "partOfSpeech": "NOUN", "polish": "projektant", "turkish": "tasarımcı", "english": "designer", "example": "Ten projektant mody pracował w Paryżu.", "exampleTranslation": "Bu moda tasarımcısı Paris'te çalıştı.", "gender": "MASCULINE_PERSONAL", "plural": "projektanci"},
+    {"code": "b2-kolekcja", "type": "WORD", "partOfSpeech": "NOUN", "polish": "kolekcja", "turkish": "koleksiyon", "english": "collection", "example": "Wiosenna kolekcja jest już w sklepach.", "exampleTranslation": "İlkbahar koleksiyonu şimdiden mağazalarda.", "gender": "FEMININE", "plural": "kolekcje"},
+    {"code": "b2-trend", "type": "WORD", "partOfSpeech": "NOUN", "polish": "trend", "turkish": "trend, eğilim", "english": "trend", "example": "Ten trend szybko minie.", "exampleTranslation": "Bu trend çabuk geçecek.", "gender": "MASCULINE_INANIMATE", "plural": "trendy"},
+    {"code": "b2-kroj", "type": "WORD", "partOfSpeech": "NOUN", "polish": "krój", "turkish": "kesim (giysi)", "english": "cut", "example": "Podoba mi się krój tej marynarki.", "exampleTranslation": "Bu ceketin kesimi hoşuma gidiyor.", "gender": "MASCULINE_INANIMATE", "plural": "kroje"},
+    {"code": "b2-tkanina", "type": "WORD", "partOfSpeech": "NOUN", "polish": "tkanina", "turkish": "kumaş", "english": "fabric", "example": "Sukienka jest uszyta z naturalnej tkaniny.", "exampleTranslation": "Elbise doğal kumaştan dikilmiş.", "gender": "FEMININE", "plural": "tkaniny"},
+    {"code": "b2-szafa-kapsulowa", "type": "WORD", "partOfSpeech": "NOUN", "polish": "szafa kapsułowa", "turkish": "kapsül gardırop", "english": "capsule wardrobe", "example": "Stworzyłam szafę kapsułową z trzydziestu rzeczy.", "exampleTranslation": "Otuz parçadan bir kapsül gardırop oluşturdum.", "gender": "FEMININE", "plural": "szafy kapsułowe"},
+    {"code": "b2-szmateks", "type": "WORD", "partOfSpeech": "NOUN", "polish": "szmateks", "turkish": "ikinci el giyim dükkânı (günlük dil)", "english": "second-hand shop", "example": "Najfajniejsze rzeczy znajduję w szmateksie.", "exampleTranslation": "En güzel şeyleri ikinci el dükkânında buluyorum.", "gender": "MASCULINE_INANIMATE", "plural": "szmateksy"},
+    {"code": "b2-pokaz-mody", "type": "WORD", "partOfSpeech": "NOUN", "polish": "pokaz mody", "turkish": "defile", "english": "fashion show", "example": "Na pokaz mody przyszły gwiazdy.", "exampleTranslation": "Defileye ünlüler geldi.", "gender": "MASCULINE_INANIMATE", "plural": "pokazy mody"},
+    {"code": "b2-szybka-moda", "type": "EXPRESSION", "polish": "Szybka moda", "turkish": "hızlı moda", "english": "fast fashion", "example": "Szybka moda szkodzi środowisku.", "exampleTranslation": "Hızlı moda çevreye zarar veriyor."},
+    {"code": "b2-byc-na-czasie", "type": "EXPRESSION", "polish": "Być na czasie", "turkish": "moda ile uyumlu olmak, güncel olmak", "english": "to be trendy", "example": "Zawsze chce być na czasie.", "exampleTranslation": "Her zaman modayı takip etmek istiyor."},
+    {"code": "b2-krzyk-mody", "type": "EXPRESSION", "polish": "Krzyk mody", "turkish": "son moda", "english": "the latest fashion", "example": "Te buty to ostatni krzyk mody.", "exampleTranslation": "Bu ayakkabılar son moda."}
+  ]
+}

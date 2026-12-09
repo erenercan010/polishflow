@@ -1,0 +1,20 @@
+{
+  "code": "a1-35-feelings",
+  "level": "A1",
+  "sequence": 35,
+  "topic": "EMOTIONS",
+  "title": "Duygular",
+  "items": [
+    {"code": "a1-szczesliwy", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "szczęśliwy", "turkish": "mutlu", "english": "happy", "pronunciation": "şçenşlivı", "example": "Jestem bardzo szczęśliwy, że cię widzę.", "exampleTranslation": "Seni gördüğüme çok mutluyum."},
+    {"code": "a1-smutny", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "smutny", "turkish": "üzgün", "english": "sad", "pronunciation": "smutnı", "example": "Dlaczego jesteś dziś taki smutny?", "exampleTranslation": "Bugün neden bu kadar üzgünsün?"},
+    {"code": "a1-zly", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "zły", "turkish": "kızgın; kötü", "english": "angry; bad", "pronunciation": "zwı", "example": "Mama jest na mnie zła.", "exampleTranslation": "Annem bana kızgın.", "usageNote": "\"zły na kogoś\" birine kızgın olmak demektir; \"zła pogoda\" ise kötü hava."},
+    {"code": "a1-zadowolony", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "zadowolony", "turkish": "memnun", "english": "pleased", "pronunciation": "zadovolonı", "example": "Szef jest zadowolony z mojej pracy.", "exampleTranslation": "Patron işimden memnun."},
+    {"code": "a1-zdenerwowany", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "zdenerwowany", "turkish": "gergin; sinirli", "english": "nervous; annoyed", "pronunciation": "zdenervovanı", "example": "Przed egzaminem zawsze jestem zdenerwowany.", "exampleTranslation": "Sınavdan önce hep gergin olurum."},
+    {"code": "a1-bac-sie", "type": "WORD", "partOfSpeech": "VERB", "polish": "bać się", "turkish": "korkmak", "english": "to be afraid", "pronunciation": "baç şe", "example": "Mój syn boi się psów.", "exampleTranslation": "Oğlum köpeklerden korkar.", "usageNote": "Korkulan şey -ów/-a gibi eklerle (genitif) gelir. \"Nie bój się!\" korkma demektir.", "aspect": "IMPERFECTIVE", "conjugation": {"tense": "PRESENT", "ja": "boję się", "ty": "boisz się", "onOna": "boi się", "my": "boimy się", "wy": "boicie się", "oni": "boją się", "pastMasculine": "bał się", "pastFeminine": "bała się", "imperative": "bój się"}},
+    {"code": "a1-cieszyc-sie", "type": "WORD", "partOfSpeech": "VERB", "polish": "cieszyć się", "turkish": "sevinmek", "english": "to be glad", "pronunciation": "çeşıç şe", "example": "Cieszę się, że przyjechałeś.", "exampleTranslation": "Geldiğine sevindim.", "aspect": "IMPERFECTIVE", "aspectPair": "ucieszyć się", "conjugation": {"tense": "PRESENT", "ja": "cieszę się", "ty": "cieszysz się", "onOna": "cieszy się", "my": "cieszymy się", "wy": "cieszycie się", "oni": "cieszą się", "pastMasculine": "cieszył się", "pastFeminine": "cieszyła się", "imperative": "ciesz się"}},
+    {"code": "a1-milosc", "type": "WORD", "partOfSpeech": "NOUN", "polish": "miłość", "turkish": "aşk, sevgi", "english": "love", "pronunciation": "miwoşç", "example": "To była miłość od pierwszego wejrzenia.", "exampleTranslation": "İlk görüşte aşktı.", "gender": "FEMININE", "plural": "miłości"},
+    {"code": "a1-co-sie-stalo", "type": "EXPRESSION", "polish": "Co się stało?", "turkish": "Ne oldu?", "english": "What happened?", "pronunciation": "tso şe stawo", "example": "Płaczesz? Co się stało?", "exampleTranslation": "Ağlıyor musun? Ne oldu?"},
+    {"code": "a1-nie-martw-sie", "type": "EXPRESSION", "polish": "Nie martw się.", "turkish": "Merak etme; üzülme.", "english": "Don't worry.", "pronunciation": "nye martf şe", "example": "Nie martw się, wszystko będzie dobrze.", "exampleTranslation": "Merak etme, her şey yoluna girecek."},
+    {"code": "a1-kocham-cie", "type": "EXPRESSION", "polish": "Kocham cię.", "turkish": "Seni seviyorum.", "english": "I love you.", "pronunciation": "koham çe", "example": "Kocham cię i zawsze będę cię kochać.", "exampleTranslation": "Seni seviyorum ve hep seveceğim.", "usageNote": "Aşk ve aile için kullanılır. \"Lubię cię\" ise \"senden hoşlanıyorum\" demektir."}
+  ]
+}

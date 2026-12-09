@@ -1,0 +1,185 @@
+L 46 | SOCIAL_LIFE | Nezaket ve iyi dilekler | politeness
+W NOUN | gratulacje | tebrikler | congratulations | Złożyłem mu gratulacje z okazji ślubu. | Nikâhı için onu tebrik ettim. | pt:
+W NOUN | życzenia | iyi dilekler, tebrik | wishes | Wysłałem babci życzenia urodzinowe. | Büyükanneme doğum günü tebriki gönderdim. | pt:
+W NOUN | przeprosiny | özür | apology | Przyjmuję twoje przeprosiny. | Özrünü kabul ediyorum. | pt:
+W ADJECTIVE | grzeczny | terbiyeli; uslu | polite; well-behaved | Wasze dzieci są bardzo grzeczne. | Çocuklarınız çok uslu. | -
+W ADJECTIVE | niegrzeczny | kaba; yaramaz | rude; naughty | To było bardzo niegrzeczne z jego strony. | Bu onun açısından çok kaba bir davranıştı. | -
+W VERB | pozdrawiać | selamlamak, selam göndermek | to greet, to send regards | Pozdrawiam serdecznie, Anna. | Sevgilerimle, Anna. | ipf:pozdrowić:pozdrawiam,pozdrawiasz,pozdrawia,pozdrawiamy,pozdrawiacie,pozdrawiają:pozdrawiał,pozdrawiała:pozdrawiaj | E-postaların sonunda "Pozdrawiam" (saygılarımla) çok yaygındır.
+W NOUN | uśmiech | gülümseme | smile | Uśmiech nic nie kosztuje. | Gülümsemek bedavadır. | mi:uśmiechy
+W VERB | przywitać się | selamlaşmak | to say hello | Przywitaj się z ciocią! | Teyzene merhaba de! | pf:witać się:przywitam się,przywitasz się,przywita się,przywitamy się,przywitacie się,przywitają się:przywitał się,przywitała się:przywitaj się
+W VERB | pożegnać się | vedalaşmak | to say goodbye | Muszę się już pożegnać, jutro wcześnie wstaję. | Artık vedalaşmam lazım, yarın erken kalkıyorum. | pf:żegnać się:pożegnam się,pożegnasz się,pożegna się,pożegnamy się,pożegnacie się,pożegnają się:pożegnał się,pożegnała się:pożegnaj się
+E | Proszę bardzo. | Rica ederim; buyurun. | You're welcome; here you are. | Dziękuję za pomoc! – Proszę bardzo. | Yardımın için teşekkürler! – Rica ederim.
+E | Nie ma za co. | Bir şey değil. | Don't mention it. | Dziękuję! – Nie ma za co. | Teşekkürler! – Bir şey değil.
+E | Gratuluję! | Tebrik ederim! | Congratulations! | Zdałeś egzamin? Gratuluję! | Sınavı geçtin mi? Tebrik ederim!
+E | Pozdrów rodziców. | Annenle babana selam söyle. | Say hello to your parents. | Do zobaczenia! Pozdrów rodziców. | Görüşürüz! Annenle babana selam söyle.
+
+L 47 | OFFICIAL_MATTERS | Belgeler ve formlar | documents
+W NOUN | dowód osobisty | kimlik kartı | ID card | Proszę pokazać dowód osobisty. | Lütfen kimlik kartınızı gösterin. | mi:dowody osobiste | Günlük dilde kısaca "dowód" denir.
+W NOUN | formularz | form | form | Proszę wypełnić ten formularz. | Lütfen bu formu doldurun. | mi:formularze
+W VERB | wypełnić | doldurmak | to fill in | Wypełnij formularz drukowanymi literami. | Formu büyük harflerle doldur. | pf:wypełniać:wypełnię,wypełnisz,wypełni,wypełnimy,wypełnicie,wypełnią:wypełnił,wypełniła:wypełnij
+W NOUN | podpis | imza | signature | Brakuje tu pana podpisu. | Burada imzanız eksik. | mi:podpisy
+W VERB | podpisać | imzalamak | to sign | Podpisz umowę na ostatniej stronie. | Sözleşmeyi son sayfadan imzala. | pf:podpisywać:podpiszę,podpiszesz,podpisze,podpiszemy,podpiszecie,podpiszą:podpisał,podpisała:podpisz
+W NOUN | kolejka | kuyruk, sıra | queue | W urzędzie była długa kolejka. | Dairede uzun bir kuyruk vardı. | f:kolejki
+W NOUN | okienko | gişe; küçük pencere | counter window | Proszę podejść do okienka numer cztery. | Lütfen dört numaralı gişeye gelin. | n:okienka
+W NOUN | PESEL | PESEL (Polonya kişisel kimlik numarası) | Polish personal ID number | Do założenia konta potrzebny jest PESEL. | Hesap açmak için PESEL gerekiyor. | mi: | Polonya'da yaşayanlara verilen on bir haneli kimlik numarasıdır.
+W NOUN | kopia | kopya, fotokopi | copy | Proszę przynieść kopię paszportu. | Lütfen pasaportunuzun fotokopisini getirin. | f:kopie
+E | Gdzie mam podpisać? | Nereyi imzalayayım? | Where do I sign? | Gdzie mam podpisać? – Tutaj, na dole. | Nereyi imzalayayım? – Burayı, en altta.
+E | Kto jest ostatni? | Sıranın sonu kim? | Who's last in the queue? | Przepraszam, kto jest ostatni w kolejce? | Affedersiniz, sıranın sonunda kim var? | Polonya'da sıraya girerken bu soru sorulur.
+E | Brakuje jednego dokumentu. | Bir belge eksik. | One document is missing. | Niestety brakuje jednego dokumentu, proszę przyjść jutro. | Maalesef bir belge eksik, lütfen yarın gelin.
+E | Muszę coś załatwić w urzędzie. | Dairede bir iş halletmem lazım. | I need to sort something out at the office. | Rano mam wolne, bo muszę coś załatwić w urzędzie. | Sabah izinliyim, çünkü dairede bir iş halletmem lazım. | "załatwić sprawę" bir işi halletmek demektir.
+
+L 48 | OFFICIAL_MATTERS | Kayıp ve hırsızlık | lost-and-stolen
+W VERB | zgubić | kaybetmek | to lose | Zgubiłam portfel w tramwaju. | Cüzdanımı tramvayda kaybettim. | pf:gubić:zgubię,zgubisz,zgubi,zgubimy,zgubicie,zgubią:zgubił,zgubiła:zgub
+W VERB | ukraść | çalmak | to steal | Ktoś ukradł mi rower spod bloku. | Biri bisikletimi apartmanın önünden çaldı. | pf:kraść:ukradnę,ukradniesz,ukradnie,ukradniemy,ukradniecie,ukradną:ukradł,ukradła:ukradnij
+W NOUN | kradzież | hırsızlık | theft | Kradzież trzeba zgłosić na policji. | Hırsızlığı polise bildirmek gerekir. | f:kradzieże
+W NOUN | złodziej | hırsız | thief | Policja złapała złodzieja. | Polis hırsızı yakaladı. | mp:złodzieje
+W NOUN | policja | polis (kurum) | police | Zadzwoń na policję! | Polisi ara! | f:
+W VERB | zgłosić | bildirmek | to report | Musisz zgłosić zgubienie dowodu. | Kimliğinin kaybolduğunu bildirmen gerekiyor. | pf:zgłaszać:zgłoszę,zgłosisz,zgłosi,zgłosimy,zgłosicie,zgłoszą:zgłosił,zgłosiła:zgłoś
+W NOUN | portfel | cüzdan | wallet | W portfelu miałem karty i dowód. | Cüzdanımda kartlarım ve kimliğim vardı. | mi:portfele
+W NOUN | biuro rzeczy znalezionych | kayıp eşya bürosu | lost property office | Zapytaj w biurze rzeczy znalezionych. | Kayıp eşya bürosuna sor. | n:biura rzeczy znalezionych
+W VERB | zastrzec | (kartı) iptal ettirmek, bloke ettirmek | to block (a card) | Od razu zastrzegłem kartę w banku. | Kartımı hemen bankaya bloke ettirdim. | pf:zastrzegać:zastrzegę,zastrzeżesz,zastrzeże,zastrzeżemy,zastrzeżecie,zastrzegą:zastrzegł,zastrzegła:zastrzeż | Kart ya da kimlik kaybolunca veya çalınınca kullanılır.
+E | Ukradziono mi telefon. | Telefonum çalındı. | My phone has been stolen. | Proszę pana, ukradziono mi telefon w metrze. | Bayım, metroda telefonum çalındı.
+E | Chciałbym zgłosić kradzież. | Bir hırsızlık bildirmek istiyorum. | I'd like to report a theft. | Dzień dobry, chciałbym zgłosić kradzież samochodu. | İyi günler, araba hırsızlığı bildirmek istiyorum.
+E | Gdzie jest najbliższy komisariat? | En yakın karakol nerede? | Where is the nearest police station? | Przepraszam, gdzie jest najbliższy komisariat policji? | Affedersiniz, en yakın polis karakolu nerede?
+E | Proszę opisać, co się stało. | Lütfen ne olduğunu anlatın. | Please describe what happened. | Proszę usiąść i opisać, co się stało. | Lütfen oturun ve ne olduğunu anlatın.
+
+L 49 | EVERYDAY_CONVERSATION | Fikir belirtmek | opinions
+W VERB | myśleć | düşünmek | to think | Myślę, że masz rację. | Bence haklısın. | ipf:pomyśleć:myślę,myślisz,myśli,myślimy,myślicie,myślą:myślał,myślała:myśl
+W VERB | uważać | kanısında olmak; dikkat etmek | to believe; to be careful | Uważam, że to dobry pomysł. | Bunun iyi bir fikir olduğunu düşünüyorum. | ipf::uważam,uważasz,uważa,uważamy,uważacie,uważają:uważał,uważała:uważaj | "Uważaj!" dikkat et demektir.
+W VERB | wydawać się | gibi görünmek, gibi gelmek | to seem | Wydaje mi się, że on kłamie. | Bana öyle geliyor ki o yalan söylüyor. | ipf:wydać się:wydaję się,wydajesz się,wydaje się,wydajemy się,wydajecie się,wydają się:wydawał się,wydawała się: | En sık "wydaje mi się, że…" (bana öyle geliyor ki…) kalıbıyla kullanılır.
+W ADVERB | chyba | galiba, herhalde | probably, I guess | Chyba będzie padać. | Galiba yağmur yağacak. | -
+W ADVERB | na pewno | kesinlikle, mutlaka | for sure | Na pewno ci się spodoba. | Kesinlikle hoşuna gidecek. | -
+W ADVERB | może | belki | maybe | Może pójdziemy do kina? | Belki sinemaya gideriz? | - | Aynı zamanda "móc" fiilinin üçüncü tekil şahıs biçimidir: On może (O yapabilir).
+W ADVERB | oczywiście | tabii ki, elbette | of course | Oczywiście, że ci pomogę. | Tabii ki sana yardım edeceğim. | -
+W NOUN | pomysł | fikir | idea | Mam świetny pomysł! | Harika bir fikrim var! | mi:pomysły
+W NOUN | zdanie | fikir, görüş; cümle | opinion; sentence | Zmieniłem zdanie, nie jadę. | Fikrimi değiştirdim, gitmiyorum. | n:zdania
+E | Moim zdaniem | bence | in my opinion | Moim zdaniem ta kurtka jest za droga. | Bence bu mont çok pahalı.
+E | Masz rację. | Haklısın. | You're right. | Masz rację, powinniśmy wyjść wcześniej. | Haklısın, daha erken çıkmalıydık.
+E | Nie zgadzam się. | Katılmıyorum. | I don't agree. | Przepraszam, ale nie zgadzam się z tobą. | Kusura bakma ama sana katılmıyorum.
+E | Co o tym myślisz? | Bu konuda ne düşünüyorsun? | What do you think about it? | Chcę zmienić pracę. Co o tym myślisz? | İş değiştirmek istiyorum. Bu konuda ne düşünüyorsun?
+
+L 50 | EVERYDAY_CONVERSATION | Bağlaçlar | connectors
+W CONJUNCTION | bo | çünkü | because | Nie przyjdę, bo jestem chory. | Gelmeyeceğim, çünkü hastayım. | -
+W CONJUNCTION | ale | ama | but | Jest zimno, ale słonecznie. | Hava soğuk ama güneşli. | -
+W CONJUNCTION | więc | bu yüzden, yani | so | Pada deszcz, więc zostajemy w domu. | Yağmur yağıyor, bu yüzden evde kalıyoruz. | -
+W CONJUNCTION | jeśli | eğer | if | Jeśli masz czas, zadzwoń. | Vaktin varsa ara. | -
+W CONJUNCTION | że | -dığını, ki | that | Wiem, że jesteś zmęczony. | Yorgun olduğunu biliyorum. | - | Önünde her zaman virgül olur: Myślę, że…
+W CONJUNCTION | albo | ya da, veya | or | Możemy iść do kina albo do teatru. | Sinemaya ya da tiyatroya gidebiliriz. | - | Seçenek soran sorularda "czy" kullanılır: Kawa czy herbata?
+W ADVERB | dlatego | bu yüzden | that's why | Byłem chory, dlatego nie przyszedłem. | Hastaydım, bu yüzden gelmedim. | -
+W CONJUNCTION | żeby | -mek için; -sin diye | in order to; so that | Uczę się polskiego, żeby znaleźć lepszą pracę. | Daha iyi bir iş bulmak için Lehçe öğreniyorum. | -
+W CONJUNCTION | chociaż | -e rağmen; gerçi | although | Chociaż było zimno, poszliśmy na spacer. | Hava soğuk olmasına rağmen yürüyüşe çıktık. | -
+E | I tak dalej. | Ve benzeri. | And so on. | Kupiliśmy chleb, mleko, ser i tak dalej. | Ekmek, süt, peynir ve benzeri şeyler aldık. | Yazıda kısaltması "itd."dir.
+E | Z jednej strony | bir yandan | on the one hand | Z jednej strony praca jest ciekawa, z drugiej strony bardzo męcząca. | Bir yandan iş ilginç, öte yandan çok yorucu.
+E | Na przykład. | Örneğin. | For example. | Lubię owoce, na przykład jabłka i gruszki. | Meyveleri severim, örneğin elma ve armut. | Yazıda kısaltması "np."dir.
+
+L 51 | EVERYDAY_CONVERSATION | Hareket fiilleri | verbs-of-movement
+W VERB | wychodzić | çıkmak | to go out, to leave | Wychodzę z domu o siódmej. | Evden yedide çıkıyorum. | ipf:wyjść:wychodzę,wychodzisz,wychodzi,wychodzimy,wychodzicie,wychodzą:wychodził,wychodziła:wychodź
+W VERB | wchodzić | girmek | to enter | Nie wchodź, mam spotkanie online. | Girme, çevrimiçi toplantım var. | ipf:wejść:wchodzę,wchodzisz,wchodzi,wchodzimy,wchodzicie,wchodzą:wchodził,wchodziła:wchodź
+W VERB | przychodzić | gelmek (yürüyerek, alışkanlıkla) | to come | Zawsze przychodzisz za późno! | Hep çok geç geliyorsun! | ipf:przyjść:przychodzę,przychodzisz,przychodzi,przychodzimy,przychodzicie,przychodzą:przychodził,przychodziła:przychodź
+W VERB | przyjść | gelmek (bir kez) | to come | Przyjdziesz jutro na imprezę? | Yarın partiye gelecek misin? | pf:przychodzić:przyjdę,przyjdziesz,przyjdzie,przyjdziemy,przyjdziecie,przyjdą:przyszedł,przyszła:przyjdź
+W VERB | przyjeżdżać | (taşıtla) gelmek | to arrive (by vehicle) | Pociąg przyjeżdża o szesnastej. | Tren on altıda geliyor. | ipf:przyjechać:przyjeżdżam,przyjeżdżasz,przyjeżdża,przyjeżdżamy,przyjeżdżacie,przyjeżdżają:przyjeżdżał,przyjeżdżała:przyjeżdżaj
+W VERB | wyjeżdżać | (taşıtla) ayrılmak, yola çıkmak | to leave (by vehicle) | Jutro wyjeżdżamy na urlop. | Yarın tatile çıkıyoruz. | ipf:wyjechać:wyjeżdżam,wyjeżdżasz,wyjeżdża,wyjeżdżamy,wyjeżdżacie,wyjeżdżają:wyjeżdżał,wyjeżdżała:wyjeżdżaj
+W VERB | przechodzić | karşıya geçmek; geçmek | to cross; to pass | Przechodź przez ulicę na zielonym świetle. | Karşıya yeşil ışıkta geç. | ipf:przejść:przechodzę,przechodzisz,przechodzi,przechodzimy,przechodzicie,przechodzą:przechodził,przechodziła:przechodź
+W VERB | wrócić | geri dönmek (bir kez) | to come back | Wrócę do domu około dziewiątej. | Eve dokuz civarında döneceğim. | pf:wracać:wrócę,wrócisz,wróci,wrócimy,wrócicie,wrócą:wrócił,wróciła:wróć
+W VERB | zostać | kalmak; olmak | to stay; to become | Zostanę w domu, bo jestem zmęczona. | Evde kalacağım, çünkü yorgunum. | pf:zostawać:zostanę,zostaniesz,zostanie,zostaniemy,zostaniecie,zostaną:został,została:zostań | "olmak" anlamında isim -em/-ą eki alır: zostać lekarzem (doktor olmak).
+E | Wejdź, proszę. | Buyur, gir. | Come in, please. | Wejdź, proszę, drzwi są otwarte. | Buyur gir, kapı açık.
+E | Już idę! | Geliyorum! | Coming! | Obiad gotowy! – Już idę! | Yemek hazır! – Geliyorum!
+E | Wychodzę! | Ben çıkıyorum! | I'm off! | Wychodzę! Wrócę wieczorem. | Ben çıkıyorum! Akşam dönerim.
+
+L 52 | EVERYDAY_CONVERSATION | Hatırlamak, aramak, bulmak | everyday-verbs
+W VERB | pamiętać | hatırlamak | to remember | Pamiętasz naszą pierwszą randkę? | İlk buluşmamızı hatırlıyor musun? | ipf:zapamiętać:pamiętam,pamiętasz,pamięta,pamiętamy,pamiętacie,pamiętają:pamiętał,pamiętała:pamiętaj
+W VERB | zapomnieć | unutmak | to forget | Zapomniałem kluczy z domu. | Anahtarlarımı evde unuttum. | pf:zapominać:zapomnę,zapomnisz,zapomni,zapomnimy,zapomnicie,zapomną:zapomniał,zapomniała:zapomnij | Unutulan şey -u/-ów gibi eklerle (genitif) gelir: zapomnieć kluczy, zapomnieć hasła.
+W VERB | zacząć | başlamak (bir kez) | to begin | Zacznę nową pracę w marcu. | Martta yeni işime başlayacağım. | pf:zaczynać:zacznę,zaczniesz,zacznie,zaczniemy,zaczniecie,zaczną:zaczął,zaczęła:zacznij
+W VERB | skończyć | bitirmek (bir kez) | to finish | Skończyłem studia w zeszłym roku. | Geçen yıl üniversiteyi bitirdim. | pf:kończyć:skończę,skończysz,skończy,skończymy,skończycie,skończą:skończył,skończyła:skończ
+W VERB | znaleźć | bulmak | to find | Znalazłam portfel na ulicy. | Sokakta bir cüzdan buldum. | pf:znajdować:znajdę,znajdziesz,znajdzie,znajdziemy,znajdziecie,znajdą:znalazł,znalazła:znajdź
+W VERB | szukać | aramak | to look for | Od rana szukam okularów. | Sabahtan beri gözlüğümü arıyorum. | ipf:poszukać:szukam,szukasz,szuka,szukamy,szukacie,szukają:szukał,szukała:szukaj | Aranan şey genitif hâlde gelir: szukać pracy, szukać mieszkania.
+W VERB | pomóc | yardım etmek | to help | Pomożesz mi z walizką? | Bavulla bana yardım eder misin? | pf:pomagać:pomogę,pomożesz,pomoże,pomożemy,pomożecie,pomogą:pomógł,pomogła:pomóż
+W VERB | czekać | beklemek | to wait | Czekamy na autobus już dwadzieścia minut. | Yirmi dakikadır otobüs bekliyoruz. | ipf:poczekać:czekam,czekasz,czeka,czekamy,czekacie,czekają:czekał,czekała:czekaj | Beklenen şey "na" ile söylenir: czekać na autobus.
+W VERB | spotkać | rastlamak, karşılaşmak | to meet, to run into | Wczoraj spotkałem w sklepie swoją nauczycielkę. | Dün markette öğretmenime rastladım. | pf:spotykać:spotkam,spotkasz,spotka,spotkamy,spotkacie,spotkają:spotkał,spotkała:spotkaj
+E | Nie pamiętam. | Hatırlamıyorum. | I don't remember. | Jak on miał na imię? – Nie pamiętam. | Onun adı neydi? – Hatırlamıyorum.
+E | Poczekaj chwilę! | Biraz bekle! | Wait a moment! | Poczekaj chwilę, zaraz będę gotowa. | Biraz bekle, birazdan hazırım.
+E | Pomóc ci? | Yardım edeyim mi? | Can I help you? | Ta torba wygląda na ciężką. Pomóc ci? | Bu çanta ağır görünüyor. Yardım edeyim mi?
+
+L 53 | MEDIA_SOCIETY | Haberler ve medya | news-and-media
+W NOUN | gazeta | gazete | newspaper | Tata czyta gazetę przy śniadaniu. | Babam kahvaltıda gazete okur. | f:gazety
+W NOUN | telewizja | televizyon (yayın) | television | W telewizji nie ma dziś nic ciekawego. | Bugün televizyonda ilginç bir şey yok. | f:telewizje
+W NOUN | radio | radyo | radio | Włącz radio, są wiadomości. | Radyoyu aç, haberler var. | n:radia
+W NOUN | artykuł | makale, yazı | article | Przeczytałem ciekawy artykuł o Polsce. | Polonya hakkında ilginç bir makale okudum. | mi:artykuły
+W NOUN | dziennikarz | gazeteci | journalist | Dziennikarz zadał ministrowi trudne pytanie. | Gazeteci bakana zor bir soru sordu. | mp:dziennikarze
+W NOUN | reklama | reklam | advertisement | W przerwie filmu jest za dużo reklam. | Film arasında çok fazla reklam var. | f:reklamy
+W NOUN | informacja | bilgi; danışma | information | Ta informacja jest nieprawdziwa. | Bu bilgi doğru değil. | f:informacje
+W NOUN | polityka | siyaset; politika | politics; policy | Nie rozmawiamy o polityce przy obiedzie. | Yemekte siyaset konuşmayız. | f:
+W NOUN | wybory | seçim | election | W niedzielę są wybory parlamentarne. | Pazar günü genel seçimler var. | pt: | Seçim anlamında her zaman çoğuldur.
+E | Słyszałeś o tym? | Bunu duydun mu? | Did you hear about it? | Słyszałeś o tym wypadku na autostradzie? | Otoyoldaki o kazayı duydun mu?
+E | Co słychać? | Ne var ne yok? | What's new? | Cześć! Co słychać? – Wszystko po staremu. | Selam! Ne var ne yok? – Her şey eskisi gibi.
+E | Podobno | duyduğuma göre, söylendiğine göre | apparently | Podobno od stycznia bilety będą droższe. | Duyduğuma göre ocaktan itibaren biletler pahalanacakmış.
+
+L 54 | SHOPPING | Pazarda | at-the-market
+W NOUN | targ | pazar (açık hava) | market | W sobotę kupujemy warzywa na targu. | Cumartesi sebzeleri pazardan alırız. | mi:targi
+W NOUN | słoik | kavanoz | jar | Babcia daje nam słoiki z dżemem. | Büyükannem bize kavanoz kavanoz reçel verir. | mi:słoiki
+W NOUN | puszka | teneke kutu | can, tin | Kup dwie puszki pomidorów. | İki kutu domates al. | f:puszki
+W NOUN | opakowanie | ambalaj, paket | packaging | Opakowanie można oddać do recyklingu. | Ambalaj geri dönüşüme verilebilir. | n:opakowania
+W NOUN | kawałek | parça, dilim | piece | Poproszę kawałek sera. | Bir parça peynir lütfen. | mi:kawałki
+W NOUN | plasterek | ince dilim | slice | Pokrój ogórek w plasterki. | Salatalığı dilimle. | mi:plasterki
+W NOUN | połowa | yarı, yarım | half | Zjadłem połowę pizzy. | Pizzanın yarısını yedim. | f:połowy
+W NOUN | truskawka | çilek | strawberry | W czerwcu truskawki są najsłodsze. | Haziranda çilekler en tatlısıdır. | f:truskawki
+W NOUN | cytryna | limon | lemon | Herbata z cytryną to polska klasyka. | Limonlu çay Polonya'da bir klasiktir. | f:cytryny
+E | Po ile są pomidory? | Domatesler kaça? | How much are the tomatoes? | Po ile są pomidory? – Osiem złotych za kilo. | Domatesler kaça? – Kilosu sekiz zloti.
+E | Poproszę pół kilo. | Yarım kilo lütfen. | Half a kilo, please. | Czy ser jest świeży? To poproszę pół kilo. | Peynir taze mi? O zaman yarım kilo lütfen.
+E | Może być? | Olur mu? | Is that OK? | Wyszło trochę więcej niż kilo, może być? – Może być. | Bir kilodan biraz fazla geldi, olur mu? – Olur.
+
+L 55 | FOOD | İçecekler | drinks
+W NOUN | filiżanka | fincan | cup | Wypijesz filiżankę kawy? | Bir fincan kahve içer misin? | f:filiżanki
+W NOUN | woda gazowana | maden suyu, gazlı su | sparkling water | Poproszę wodę gazowaną z cytryną. | Limonlu maden suyu lütfen. | f: | Gazsız su "woda niegazowana"dır.
+W NOUN | wino | şarap | wine | Do kolacji wypiliśmy butelkę wina. | Akşam yemeğinde bir şişe şarap içtik. | n:wina
+W NOUN | alkohol | alkol | alcohol | Nie piję alkoholu. | Alkol içmem. | mi:alkohole
+W NOUN | kakao | kakao | cocoa | Dzieci piją kakao na śniadanie. | Çocuklar kahvaltıda kakao içer. | n:
+W NOUN | kompot | komposto | fruit compote drink | Do obiadu babcia podaje kompot. | Büyükannem yemekle birlikte komposto verir. | mi:kompoty
+W NOUN | lód | buz | ice | Poproszę colę z lodem. | Buzlu bir kola lütfen. | mi: | Çoğul "lody" dondurma anlamında kullanılır.
+W NOUN | słomka | pipet | straw | Dzieci piją sok przez słomkę. | Çocuklar meyve suyunu pipetle içiyor. | f:słomki
+W NOUN | gorąca czekolada | sıcak çikolata | hot chocolate | Zimą uwielbiam gorącą czekoladę. | Kışın sıcak çikolataya bayılırım. | f:
+E | Co podać do picia? | İçecek olarak ne alırsınız? | What can I get you to drink? | Dzień dobry, co podać do picia? – Poproszę sok jabłkowy. | İyi günler, içecek olarak ne alırsınız? – Elma suyu lütfen.
+E | Bez lodu, proszę. | Buzsuz, lütfen. | No ice, please. | Poproszę colę, ale bez lodu. | Bir kola lütfen, ama buzsuz.
+E | Kawa czy herbata? | Kahve mi, çay mı? | Coffee or tea? | Kawa czy herbata? – Herbata, poproszę. | Kahve mi, çay mı? – Çay lütfen.
+
+L 56 | HOME | Taşınma | moving-house
+W VERB | przeprowadzać się | taşınmak | to move (house) | W przyszłym miesiącu przeprowadzamy się do Gdyni. | Gelecek ay Gdynia'ya taşınıyoruz. | ipf:przeprowadzić się:przeprowadzam się,przeprowadzasz się,przeprowadza się,przeprowadzamy się,przeprowadzacie się,przeprowadzają się:przeprowadzał się,przeprowadzała się:przeprowadzaj się
+W NOUN | przeprowadzka | taşınma | move, removal | Przeprowadzka zajęła nam cały weekend. | Taşınma bütün hafta sonumuzu aldı. | f:przeprowadzki
+W NOUN | meble | mobilya | furniture | Kupiliśmy nowe meble do salonu. | Salon için yeni mobilya aldık. | pt: | Tekil "mebel" nadiren kullanılır.
+W NOUN | karton | karton kutu | cardboard box | Spakowałem książki do kartonów. | Kitapları kartonlara koydum. | mi:kartony
+W VERB | pakować | paketlemek; (bavul) hazırlamak | to pack | Pakuję walizkę na wyjazd. | Yolculuk için bavulumu hazırlıyorum. | ipf:spakować:pakuję,pakujesz,pakuje,pakujemy,pakujecie,pakują:pakował,pakowała:pakuj
+W NOUN | remont | tadilat | renovation | Mamy remont kuchni, wszędzie jest kurz. | Mutfakta tadilat var, her yer toz. | mi:remonty
+W ADJECTIVE | pusty | boş | empty | Mieszkanie jest już puste. | Daire artık boş. | -
+W ADJECTIVE | ciężki | ağır; zor | heavy; hard | Ta szafa jest bardzo ciężka. | Bu dolap çok ağır. | -
+W ADJECTIVE | lekki | hafif | light | Ten karton jest lekki, weź go. | Bu karton hafif, sen al. | -
+E | Pomożesz mi z przeprowadzką? | Taşınırken bana yardım eder misin? | Will you help me move? | Pomożesz mi w sobotę z przeprowadzką? | Cumartesi taşınırken bana yardım eder misin?
+E | Gdzie to postawić? | Bunu nereye koyayım? | Where shall I put this? | Gdzie to postawić? – Do sypialni. | Bunu nereye koyayım? – Yatak odasına.
+E | Mam nowy adres. | Yeni adresim var. | I have a new address. | Zapisz, mam nowy adres: ulica Długa 5. | Not al, yeni adresim var: Długa Sokağı 5.
+
+L 57 | DIRECTIONS | Şehirdeki hizmetler | city-services
+W NOUN | biblioteka | kütüphane | library | Biblioteka jest otwarta do dwudziestej. | Kütüphane saat yirmiye kadar açık. | f:biblioteki
+W NOUN | pralnia | çamaşırhane; kuru temizleme | laundry; dry cleaner's | Oddałem garnitur do pralni. | Takım elbisemi kuru temizlemeye verdim. | f:pralnie
+W NOUN | warsztat | atölye; tamirhane | workshop; garage | Warsztat samochodowy jest za stacją benzynową. | Oto tamirhanesi benzin istasyonunun arkasında. | mi:warsztaty
+W NOUN | kwiaciarnia | çiçekçi | florist | Kupiłem róże w kwiaciarni na rogu. | Gülleri köşedeki çiçekçiden aldım. | f:kwiaciarnie
+W NOUN | piekarnia | fırın (ekmek) | bakery | Z piekarni pachnie świeżym chlebem. | Fırından taze ekmek kokusu geliyor. | f:piekarnie
+W NOUN | cukiernia | pastane | cake shop | W tej cukierni są najlepsze pączki w mieście. | Şehrin en iyi pączki'leri bu pastanede. | f:cukiernie
+W NOUN | księgarnia | kitapçı | bookshop | Kupiłam słownik w księgarni. | Sözlüğü kitapçıdan aldım. | f:księgarnie
+W NOUN | plac | meydan | square | Spotkajmy się na placu przed ratuszem. | Belediye binasının önündeki meydanda buluşalım. | mi:place
+W NOUN | ratusz | belediye binası | town hall | Ratusz to najstarszy budynek w mieście. | Belediye binası şehrin en eski yapısıdır. | mi:ratusze
+E | Do której jest otwarte? | Saat kaça kadar açık? | Until what time is it open? | Do której jest otwarte to centrum? – Do dwudziestej pierwszej. | Bu merkez saat kaça kadar açık? – Yirmi bire kadar.
+E | Czy jest tu gdzieś apteka? | Buralarda bir eczane var mı? | Is there a pharmacy around here? | Przepraszam, czy jest tu gdzieś apteka? | Affedersiniz, buralarda bir eczane var mı?
+E | Czy jest czynne w niedzielę? | Pazar günü açık mı? | Is it open on Sunday? | Czy muzeum jest czynne w niedzielę? – Tak, do szesnastej. | Müze pazar günü açık mı? – Evet, on altıya kadar. | "czynny" (açık, faaliyette) daha çok resmî tabelalarda kullanılır.
+
+L 58 | TIME | Saatler ve günler | telling-the-time
+W NOUN | kwadrans | çeyrek (saat) | quarter of an hour | Autobus odjeżdża za kwadrans siódma. | Otobüs yediye çeyrek kala kalkıyor. | mi:kwadranse
+W NUMERAL | pół | yarım | half | Wrócę za pół godziny. | Yarım saat sonra dönerim. | -
+W NOUN | południe | öğle; güney | noon; south | Spotkajmy się w południe. | Öğlen buluşalım. | n:południa
+W NOUN | północ | gece yarısı; kuzey | midnight; north | Impreza skończyła się po północy. | Parti gece yarısından sonra bitti. | f:
+W NOUN | noc | gece | night | Ta noc była bardzo zimna. | O gece çok soğuktu. | f:noce
+W NOUN | popołudnie | öğleden sonra | afternoon | Całe popołudnie pracowałem w ogrodzie. | Bütün öğleden sonra bahçede çalıştım. | n:popołudnia
+W ADVERB | przedwczoraj | evvelsi gün | the day before yesterday | Przedwczoraj byliśmy w kinie. | Evvelsi gün sinemadaydık. | -
+W ADVERB | pojutrze | öbür gün | the day after tomorrow | Pojutrze wyjeżdżam do Turcji. | Öbür gün Türkiye'ye gidiyorum. | -
+W NOUN | chwila | an, kısa süre | moment | Mam chwilę, możemy porozmawiać. | Biraz vaktim var, konuşabiliriz. | f:chwile
+E | Jest za pięć dwunasta. | Saat on ikiye beş var. | It's five to twelve. | Pospiesz się, jest za pięć dwunasta! | Acele et, saat on ikiye beş var!
+E | Jest wpół do ósmej. | Saat yedi buçuk. | It's half past seven. | Jest wpół do ósmej, zaraz zaczyna się film. | Saat yedi buçuk, film birazdan başlıyor. | Kelimesi kelimesine "sekize yarım (var)" demektir.
+E | Masz chwilę? | Bir dakikan var mı? | Have you got a moment? | Masz chwilę? Chciałbym o coś zapytać. | Bir dakikan var mı? Bir şey sormak istiyorum.

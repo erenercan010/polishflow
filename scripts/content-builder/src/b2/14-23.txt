@@ -1,0 +1,139 @@
+L 14 | WORK | Yönetim ve liderlik | management
+W NOUN | zarządzanie | yönetim | management | Studiowałem zarządzanie w Poznaniu. | Poznań'da işletme yönetimi okudum. | n:
+W NOUN | kierownictwo | yönetim kadrosu | management, leadership | Kierownictwo nie zgodziło się na podwyżki. | Yönetim zamlara onay vermedi. | n:
+W VERB | delegować | devretmek, görevlendirmek | to delegate | Dobry szef umie delegować zadania. | İyi bir patron görev devretmeyi bilir. | bi::deleguję,delegujesz,deleguje,delegujemy,delegujecie,delegują:delegował,delegowała:deleguj
+W NOUN | strategia | strateji | strategy | Zarząd przyjął nową strategię rozwoju. | Yönetim kurulu yeni bir büyüme stratejisi benimsedi. | f:strategie
+W NOUN | wydajność | verimlilik | productivity, efficiency | Wydajność zespołu wzrosła o dwadzieścia procent. | Ekibin verimliliği yüzde yirmi arttı. | f:
+W VERB | motywować | motive etmek | to motivate | Szefowa potrafi motywować ludzi. | Patron insanları motive etmeyi biliyor. | ipf:zmotywować:motywuję,motywujesz,motywuje,motywujemy,motywujecie,motywują:motywował,motywowała:motywuj
+W NOUN | podwładny | ast, emrindeki çalışan | subordinate | Traktuje podwładnych z szacunkiem. | Astlarına saygıyla davranıyor. | mp:podwładni
+W NOUN | przełożony | amir | superior, boss | Muszę to uzgodnić z przełożonym. | Bunu amirimle görüşmem lazım. | mp:przełożeni
+W NOUN | zasoby ludzkie | insan kaynakları | human resources | Pracuję w dziale zasobów ludzkich. | İnsan kaynakları departmanında çalışıyorum. | pt:
+E | Brać odpowiedzialność za | sorumluluk almak | to take responsibility for | Lider musi brać odpowiedzialność za decyzje. | Lider kararların sorumluluğunu almalı.
+E | Trzymać rękę na pulsie | durumu yakından takip etmek | to keep one's finger on the pulse | Szef trzyma rękę na pulsie i wie o wszystkim. | Patron durumu yakından takip ediyor ve her şeyden haberdar.
+E | Mikrozarządzanie | mikro yönetim | micromanagement | Mikrozarządzanie demotywuje pracowników. | Mikro yönetim çalışanların motivasyonunu düşürür.
+
+L 15 | MEDIA_SOCIETY | Gazetecilik | journalism
+W NOUN | redakcja | yazı işleri; editörlük | editorial office; editing | Redakcja gazety mieści się w centrum. | Gazetenin yazı işleri merkezde. | f:redakcje
+W NOUN | redaktor naczelny | genel yayın yönetmeni | editor-in-chief | Redaktor naczelny podał się do dymisji. | Genel yayın yönetmeni istifa etti. | mp:redaktorzy naczelni
+W NOUN | wywiad | röportaj; istihbarat | interview; intelligence | Przeprowadziłem wywiad z ministrem. | Bakanla röportaj yaptım. | mi:wywiady
+W NOUN | felieton | köşe yazısı | column | Co tydzień czytam jego felietony. | Her hafta köşe yazılarını okurum. | mi:felietony
+W NOUN | reportaż | röportaj (belgesel nitelikli yazı) | feature story | Ryszard Kapuściński był mistrzem reportażu. | Ryszard Kapuściński röportaj yazarlığının ustasıydı. | mi:reportaże
+W NOUN | cenzura | sansür | censorship | W PRL-u istniała cenzura. | Polonya Halk Cumhuriyeti döneminde sansür vardı. | f:
+W NOUN | wolność słowa | ifade özgürlüğü | freedom of speech | Wolność słowa to fundament demokracji. | İfade özgürlüğü demokrasinin temelidir. | f:
+W NOUN | opinia publiczna | kamuoyu | public opinion | Opinia publiczna jest podzielona. | Kamuoyu bölünmüş durumda. | f:
+W NOUN | nakład | tiraj; harcama | circulation; outlay | Nakład gazet ciągle spada. | Gazete tirajları sürekli düşüyor. | mi:nakłady
+E | Z nieoficjalnych źródeł | gayriresmî kaynaklardan | from unofficial sources | Z nieoficjalnych źródeł wiemy, że minister odejdzie. | Gayriresmî kaynaklardan bakanın ayrılacağını biliyoruz.
+E | Odmówić komentarza | yorum yapmayı reddetmek | to decline to comment | Rzecznik odmówił komentarza. | Sözcü yorum yapmayı reddetti.
+E | Trafić na pierwsze strony gazet | gazetelerin manşetine çıkmak | to hit the headlines | Ta afera trafiła na pierwsze strony gazet. | Bu skandal gazetelerin manşetlerine çıktı.
+
+L 16 | EMOTIONS | İlişkilerin psikolojisi | relationship-psychology
+W NOUN | bliskość | yakınlık | closeness, intimacy | Potrzebuję bliskości i czułości. | Yakınlığa ve şefkate ihtiyacım var. | f:
+W NOUN | więź | bağ | bond | Między nimi jest silna więź. | Aralarında güçlü bir bağ var. | f:więzi
+W NOUN | samoocena | özsaygı, özgüven | self-esteem | Krytyka obniżyła jej samoocenę. | Eleştiri onun özgüvenini düşürdü. | f:
+W NOUN | poczucie winy | suçluluk duygusu | sense of guilt | Męczy mnie poczucie winy. | Suçluluk duygusu içimi kemiriyor. | n:
+W NOUN | empatia | empati | empathy | Lekarzowi potrzebna jest empatia. | Doktorun empatiye ihtiyacı vardır. | f:
+W NOUN | granica | sınır | boundary, border | Trzeba umieć stawiać granice. | Sınır koymayı bilmek gerekir. | f:granice
+W NOUN | manipulacja | manipülasyon | manipulation | To była zwykła manipulacja. | Bu düpedüz manipülasyondu. | f:manipulacje
+W ADJECTIVE | toksyczny | toksik, zehirli | toxic | Wreszcie zakończyła toksyczny związek. | Sonunda toksik ilişkisini bitirdi. | -
+W NOUN | wsparcie | destek | support | Dziękuję za wsparcie w trudnych chwilach. | Zor anlarda verdiğin destek için teşekkürler. | n:
+E | Nadawać na tych samych falach | aynı frekansta olmak | to be on the same wavelength | Od razu poczuliśmy, że nadajemy na tych samych falach. | Aynı frekansta olduğumuzu hemen hissettik.
+E | Wylewać swoje żale | dertlerini dökmek | to pour one's heart out | Wylewała przed nami swoje żale. | Bize dertlerini döktü.
+E | Ranić czyjeś uczucia | birinin duygularını incitmek | to hurt someone's feelings | Nie chciałem ranić twoich uczuć. | Duygularını incitmek istemedim.
+
+L 17 | HEALTH | Psikoloji ve terapi | therapy
+W NOUN | terapia | terapi | therapy | Chodzę na terapię od roku. | Bir yıldır terapiye gidiyorum. | f:terapie
+W NOUN | terapeuta | terapist | therapist | Terapeuta pomógł mi zrozumieć siebie. | Terapist kendimi anlamama yardım etti. | mp:terapeuci
+W NOUN | lęk | korku, kaygı | anxiety, fear | Cierpi na lęk przed lataniem. | Uçma korkusu çekiyor. | mi:lęki
+W NOUN | trauma | travma | trauma | Wojna zostawiła w nim traumę. | Savaş onda travma bıraktı. | f:traumy
+W NOUN | uzależnienie | bağımlılık | addiction | Uzależnienie od hazardu zniszczyło mu życie. | Kumar bağımlılığı hayatını mahvetti. | n:uzależnienia
+W NOUN | nałóg | kötü alışkanlık, bağımlılık | addiction, habit | Udało mu się wyjść z nałogu. | Bağımlılıktan kurtulmayı başardı. | mi:nałogi
+W NOUN | zaburzenie | bozukluk | disorder | Ma zaburzenia odżywiania. | Yeme bozukluğu var. | n:zaburzenia
+W NOUN | psychiatra | psikiyatrist | psychiatrist | Psychiatra przepisał mu leki. | Psikiyatrist ona ilaç yazdı. | mp:psychiatrzy
+W NOUN | atak paniki | panik atak | panic attack | W metrze dostałem ataku paniki. | Metroda panik atak geçirdim. | mi:ataki paniki
+E | Szukać pomocy | yardım aramak | to seek help | Nie wstydź się szukać pomocy u specjalisty. | Bir uzmandan yardım istemekten utanma.
+E | Wyjść na prostą | yoluna girmek, düze çıkmak | to get back on track | Po trudnym roku wreszcie wyszedłem na prostą. | Zor bir yılın ardından nihayet düze çıktım.
+E | Zdrowie psychiczne | ruh sağlığı | mental health | O zdrowie psychiczne trzeba dbać tak samo jak o fizyczne. | Ruh sağlığına fiziksel sağlık kadar özen göstermek gerekir.
+
+L 18 | EDUCATION | Eğitim politikası | education-policy
+W NOUN | reforma | reform | reform | Reforma edukacji wywołała protesty nauczycieli. | Eğitim reformu öğretmenlerin protestolarına yol açtı. | f:reformy
+W NOUN | program nauczania | müfredat | curriculum | Program nauczania jest przeładowany. | Müfredat aşırı yüklü. | mi:programy nauczania
+W NOUN | nierówność | eşitsizlik | inequality | Nierówności edukacyjne rosną. | Eğitimdeki eşitsizlikler artıyor. | f:nierówności
+W NOUN | kształcenie | eğitim, öğrenim | education, training | Kształcenie zawodowe jest niedoceniane. | Mesleki eğitim yeterince değer görmüyor. | n:
+W NOUN | szkolnictwo wyższe | yükseköğretim | higher education | Szkolnictwo wyższe w Polsce jest bezpłatne. | Polonya'da yükseköğretim ücretsizdir. | n:
+W NOUN | korepetycje | özel ders | private tutoring | Syn chodzi na korepetycje z matematyki. | Oğlum matematik özel dersine gidiyor. | pt:
+W NOUN | dyscyplina | disiplin; dal | discipline; field | W szkole brakuje dyscypliny. | Okulda disiplin eksik. | f:dyscypliny
+W NOUN | uczelnia | yükseköğretim kurumu, üniversite | university, college | Wybrałem uczelnię techniczną. | Teknik bir üniversite seçtim. | f:uczelnie
+W ADJECTIVE | obowiązkowy | zorunlu | compulsory | Nauka jest obowiązkowa do osiemnastego roku życia. | Eğitim on sekiz yaşına kadar zorunludur. | -
+E | Kształcenie ustawiczne | yaşam boyu öğrenme | lifelong learning | Kształcenie ustawiczne to dziś konieczność. | Yaşam boyu öğrenme bugün bir zorunluluktur.
+E | Wyrównywać szanse | fırsat eşitliği sağlamak | to level the playing field | Stypendia pomagają wyrównywać szanse. | Burslar fırsat eşitliği sağlamaya yardımcı olur.
+E | Uczyć się pod klucz | sınava yönelik ezber çalışmak | to teach to the test | Uczniowie uczą się pod klucz, a nie myślą. | Öğrenciler düşünmek yerine sınava yönelik ezber yapıyor.
+
+L 19 | TRAVEL | Turizm | tourism
+W NOUN | turystyka masowa | kitle turizmi | mass tourism | Turystyka masowa niszczy Wenecję. | Kitle turizmi Venedik'i mahvediyor. | f:
+W NOUN | agroturystyka | çiftlik turizmi | agritourism | Wakacje spędziliśmy w agroturystyce na Podlasiu. | Tatili Podlasie'de bir çiftlik evinde geçirdik. | f:agroturystyki
+W NOUN | atrakcja | cazibe merkezi, turistik yer | attraction | Główną atrakcją miasta jest rynek. | Şehrin ana cazibe merkezi çarşı meydanıdır. | f:atrakcje
+W ADJECTIVE | malowniczy | pitoresk, resim gibi | picturesque | Mieszkamy w malowniczej wsi w górach. | Dağlarda resim gibi bir köyde yaşıyoruz. | -
+W ADJECTIVE | zabytkowy | tarihî | historic | Zabytkowe kamienice zostały odnowione. | Tarihî konaklar restore edildi. | -
+W NOUN | kurort | tatil beldesi | resort | Sopot to znany kurort nad Bałtykiem. | Sopot, Baltık kıyısında ünlü bir tatil beldesidir. | mi:kurorty
+W NOUN | wczasy | tatil (genelde paket) | holiday | Rodzice pojechali na wczasy do Kołobrzegu. | Annemle babam Kołobrzeg'e tatile gitti. | pt:
+W NOUN | sezon turystyczny | turizm sezonu | tourist season | W sezonie turystycznym ceny rosną dwukrotnie. | Turizm sezonunda fiyatlar iki katına çıkıyor. | mi:sezony turystyczne
+W NOUN | branża turystyczna | turizm sektörü | tourism industry | Pandemia uderzyła w branżę turystyczną. | Pandemi turizm sektörünü vurdu. | f:
+E | Poza utartym szlakiem | alışılmış rotaların dışında | off the beaten track | Szukamy miejsc poza utartym szlakiem. | Alışılmış rotaların dışında yerler arıyoruz.
+E | Last minute | son dakika (tatil) | last minute | Kupiliśmy wycieczkę last minute do Grecji. | Yunanistan'a son dakika turu aldık.
+E | Zwiedzać na własną rękę | kendi başına gezmek | to explore on one's own | Wolimy zwiedzać na własną rękę niż z przewodnikiem. | Rehberle gezmektense kendi başımıza gezmeyi tercih ederiz.
+
+L 20 | OFFICIAL_MATTERS | Yargı | justice
+W NOUN | wyrok | karar, hüküm | verdict, sentence | Sąd wydał wyrok skazujący. | Mahkeme mahkûmiyet kararı verdi. | mi:wyroki
+W NOUN | oskarżony | sanık | defendant | Oskarżony nie przyznał się do winy. | Sanık suçunu kabul etmedi. | mp:oskarżeni
+W NOUN | prokurator | savcı | prosecutor | Prokurator wniósł akt oskarżenia. | Savcı iddianame hazırladı. | mp:prokuratorzy
+W NOUN | sędzia | hâkim; hakem | judge; referee | Sędzia odroczył rozprawę. | Hâkim duruşmayı erteledi. | mp:sędziowie
+W NOUN | rozprawa | duruşma; inceleme yazısı | hearing; treatise | Rozprawa odbędzie się w poniedziałek. | Duruşma pazartesi yapılacak. | f:rozprawy
+W NOUN | apelacja | istinaf, temyiz | appeal | Obrona złożyła apelację. | Savunma istinafa başvurdu. | f:apelacje
+W VERB | uniewinnić | beraat ettirmek | to acquit | Sąd uniewinnił oskarżonego. | Mahkeme sanığı beraat ettirdi. | pf:uniewinniać:uniewinnię,uniewinnisz,uniewinni,uniewinnimy,uniewinnicie,uniewinnią:uniewinnił,uniewinniła:uniewinnij
+W VERB | skazać | mahkûm etmek | to sentence | Został skazany na pięć lat więzienia. | Beş yıl hapis cezasına çarptırıldı. | pf:skazywać:skażę,skażesz,skaże,skażemy,skażecie,skażą:skazał,skazała:skaż
+W NOUN | grzywna | para cezası | fine | Musiał zapłacić wysoką grzywnę. | Yüksek bir para cezası ödemek zorunda kaldı. | f:grzywny
+E | Przyznać się do winy | suçu kabul etmek | to plead guilty | Oskarżony przyznał się do winy. | Sanık suçunu kabul etti.
+E | Wyrok w zawieszeniu | ertelenmiş ceza | suspended sentence | Dostał rok w zawieszeniu na trzy lata. | Üç yıl ertelemeli bir yıl ceza aldı.
+E | Domniemanie niewinności | masumiyet karinesi | presumption of innocence | Obowiązuje zasada domniemania niewinności. | Masumiyet karinesi ilkesi geçerlidir.
+
+L 21 | FOOD | Gıda ve tüketim | food-industry
+W NOUN | produkt regionalny | yöresel ürün | regional product | Oscypek to chroniony produkt regionalny. | Oscypek koruma altındaki bir yöresel üründür. | mi:produkty regionalne
+W ADJECTIVE | przetworzony | işlenmiş | processed | Unikam żywności przetworzonej. | İşlenmiş gıdalardan kaçınıyorum. | -
+W NOUN | konserwant | koruyucu madde | preservative | Ten dżem nie zawiera konserwantów. | Bu reçel koruyucu madde içermiyor. | mi:konserwanty
+W NOUN | marnowanie żywności | gıda israfı | food waste | Marnowanie żywności to problem globalny. | Gıda israfı küresel bir sorundur. | n:
+W ADJECTIVE | sezonowy | mevsimlik | seasonal | Kupuję warzywa sezonowe. | Mevsim sebzeleri alıyorum. | -
+W NOUN | rolnictwo | tarım | agriculture | Rolnictwo ekologiczne się rozwija. | Organik tarım gelişiyor. | n:
+W NOUN | smakosz | gurme | gourmet | Mój mąż jest prawdziwym smakoszem. | Kocam gerçek bir gurme. | mp:smakosze
+W ADJECTIVE | kulinarny | mutfak (sanatı) ile ilgili | culinary | Kraków to stolica kulinarna Polski. | Krakow Polonya'nın mutfak başkentidir. | -
+W NOUN | skład | içindekiler; bileşim; depo | ingredients; composition; warehouse | Zawsze czytam skład na etykiecie. | Etiketteki içindekiler listesini her zaman okurum. | mi:składy
+E | Prosto od rolnika | doğrudan çiftçiden | straight from the farmer | Jajka kupujemy prosto od rolnika. | Yumurtaları doğrudan çiftçiden alıyoruz.
+E | Data przydatności do spożycia | son tüketim tarihi | best-before date | Sprawdź datę przydatności do spożycia. | Son tüketim tarihini kontrol et.
+E | Kuchnia fusion | füzyon mutfağı | fusion cuisine | Ta restauracja serwuje kuchnię fusion. | Bu restoran füzyon mutfağı sunuyor.
+
+L 22 | SOCIAL_LIFE | Görgü kuralları | etiquette
+W NOUN | savoir-vivre | görgü kuralları | etiquette | Zasady savoir-vivre'u obowiązują także w internecie. | Görgü kuralları internette de geçerlidir. | mi:
+W NOUN | etykieta | etiket, protokol; etiket (ürün) | etiquette; label | Na przyjęciu obowiązywała ścisła etykieta. | Davette sıkı bir protokol uygulanıyordu. | f:etykiety
+W NOUN | gafa | gaf | gaffe | Popełniłem straszną gafę. | Korkunç bir gaf yaptım. | f:gafy
+W NOUN | nietakt | patavatsızlık | tactlessness | Pytanie o wiek było nietaktem. | Yaşını sormak patavatsızlıktı. | mi:nietakty
+W VERB | zwracać się | hitap etmek; başvurmak | to address; to turn to | Do profesora zwracamy się „panie profesorze”. | Profesöre "profesör bey" diye hitap ederiz. | ipf:zwrócić się:zwracam się,zwracasz się,zwraca się,zwracamy się,zwracacie się,zwracają się:zwracał się,zwracała się:zwracaj się
+W ADJECTIVE | nietaktowny | düşüncesiz, patavatsız | tactless | To była nietaktowna uwaga. | Bu patavatsız bir yorumdu. | -
+W NOUN | kultura osobista | görgü | good manners | Ma wysoką kulturę osobistą. | Çok görgülü biri. | f:
+W NOUN | dress code | kıyafet kuralı | dress code | Na gali obowiązuje dress code. | Galada kıyafet kuralı geçerli. | mi:
+W NOUN | wizyta kurtuazyjna | nezaket ziyareti | courtesy visit | Ambasador złożył wizytę kurtuazyjną. | Büyükelçi bir nezaket ziyaretinde bulundu. | f:wizyty kurtuazyjne
+E | Nie wypada. | Yakışık almaz. | It's not done. | Nie wypada przychodzić na wesele w bieli. | Düğüne beyaz giyerek gitmek yakışık almaz.
+E | Proszę przodem. | Önden buyurun. | After you. | Proszę przodem, pani pierwsza. | Önden buyurun, önce siz.
+E | Być na pan / pani | "siz" diye hitap etmek | to be on formal terms | Z szefem jestem wciąż na pan. | Patronla hâlâ "siz" diye konuşuyoruz.
+
+L 23 | EVERYDAY_CONVERSATION | Deyimler 1 | idioms-1
+W NOUN | przysłowie | atasözü | proverb | Jak mówi przysłowie, kto rano wstaje, temu Pan Bóg daje. | Atasözünün dediği gibi, erken kalkan yol alır. | n:przysłowia
+W NOUN | powiedzenie | deyiş, söz | saying | To popularne powiedzenie w Polsce. | Bu Polonya'da yaygın bir söz. | n:powiedzenia
+W NOUN | przenośnia | mecaz | metaphor, figure of speech | Nie bierz tego dosłownie, to przenośnia. | Bunu kelimesi kelimesine alma, mecaz. | f:przenośnie
+W ADVERB | dosłownie | kelimesi kelimesine; resmen | literally | Dosłownie wszyscy o tym mówią. | Resmen herkes bundan bahsediyor. | -
+W NOUN | znaczenie | anlam; önem | meaning; importance | Jakie jest znaczenie tego idiomu? | Bu deyimin anlamı ne? | n:znaczenia
+W NOUN | wyrażenie | ifade | expression, phrase | To wyrażenie jest potoczne. | Bu ifade günlük dile ait. | n:wyrażenia
+W ADJECTIVE | potoczny | günlük dile ait | colloquial | W potocznym języku mówi się inaczej. | Günlük dilde farklı söylenir. | -
+E | Mieć głowę na karku | aklı başında olmak | to have a good head on one's shoulders | Możesz mu zaufać, ma głowę na karku. | Ona güvenebilirsin, aklı başında biri.
+E | Trzymać język za zębami | dilini tutmak | to keep one's mouth shut | Trzymaj język za zębami, to tajemnica. | Dilini tut, bu bir sır.
+E | Mieć coś na końcu języka | dilinin ucunda olmak | to have something on the tip of one's tongue | Mam jego nazwisko na końcu języka. | Soyadı dilimin ucunda.
+E | Wpaść komuś w oko | birinin gözüne girmek (beğenilmek) | to catch someone's eye | Ta dziewczyna od razu wpadła mi w oko. | O kız hemen gözüme çarptı.
+E | Iść na łatwiznę | kolayına kaçmak | to take the easy way out | Nie idź na łatwiznę, zrób to porządnie. | Kolayına kaçma, düzgünce yap.

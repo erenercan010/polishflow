@@ -1,0 +1,21 @@
+{
+  "code": "b1-78-complaining",
+  "level": "B1",
+  "sequence": 78,
+  "topic": "EVERYDAY_CONVERSATION",
+  "title": "Şikâyet etmek ve sızlanmak",
+  "items": [
+    {"code": "b1-narzekac", "type": "WORD", "partOfSpeech": "VERB", "polish": "narzekać", "turkish": "şikâyet etmek, söylenmek", "english": "to complain, to moan", "example": "Ciągle narzekasz na pogodę.", "exampleTranslation": "Sürekli havadan şikâyet ediyorsun.", "aspect": "IMPERFECTIVE", "aspectPair": "ponarzekać", "conjugation": {"tense": "PRESENT", "ja": "narzekam", "ty": "narzekasz", "onOna": "narzeka", "my": "narzekamy", "wy": "narzekacie", "oni": "narzekają", "pastMasculine": "narzekał", "pastFeminine": "narzekała", "imperative": "narzekaj"}},
+    {"code": "b1-irytujacy", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "irytujący", "turkish": "sinir bozucu", "english": "irritating", "example": "Ten dźwięk jest bardzo irytujący.", "exampleTranslation": "Bu ses çok sinir bozucu."},
+    {"code": "b1-wkurzac", "type": "WORD", "partOfSpeech": "VERB", "polish": "wkurzać", "turkish": "sinirlendirmek (günlük dil)", "english": "to annoy, to piss off", "example": "Wkurza mnie, kiedy ktoś się spóźnia.", "exampleTranslation": "Birinin geç kalması beni sinirlendiriyor.", "usageNote": "Argoya yakın günlük dildir.", "aspect": "IMPERFECTIVE", "aspectPair": "wkurzyć", "conjugation": {"tense": "PRESENT", "ja": "wkurzam", "ty": "wkurzasz", "onOna": "wkurza", "my": "wkurzamy", "wy": "wkurzacie", "oni": "wkurzają", "pastMasculine": "wkurzał", "pastFeminine": "wkurzała", "imperative": "wkurzaj"}},
+    {"code": "b1-meczacy", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "męczący", "turkish": "yorucu", "english": "tiring", "example": "To był bardzo męczący dzień.", "exampleTranslation": "Çok yorucu bir gündü."},
+    {"code": "b1-absurdalny", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "absurdalny", "turkish": "saçma", "english": "absurd", "example": "To absurdalny pomysł!", "exampleTranslation": "Bu saçma bir fikir!"},
+    {"code": "b1-beznadziejny", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "beznadziejny", "turkish": "berbat, umutsuz", "english": "hopeless, awful", "example": "Film był beznadziejny.", "exampleTranslation": "Film berbattı."},
+    {"code": "b1-niesprawiedliwy", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "niesprawiedliwy", "turkish": "adaletsiz", "english": "unfair", "example": "To niesprawiedliwe, że on dostał premię, a ja nie.", "exampleTranslation": "Onun ikramiye alıp benim almamam adaletsiz."},
+    {"code": "b1-maruda", "type": "WORD", "partOfSpeech": "NOUN", "polish": "maruda", "turkish": "mızmız, sızlanan kişi", "english": "moaner", "example": "Nie bądź taki maruda!", "exampleTranslation": "Bu kadar mızmız olma!", "usageNote": "Hem kadın hem erkek için kullanılır.", "gender": "FEMININE", "plural": "marudy"},
+    {"code": "b1-zrzedzic", "type": "WORD", "partOfSpeech": "VERB", "polish": "zrzędzić", "turkish": "söylenip durmak, homurdanmak", "english": "to grumble", "example": "Dziadek ciągle zrzędzi, że wszystko drożeje.", "exampleTranslation": "Dedem her şeyin pahalandığına dair sürekli söylenip duruyor.", "aspect": "IMPERFECTIVE", "conjugation": {"tense": "PRESENT", "ja": "zrzędzę", "ty": "zrzędzisz", "onOna": "zrzędzi", "my": "zrzędzimy", "wy": "zrzędzicie", "oni": "zrzędzą", "pastMasculine": "zrzędził", "pastFeminine": "zrzędziła", "imperative": "zrzędź"}},
+    {"code": "b1-to-jest-nie-do-zniesienia", "type": "EXPRESSION", "polish": "To jest nie do zniesienia!", "turkish": "Bu çekilmez!", "english": "This is unbearable!", "example": "Ten upał jest nie do zniesienia!", "exampleTranslation": "Bu sıcak çekilmez!"},
+    {"code": "b1-co-za-pech", "type": "EXPRESSION", "polish": "Co za pech!", "turkish": "Ne şanssızlık!", "english": "What bad luck!", "example": "Zgubiłem klucze i portfel. Co za pech!", "exampleTranslation": "Anahtarlarımı ve cüzdanımı kaybettim. Ne şanssızlık!"},
+    {"code": "b1-szlag-mnie-trafia", "type": "EXPRESSION", "polish": "Szlag mnie trafia!", "turkish": "Çıldıracağım!", "english": "It drives me mad!", "example": "Szlag mnie trafia, jak widzę te korki!", "exampleTranslation": "Bu trafiği görünce çıldırıyorum!", "usageNote": "Kaba sayılabilecek günlük bir ifadedir."}
+  ]
+}

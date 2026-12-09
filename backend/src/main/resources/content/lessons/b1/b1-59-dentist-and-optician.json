@@ -1,0 +1,21 @@
+{
+  "code": "b1-59-dentist-and-optician",
+  "level": "B1",
+  "sequence": 59,
+  "topic": "HEALTH",
+  "title": "Dişçide ve göz doktorunda",
+  "items": [
+    {"code": "b1-plomba", "type": "WORD", "partOfSpeech": "NOUN", "polish": "plomba", "turkish": "(diş) dolgu", "english": "filling", "example": "Wypadła mi plomba.", "exampleTranslation": "Dolgum düştü.", "gender": "FEMININE", "plural": "plomby"},
+    {"code": "b1-aparat-na-zeby", "type": "WORD", "partOfSpeech": "NOUN", "polish": "aparat na zęby", "turkish": "diş teli", "english": "braces", "example": "Córka nosi aparat na zęby.", "exampleTranslation": "Kızım diş teli takıyor.", "gender": "MASCULINE_INANIMATE", "plural": "aparaty na zęby"},
+    {"code": "b1-okulista", "type": "WORD", "partOfSpeech": "NOUN", "polish": "okulista", "turkish": "göz doktoru", "english": "ophthalmologist", "example": "Okulista przepisał mi nowe okulary.", "exampleTranslation": "Göz doktoru bana yeni gözlük yazdı.", "gender": "MASCULINE_PERSONAL", "plural": "okuliści"},
+    {"code": "b1-soczewki-kontaktowe", "type": "WORD", "partOfSpeech": "NOUN", "polish": "soczewki kontaktowe", "turkish": "kontakt lens", "english": "contact lenses", "example": "Noszę soczewki kontaktowe.", "exampleTranslation": "Kontakt lens takıyorum.", "gender": "PLURAL_ONLY"},
+    {"code": "b1-wzrok", "type": "WORD", "partOfSpeech": "NOUN", "polish": "wzrok", "turkish": "görme; bakış", "english": "eyesight; gaze", "example": "Mam słaby wzrok.", "exampleTranslation": "Gözlerim iyi görmüyor.", "gender": "MASCULINE_INANIMATE"},
+    {"code": "b1-bol-zeba", "type": "WORD", "partOfSpeech": "NOUN", "polish": "ból zęba", "turkish": "diş ağrısı", "english": "toothache", "example": "Całą noc nie spałem przez ból zęba.", "exampleTranslation": "Diş ağrısı yüzünden bütün gece uyumadım.", "gender": "MASCULINE_INANIMATE", "plural": "bóle zębów"},
+    {"code": "b1-znieczulic", "type": "WORD", "partOfSpeech": "VERB", "polish": "znieczulić", "turkish": "uyuşturmak (anestezi)", "english": "to anaesthetise", "example": "Dentysta znieczulił mi ząb.", "exampleTranslation": "Dişçi dişimi uyuşturdu.", "aspect": "PERFECTIVE", "aspectPair": "znieczulać", "conjugation": {"tense": "FUTURE", "ja": "znieczulę", "ty": "znieczulisz", "onOna": "znieczuli", "my": "znieczulimy", "wy": "znieczulicie", "oni": "znieczulą", "pastMasculine": "znieczulił", "pastFeminine": "znieczuliła", "imperative": "znieczul"}},
+    {"code": "b1-wyrwac", "type": "WORD", "partOfSpeech": "VERB", "polish": "wyrwać", "turkish": "(diş) çekmek; koparmak", "english": "to pull out", "example": "Muszę wyrwać ząb mądrości.", "exampleTranslation": "Yirmilik dişimi çektirmem lazım.", "aspect": "PERFECTIVE", "aspectPair": "wyrywać", "conjugation": {"tense": "FUTURE", "ja": "wyrwę", "ty": "wyrwiesz", "onOna": "wyrwie", "my": "wyrwiemy", "wy": "wyrwiecie", "oni": "wyrwą", "pastMasculine": "wyrwał", "pastFeminine": "wyrwała", "imperative": "wyrwij"}},
+    {"code": "b1-dziaslo", "type": "WORD", "partOfSpeech": "NOUN", "polish": "dziąsło", "turkish": "diş eti", "english": "gum", "example": "Krwawią mi dziąsła.", "exampleTranslation": "Diş etlerim kanıyor.", "gender": "NEUTER", "plural": "dziąsła"},
+    {"code": "b1-prosze-szeroko-otworzyc", "type": "EXPRESSION", "polish": "Proszę szeroko otworzyć.", "turkish": "Lütfen ağzınızı iyice açın.", "english": "Open wide, please.", "example": "Proszę szeroko otworzyć i powiedzieć „a”.", "exampleTranslation": "Lütfen ağzınızı iyice açın ve \"a\" deyin."},
+    {"code": "b1-zle-widze-z-daleka", "type": "EXPRESSION", "polish": "Źle widzę z daleka.", "turkish": "Uzağı iyi göremiyorum.", "english": "I can't see well at a distance.", "example": "Panie doktorze, źle widzę z daleka.", "exampleTranslation": "Doktor bey, uzağı iyi göremiyorum."},
+    {"code": "b1-boje-sie-dentysty", "type": "EXPRESSION", "polish": "Boję się dentysty.", "turkish": "Dişçiden korkuyorum.", "english": "I'm afraid of the dentist.", "example": "Od dziecka boję się dentysty.", "exampleTranslation": "Çocukluğumdan beri dişçiden korkarım."}
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "code": "b2-86-communication-styles",
+  "level": "B2",
+  "sequence": 86,
+  "topic": "EMOTIONS",
+  "title": "İletişim tarzları",
+  "items": [
+    {"code": "b2-asertywnosc", "type": "WORD", "partOfSpeech": "NOUN", "polish": "asertywność", "turkish": "atılganlık, kendini ifade edebilme", "english": "assertiveness", "example": "Na szkoleniu uczyliśmy się asertywności.", "exampleTranslation": "Eğitimde kendimizi ifade etmeyi öğrendik.", "gender": "FEMININE"},
+    {"code": "b2-asertywny", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "asertywny", "turkish": "kendini ifade edebilen", "english": "assertive", "example": "Bądź asertywny i powiedz „nie”.", "exampleTranslation": "Kendini ifade et ve \"hayır\" de."},
+    {"code": "b2-takt", "type": "WORD", "partOfSpeech": "NOUN", "polish": "takt", "turkish": "incelik, nezaket", "english": "tact", "example": "Powiedział to z dużym taktem.", "exampleTranslation": "Bunu büyük bir incelikle söyledi.", "gender": "MASCULINE_INANIMATE"},
+    {"code": "b2-dyplomatyczny", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "dyplomatyczny", "turkish": "diplomatik", "english": "diplomatic", "example": "Odpowiedziała w bardzo dyplomatyczny sposób.", "exampleTranslation": "Çok diplomatik bir şekilde cevap verdi."},
+    {"code": "b2-informacja-zwrotna", "type": "WORD", "partOfSpeech": "NOUN", "polish": "informacja zwrotna", "turkish": "geri bildirim", "english": "feedback", "example": "Dziękuję za informację zwrotną.", "exampleTranslation": "Geri bildirimin için teşekkürler.", "gender": "FEMININE", "plural": "informacje zwrotne"},
+    {"code": "b2-szczerosc", "type": "WORD", "partOfSpeech": "NOUN", "polish": "szczerość", "turkish": "samimiyet, açık sözlülük", "english": "sincerity, frankness", "example": "Doceniam twoją szczerość.", "exampleTranslation": "Açık sözlülüğünü takdir ediyorum.", "gender": "FEMININE"},
+    {"code": "b2-pasywna-agresja", "type": "WORD", "partOfSpeech": "NOUN", "polish": "pasywna agresja", "turkish": "pasif agresiflik", "english": "passive aggression", "example": "Jego uwagi to czysta pasywna agresja.", "exampleTranslation": "Onun yorumları düpedüz pasif agresiflik.", "gender": "FEMININE"},
+    {"code": "b2-ton", "type": "WORD", "partOfSpeech": "NOUN", "polish": "ton", "turkish": "ton, ses tonu", "english": "tone", "example": "Nie podoba mi się twój ton.", "exampleTranslation": "Ses tonun hoşuma gitmiyor.", "gender": "MASCULINE_INANIMATE", "plural": "tony"},
+    {"code": "b2-mowa-ciala", "type": "WORD", "partOfSpeech": "NOUN", "polish": "mowa ciała", "turkish": "beden dili", "english": "body language", "example": "Mowa ciała zdradza nasze emocje.", "exampleTranslation": "Beden dili duygularımızı ele verir.", "gender": "FEMININE"},
+    {"code": "b2-konstruktywna-krytyka", "type": "EXPRESSION", "polish": "Konstruktywna krytyka", "turkish": "yapıcı eleştiri", "english": "constructive criticism", "example": "Jestem otwarty na konstruktywną krytykę.", "exampleTranslation": "Yapıcı eleştiriye açığım."},
+    {"code": "b2-owijac-w-bawelne", "type": "EXPRESSION", "polish": "Owijać w bawełnę", "turkish": "lafı dolandırmak", "english": "to beat about the bush", "example": "Nie owijaj w bawełnę, powiedz wprost.", "exampleTranslation": "Lafı dolandırma, doğrudan söyle."},
+    {"code": "b2-mowic-prosto-z-mostu", "type": "EXPRESSION", "polish": "Mówić prosto z mostu", "turkish": "dobra konuşmak", "english": "to speak bluntly", "example": "Mówię prosto z mostu: to zły plan.", "exampleTranslation": "Açık konuşuyorum: bu kötü bir plan."}
+  ]
+}

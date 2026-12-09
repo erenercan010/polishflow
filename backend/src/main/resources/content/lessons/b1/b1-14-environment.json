@@ -1,0 +1,21 @@
+{
+  "code": "b1-14-environment",
+  "level": "B1",
+  "sequence": 14,
+  "topic": "MEDIA_SOCIETY",
+  "title": "Çevre ve ekoloji",
+  "items": [
+    {"code": "b1-srodowisko", "type": "WORD", "partOfSpeech": "NOUN", "polish": "środowisko", "turkish": "çevre; ortam", "english": "environment", "example": "Musimy chronić środowisko naturalne.", "exampleTranslation": "Doğal çevreyi korumamız gerekiyor.", "gender": "NEUTER", "plural": "środowiska"},
+    {"code": "b1-zanieczyszczenie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "zanieczyszczenie", "turkish": "kirlilik", "english": "pollution", "example": "Zanieczyszczenie powietrza to duży problem w Krakowie.", "exampleTranslation": "Hava kirliliği Krakow'da büyük bir sorun.", "gender": "NEUTER", "plural": "zanieczyszczenia"},
+    {"code": "b1-odpady", "type": "WORD", "partOfSpeech": "NOUN", "polish": "odpady", "turkish": "atık", "english": "waste", "example": "Odpady trzeba segregować.", "exampleTranslation": "Atıkları ayrıştırmak gerekir.", "gender": "PLURAL_ONLY"},
+    {"code": "b1-segregowac", "type": "WORD", "partOfSpeech": "VERB", "polish": "segregować", "turkish": "ayrıştırmak (çöp)", "english": "to sort (rubbish)", "example": "Segregujemy śmieci na pięć rodzajów.", "exampleTranslation": "Çöpleri beş türe ayırıyoruz.", "aspect": "IMPERFECTIVE", "aspectPair": "posegregować", "conjugation": {"tense": "PRESENT", "ja": "segreguję", "ty": "segregujesz", "onOna": "segreguje", "my": "segregujemy", "wy": "segregujecie", "oni": "segregują", "pastMasculine": "segregował", "pastFeminine": "segregowała", "imperative": "segreguj"}},
+    {"code": "b1-klimat", "type": "WORD", "partOfSpeech": "NOUN", "polish": "klimat", "turkish": "iklim", "english": "climate", "example": "Klimat się zmienia, zimy są coraz cieplejsze.", "exampleTranslation": "İklim değişiyor, kışlar giderek ısınıyor.", "gender": "MASCULINE_INANIMATE", "plural": "klimaty"},
+    {"code": "b1-energia", "type": "WORD", "partOfSpeech": "NOUN", "polish": "energia", "turkish": "enerji", "english": "energy", "example": "Coraz więcej energii pochodzi ze słońca i wiatru.", "exampleTranslation": "Giderek daha fazla enerji güneşten ve rüzgârdan geliyor.", "gender": "FEMININE", "plural": "energie"},
+    {"code": "b1-ekologiczny", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "ekologiczny", "turkish": "ekolojik, çevre dostu", "english": "ecological, eco-friendly", "example": "Kupujemy ekologiczne warzywa.", "exampleTranslation": "Organik sebze alıyoruz."},
+    {"code": "b1-plastik", "type": "WORD", "partOfSpeech": "NOUN", "polish": "plastik", "turkish": "plastik", "english": "plastic", "example": "W oceanach pływają tony plastiku.", "exampleTranslation": "Okyanuslarda tonlarca plastik yüzüyor.", "gender": "MASCULINE_INANIMATE"},
+    {"code": "b1-marnowac", "type": "WORD", "partOfSpeech": "VERB", "polish": "marnować", "turkish": "israf etmek", "english": "to waste", "example": "Nie marnuj jedzenia!", "exampleTranslation": "Yemeği israf etme!", "aspect": "IMPERFECTIVE", "aspectPair": "zmarnować", "conjugation": {"tense": "PRESENT", "ja": "marnuję", "ty": "marnujesz", "onOna": "marnuje", "my": "marnujemy", "wy": "marnujecie", "oni": "marnują", "pastMasculine": "marnował", "pastFeminine": "marnowała", "imperative": "marnuj"}},
+    {"code": "b1-zgas-swiatlo", "type": "EXPRESSION", "polish": "Zgaś światło.", "turkish": "Işığı kapat.", "english": "Turn off the light.", "example": "Wychodzisz z pokoju? Zgaś światło.", "exampleTranslation": "Odadan çıkıyor musun? Işığı kapat."},
+    {"code": "b1-do-ktorego-kosza-to-wyrzucic", "type": "EXPRESSION", "polish": "Do którego kosza to wyrzucić?", "turkish": "Bunu hangi kutuya atayım?", "english": "Which bin does this go in?", "example": "Do którego kosza to wyrzucić? – Szkło do zielonego.", "exampleTranslation": "Bunu hangi kutuya atayım? – Cam yeşil kutuya."},
+    {"code": "b1-globalne-ocieplenie", "type": "EXPRESSION", "polish": "Globalne ocieplenie", "turkish": "küresel ısınma", "english": "global warming", "example": "Globalne ocieplenie zagraża wielu gatunkom.", "exampleTranslation": "Küresel ısınma birçok türü tehdit ediyor."}
+  ]
+}

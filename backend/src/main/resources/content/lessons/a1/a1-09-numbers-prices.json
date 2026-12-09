@@ -1,0 +1,21 @@
+{
+  "code": "a1-09-numbers-prices",
+  "level": "A1",
+  "sequence": 9,
+  "topic": "TIME",
+  "title": "Büyük sayılar ve fiyatlar",
+  "items": [
+    {"code": "a1-jedenascie", "type": "WORD", "partOfSpeech": "NUMERAL", "polish": "jedenaście", "turkish": "on bir", "english": "eleven", "pronunciation": "yedenaşçe", "example": "Mój syn ma jedenaście lat.", "exampleTranslation": "Oğlum on bir yaşında."},
+    {"code": "a1-dwanascie", "type": "WORD", "partOfSpeech": "NUMERAL", "polish": "dwanaście", "turkish": "on iki", "english": "twelve", "pronunciation": "dvanaşçe", "example": "Rok ma dwanaście miesięcy.", "exampleTranslation": "Bir yılda on iki ay vardır."},
+    {"code": "a1-dwadziescia", "type": "WORD", "partOfSpeech": "NUMERAL", "polish": "dwadzieścia", "turkish": "yirmi", "english": "twenty", "pronunciation": "dvaceşça", "example": "Bilet kosztuje dwadzieścia złotych.", "exampleTranslation": "Bilet yirmi zloti."},
+    {"code": "a1-sto", "type": "WORD", "partOfSpeech": "NUMERAL", "polish": "sto", "turkish": "yüz", "english": "a hundred", "pronunciation": "sto", "example": "Ta kurtka kosztuje sto złotych.", "exampleTranslation": "Bu mont yüz zloti."},
+    {"code": "a1-tysiac", "type": "WORD", "partOfSpeech": "NUMERAL", "polish": "tysiąc", "turkish": "bin", "english": "a thousand", "pronunciation": "tışonts", "example": "Czynsz wynosi trzy tysiące złotych.", "exampleTranslation": "Kira üç bin zloti."},
+    {"code": "a1-zloty", "type": "WORD", "partOfSpeech": "NOUN", "polish": "złoty", "turkish": "zloti (Polonya para birimi)", "english": "zloty", "pronunciation": "zwotı", "example": "Kawa kosztuje piętnaście złotych.", "exampleTranslation": "Kahve on beş zloti.", "usageNote": "Kısaltması \"zł\"dir. Sayıya göre biçimi değişir: 1 złoty, 2 złote, 5 złotych.", "gender": "MASCULINE_INANIMATE", "plural": "złote"},
+    {"code": "a1-grosz", "type": "WORD", "partOfSpeech": "NOUN", "polish": "grosz", "turkish": "grosz (zlotinin yüzde biri), kuruş", "english": "grosz", "pronunciation": "groş", "example": "Nie mam ani grosza.", "exampleTranslation": "Hiç param yok.", "usageNote": "\"Nie mam ani grosza\" kelimesi kelimesine \"tek kuruşum yok\" demektir.", "gender": "MASCULINE_INANIMATE", "plural": "grosze"},
+    {"code": "a1-pierwszy", "type": "WORD", "partOfSpeech": "NUMERAL", "polish": "pierwszy", "turkish": "birinci", "english": "first", "pronunciation": "pyerfşı", "example": "Mieszkam na pierwszym piętrze.", "exampleTranslation": "Birinci katta oturuyorum.", "usageNote": "Sıfat gibi çekilir: pierwszy, pierwsza, pierwsze."},
+    {"code": "a1-ile-place", "type": "EXPRESSION", "polish": "Ile płacę?", "turkish": "Ne kadar ödüyorum?", "english": "How much do I pay?", "pronunciation": "ile pwatse", "example": "Ile płacę? – Trzydzieści dwa złote.", "exampleTranslation": "Ne kadar ödüyorum? – Otuz iki zloti."},
+    {"code": "a1-to-za-drogo", "type": "EXPRESSION", "polish": "To za drogo.", "turkish": "Bu çok pahalı.", "english": "That's too expensive.", "pronunciation": "to za drogo", "example": "Sto złotych? To za drogo.", "exampleTranslation": "Yüz zloti mi? Bu çok pahalı."},
+    {"code": "a1-reszty-nie-trzeba", "type": "EXPRESSION", "polish": "Reszty nie trzeba.", "turkish": "Üstü kalsın.", "english": "Keep the change.", "pronunciation": "reştı nye tşeba", "example": "Proszę, reszty nie trzeba.", "exampleTranslation": "Buyurun, üstü kalsın."},
+    {"code": "a1-place-gotowka", "type": "EXPRESSION", "polish": "Płacę gotówką.", "turkish": "Nakit ödüyorum.", "english": "I'm paying cash.", "pronunciation": "pwatse gotufkon", "example": "Nie mam karty, płacę gotówką.", "exampleTranslation": "Kartım yok, nakit ödüyorum."}
+  ]
+}

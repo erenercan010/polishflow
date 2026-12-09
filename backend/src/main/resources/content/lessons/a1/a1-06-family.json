@@ -1,0 +1,21 @@
+{
+  "code": "a1-06-family",
+  "level": "A1",
+  "sequence": 6,
+  "topic": "FAMILY",
+  "title": "Aile",
+  "items": [
+    {"code": "a1-rodzina", "type": "WORD", "partOfSpeech": "NOUN", "polish": "rodzina", "turkish": "aile", "english": "family", "pronunciation": "rocina", "example": "Moja rodzina mieszka w Ankarze.", "exampleTranslation": "Ailem Ankara'da yaşıyor.", "gender": "FEMININE", "plural": "rodziny"},
+    {"code": "a1-matka", "type": "WORD", "partOfSpeech": "NOUN", "polish": "matka", "turkish": "anne", "english": "mother", "pronunciation": "matka", "example": "Moja matka jest nauczycielką.", "exampleTranslation": "Annem öğretmen.", "usageNote": "Günlük konuşmada daha çok \"mama\" denir.", "gender": "FEMININE", "plural": "matki"},
+    {"code": "a1-ojciec", "type": "WORD", "partOfSpeech": "NOUN", "polish": "ojciec", "turkish": "baba", "english": "father", "pronunciation": "oyçets", "example": "Mój ojciec pracuje w banku.", "exampleTranslation": "Babam bankada çalışıyor.", "usageNote": "Günlük konuşmada daha çok \"tata\" denir.", "gender": "MASCULINE_PERSONAL", "plural": "ojcowie"},
+    {"code": "a1-brat", "type": "WORD", "partOfSpeech": "NOUN", "polish": "brat", "turkish": "erkek kardeş; ağabey", "english": "brother", "pronunciation": "brat", "example": "Mam starszego brata.", "exampleTranslation": "Bir ağabeyim var.", "usageNote": "\"starszy brat\" ağabey, \"młodszy brat\" küçük erkek kardeş demektir.", "gender": "MASCULINE_PERSONAL", "plural": "bracia"},
+    {"code": "a1-siostra", "type": "WORD", "partOfSpeech": "NOUN", "polish": "siostra", "turkish": "kız kardeş; abla", "english": "sister", "pronunciation": "şostra", "example": "Moja siostra ma dwadzieścia lat.", "exampleTranslation": "Kız kardeşim yirmi yaşında.", "gender": "FEMININE", "plural": "siostry"},
+    {"code": "a1-syn", "type": "WORD", "partOfSpeech": "NOUN", "polish": "syn", "turkish": "oğul", "english": "son", "pronunciation": "sın", "example": "Nasz syn chodzi do szkoły.", "exampleTranslation": "Oğlumuz okula gidiyor.", "gender": "MASCULINE_PERSONAL", "plural": "synowie"},
+    {"code": "a1-corka", "type": "WORD", "partOfSpeech": "NOUN", "polish": "córka", "turkish": "kız evlat", "english": "daughter", "pronunciation": "tsurka", "example": "Ich córka studiuje medycynę.", "exampleTranslation": "Kızları tıp okuyor.", "gender": "FEMININE", "plural": "córki"},
+    {"code": "a1-dziecko", "type": "WORD", "partOfSpeech": "NOUN", "polish": "dziecko", "turkish": "çocuk", "english": "child", "pronunciation": "cetsko", "example": "Dziecko śpi w swoim pokoju.", "exampleTranslation": "Çocuk odasında uyuyor.", "usageNote": "Çoğulu düzensizdir: dzieci.", "gender": "NEUTER", "plural": "dzieci"},
+    {"code": "a1-masz-rodzenstwo", "type": "EXPRESSION", "polish": "Masz rodzeństwo?", "turkish": "Kardeşin var mı?", "english": "Do you have any siblings?", "pronunciation": "maş rodzenstfo", "example": "Masz rodzeństwo? – Tak, mam brata i siostrę.", "exampleTranslation": "Kardeşin var mı? – Evet, bir erkek kardeşim ve bir kız kardeşim var."},
+    {"code": "a1-to-jest-moja-mama", "type": "EXPRESSION", "polish": "To jest moja mama.", "turkish": "Bu benim annem.", "english": "This is my mum.", "pronunciation": "to yest moya mama", "example": "Poznaj moją rodzinę: to jest moja mama, a to mój tata.", "exampleTranslation": "Ailemle tanış: bu annem, bu da babam."},
+    {"code": "a1-jestem-jedynakiem", "type": "EXPRESSION", "polish": "Jestem jedynakiem.", "turkish": "Tek çocuğum. (erkek)", "english": "I'm an only child.", "pronunciation": "yestem yedınakyem", "example": "Nie mam rodzeństwa, jestem jedynakiem.", "exampleTranslation": "Kardeşim yok, tek çocuğum.", "usageNote": "Kadınlar \"Jestem jedynaczką\" der."},
+    {"code": "a1-mam-dwoje-dzieci", "type": "EXPRESSION", "polish": "Mam dwoje dzieci.", "turkish": "İki çocuğum var.", "english": "I have two children.", "pronunciation": "mam dvoye ceçi", "example": "Mam dwoje dzieci: syna i córkę.", "exampleTranslation": "İki çocuğum var: bir oğlum ve bir kızım.", "usageNote": "\"dzieci\" ile \"dwa\" değil \"dwoje\", \"troje\" gibi topluluk sayıları kullanılır."}
+  ]
+}

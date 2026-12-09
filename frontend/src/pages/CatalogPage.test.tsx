@@ -28,6 +28,11 @@ const BREAD: CatalogItem = {
   topicCode: 'SHOPPING',
   topicName: 'Alışveriş',
   lessonTitle: 'Markette alışveriş',
+  grammaticalGender: null,
+  pluralForm: null,
+  verbAspect: null,
+  aspectPair: null,
+  verbConjugation: null,
 }
 
 function pageOf(items: CatalogItem[]): Page<CatalogItem> {

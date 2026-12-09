@@ -1,0 +1,21 @@
+{
+  "code": "b1-38-discourse-markers",
+  "level": "B1",
+  "sequence": 38,
+  "topic": "EVERYDAY_CONVERSATION",
+  "title": "Konuşmayı yönlendirmek",
+  "items": [
+    {"code": "b1-wlasciwie", "type": "WORD", "partOfSpeech": "ADVERB", "polish": "właściwie", "turkish": "aslında", "english": "actually", "example": "Właściwie masz rację.", "exampleTranslation": "Aslında haklısın."},
+    {"code": "b1-zreszta", "type": "WORD", "partOfSpeech": "ADVERB", "polish": "zresztą", "turkish": "zaten; hem", "english": "anyway, besides", "example": "Nie chcę iść, zresztą nie mam czasu.", "exampleTranslation": "Gitmek istemiyorum, zaten vaktim de yok."},
+    {"code": "b1-przeciez", "type": "WORD", "partOfSpeech": "OTHER", "polish": "przecież", "turkish": "ama, ne de olsa", "english": "after all, but", "example": "Przecież mówiłem ci o tym wczoraj!", "exampleTranslation": "Ama sana bunu dün söylemiştim!", "usageNote": "Karşıdakinin bilmesi gereken bir şeyi vurgular."},
+    {"code": "b1-raczej", "type": "WORD", "partOfSpeech": "ADVERB", "polish": "raczej", "turkish": "daha çok, pek; oldukça", "english": "rather", "example": "Raczej nie przyjdę.", "exampleTranslation": "Pek gelebileceğimi sanmıyorum."},
+    {"code": "b1-natomiast", "type": "WORD", "partOfSpeech": "CONJUNCTION", "polish": "natomiast", "turkish": "ise, oysa", "english": "whereas, however", "example": "Ja lubię morze, natomiast mój mąż góry.", "exampleTranslation": "Ben denizi severim, kocam ise dağları."},
+    {"code": "b1-jednak", "type": "WORD", "partOfSpeech": "CONJUNCTION", "polish": "jednak", "turkish": "ancak, yine de", "english": "however, after all", "example": "Zaplanowaliśmy wycieczkę, jednak pogoda się zepsuła.", "exampleTranslation": "Gezi planladık, ancak hava bozdu."},
+    {"code": "b1-mianowicie", "type": "WORD", "partOfSpeech": "ADVERB", "polish": "mianowicie", "turkish": "yani, şöyle ki", "english": "namely", "example": "Mam jeden problem, mianowicie brak czasu.", "exampleTranslation": "Bir sorunum var, o da zaman yokluğu."},
+    {"code": "b1-ewentualnie", "type": "WORD", "partOfSpeech": "ADVERB", "polish": "ewentualnie", "turkish": "gerekirse; ya da", "english": "possibly, alternatively", "example": "Możemy się spotkać w piątek, ewentualnie w sobotę.", "exampleTranslation": "Cuma, gerekirse cumartesi buluşabiliriz.", "usageNote": "İngilizcedeki \"eventually\" anlamına gelmez!"},
+    {"code": "b1-ostatecznie", "type": "WORD", "partOfSpeech": "ADVERB", "polish": "ostatecznie", "turkish": "nihayetinde, en son", "english": "ultimately", "example": "Ostatecznie zdecydowaliśmy się zostać.", "exampleTranslation": "Nihayetinde kalmaya karar verdik."},
+    {"code": "b1-w-kazdym-razie", "type": "EXPRESSION", "polish": "W każdym razie", "turkish": "her neyse, her hâlükârda", "english": "anyway", "example": "W każdym razie zadzwoń, jak dojedziesz.", "exampleTranslation": "Her neyse, vardığında ara."},
+    {"code": "b1-poza-tym", "type": "EXPRESSION", "polish": "Poza tym", "turkish": "bunun dışında, ayrıca", "english": "besides", "example": "Mieszkanie jest tanie, poza tym blisko pracy.", "exampleTranslation": "Daire ucuz, ayrıca işe yakın."},
+    {"code": "b1-krotko-mowiac", "type": "EXPRESSION", "polish": "Krótko mówiąc", "turkish": "kısacası", "english": "in short", "example": "Krótko mówiąc, nie mamy pieniędzy.", "exampleTranslation": "Kısacası, paramız yok."}
+  ]
+}

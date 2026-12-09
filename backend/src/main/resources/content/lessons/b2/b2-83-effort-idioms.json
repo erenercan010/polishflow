@@ -1,0 +1,21 @@
+{
+  "code": "b2-83-effort-idioms",
+  "level": "B2",
+  "sequence": 83,
+  "topic": "EVERYDAY_CONVERSATION",
+  "title": "Zaman ve emek deyimleri",
+  "items": [
+    {"code": "b2-harowka", "type": "WORD", "partOfSpeech": "NOUN", "polish": "harówka", "turkish": "ağır iş, angarya", "english": "slog, drudgery", "example": "Ta praca to straszna harówka.", "exampleTranslation": "Bu iş korkunç bir angarya.", "gender": "FEMININE", "plural": "harówki"},
+    {"code": "b2-mozol", "type": "WORD", "partOfSpeech": "NOUN", "polish": "mozół", "turkish": "zahmet, emek", "english": "toil", "example": "Dom zbudował z wielkim mozołem.", "exampleTranslation": "Evi büyük zahmetle inşa etti.", "gender": "MASCULINE_INANIMATE"},
+    {"code": "b2-trud", "type": "WORD", "partOfSpeech": "NOUN", "polish": "trud", "turkish": "zahmet, güçlük", "english": "hardship, effort", "example": "Dziękuję za trud, jaki w to włożyłeś.", "exampleTranslation": "Buna harcadığın emek için teşekkürler.", "gender": "MASCULINE_INANIMATE", "plural": "trudy"},
+    {"code": "b2-zryw", "type": "WORD", "partOfSpeech": "NOUN", "polish": "zryw", "turkish": "atılım; ani çaba", "english": "burst, spurt", "example": "W ostatnim zrywie wyprzedził rywala.", "exampleTranslation": "Son atılımda rakibini geçti.", "gender": "MASCULINE_INANIMATE", "plural": "zrywy"},
+    {"code": "b2-tempo", "type": "WORD", "partOfSpeech": "NOUN", "polish": "tempo", "turkish": "tempo, hız", "english": "pace", "example": "Pracujemy w szalonym tempie.", "exampleTranslation": "Çılgın bir tempoda çalışıyoruz.", "gender": "NEUTER", "plural": "tempa"},
+    {"code": "b2-przestoj", "type": "WORD", "partOfSpeech": "NOUN", "polish": "przestój", "turkish": "duraklama, aksama", "english": "downtime, standstill", "example": "Przez awarię mieliśmy dwa dni przestoju.", "exampleTranslation": "Arıza yüzünden iki gün iş durdu.", "gender": "MASCULINE_INANIMATE", "plural": "przestoje"},
+    {"code": "b2-zmudny", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "żmudny", "turkish": "zahmetli, uğraştırıcı", "english": "tedious, painstaking", "example": "To żmudna, ale potrzebna praca.", "exampleTranslation": "Zahmetli ama gerekli bir iş."},
+    {"code": "b2-miec-urwanie-glowy", "type": "EXPRESSION", "polish": "Mieć urwanie głowy", "turkish": "başını kaşıyacak vakti olmamak", "english": "to be up to one's eyes", "example": "Przed świętami mam urwanie głowy.", "exampleTranslation": "Bayram öncesi başımı kaşıyacak vaktim yok."},
+    {"code": "b2-na-ostatnia-chwile", "type": "EXPRESSION", "polish": "Na ostatnią chwilę", "turkish": "son dakikada", "english": "at the last minute", "example": "Zawsze wszystko robi na ostatnią chwilę.", "exampleTranslation": "Her şeyi hep son dakikada yapar."},
+    {"code": "b2-w-pocie-czola", "type": "EXPRESSION", "polish": "W pocie czoła", "turkish": "alın teriyle", "english": "by the sweat of one's brow", "example": "Pracował w pocie czoła całe życie.", "exampleTranslation": "Bütün hayatı boyunca alın teriyle çalıştı."},
+    {"code": "b2-lada-chwila", "type": "EXPRESSION", "polish": "Lada chwila", "turkish": "her an", "english": "any minute now", "example": "Pociąg przyjedzie lada chwila.", "exampleTranslation": "Tren her an gelecek."},
+    {"code": "b2-kuc-zelazo-poki-gorace", "type": "EXPRESSION", "polish": "Kuć żelazo, póki gorące", "turkish": "demir tavında dövülür", "english": "strike while the iron is hot", "example": "Mają dobrą passę, trzeba kuć żelazo, póki gorące.", "exampleTranslation": "İyi bir dönemdeler, demir tavında dövülür."}
+  ]
+}

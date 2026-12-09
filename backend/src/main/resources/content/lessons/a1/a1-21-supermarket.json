@@ -1,0 +1,21 @@
+{
+  "code": "a1-21-supermarket",
+  "level": "A1",
+  "sequence": 21,
+  "topic": "SHOPPING",
+  "title": "Markette: ambalajlar ve kasa",
+  "items": [
+    {"code": "a1-butelka", "type": "WORD", "partOfSpeech": "NOUN", "polish": "butelka", "turkish": "şişe", "english": "bottle", "pronunciation": "butelka", "example": "Poproszę butelkę wody.", "exampleTranslation": "Bir şişe su lütfen.", "gender": "FEMININE", "plural": "butelki"},
+    {"code": "a1-kilogram", "type": "WORD", "partOfSpeech": "NOUN", "polish": "kilogram", "turkish": "kilogram", "english": "kilogram", "pronunciation": "kilogram", "example": "Kilogram mąki kosztuje cztery złote.", "exampleTranslation": "Bir kilo un dört zloti.", "usageNote": "Günlük konuşmada kısaca \"kilo\" denir: kilo jabłek.", "gender": "MASCULINE_INANIMATE", "plural": "kilogramy"},
+    {"code": "a1-paczka", "type": "WORD", "partOfSpeech": "NOUN", "polish": "paczka", "turkish": "paket; koli", "english": "packet; parcel", "pronunciation": "paçka", "example": "Kupiłem paczkę herbaty.", "exampleTranslation": "Bir paket çay aldım.", "gender": "FEMININE", "plural": "paczki"},
+    {"code": "a1-torba", "type": "WORD", "partOfSpeech": "NOUN", "polish": "torba", "turkish": "çanta, poşet", "english": "bag", "pronunciation": "torba", "example": "Czy potrzebuje pan torby?", "exampleTranslation": "Poşet ister misiniz?", "gender": "FEMININE", "plural": "torby"},
+    {"code": "a1-koszyk", "type": "WORD", "partOfSpeech": "NOUN", "polish": "koszyk", "turkish": "sepet", "english": "basket", "pronunciation": "koşık", "example": "Weź koszyk przy wejściu.", "exampleTranslation": "Girişten bir sepet al.", "gender": "MASCULINE_INANIMATE", "plural": "koszyki"},
+    {"code": "a1-paragon", "type": "WORD", "partOfSpeech": "NOUN", "polish": "paragon", "turkish": "fiş", "english": "receipt", "pronunciation": "paragon", "example": "Proszę zachować paragon.", "exampleTranslation": "Lütfen fişi saklayın.", "gender": "MASCULINE_INANIMATE", "plural": "paragony"},
+    {"code": "a1-promocja", "type": "WORD", "partOfSpeech": "NOUN", "polish": "promocja", "turkish": "indirim, kampanya", "english": "special offer", "pronunciation": "promotsya", "example": "Ten jogurt jest teraz w promocji.", "exampleTranslation": "Bu yoğurt şu anda indirimde.", "gender": "FEMININE", "plural": "promocje"},
+    {"code": "a1-otwarty", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "otwarty", "turkish": "açık", "english": "open", "pronunciation": "otfartı", "example": "Apteka jest otwarta do dwudziestej.", "exampleTranslation": "Eczane saat yirmiye kadar açık."},
+    {"code": "a1-zamkniety", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "zamknięty", "turkish": "kapalı", "english": "closed", "pronunciation": "zamknyentı", "example": "Sklep jest dziś zamknięty z powodu remontu.", "exampleTranslation": "Mağaza bugün tadilat nedeniyle kapalı."},
+    {"code": "a1-gdzie-znajde-ryz", "type": "EXPRESSION", "polish": "Gdzie znajdę ryż?", "turkish": "Pirinci nerede bulabilirim?", "english": "Where can I find rice?", "pronunciation": "gce znayde rış", "example": "Przepraszam, gdzie znajdę ryż? – W alejce numer trzy.", "exampleTranslation": "Affedersiniz, pirinci nerede bulabilirim? – Üç numaralı reyonda."},
+    {"code": "a1-cos-jeszcze", "type": "EXPRESSION", "polish": "Coś jeszcze?", "turkish": "Başka bir şey?", "english": "Anything else?", "pronunciation": "tsoş yeşçe", "example": "Coś jeszcze? – Nie, dziękuję.", "exampleTranslation": "Başka bir şey? – Hayır, teşekkürler."},
+    {"code": "a1-to-wszystko", "type": "EXPRESSION", "polish": "To wszystko.", "turkish": "Bu kadar.", "english": "That's all.", "pronunciation": "to fşıstko", "example": "To wszystko, ile płacę?", "exampleTranslation": "Bu kadar, ne kadar ödüyorum?"}
+  ]
+}

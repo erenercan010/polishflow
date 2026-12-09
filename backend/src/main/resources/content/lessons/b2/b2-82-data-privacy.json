@@ -1,0 +1,21 @@
+{
+  "code": "b2-82-data-privacy",
+  "level": "B2",
+  "sequence": 82,
+  "topic": "TECHNOLOGY",
+  "title": "Veri gizliliği",
+  "items": [
+    {"code": "b2-rodo", "type": "WORD", "partOfSpeech": "NOUN", "polish": "RODO", "turkish": "GDPR (AB Genel Veri Koruma Tüzüğü)", "english": "GDPR", "example": "Zgodnie z RODO masz prawo do usunięcia danych.", "exampleTranslation": "GDPR'ye göre verilerinin silinmesini isteme hakkın var.", "usageNote": "Polonya'da \"RODO\" olarak kısaltılır.", "gender": "NEUTER"},
+    {"code": "b2-ciasteczka", "type": "WORD", "partOfSpeech": "NOUN", "polish": "ciasteczka", "turkish": "çerezler (internet); kurabiyeler", "english": "cookies", "example": "Strona używa ciasteczek.", "exampleTranslation": "Site çerez kullanıyor.", "gender": "PLURAL_ONLY"},
+    {"code": "b2-profilowanie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "profilowanie", "turkish": "profilleme", "english": "profiling", "example": "Nie zgadzam się na profilowanie reklam.", "exampleTranslation": "Reklam profillemesine onay vermiyorum.", "gender": "NEUTER"},
+    {"code": "b2-wyciek-danych", "type": "WORD", "partOfSpeech": "NOUN", "polish": "wyciek danych", "turkish": "veri sızıntısı", "english": "data leak", "example": "Wyciek danych dotknął milionów klientów.", "exampleTranslation": "Veri sızıntısı milyonlarca müşteriyi etkiledi.", "gender": "MASCULINE_INANIMATE", "plural": "wycieki danych"},
+    {"code": "b2-szyfrowanie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "szyfrowanie", "turkish": "şifreleme", "english": "encryption", "example": "Komunikator stosuje szyfrowanie end-to-end.", "exampleTranslation": "Mesajlaşma uygulaması uçtan uca şifreleme kullanıyor.", "gender": "NEUTER"},
+    {"code": "b2-administrator-danych", "type": "WORD", "partOfSpeech": "NOUN", "polish": "administrator danych", "turkish": "veri sorumlusu", "english": "data controller", "example": "Administratorem danych jest spółka z Warszawy.", "exampleTranslation": "Veri sorumlusu Varşovalı bir şirkettir.", "gender": "MASCULINE_PERSONAL", "plural": "administratorzy danych"},
+    {"code": "b2-uwierzytelnianie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "uwierzytelnianie", "turkish": "kimlik doğrulama", "english": "authentication", "example": "Włącz uwierzytelnianie dwuskładnikowe.", "exampleTranslation": "İki faktörlü kimlik doğrulamayı aç.", "gender": "NEUTER"},
+    {"code": "b2-zgoda", "type": "WORD", "partOfSpeech": "NOUN", "polish": "zgoda", "turkish": "onay, rıza; uzlaşma", "english": "consent; agreement", "example": "Potrzebujemy pani zgody na przetwarzanie danych.", "exampleTranslation": "Verilerinizin işlenmesi için onayınıza ihtiyacımız var.", "gender": "FEMININE", "plural": "zgody"},
+    {"code": "b2-udostepniac", "type": "WORD", "partOfSpeech": "VERB", "polish": "udostępniać", "turkish": "paylaşmak, erişime açmak", "english": "to share, to make available", "example": "Firma nie udostępnia danych osobom trzecim.", "exampleTranslation": "Şirket verileri üçüncü kişilerle paylaşmıyor.", "aspect": "IMPERFECTIVE", "aspectPair": "udostępnić", "conjugation": {"tense": "PRESENT", "ja": "udostępniam", "ty": "udostępniasz", "onOna": "udostępnia", "my": "udostępniamy", "wy": "udostępniacie", "oni": "udostępniają", "pastMasculine": "udostępniał", "pastFeminine": "udostępniała", "imperative": "udostępniaj"}},
+    {"code": "b2-przetwarzanie-danych-osobowych", "type": "EXPRESSION", "polish": "Przetwarzanie danych osobowych", "turkish": "kişisel verilerin işlenmesi", "english": "processing of personal data", "example": "Wyrażam zgodę na przetwarzanie danych osobowych.", "exampleTranslation": "Kişisel verilerimin işlenmesine onay veriyorum."},
+    {"code": "b2-prawo-do-bycia-zapomnianym", "type": "EXPRESSION", "polish": "Prawo do bycia zapomnianym", "turkish": "unutulma hakkı", "english": "right to be forgotten", "example": "Każdy ma prawo do bycia zapomnianym.", "exampleTranslation": "Herkesin unutulma hakkı vardır."},
+    {"code": "b2-wielki-brat-patrzy", "type": "EXPRESSION", "polish": "Wielki Brat patrzy.", "turkish": "Büyük Birader seni izliyor.", "english": "Big Brother is watching.", "example": "Kamery na każdym rogu? Wielki Brat patrzy.", "exampleTranslation": "Her köşede kamera mı? Büyük Birader seni izliyor."}
+  ]
+}

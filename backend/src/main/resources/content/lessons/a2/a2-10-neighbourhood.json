@@ -1,0 +1,21 @@
+{
+  "code": "a2-10-neighbourhood",
+  "level": "A2",
+  "sequence": 10,
+  "topic": "HOUSING",
+  "title": "Bina ve mahalle",
+  "items": [
+    {"code": "a2-blok", "type": "WORD", "partOfSpeech": "NOUN", "polish": "blok", "turkish": "apartman (blok)", "english": "block of flats", "example": "Mieszkamy w bloku z lat siedemdziesiątych.", "exampleTranslation": "Yetmişlerden kalma bir apartmanda oturuyoruz.", "gender": "MASCULINE_INANIMATE", "plural": "bloki"},
+    {"code": "a2-winda", "type": "WORD", "partOfSpeech": "NOUN", "polish": "winda", "turkish": "asansör", "english": "lift", "example": "Winda znowu nie działa.", "exampleTranslation": "Asansör yine çalışmıyor.", "gender": "FEMININE", "plural": "windy"},
+    {"code": "a2-schody", "type": "WORD", "partOfSpeech": "NOUN", "polish": "schody", "turkish": "merdiven", "english": "stairs", "example": "Idę schodami, bo winda jest zepsuta.", "exampleTranslation": "Merdivenden çıkıyorum, çünkü asansör bozuk.", "usageNote": "Her zaman çoğuldur.", "gender": "PLURAL_ONLY"},
+    {"code": "a2-piwnica", "type": "WORD", "partOfSpeech": "NOUN", "polish": "piwnica", "turkish": "bodrum, kiler", "english": "cellar", "example": "Rowery trzymamy w piwnicy.", "exampleTranslation": "Bisikletleri bodrumda tutuyoruz.", "gender": "FEMININE", "plural": "piwnice"},
+    {"code": "a2-ogrod", "type": "WORD", "partOfSpeech": "NOUN", "polish": "ogród", "turkish": "bahçe", "english": "garden", "example": "Dziadek uprawia warzywa w ogrodzie.", "exampleTranslation": "Dedem bahçede sebze yetiştiriyor.", "gender": "MASCULINE_INANIMATE", "plural": "ogrody"},
+    {"code": "a2-dzielnica", "type": "WORD", "partOfSpeech": "NOUN", "polish": "dzielnica", "turkish": "semt, ilçe", "english": "district", "example": "To spokojna dzielnica z dużą ilością zieleni.", "exampleTranslation": "Burası yeşili bol, sakin bir semt.", "gender": "FEMININE", "plural": "dzielnice"},
+    {"code": "a2-osiedle", "type": "WORD", "partOfSpeech": "NOUN", "polish": "osiedle", "turkish": "site, konut bölgesi", "english": "housing estate", "example": "Na naszym osiedlu jest szkoła i przychodnia.", "exampleTranslation": "Sitemizde bir okul ve bir sağlık merkezi var.", "gender": "NEUTER", "plural": "osiedla"},
+    {"code": "a2-parking", "type": "WORD", "partOfSpeech": "NOUN", "polish": "parking", "turkish": "otopark", "english": "car park", "example": "Parking pod blokiem jest zawsze pełny.", "exampleTranslation": "Apartmanın önündeki otopark hep dolu.", "gender": "MASCULINE_INANIMATE", "plural": "parkingi"},
+    {"code": "a2-mieszkam-na-parterze", "type": "EXPRESSION", "polish": "Mieszkam na parterze.", "turkish": "Zemin katta oturuyorum.", "english": "I live on the ground floor.", "example": "Mieszkam na parterze, więc mam mały ogródek.", "exampleTranslation": "Zemin katta oturuyorum, bu yüzden küçük bir bahçem var."},
+    {"code": "a2-jak-sie-mieszka-w-tej-okolicy", "type": "EXPRESSION", "polish": "Jak się mieszka w tej okolicy?", "turkish": "Bu civarda yaşamak nasıl?", "english": "What's it like living around here?", "example": "Jak się mieszka w tej okolicy? – Spokojnie, ale daleko do centrum.", "exampleTranslation": "Bu civarda yaşamak nasıl? – Sakin ama merkeze uzak."},
+    {"code": "a2-sasiedzi-sa-bardzo-glosni", "type": "EXPRESSION", "polish": "Sąsiedzi są bardzo głośni.", "turkish": "Komşular çok gürültülü.", "english": "The neighbours are very noisy.", "example": "Sąsiedzi są bardzo głośni, imprezują co weekend.", "exampleTranslation": "Komşular çok gürültülü, her hafta sonu parti yapıyorlar."},
+    {"code": "a2-wszystko-mam-pod-reka", "type": "EXPRESSION", "polish": "Wszystko mam pod ręką.", "turkish": "Her şey elimin altında.", "english": "Everything is close at hand.", "example": "Sklep, apteka, przystanek – wszystko mam pod ręką.", "exampleTranslation": "Market, eczane, durak – her şey elimin altında."}
+  ]
+}

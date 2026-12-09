@@ -1,0 +1,21 @@
+{
+  "code": "b1-75-literature",
+  "level": "B1",
+  "sequence": 75,
+  "topic": "HOBBIES",
+  "title": "Edebiyat",
+  "items": [
+    {"code": "b1-wiersz", "type": "WORD", "partOfSpeech": "NOUN", "polish": "wiersz", "turkish": "şiir; satır", "english": "poem; line", "example": "Szymborska pisała piękne wiersze.", "exampleTranslation": "Szymborska güzel şiirler yazardı.", "gender": "MASCULINE_INANIMATE", "plural": "wiersze"},
+    {"code": "b1-poeta", "type": "WORD", "partOfSpeech": "NOUN", "polish": "poeta", "turkish": "şair", "english": "poet", "example": "Adam Mickiewicz to największy polski poeta.", "exampleTranslation": "Adam Mickiewicz en büyük Polonyalı şairdir.", "gender": "MASCULINE_PERSONAL", "plural": "poeci"},
+    {"code": "b1-poezja", "type": "WORD", "partOfSpeech": "NOUN", "polish": "poezja", "turkish": "şiir (sanatı)", "english": "poetry", "example": "Nie rozumiem współczesnej poezji.", "exampleTranslation": "Çağdaş şiiri anlamıyorum.", "gender": "FEMININE"},
+    {"code": "b1-opowiadanie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "opowiadanie", "turkish": "öykü, hikâye", "english": "short story", "example": "Ten zbiór opowiadań jest świetny.", "exampleTranslation": "Bu öykü kitabı harika.", "gender": "NEUTER", "plural": "opowiadania"},
+    {"code": "b1-rozdzial", "type": "WORD", "partOfSpeech": "NOUN", "polish": "rozdział", "turkish": "bölüm (kitap)", "english": "chapter", "example": "Przeczytałem dopiero pierwszy rozdział.", "exampleTranslation": "Daha sadece ilk bölümü okudum.", "gender": "MASCULINE_INANIMATE", "plural": "rozdziały"},
+    {"code": "b1-wydawnictwo", "type": "WORD", "partOfSpeech": "NOUN", "polish": "wydawnictwo", "turkish": "yayınevi", "english": "publishing house", "example": "Wydawnictwo wydało nową serię kryminałów.", "exampleTranslation": "Yayınevi yeni bir polisiye dizisi çıkardı.", "gender": "NEUTER", "plural": "wydawnictwa"},
+    {"code": "b1-czytelnik", "type": "WORD", "partOfSpeech": "NOUN", "polish": "czytelnik", "turkish": "okur", "english": "reader", "example": "Książka podbiła serca czytelników.", "exampleTranslation": "Kitap okurların kalbini fethetti.", "gender": "MASCULINE_PERSONAL", "plural": "czytelnicy"},
+    {"code": "b1-tlumaczenie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "tłumaczenie", "turkish": "çeviri", "english": "translation", "example": "Czytam „Lalkę” w tureckim tłumaczeniu.", "exampleTranslation": "\"Lalka\"yı Türkçe çevirisinden okuyorum.", "gender": "NEUTER", "plural": "tłumaczenia"},
+    {"code": "b1-literatura", "type": "WORD", "partOfSpeech": "NOUN", "polish": "literatura", "turkish": "edebiyat", "english": "literature", "example": "Studiuję literaturę polską.", "exampleTranslation": "Polonya edebiyatı okuyorum.", "gender": "FEMININE", "plural": "literatury"},
+    {"code": "b1-pochlonac-ksiazke", "type": "EXPRESSION", "polish": "Pochłonąć książkę", "turkish": "kitabı bir solukta okumak", "english": "to devour a book", "example": "Pochłonąłem tę książkę w jeden weekend.", "exampleTranslation": "Bu kitabı bir hafta sonunda bir solukta okudum."},
+    {"code": "b1-mol-ksiazkowy", "type": "EXPRESSION", "polish": "Mól książkowy", "turkish": "kitap kurdu", "english": "bookworm", "example": "Moja córka to prawdziwy mól książkowy.", "exampleTranslation": "Kızım gerçek bir kitap kurdu."},
+    {"code": "b1-czytac-miedzy-wierszami", "type": "EXPRESSION", "polish": "Czytać między wierszami", "turkish": "satır arasını okumak", "english": "to read between the lines", "example": "Trzeba umieć czytać między wierszami.", "exampleTranslation": "Satır aralarını okumayı bilmek gerekir."}
+  ]
+}

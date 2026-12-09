@@ -1,0 +1,22 @@
+{
+  "code": "a1-13-months-2-seasons",
+  "level": "A1",
+  "sequence": 13,
+  "topic": "TIME",
+  "title": "Aylar: temmuzdan aralığa ve mevsimler",
+  "items": [
+    {"code": "a1-lipiec", "type": "WORD", "partOfSpeech": "NOUN", "polish": "lipiec", "turkish": "temmuz", "english": "July", "pronunciation": "lipyets", "example": "W lipcu jedziemy nad morze.", "exampleTranslation": "Temmuzda denize gidiyoruz.", "gender": "MASCULINE_INANIMATE", "plural": "lipce"},
+    {"code": "a1-sierpien", "type": "WORD", "partOfSpeech": "NOUN", "polish": "sierpień", "turkish": "ağustos", "english": "August", "pronunciation": "şerpyen", "example": "Sierpień jest zwykle bardzo gorący.", "exampleTranslation": "Ağustos genellikle çok sıcak geçer.", "gender": "MASCULINE_INANIMATE", "plural": "sierpnie"},
+    {"code": "a1-wrzesien", "type": "WORD", "partOfSpeech": "NOUN", "polish": "wrzesień", "turkish": "eylül", "english": "September", "pronunciation": "vjeşen", "example": "We wrześniu dzieci wracają do szkoły.", "exampleTranslation": "Eylülde çocuklar okula döner.", "gender": "MASCULINE_INANIMATE", "plural": "wrześnie"},
+    {"code": "a1-pazdziernik", "type": "WORD", "partOfSpeech": "NOUN", "polish": "październik", "turkish": "ekim", "english": "October", "pronunciation": "pajcernik", "example": "W październiku liście zmieniają kolor.", "exampleTranslation": "Ekimde yapraklar renk değiştirir.", "gender": "MASCULINE_INANIMATE", "plural": "październiki"},
+    {"code": "a1-listopad", "type": "WORD", "partOfSpeech": "NOUN", "polish": "listopad", "turkish": "kasım", "english": "November", "pronunciation": "listopat", "example": "Listopad jest często szary i deszczowy.", "exampleTranslation": "Kasım çoğu zaman gri ve yağmurludur.", "gender": "MASCULINE_INANIMATE", "plural": "listopady"},
+    {"code": "a1-grudzien", "type": "WORD", "partOfSpeech": "NOUN", "polish": "grudzień", "turkish": "aralık", "english": "December", "pronunciation": "grucen", "example": "W grudniu wszyscy kupują prezenty.", "exampleTranslation": "Aralıkta herkes hediye alır.", "gender": "MASCULINE_INANIMATE", "plural": "grudnie"},
+    {"code": "a1-wiosna", "type": "WORD", "partOfSpeech": "NOUN", "polish": "wiosna", "turkish": "ilkbahar", "english": "spring", "pronunciation": "vyosna", "example": "Wiosną w parku jest dużo kwiatów.", "exampleTranslation": "İlkbaharda parkta bir sürü çiçek olur.", "usageNote": "Mevsimlerde \"-ą\" ekiyle zarf yapılır: wiosną (baharda), jesienią (sonbaharda), zimą (kışın); yaz için \"latem\".", "gender": "FEMININE", "plural": "wiosny"},
+    {"code": "a1-lato", "type": "WORD", "partOfSpeech": "NOUN", "polish": "lato", "turkish": "yaz", "english": "summer", "pronunciation": "lato", "example": "To lato było bardzo gorące.", "exampleTranslation": "Bu yaz çok sıcaktı.", "gender": "NEUTER", "plural": "lata"},
+    {"code": "a1-jesien", "type": "WORD", "partOfSpeech": "NOUN", "polish": "jesień", "turkish": "sonbahar", "english": "autumn", "pronunciation": "yeşen", "example": "Jesień w Polsce jest piękna, ale krótka.", "exampleTranslation": "Polonya'da sonbahar güzel ama kısadır.", "gender": "FEMININE", "plural": "jesienie"},
+    {"code": "a1-zima", "type": "WORD", "partOfSpeech": "NOUN", "polish": "zima", "turkish": "kış", "english": "winter", "pronunciation": "jima", "example": "Zima w tym roku jest łagodna.", "exampleTranslation": "Bu yıl kış ılık geçiyor.", "gender": "FEMININE", "plural": "zimy"},
+    {"code": "a1-jaka-jest-twoja-ulubiona-pora-roku", "type": "EXPRESSION", "polish": "Jaka jest twoja ulubiona pora roku?", "turkish": "En sevdiğin mevsim hangisi?", "english": "What's your favourite season?", "pronunciation": "yaka yest tfoya ulubyona pora roku", "example": "Jaka jest twoja ulubiona pora roku? – Lato, bo lubię pływać.", "exampleTranslation": "En sevdiğin mevsim hangisi? – Yaz, çünkü yüzmeyi severim."},
+    {"code": "a1-kiedy-masz-urodziny", "type": "EXPRESSION", "polish": "Kiedy masz urodziny?", "turkish": "Doğum günün ne zaman?", "english": "When is your birthday?", "pronunciation": "kyedı maş urocinı", "example": "Kiedy masz urodziny? – Dwudziestego lipca.", "exampleTranslation": "Doğum günün ne zaman? – Yirmi temmuzda."},
+    {"code": "a1-w-tym-roku", "type": "EXPRESSION", "polish": "w tym roku", "turkish": "bu yıl", "english": "this year", "pronunciation": "f tım roku", "example": "W tym roku chcę zdać egzamin z polskiego.", "exampleTranslation": "Bu yıl Lehçe sınavını geçmek istiyorum.", "usageNote": "Geçen yıl: \"w zeszłym roku\", gelecek yıl: \"w przyszłym roku\"."}
+  ]
+}

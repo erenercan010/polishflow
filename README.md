@@ -377,11 +377,27 @@ backend/src/main/resources/content/
   run in `ContentFilesTest`, so a broken lesson file fails `mvnw test`.
 - **Adding a lesson = adding a file.** No code or migration is needed.
 
-The current content (12 lessons, 144 items) is a starting set written for
-this project and has not yet been reviewed by a native speaker.
+The catalog has 283 lessons and 3,400 items, written for this project:
 
-Pronunciation uses the browser's text-to-speech (Web Speech API) with a
-Polish voice, plus a written hint for A1 items.
+| Level | Lessons | Items |
+|-------|---------|-------|
+| A1    | 42      | 500   |
+| A2    | 58      | 700   |
+| B1    | 83      | 1,000 |
+| B2    | 100     | 1,200 |
+
+- Every item has an example sentence with its Turkish translation.
+- Nouns carry grammatical gender and the plural; verbs carry aspect, the
+  aspect pair, present/future forms, past forms and the imperative (`V7`,
+  shown by `GrammarInfo` in the UI). The validator checks that these fields
+  appear only on nouns and verbs and that the tense matches the aspect.
+- A1 items also have a written pronunciation hint; for audio see
+  *Natural Polish pronunciation* above.
+
+New lessons are written in a compact one-line-per-item format under
+`scripts/content-builder/src/<level>/` and turned into lesson files with
+`python scripts/content-builder/build.py scripts/content-builder <lessons dir> <level> [--write]`,
+which also reports duplicates against every shipped item.
 
 ## Database
 
@@ -422,13 +438,13 @@ cd backend  && ./mvnw test
 cd frontend && npm test
 ```
 
-- **Backend (122 tests):** services with Mockito (SM-2, streaks, daily
-  lesson rules, quiz generation, statistics, AI caching and limits), web
+- **Backend (166 tests):** services with Mockito (SM-2, streaks, daily
+  lesson rules, quiz generation, statistics, AI caching and limits, speech caching and the exact Azure SSML request), web
   layer with MockMvc (security, validation, error codes), and the real lesson
   files (`ContentFilesTest`, and the quiz generator run over every item).
-- **Frontend (48 tests):** pages rendered with React Testing Library the way
+- **Frontend (61 tests):** pages rendered with React Testing Library the way
   a user uses them: login, onboarding, lesson, review, practice, statistics,
-  goal setting, AI panel.
+  goal setting, AI panel, and the audio service (one sound at a time, Polish-only fallback).
 - **CI:** every push runs both test suites, the linter, the production build
   and the Docker image builds (`.github/workflows/ci.yml`).
 
@@ -447,9 +463,8 @@ Secrets are only ever read from the environment; none is in the repository.
 
 ## Known limitations and next steps
 
-- The lesson content (12 lessons, 144 items) was written for this project and
-  has not yet been reviewed by a native speaker; more lessons per level are
-  needed.
+- The lesson content (3,400 items) was written for this project and has not
+  yet been reviewed by a native speaker.
 - Login tokens cannot be revoked before they expire and are kept in
   `localStorage`; refresh tokens in an HttpOnly cookie would be safer.
 - Quiz answers are checked in the browser (see *Practice quizzes*); a

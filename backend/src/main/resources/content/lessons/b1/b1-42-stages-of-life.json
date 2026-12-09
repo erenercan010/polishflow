@@ -1,0 +1,21 @@
+{
+  "code": "b1-42-stages-of-life",
+  "level": "B1",
+  "sequence": 42,
+  "topic": "TIME",
+  "title": "Hayatın evreleri",
+  "items": [
+    {"code": "b1-mlodosc", "type": "WORD", "partOfSpeech": "NOUN", "polish": "młodość", "turkish": "gençlik", "english": "youth", "example": "W młodości dużo podróżowałem.", "exampleTranslation": "Gençliğimde çok seyahat ettim.", "gender": "FEMININE"},
+    {"code": "b1-starosc", "type": "WORD", "partOfSpeech": "NOUN", "polish": "starość", "turkish": "yaşlılık", "english": "old age", "example": "Chcę spokojnie przeżyć starość.", "exampleTranslation": "Yaşlılığımı huzur içinde geçirmek istiyorum.", "gender": "FEMININE"},
+    {"code": "b1-dorosly", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "dorosły", "turkish": "yetişkin", "english": "adult", "example": "Moje dzieci są już dorosłe.", "exampleTranslation": "Çocuklarım artık yetişkin."},
+    {"code": "b1-nastolatek", "type": "WORD", "partOfSpeech": "NOUN", "polish": "nastolatek", "turkish": "ergen, genç", "english": "teenager", "example": "Mamy w domu dwóch nastolatków.", "exampleTranslation": "Evde iki ergenimiz var.", "usageNote": "Kız ergen \"nastolatka\"dır.", "gender": "MASCULINE_PERSONAL", "plural": "nastolatki"},
+    {"code": "b1-emerytura", "type": "WORD", "partOfSpeech": "NOUN", "polish": "emerytura", "turkish": "emeklilik; emekli maaşı", "english": "retirement; pension", "example": "Za dwa lata przechodzę na emeryturę.", "exampleTranslation": "İki yıl sonra emekli oluyorum.", "gender": "FEMININE", "plural": "emerytury"},
+    {"code": "b1-doroslosc", "type": "WORD", "partOfSpeech": "NOUN", "polish": "dorosłość", "turkish": "yetişkinlik", "english": "adulthood", "example": "Dorosłość to przede wszystkim odpowiedzialność.", "exampleTranslation": "Yetişkinlik her şeyden önce sorumluluktur.", "gender": "FEMININE"},
+    {"code": "b1-dojrzaly", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "dojrzały", "turkish": "olgun", "english": "mature; ripe", "example": "Jak na swój wiek jest bardzo dojrzały.", "exampleTranslation": "Yaşına göre çok olgun."},
+    {"code": "b1-dorastac", "type": "WORD", "partOfSpeech": "VERB", "polish": "dorastać", "turkish": "büyümek, yetişmek", "english": "to grow up", "example": "Dorastałem w małym miasteczku.", "exampleTranslation": "Küçük bir kasabada büyüdüm.", "aspect": "IMPERFECTIVE", "aspectPair": "dorosnąć", "conjugation": {"tense": "PRESENT", "ja": "dorastam", "ty": "dorastasz", "onOna": "dorasta", "my": "dorastamy", "wy": "dorastacie", "oni": "dorastają", "pastMasculine": "dorastał", "pastFeminine": "dorastała", "imperative": "dorastaj"}},
+    {"code": "b1-pogrzeb", "type": "WORD", "partOfSpeech": "NOUN", "polish": "pogrzeb", "turkish": "cenaze", "english": "funeral", "example": "Na pogrzebie była cała rodzina.", "exampleTranslation": "Cenazede bütün aile vardı.", "gender": "MASCULINE_INANIMATE", "plural": "pogrzeby"},
+    {"code": "b1-kiedy-bylem-maly", "type": "EXPRESSION", "polish": "Kiedy byłem mały", "turkish": "küçükken (erkek)", "english": "when I was little", "example": "Kiedy byłem mały, chciałem zostać strażakiem.", "exampleTranslation": "Küçükken itfaiyeci olmak istiyordum.", "usageNote": "Kadınlar \"Kiedy byłam mała\" der."},
+    {"code": "b1-wyprowadzic-sie-z-domu", "type": "EXPRESSION", "polish": "Wyprowadzić się z domu", "turkish": "evden ayrılmak", "english": "to move out", "example": "Wyprowadziłam się z domu w wieku dziewiętnastu lat.", "exampleTranslation": "On dokuz yaşında evden ayrıldım."},
+    {"code": "b1-moje-kondolencje", "type": "EXPRESSION", "polish": "Moje kondolencje.", "turkish": "Başınız sağ olsun.", "english": "My condolences.", "example": "Słyszałem o twoim ojcu. Moje kondolencje.", "exampleTranslation": "Babanı duydum. Başın sağ olsun."}
+  ]
+}

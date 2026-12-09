@@ -1,0 +1,21 @@
+{
+  "code": "a1-12-months-1",
+  "level": "A1",
+  "sequence": 12,
+  "topic": "TIME",
+  "title": "Aylar: ocaktan hazirana",
+  "items": [
+    {"code": "a1-styczen", "type": "WORD", "partOfSpeech": "NOUN", "polish": "styczeń", "turkish": "ocak", "english": "January", "pronunciation": "stıçen", "example": "W styczniu jest bardzo zimno.", "exampleTranslation": "Ocakta hava çok soğuk olur.", "usageNote": "Aylarda \"w\" ile -u/-ym eki kullanılır: w styczniu (ocakta), w lutym (şubatta).", "gender": "MASCULINE_INANIMATE", "plural": "styczenie"},
+    {"code": "a1-luty", "type": "WORD", "partOfSpeech": "NOUN", "polish": "luty", "turkish": "şubat", "english": "February", "pronunciation": "lutı", "example": "W lutym często pada śnieg.", "exampleTranslation": "Şubatta sık sık kar yağar.", "gender": "MASCULINE_INANIMATE", "plural": "lute"},
+    {"code": "a1-marzec", "type": "WORD", "partOfSpeech": "NOUN", "polish": "marzec", "turkish": "mart", "english": "March", "pronunciation": "majets", "example": "W marcu zaczyna się wiosna.", "exampleTranslation": "Martta bahar başlar.", "gender": "MASCULINE_INANIMATE", "plural": "marce"},
+    {"code": "a1-kwiecien", "type": "WORD", "partOfSpeech": "NOUN", "polish": "kwiecień", "turkish": "nisan", "english": "April", "pronunciation": "kfyeçen", "example": "W kwietniu mam urodziny.", "exampleTranslation": "Doğum günüm nisanda.", "gender": "MASCULINE_INANIMATE", "plural": "kwietnie"},
+    {"code": "a1-maj", "type": "WORD", "partOfSpeech": "NOUN", "polish": "maj", "turkish": "mayıs", "english": "May", "pronunciation": "may", "example": "Maj to mój ulubiony miesiąc.", "exampleTranslation": "Mayıs en sevdiğim ay.", "gender": "MASCULINE_INANIMATE", "plural": "maje"},
+    {"code": "a1-czerwiec", "type": "WORD", "partOfSpeech": "NOUN", "polish": "czerwiec", "turkish": "haziran", "english": "June", "pronunciation": "çervyets", "example": "W czerwcu kończy się rok szkolny.", "exampleTranslation": "Haziranda okul yılı biter.", "gender": "MASCULINE_INANIMATE", "plural": "czerwce"},
+    {"code": "a1-miesiac", "type": "WORD", "partOfSpeech": "NOUN", "polish": "miesiąc", "turkish": "ay (takvim)", "english": "month", "pronunciation": "myeşonts", "example": "Płacę czynsz raz w miesiącu.", "exampleTranslation": "Kirayı ayda bir öderim.", "gender": "MASCULINE_INANIMATE", "plural": "miesiące"},
+    {"code": "a1-rok", "type": "WORD", "partOfSpeech": "NOUN", "polish": "rok", "turkish": "yıl", "english": "year", "pronunciation": "rok", "example": "Ten rok był dla mnie bardzo dobry.", "exampleTranslation": "Bu yıl benim için çok iyi geçti.", "usageNote": "Çoğulu düzensizdir: dwa lata (iki yıl), pięć lat (beş yıl).", "gender": "MASCULINE_INANIMATE", "plural": "lata"},
+    {"code": "a1-ktorego-dzisiaj-jest", "type": "EXPRESSION", "polish": "Którego dzisiaj jest?", "turkish": "Bugün ayın kaçı?", "english": "What's the date today?", "pronunciation": "kturego cişay yest", "example": "Którego dzisiaj jest? – Piętnastego maja.", "exampleTranslation": "Bugün ayın kaçı? – On beş mayıs."},
+    {"code": "a1-urodzilem-sie-w-maju", "type": "EXPRESSION", "polish": "Urodziłem się w maju.", "turkish": "Mayısta doğdum. (erkek)", "english": "I was born in May.", "pronunciation": "urociwem şe f mayu", "example": "Urodziłem się w maju, a moja siostra w lipcu.", "exampleTranslation": "Ben mayısta doğdum, kız kardeşim ise temmuzda.", "usageNote": "Kadınlar \"Urodziłam się…\" der."},
+    {"code": "a1-na-poczatku-miesiaca", "type": "EXPRESSION", "polish": "na początku miesiąca", "turkish": "ayın başında", "english": "at the beginning of the month", "pronunciation": "na poçontku myeşontsa", "example": "Pensję dostaję na początku miesiąca.", "exampleTranslation": "Maaşımı ayın başında alıyorum.", "usageNote": "Ayın sonunda: \"pod koniec miesiąca\"."},
+    {"code": "a1-raz-w-roku", "type": "EXPRESSION", "polish": "raz w roku", "turkish": "yılda bir", "english": "once a year", "pronunciation": "ras f roku", "example": "Jeżdżę do Turcji raz w roku.", "exampleTranslation": "Yılda bir kez Türkiye'ye giderim."}
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "code": "b1-21-fitness",
+  "level": "B1",
+  "sequence": 21,
+  "topic": "HOBBIES",
+  "title": "Spor ve form",
+  "items": [
+    {"code": "b1-kondycja", "type": "WORD", "partOfSpeech": "NOUN", "polish": "kondycja", "turkish": "kondisyon, form", "english": "fitness", "example": "Muszę poprawić kondycję przed maratonem.", "exampleTranslation": "Maratondan önce kondisyonumu artırmam lazım.", "gender": "FEMININE"},
+    {"code": "b1-miesien", "type": "WORD", "partOfSpeech": "NOUN", "polish": "mięsień", "turkish": "kas", "english": "muscle", "example": "Bolą mnie wszystkie mięśnie po treningu.", "exampleTranslation": "Antrenmandan sonra bütün kaslarım ağrıyor.", "gender": "MASCULINE_INANIMATE", "plural": "mięśnie"},
+    {"code": "b1-rozciagac-sie", "type": "WORD", "partOfSpeech": "VERB", "polish": "rozciągać się", "turkish": "esneme yapmak", "english": "to stretch", "example": "Przed bieganiem zawsze się rozciągam.", "exampleTranslation": "Koşudan önce hep esneme yaparım.", "aspect": "IMPERFECTIVE", "aspectPair": "rozciągnąć się", "conjugation": {"tense": "PRESENT", "ja": "rozciągam się", "ty": "rozciągasz się", "onOna": "rozciąga się", "my": "rozciągamy się", "wy": "rozciągacie się", "oni": "rozciągają się", "pastMasculine": "rozciągał się", "pastFeminine": "rozciągała się", "imperative": "rozciągaj się"}},
+    {"code": "b1-trener", "type": "WORD", "partOfSpeech": "NOUN", "polish": "trener", "turkish": "antrenör", "english": "coach, trainer", "example": "Trener personalny ułożył mi plan ćwiczeń.", "exampleTranslation": "Kişisel antrenörüm bana egzersiz planı hazırladı.", "gender": "MASCULINE_PERSONAL", "plural": "trenerzy"},
+    {"code": "b1-maraton", "type": "WORD", "partOfSpeech": "NOUN", "polish": "maraton", "turkish": "maraton", "english": "marathon", "example": "W tym roku przebiegłem pierwszy maraton.", "exampleTranslation": "Bu yıl ilk maratonumu koştum.", "gender": "MASCULINE_INANIMATE", "plural": "maratony"},
+    {"code": "b1-kontuzja", "type": "WORD", "partOfSpeech": "NOUN", "polish": "kontuzja", "turkish": "sakatlık", "english": "injury", "example": "Przez kontuzję kolana nie gram od miesiąca.", "exampleTranslation": "Diz sakatlığı yüzünden bir aydır oynamıyorum.", "gender": "FEMININE", "plural": "kontuzje"},
+    {"code": "b1-wysilek", "type": "WORD", "partOfSpeech": "NOUN", "polish": "wysiłek", "turkish": "çaba, efor", "english": "effort, exertion", "example": "Po wysiłku trzeba pić dużo wody.", "exampleTranslation": "Eforun ardından bol su içmek gerekir.", "gender": "MASCULINE_INANIMATE", "plural": "wysiłki"},
+    {"code": "b1-karnet", "type": "WORD", "partOfSpeech": "NOUN", "polish": "karnet", "turkish": "(spor salonu vb.) abonman kartı", "english": "pass, membership card", "example": "Kupiłem karnet na siłownię na pół roku.", "exampleTranslation": "Spor salonu için altı aylık üyelik kartı aldım.", "gender": "MASCULINE_INANIMATE", "plural": "karnety"},
+    {"code": "b1-wysportowany", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "wysportowany", "turkish": "sportif, formda", "english": "athletic, fit", "example": "Twój brat jest bardzo wysportowany.", "exampleTranslation": "Ağabeyin çok sportif."},
+    {"code": "b1-nie-mam-formy", "type": "EXPRESSION", "polish": "Nie mam formy.", "turkish": "Formda değilim.", "english": "I'm out of shape.", "example": "Po zimie zupełnie nie mam formy.", "exampleTranslation": "Kıştan sonra hiç formda değilim."},
+    {"code": "b1-dam-rade", "type": "EXPRESSION", "polish": "Dam radę!", "turkish": "Başarabilirim!", "english": "I can do it!", "example": "Jeszcze tylko kilometr, dam radę!", "exampleTranslation": "Sadece bir kilometre kaldı, başarabilirim!"},
+    {"code": "b1-mam-zakwasy", "type": "EXPRESSION", "polish": "Mam zakwasy.", "turkish": "Kas ağrım var.", "english": "My muscles are sore.", "example": "Po wczorajszym treningu mam straszne zakwasy.", "exampleTranslation": "Dünkü antrenmandan sonra korkunç kas ağrım var."}
+  ]
+}

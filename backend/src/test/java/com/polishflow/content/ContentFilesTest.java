@@ -1,6 +1,7 @@
 package com.polishflow.content;
 
 import com.polishflow.entity.CefrLevel;
+import com.polishflow.entity.PartOfSpeech;
 import org.junit.jupiter.api.Test;
 
 import java.util.List;
@@ -42,5 +43,18 @@ class ContentFilesTest {
         List<String> topicCodes = content.topics().stream().map(TopicContent::code).toList();
 
         assertThat(content.lessons()).allSatisfy(lesson -> assertThat(topicCodes).contains(lesson.topic()));
+    }
+
+    @Test
+    void everyShippedNounHasAGenderAndEveryVerbItsAspectAndForms() {
+        List<ItemContent> items = content.lessons().stream().flatMap(lesson -> lesson.items().stream()).toList();
+
+        assertThat(items).filteredOn(item -> item.partOfSpeech() == PartOfSpeech.NOUN)
+                .allSatisfy(noun -> assertThat(noun.gender()).as("gender of %s", noun.code()).isNotNull());
+        assertThat(items).filteredOn(item -> item.partOfSpeech() == PartOfSpeech.VERB)
+                .allSatisfy(verb -> {
+                    assertThat(verb.aspect()).as("aspect of %s", verb.code()).isNotNull();
+                    assertThat(verb.conjugation()).as("conjugation of %s", verb.code()).isNotNull();
+                });
     }
 }

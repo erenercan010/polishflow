@@ -1,0 +1,21 @@
+{
+  "code": "b2-36-resilience",
+  "level": "B2",
+  "sequence": 36,
+  "topic": "EMOTIONS",
+  "title": "Stres ve dayanıklılık",
+  "items": [
+    {"code": "b2-odpornosc-psychiczna", "type": "WORD", "partOfSpeech": "NOUN", "polish": "odporność psychiczna", "turkish": "psikolojik dayanıklılık", "english": "resilience", "example": "Sport buduje odporność psychiczną.", "exampleTranslation": "Spor psikolojik dayanıklılık kazandırır.", "gender": "FEMININE"},
+    {"code": "b2-przytloczony", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "przytłoczony", "turkish": "bunalmış", "english": "overwhelmed", "example": "Czuję się przytłoczony obowiązkami.", "exampleTranslation": "Sorumluluklardan bunalmış hissediyorum."},
+    {"code": "b2-frustracja", "type": "WORD", "partOfSpeech": "NOUN", "polish": "frustracja", "turkish": "hayal kırıklığı, öfke, engellenmişlik", "english": "frustration", "example": "Rosnąca frustracja prowadzi do konfliktów.", "exampleTranslation": "Artan öfke çatışmalara yol açıyor.", "gender": "FEMININE", "plural": "frustracje"},
+    {"code": "b2-napiecie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "napięcie", "turkish": "gerginlik; voltaj", "english": "tension; voltage", "example": "W domu czuć napięcie.", "exampleTranslation": "Evde gerginlik hissediliyor.", "gender": "NEUTER", "plural": "napięcia"},
+    {"code": "b2-przezwyciezyc", "type": "WORD", "partOfSpeech": "VERB", "polish": "przezwyciężyć", "turkish": "üstesinden gelmek", "english": "to overcome", "example": "Przezwyciężyła lęk przed wystąpieniami publicznymi.", "exampleTranslation": "Topluluk önünde konuşma korkusunun üstesinden geldi.", "aspect": "PERFECTIVE", "aspectPair": "przezwyciężać", "conjugation": {"tense": "FUTURE", "ja": "przezwyciężę", "ty": "przezwyciężysz", "onOna": "przezwycięży", "my": "przezwyciężymy", "wy": "przezwyciężycie", "oni": "przezwyciężą", "pastMasculine": "przezwyciężył", "pastFeminine": "przezwyciężyła", "imperative": "przezwycięż"}},
+    {"code": "b2-regeneracja", "type": "WORD", "partOfSpeech": "NOUN", "polish": "regeneracja", "turkish": "yenilenme, toparlanma", "english": "recovery, regeneration", "example": "Organizm potrzebuje czasu na regenerację.", "exampleTranslation": "Vücudun toparlanmak için zamana ihtiyacı var.", "gender": "FEMININE"},
+    {"code": "b2-uwaznosc", "type": "WORD", "partOfSpeech": "NOUN", "polish": "uważność", "turkish": "farkındalık, bilinçli farkındalık", "english": "mindfulness", "example": "Ćwiczenia uważności pomagają się wyciszyć.", "exampleTranslation": "Farkındalık egzersizleri sakinleşmeye yardımcı olur.", "gender": "FEMININE"},
+    {"code": "b2-przeciazenie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "przeciążenie", "turkish": "aşırı yük", "english": "overload", "example": "Przeciążenie pracą prowadzi do chorób.", "exampleTranslation": "Aşırı iş yükü hastalıklara yol açar.", "gender": "NEUTER", "plural": "przeciążenia"},
+    {"code": "b2-wyczerpany", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "wyczerpany", "turkish": "tükenmiş, bitkin", "english": "exhausted", "example": "Po tym projekcie jestem kompletnie wyczerpany.", "exampleTranslation": "Bu projeden sonra tamamen tükendim."},
+    {"code": "b2-zlapac-oddech", "type": "EXPRESSION", "polish": "Złapać oddech", "turkish": "soluklanmak", "english": "to catch one's breath", "example": "Muszę wyjechać na weekend i złapać oddech.", "exampleTranslation": "Hafta sonu bir yere gidip soluklanmam lazım."},
+    {"code": "b2-stanac-na-nogi", "type": "EXPRESSION", "polish": "Stanąć na nogi", "turkish": "ayağa kalkmak, toparlanmak", "english": "to get back on one's feet", "example": "Po rozwodzie długo stawała na nogi.", "exampleTranslation": "Boşandıktan sonra uzun süre toparlanmaya çalıştı."},
+    {"code": "b2-co-nas-nie-zabije-to-nas-wzmocni", "type": "EXPRESSION", "polish": "Co nas nie zabije, to nas wzmocni.", "turkish": "Bizi öldürmeyen şey güçlendirir.", "english": "What doesn't kill us makes us stronger.", "example": "Głowa do góry, co nas nie zabije, to nas wzmocni.", "exampleTranslation": "Başını kaldır, bizi öldürmeyen şey güçlendirir."}
+  ]
+}

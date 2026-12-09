@@ -1,0 +1,21 @@
+{
+  "code": "a2-58-telling-the-time",
+  "level": "A2",
+  "sequence": 58,
+  "topic": "TIME",
+  "title": "Saatler ve günler",
+  "items": [
+    {"code": "a2-kwadrans", "type": "WORD", "partOfSpeech": "NOUN", "polish": "kwadrans", "turkish": "çeyrek (saat)", "english": "quarter of an hour", "example": "Autobus odjeżdża za kwadrans siódma.", "exampleTranslation": "Otobüs yediye çeyrek kala kalkıyor.", "gender": "MASCULINE_INANIMATE", "plural": "kwadranse"},
+    {"code": "a2-pol", "type": "WORD", "partOfSpeech": "NUMERAL", "polish": "pół", "turkish": "yarım", "english": "half", "example": "Wrócę za pół godziny.", "exampleTranslation": "Yarım saat sonra dönerim."},
+    {"code": "a2-poludnie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "południe", "turkish": "öğle; güney", "english": "noon; south", "example": "Spotkajmy się w południe.", "exampleTranslation": "Öğlen buluşalım.", "gender": "NEUTER", "plural": "południa"},
+    {"code": "a2-polnoc", "type": "WORD", "partOfSpeech": "NOUN", "polish": "północ", "turkish": "gece yarısı; kuzey", "english": "midnight; north", "example": "Impreza skończyła się po północy.", "exampleTranslation": "Parti gece yarısından sonra bitti.", "gender": "FEMININE"},
+    {"code": "a2-noc", "type": "WORD", "partOfSpeech": "NOUN", "polish": "noc", "turkish": "gece", "english": "night", "example": "Ta noc była bardzo zimna.", "exampleTranslation": "O gece çok soğuktu.", "gender": "FEMININE", "plural": "noce"},
+    {"code": "a2-popoludnie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "popołudnie", "turkish": "öğleden sonra", "english": "afternoon", "example": "Całe popołudnie pracowałem w ogrodzie.", "exampleTranslation": "Bütün öğleden sonra bahçede çalıştım.", "gender": "NEUTER", "plural": "popołudnia"},
+    {"code": "a2-przedwczoraj", "type": "WORD", "partOfSpeech": "ADVERB", "polish": "przedwczoraj", "turkish": "evvelsi gün", "english": "the day before yesterday", "example": "Przedwczoraj byliśmy w kinie.", "exampleTranslation": "Evvelsi gün sinemadaydık."},
+    {"code": "a2-pojutrze", "type": "WORD", "partOfSpeech": "ADVERB", "polish": "pojutrze", "turkish": "öbür gün", "english": "the day after tomorrow", "example": "Pojutrze wyjeżdżam do Turcji.", "exampleTranslation": "Öbür gün Türkiye'ye gidiyorum."},
+    {"code": "a2-chwila", "type": "WORD", "partOfSpeech": "NOUN", "polish": "chwila", "turkish": "an, kısa süre", "english": "moment", "example": "Mam chwilę, możemy porozmawiać.", "exampleTranslation": "Biraz vaktim var, konuşabiliriz.", "gender": "FEMININE", "plural": "chwile"},
+    {"code": "a2-jest-za-piec-dwunasta", "type": "EXPRESSION", "polish": "Jest za pięć dwunasta.", "turkish": "Saat on ikiye beş var.", "english": "It's five to twelve.", "example": "Pospiesz się, jest za pięć dwunasta!", "exampleTranslation": "Acele et, saat on ikiye beş var!"},
+    {"code": "a2-jest-wpol-do-osmej", "type": "EXPRESSION", "polish": "Jest wpół do ósmej.", "turkish": "Saat yedi buçuk.", "english": "It's half past seven.", "example": "Jest wpół do ósmej, zaraz zaczyna się film.", "exampleTranslation": "Saat yedi buçuk, film birazdan başlıyor.", "usageNote": "Kelimesi kelimesine \"sekize yarım (var)\" demektir."},
+    {"code": "a2-masz-chwile", "type": "EXPRESSION", "polish": "Masz chwilę?", "turkish": "Bir dakikan var mı?", "english": "Have you got a moment?", "example": "Masz chwilę? Chciałbym o coś zapytać.", "exampleTranslation": "Bir dakikan var mı? Bir şey sormak istiyorum."}
+  ]
+}

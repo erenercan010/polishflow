@@ -1,0 +1,21 @@
+{
+  "code": "b1-43-music",
+  "level": "B1",
+  "sequence": 43,
+  "topic": "HOBBIES",
+  "title": "Müzik",
+  "items": [
+    {"code": "b1-instrument", "type": "WORD", "partOfSpeech": "NOUN", "polish": "instrument", "turkish": "enstrüman, çalgı", "english": "instrument", "example": "Grasz na jakimś instrumencie?", "exampleTranslation": "Herhangi bir enstrüman çalıyor musun?", "gender": "MASCULINE_INANIMATE", "plural": "instrumenty"},
+    {"code": "b1-perkusja", "type": "WORD", "partOfSpeech": "NOUN", "polish": "perkusja", "turkish": "davul seti, bateri", "english": "drums", "example": "Mój syn gra na perkusji w garażu.", "exampleTranslation": "Oğlum garajda bateri çalıyor.", "gender": "FEMININE", "plural": "perkusje"},
+    {"code": "b1-skrzypce", "type": "WORD", "partOfSpeech": "NOUN", "polish": "skrzypce", "turkish": "keman", "english": "violin", "example": "Uczę się grać na skrzypcach.", "exampleTranslation": "Keman çalmayı öğreniyorum.", "gender": "PLURAL_ONLY"},
+    {"code": "b1-nuty", "type": "WORD", "partOfSpeech": "NOUN", "polish": "nuty", "turkish": "nota, notalar", "english": "sheet music", "example": "Nie umiem czytać nut.", "exampleTranslation": "Nota okumayı bilmiyorum.", "gender": "PLURAL_ONLY"},
+    {"code": "b1-wystep", "type": "WORD", "partOfSpeech": "NOUN", "polish": "występ", "turkish": "gösteri, sahne performansı", "english": "performance", "example": "Występ zespołu był niesamowity.", "exampleTranslation": "Grubun performansı inanılmazdı.", "gender": "MASCULINE_INANIMATE", "plural": "występy"},
+    {"code": "b1-publicznosc", "type": "WORD", "partOfSpeech": "NOUN", "polish": "publiczność", "turkish": "seyirci, dinleyici", "english": "audience", "example": "Publiczność biła brawo przez pięć minut.", "exampleTranslation": "Seyirciler beş dakika alkışladı.", "gender": "FEMININE"},
+    {"code": "b1-plyta", "type": "WORD", "partOfSpeech": "NOUN", "polish": "płyta", "turkish": "albüm, plak; levha", "english": "record, album; plate", "example": "Zespół nagrał nową płytę.", "exampleTranslation": "Grup yeni bir albüm kaydetti.", "gender": "FEMININE", "plural": "płyty"},
+    {"code": "b1-wokalista", "type": "WORD", "partOfSpeech": "NOUN", "polish": "wokalista", "turkish": "vokalist, şarkıcı", "english": "vocalist", "example": "Wokalista ma niesamowity głos.", "exampleTranslation": "Vokalistin inanılmaz bir sesi var.", "gender": "MASCULINE_PERSONAL", "plural": "wokaliści"},
+    {"code": "b1-sluch", "type": "WORD", "partOfSpeech": "NOUN", "polish": "słuch", "turkish": "kulak (müzik); işitme", "english": "hearing; ear for music", "example": "Ona ma świetny słuch muzyczny.", "exampleTranslation": "Onun harika bir müzik kulağı var.", "gender": "MASCULINE_INANIMATE"},
+    {"code": "b1-na-zywo", "type": "EXPRESSION", "polish": "Na żywo", "turkish": "canlı", "english": "live", "example": "Wolę słuchać muzyki na żywo.", "exampleTranslation": "Müziği canlı dinlemeyi tercih ederim."},
+    {"code": "b1-falszowac", "type": "EXPRESSION", "polish": "Fałszować", "turkish": "(şarkıda) detone olmak", "english": "to sing out of tune", "example": "Lubię śpiewać, ale fałszuję.", "exampleTranslation": "Şarkı söylemeyi severim ama detone oluyorum."},
+    {"code": "b1-wpada-w-ucho", "type": "EXPRESSION", "polish": "Wpada w ucho.", "turkish": "Kulağa hoş geliyor, akılda kalıyor.", "english": "It's catchy.", "example": "Ta piosenka od razu wpada w ucho.", "exampleTranslation": "Bu şarkı hemen akılda kalıyor."}
+  ]
+}

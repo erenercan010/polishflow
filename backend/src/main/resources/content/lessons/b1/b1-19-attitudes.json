@@ -1,0 +1,21 @@
+{
+  "code": "b1-19-attitudes",
+  "level": "B1",
+  "sequence": 19,
+  "topic": "EMOTIONS",
+  "title": "Tutumlar ve davranışlar",
+  "items": [
+    {"code": "b1-szacunek", "type": "WORD", "partOfSpeech": "NOUN", "polish": "szacunek", "turkish": "saygı", "english": "respect", "example": "Trzeba traktować innych z szacunkiem.", "exampleTranslation": "Başkalarına saygıyla davranmak gerekir.", "gender": "MASCULINE_INANIMATE"},
+    {"code": "b1-wdzieczny", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "wdzięczny", "turkish": "minnettar", "english": "grateful", "example": "Jestem ci bardzo wdzięczny za pomoc.", "exampleTranslation": "Yardımın için sana çok minnettarım."},
+    {"code": "b1-obrazony", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "obrażony", "turkish": "küskün, alınmış", "english": "offended", "example": "Ona jest na mnie obrażona.", "exampleTranslation": "O bana küs."},
+    {"code": "b1-cierpliwosc", "type": "WORD", "partOfSpeech": "NOUN", "polish": "cierpliwość", "turkish": "sabır", "english": "patience", "example": "Straciłem już cierpliwość.", "exampleTranslation": "Artık sabrım tükendi.", "gender": "FEMININE"},
+    {"code": "b1-zlosc", "type": "WORD", "partOfSpeech": "NOUN", "polish": "złość", "turkish": "öfke", "english": "anger", "example": "Ze złości trzasnął drzwiami.", "exampleTranslation": "Öfkeden kapıyı çarptı.", "gender": "FEMININE"},
+    {"code": "b1-dumny", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "dumny", "turkish": "gururlu", "english": "proud", "example": "Jestem dumny z mojej córki.", "exampleTranslation": "Kızımla gurur duyuyorum."},
+    {"code": "b1-zalowac", "type": "WORD", "partOfSpeech": "VERB", "polish": "żałować", "turkish": "pişman olmak; acımak", "english": "to regret; to feel sorry", "example": "Nie żałuję tej decyzji.", "exampleTranslation": "Bu karardan pişman değilim.", "aspect": "IMPERFECTIVE", "aspectPair": "pożałować", "conjugation": {"tense": "PRESENT", "ja": "żałuję", "ty": "żałujesz", "onOna": "żałuje", "my": "żałujemy", "wy": "żałujecie", "oni": "żałują", "pastMasculine": "żałował", "pastFeminine": "żałowała", "imperative": "żałuj"}},
+    {"code": "b1-obrazic-sie", "type": "WORD", "partOfSpeech": "VERB", "polish": "obrazić się", "turkish": "gücenmek, küsmek", "english": "to take offence", "example": "Obraziła się, bo nie zadzwoniłem.", "exampleTranslation": "Aramadığım için bana küstü.", "aspect": "PERFECTIVE", "aspectPair": "obrażać się", "conjugation": {"tense": "FUTURE", "ja": "obrażę się", "ty": "obrazisz się", "onOna": "obrazi się", "my": "obrazimy się", "wy": "obrazicie się", "oni": "obrażą się", "pastMasculine": "obraził się", "pastFeminine": "obraziła się", "imperative": "obraź się"}},
+    {"code": "b1-zawstydzony", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "zawstydzony", "turkish": "utanmış, mahcup", "english": "embarrassed", "example": "Był zawstydzony swoim zachowaniem.", "exampleTranslation": "Davranışından dolayı mahcuptu."},
+    {"code": "b1-nie-mam-ci-tego-za-zle", "type": "EXPRESSION", "polish": "Nie mam ci tego za złe.", "turkish": "Sana bunun için kızgın değilim.", "english": "I don't hold it against you.", "example": "Spokojnie, nie mam ci tego za złe.", "exampleTranslation": "Merak etme, bunun için sana kızgın değilim."},
+    {"code": "b1-nie-przejmuj-sie", "type": "EXPRESSION", "polish": "Nie przejmuj się.", "turkish": "Kafana takma.", "english": "Don't worry about it.", "example": "Nie przejmuj się tym, co mówią inni.", "exampleTranslation": "Başkalarının ne dediğini kafana takma."},
+    {"code": "b1-jest-mi-przykro", "type": "EXPRESSION", "polish": "Jest mi przykro.", "turkish": "Üzgünüm.", "english": "I'm sorry.", "example": "Jest mi przykro, że tak wyszło.", "exampleTranslation": "İşlerin böyle gelişmesine üzgünüm."}
+  ]
+}

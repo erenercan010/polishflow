@@ -1,0 +1,21 @@
+{
+  "code": "b2-24-migration",
+  "level": "B2",
+  "sequence": 24,
+  "topic": "MEDIA_SOCIETY",
+  "title": "Göç ve toplum",
+  "items": [
+    {"code": "b2-migracja", "type": "WORD", "partOfSpeech": "NOUN", "polish": "migracja", "turkish": "göç", "english": "migration", "example": "Migracja zmienia strukturę społeczeństwa.", "exampleTranslation": "Göç toplumun yapısını değiştiriyor.", "gender": "FEMININE", "plural": "migracje"},
+    {"code": "b2-uchodzca", "type": "WORD", "partOfSpeech": "NOUN", "polish": "uchodźca", "turkish": "mülteci", "english": "refugee", "example": "Polska przyjęła miliony uchodźców z Ukrainy.", "exampleTranslation": "Polonya Ukrayna'dan milyonlarca mülteci kabul etti.", "gender": "MASCULINE_PERSONAL", "plural": "uchodźcy"},
+    {"code": "b2-azyl", "type": "WORD", "partOfSpeech": "NOUN", "polish": "azyl", "turkish": "sığınma", "english": "asylum", "example": "Złożył wniosek o azyl.", "exampleTranslation": "Sığınma başvurusunda bulundu.", "gender": "MASCULINE_INANIMATE", "plural": "azyle"},
+    {"code": "b2-ksenofobia", "type": "WORD", "partOfSpeech": "NOUN", "polish": "ksenofobia", "turkish": "yabancı düşmanlığı", "english": "xenophobia", "example": "Ksenofobia rośnie w czasach kryzysu.", "exampleTranslation": "Kriz dönemlerinde yabancı düşmanlığı artar.", "gender": "FEMININE"},
+    {"code": "b2-dyskryminacja", "type": "WORD", "partOfSpeech": "NOUN", "polish": "dyskryminacja", "turkish": "ayrımcılık", "english": "discrimination", "example": "Dyskryminacja w pracy jest zakazana.", "exampleTranslation": "İşyerinde ayrımcılık yasaktır.", "gender": "FEMININE"},
+    {"code": "b2-wielokulturowosc", "type": "WORD", "partOfSpeech": "NOUN", "polish": "wielokulturowość", "turkish": "çok kültürlülük", "english": "multiculturalism", "example": "Wielokulturowość wzbogaca miasto.", "exampleTranslation": "Çok kültürlülük şehri zenginleştiriyor.", "gender": "FEMININE"},
+    {"code": "b2-asymilacja", "type": "WORD", "partOfSpeech": "NOUN", "polish": "asymilacja", "turkish": "asimilasyon", "english": "assimilation", "example": "Asymilacja drugiego pokolenia przebiega szybciej.", "exampleTranslation": "İkinci kuşağın asimilasyonu daha hızlı gerçekleşiyor.", "gender": "FEMININE"},
+    {"code": "b2-pochodzenie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "pochodzenie", "turkish": "köken", "english": "origin, descent", "example": "Jest z pochodzenia Wietnamką.", "exampleTranslation": "Kökeni Vietnamlı.", "gender": "NEUTER"},
+    {"code": "b2-tozsamosc", "type": "WORD", "partOfSpeech": "NOUN", "polish": "tożsamość", "turkish": "kimlik", "english": "identity", "example": "Szuka swojej tożsamości między dwiema kulturami.", "exampleTranslation": "İki kültür arasında kimliğini arıyor.", "gender": "FEMININE", "plural": "tożsamości"},
+    {"code": "b2-drenaz-mozgow", "type": "EXPRESSION", "polish": "Drenaż mózgów", "turkish": "beyin göçü", "english": "brain drain", "example": "Drenaż mózgów to problem wielu krajów.", "exampleTranslation": "Beyin göçü birçok ülkenin sorunu."},
+    {"code": "b2-za-chlebem", "type": "EXPRESSION", "polish": "Za chlebem", "turkish": "ekmek parası için (göç)", "english": "in search of work", "example": "Wielu Polaków wyjechało za chlebem do Anglii.", "exampleTranslation": "Birçok Polonyalı ekmek parası için İngiltere'ye gitti."},
+    {"code": "b2-czuc-sie-obco", "type": "EXPRESSION", "polish": "Czuć się obco", "turkish": "kendini yabancı hissetmek", "english": "to feel like an outsider", "example": "Na początku czułem się tu obco.", "exampleTranslation": "Başta burada kendimi yabancı hissettim."}
+  ]
+}

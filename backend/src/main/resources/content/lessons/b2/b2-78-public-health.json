@@ -1,0 +1,21 @@
+{
+  "code": "b2-78-public-health",
+  "level": "B2",
+  "sequence": 78,
+  "topic": "HEALTH",
+  "title": "Halk sağlığı",
+  "items": [
+    {"code": "b2-epidemia", "type": "WORD", "partOfSpeech": "NOUN", "polish": "epidemia", "turkish": "salgın", "english": "epidemic", "example": "W szkole wybuchła epidemia grypy.", "exampleTranslation": "Okulda grip salgını başladı.", "gender": "FEMININE", "plural": "epidemie"},
+    {"code": "b2-pandemia", "type": "WORD", "partOfSpeech": "NOUN", "polish": "pandemia", "turkish": "pandemi", "english": "pandemic", "example": "Pandemia zmieniła nasz styl życia.", "exampleTranslation": "Pandemi yaşam tarzımızı değiştirdi.", "gender": "FEMININE", "plural": "pandemie"},
+    {"code": "b2-kwarantanna", "type": "WORD", "partOfSpeech": "NOUN", "polish": "kwarantanna", "turkish": "karantina", "english": "quarantine", "example": "Musiałem odbyć dwutygodniową kwarantannę.", "exampleTranslation": "İki haftalık karantinaya girmek zorunda kaldım.", "gender": "FEMININE", "plural": "kwarantanny"},
+    {"code": "b2-zakazenie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "zakażenie", "turkish": "enfeksiyon, bulaşma", "english": "infection", "example": "Liczba zakażeń spada.", "exampleTranslation": "Vaka sayısı düşüyor.", "gender": "NEUTER", "plural": "zakażenia"},
+    {"code": "b2-szczepionka", "type": "WORD", "partOfSpeech": "NOUN", "polish": "szczepionka", "turkish": "aşı (madde)", "english": "vaccine", "example": "Szczepionka jest bezpłatna.", "exampleTranslation": "Aşı ücretsiz.", "gender": "FEMININE", "plural": "szczepionki"},
+    {"code": "b2-maseczka", "type": "WORD", "partOfSpeech": "NOUN", "polish": "maseczka", "turkish": "maske", "english": "face mask", "example": "W szpitalu trzeba nosić maseczkę.", "exampleTranslation": "Hastanede maske takmak gerekiyor.", "gender": "FEMININE", "plural": "maseczki"},
+    {"code": "b2-zakazny", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "zakaźny", "turkish": "bulaşıcı", "english": "infectious", "example": "Odra to bardzo zakaźna choroba.", "exampleTranslation": "Kızamık çok bulaşıcı bir hastalıktır."},
+    {"code": "b2-odpornosc-zbiorowa", "type": "WORD", "partOfSpeech": "NOUN", "polish": "odporność zbiorowa", "turkish": "sürü bağışıklığı", "english": "herd immunity", "example": "Szczepienia budują odporność zbiorową.", "exampleTranslation": "Aşılar sürü bağışıklığı oluşturur.", "gender": "FEMININE"},
+    {"code": "b2-lockdown", "type": "WORD", "partOfSpeech": "NOUN", "polish": "lockdown", "turkish": "sokağa çıkma kısıtlaması", "english": "lockdown", "example": "Podczas lockdownu pracowaliśmy z domu.", "exampleTranslation": "Kısıtlama döneminde evden çalıştık.", "gender": "MASCULINE_INANIMATE", "plural": "lockdowny"},
+    {"code": "b2-zachowac-dystans", "type": "EXPRESSION", "polish": "Zachować dystans", "turkish": "mesafeyi korumak", "english": "to keep one's distance", "example": "Proszę zachować dystans dwóch metrów.", "exampleTranslation": "Lütfen iki metre mesafeyi koruyun."},
+    {"code": "b2-zlapac-wirusa", "type": "EXPRESSION", "polish": "Złapać wirusa", "turkish": "virüs kapmak", "english": "to catch a virus", "example": "W pracy złapałem jakiegoś wirusa.", "exampleTranslation": "İşte bir virüs kaptım."},
+    {"code": "b2-rozprzestrzeniac-sie-w-szybkim-tempie", "type": "EXPRESSION", "polish": "Rozprzestrzeniać się w szybkim tempie", "turkish": "hızla yayılmak", "english": "to spread rapidly", "example": "Choroba rozprzestrzenia się w szybkim tempie.", "exampleTranslation": "Hastalık hızla yayılıyor."}
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "code": "b1-73-living-abroad",
+  "level": "B1",
+  "sequence": 73,
+  "topic": "TRAVEL",
+  "title": "Yurt dışında yaşamak",
+  "items": [
+    {"code": "b1-emigracja", "type": "WORD", "partOfSpeech": "NOUN", "polish": "emigracja", "turkish": "göç (dışa), gurbet", "english": "emigration", "example": "Po studiach wyjechał na emigrację do Anglii.", "exampleTranslation": "Üniversiteden sonra İngiltere'ye göç etti.", "gender": "FEMININE", "plural": "emigracje"},
+    {"code": "b1-emigrant", "type": "WORD", "partOfSpeech": "NOUN", "polish": "emigrant", "turkish": "göçmen (giden)", "english": "emigrant", "example": "Mój pradziadek był emigrantem w Ameryce.", "exampleTranslation": "Büyük dedem Amerika'da göçmendi.", "gender": "MASCULINE_PERSONAL", "plural": "emigranci"},
+    {"code": "b1-ojczyzna", "type": "WORD", "partOfSpeech": "NOUN", "polish": "ojczyzna", "turkish": "anavatan", "english": "homeland", "example": "Tęsknię za ojczyzną.", "exampleTranslation": "Anavatanımı özlüyorum.", "gender": "FEMININE", "plural": "ojczyzny"},
+    {"code": "b1-przyzwyczajenie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "przyzwyczajenie", "turkish": "alışkanlık", "english": "habit", "example": "Stare przyzwyczajenia trudno zmienić.", "exampleTranslation": "Eski alışkanlıkları değiştirmek zor.", "gender": "NEUTER", "plural": "przyzwyczajenia"},
+    {"code": "b1-przyzwyczaic-sie", "type": "WORD", "partOfSpeech": "VERB", "polish": "przyzwyczaić się", "turkish": "alışmak", "english": "to get used to", "example": "Przyzwyczaiłem się do polskiej zimy.", "exampleTranslation": "Polonya kışına alıştım.", "aspect": "PERFECTIVE", "aspectPair": "przyzwyczajać się", "conjugation": {"tense": "FUTURE", "ja": "przyzwyczaję się", "ty": "przyzwyczaisz się", "onOna": "przyzwyczai się", "my": "przyzwyczaimy się", "wy": "przyzwyczaicie się", "oni": "przyzwyczają się", "pastMasculine": "przyzwyczaił się", "pastFeminine": "przyzwyczaiła się", "imperative": "przyzwyczaj się"}},
+    {"code": "b1-integracja", "type": "WORD", "partOfSpeech": "NOUN", "polish": "integracja", "turkish": "uyum, entegrasyon", "english": "integration", "example": "Nauka języka pomaga w integracji.", "exampleTranslation": "Dil öğrenmek uyuma yardımcı olur.", "gender": "FEMININE"},
+    {"code": "b1-odmienny", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "odmienny", "turkish": "farklı", "english": "different", "example": "Mamy odmienne zwyczaje.", "exampleTranslation": "Farklı âdetlerimiz var."},
+    {"code": "b1-polonia", "type": "WORD", "partOfSpeech": "NOUN", "polish": "Polonia", "turkish": "yurt dışındaki Polonyalılar", "english": "the Polish diaspora", "example": "Polonia w Chicago jest bardzo liczna.", "exampleTranslation": "Chicago'daki Polonyalı topluluğu çok kalabalık.", "gender": "FEMININE"},
+    {"code": "b1-roznica-kulturowa", "type": "WORD", "partOfSpeech": "NOUN", "polish": "różnica kulturowa", "turkish": "kültürel fark", "english": "cultural difference", "example": "Różnice kulturowe czasem prowadzą do nieporozumień.", "exampleTranslation": "Kültürel farklar bazen yanlış anlaşılmalara yol açar.", "gender": "FEMININE", "plural": "różnice kulturowe"},
+    {"code": "b1-szok-kulturowy", "type": "EXPRESSION", "polish": "Szok kulturowy", "turkish": "kültür şoku", "english": "culture shock", "example": "Na początku przeżyłem szok kulturowy.", "exampleTranslation": "Başta kültür şoku yaşadım."},
+    {"code": "b1-czuje-sie-tu-jak-w-domu", "type": "EXPRESSION", "polish": "Czuję się tu jak w domu.", "turkish": "Burada kendimi evimde gibi hissediyorum.", "english": "I feel at home here.", "example": "Mieszkam w Krakowie od lat i czuję się tu jak w domu.", "exampleTranslation": "Yıllardır Krakow'da yaşıyorum ve burada kendimi evimde gibi hissediyorum."},
+    {"code": "b1-wszedzie-dobrze-ale-w-domu-najlepiej", "type": "EXPRESSION", "polish": "Wszędzie dobrze, ale w domu najlepiej.", "turkish": "Hiçbir yer ev gibi değildir.", "english": "There's no place like home.", "example": "Wróciłam z podróży i mówię: wszędzie dobrze, ale w domu najlepiej.", "exampleTranslation": "Yolculuktan döndüm ve diyorum ki: hiçbir yer ev gibi değil."},
+    {"code": "b1-zaczac-od-zera", "type": "EXPRESSION", "polish": "Zacząć od zera", "turkish": "sıfırdan başlamak", "english": "to start from scratch", "example": "W nowym kraju musiałem zacząć od zera.", "exampleTranslation": "Yeni ülkede sıfırdan başlamak zorunda kaldım."}
+  ]
+}

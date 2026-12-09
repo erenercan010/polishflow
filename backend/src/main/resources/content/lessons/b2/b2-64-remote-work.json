@@ -1,0 +1,21 @@
+{
+  "code": "b2-64-remote-work",
+  "level": "B2",
+  "sequence": 64,
+  "topic": "WORK",
+  "title": "Uzaktan çalışma",
+  "items": [
+    {"code": "b2-nomada-cyfrowy", "type": "WORD", "partOfSpeech": "NOUN", "polish": "nomada cyfrowy", "turkish": "dijital göçebe", "english": "digital nomad", "example": "Jako nomada cyfrowy pracuję z Lizbony.", "exampleTranslation": "Dijital göçebe olarak Lizbon'dan çalışıyorum.", "gender": "MASCULINE_PERSONAL", "plural": "nomadzi cyfrowi"},
+    {"code": "b2-coworking", "type": "WORD", "partOfSpeech": "NOUN", "polish": "coworking", "turkish": "ortak çalışma alanı", "english": "coworking space", "example": "Wynajmuję biurko w coworkingu.", "exampleTranslation": "Ortak çalışma alanında bir masa kiralıyorum.", "gender": "MASCULINE_INANIMATE", "plural": "coworkingi"},
+    {"code": "b2-wideokonferencja", "type": "WORD", "partOfSpeech": "NOUN", "polish": "wideokonferencja", "turkish": "video konferans", "english": "video conference", "example": "Mam dziś trzy wideokonferencje.", "exampleTranslation": "Bugün üç video konferansım var.", "gender": "FEMININE", "plural": "wideokonferencje"},
+    {"code": "b2-elastycznosc", "type": "WORD", "partOfSpeech": "NOUN", "polish": "elastyczność", "turkish": "esneklik", "english": "flexibility", "example": "Cenię elastyczność pracy zdalnej.", "exampleTranslation": "Uzaktan çalışmanın esnekliğine değer veriyorum.", "gender": "FEMININE"},
+    {"code": "b2-strefa-czasowa", "type": "WORD", "partOfSpeech": "NOUN", "polish": "strefa czasowa", "turkish": "saat dilimi", "english": "time zone", "example": "Pracujemy w różnych strefach czasowych.", "exampleTranslation": "Farklı saat dilimlerinde çalışıyoruz.", "gender": "FEMININE", "plural": "strefy czasowe"},
+    {"code": "b2-dostepnosc", "type": "WORD", "partOfSpeech": "NOUN", "polish": "dostępność", "turkish": "ulaşılabilirlik, erişilebilirlik", "english": "availability, accessibility", "example": "Szef oczekuje dostępności przez całą dobę.", "exampleTranslation": "Patron günün her saati ulaşılabilir olmamızı bekliyor.", "gender": "FEMININE"},
+    {"code": "b2-domowe-biuro", "type": "WORD", "partOfSpeech": "NOUN", "polish": "domowe biuro", "turkish": "ev ofisi", "english": "home office", "example": "Urządziłem domowe biuro w małym pokoju.", "exampleTranslation": "Küçük odada bir ev ofisi kurdum.", "gender": "NEUTER", "plural": "domowe biura"},
+    {"code": "b2-samodyscyplina", "type": "WORD", "partOfSpeech": "NOUN", "polish": "samodyscyplina", "turkish": "öz disiplin", "english": "self-discipline", "example": "Praca w domu wymaga samodyscypliny.", "exampleTranslation": "Evden çalışmak öz disiplin gerektirir.", "gender": "FEMININE"},
+    {"code": "b2-prawo-do-bycia-offline", "type": "WORD", "partOfSpeech": "NOUN", "polish": "prawo do bycia offline", "turkish": "bağlantıyı kesme hakkı", "english": "right to disconnect", "example": "Związkowcy walczą o prawo do bycia offline.", "exampleTranslation": "Sendikacılar bağlantıyı kesme hakkı için mücadele ediyor.", "gender": "NEUTER"},
+    {"code": "b2-wylaczyc-kamere", "type": "EXPRESSION", "polish": "Wyłączyć kamerę", "turkish": "kamerayı kapatmak", "english": "to turn off the camera", "example": "Czy mogę wyłączyć kamerę na spotkaniu?", "exampleTranslation": "Toplantıda kamerayı kapatabilir miyim?"},
+    {"code": "b2-masz-wyciszony-mikrofon", "type": "EXPRESSION", "polish": "Masz wyciszony mikrofon.", "turkish": "Mikrofonun kapalı.", "english": "You're on mute.", "example": "Nic nie słychać, masz wyciszony mikrofon!", "exampleTranslation": "Hiçbir şey duyulmuyor, mikrofonun kapalı!"},
+    {"code": "b2-granica-miedzy-praca-a-domem", "type": "EXPRESSION", "polish": "Granica między pracą a domem", "turkish": "iş ile ev arasındaki sınır", "english": "the line between work and home", "example": "Przy pracy zdalnej zaciera się granica między pracą a domem.", "exampleTranslation": "Uzaktan çalışırken iş ile ev arasındaki sınır bulanıklaşıyor."}
+  ]
+}

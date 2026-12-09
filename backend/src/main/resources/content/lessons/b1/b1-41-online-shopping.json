@@ -1,0 +1,21 @@
+{
+  "code": "b1-41-online-shopping",
+  "level": "B1",
+  "sequence": 41,
+  "topic": "SHOPPING",
+  "title": "İnternetten alışveriş",
+  "items": [
+    {"code": "b1-zamowienie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "zamówienie", "turkish": "sipariş", "english": "order", "example": "Twoje zamówienie zostało wysłane.", "exampleTranslation": "Siparişin gönderildi.", "gender": "NEUTER", "plural": "zamówienia"},
+    {"code": "b1-przesylka", "type": "WORD", "partOfSpeech": "NOUN", "polish": "przesyłka", "turkish": "gönderi, kargo", "english": "parcel, shipment", "example": "Przesyłka dotrze jutro.", "exampleTranslation": "Kargo yarın ulaşacak.", "gender": "FEMININE", "plural": "przesyłki"},
+    {"code": "b1-sklep-internetowy", "type": "WORD", "partOfSpeech": "NOUN", "polish": "sklep internetowy", "turkish": "internet mağazası", "english": "online shop", "example": "Ten sklep internetowy ma świetne opinie.", "exampleTranslation": "Bu internet mağazasının yorumları harika.", "gender": "MASCULINE_INANIMATE", "plural": "sklepy internetowe"},
+    {"code": "b1-opinia", "type": "WORD", "partOfSpeech": "NOUN", "polish": "opinia", "turkish": "yorum, görüş; değerlendirme", "english": "review; opinion", "example": "Przed zakupem czytam opinie innych klientów.", "exampleTranslation": "Satın almadan önce diğer müşterilerin yorumlarını okurum.", "gender": "FEMININE", "plural": "opinie"},
+    {"code": "b1-dostawa", "type": "WORD", "partOfSpeech": "NOUN", "polish": "dostawa", "turkish": "teslimat", "english": "delivery", "example": "Dostawa jest darmowa od stu złotych.", "exampleTranslation": "Yüz zlotinin üzeri teslimat ücretsiz.", "gender": "FEMININE", "plural": "dostawy"},
+    {"code": "b1-kod-rabatowy", "type": "WORD", "partOfSpeech": "NOUN", "polish": "kod rabatowy", "turkish": "indirim kodu", "english": "discount code", "example": "Wpisz kod rabatowy przy płatności.", "exampleTranslation": "Ödeme sırasında indirim kodunu gir.", "gender": "MASCULINE_INANIMATE", "plural": "kody rabatowe"},
+    {"code": "b1-platnosc", "type": "WORD", "partOfSpeech": "NOUN", "polish": "płatność", "turkish": "ödeme", "english": "payment", "example": "Płatność przy odbiorze kosztuje więcej.", "exampleTranslation": "Kapıda ödeme daha pahalı.", "gender": "FEMININE", "plural": "płatności"},
+    {"code": "b1-sledzic", "type": "WORD", "partOfSpeech": "VERB", "polish": "śledzić", "turkish": "takip etmek", "english": "to track, to follow", "example": "Możesz śledzić przesyłkę w aplikacji.", "exampleTranslation": "Gönderiyi uygulamadan takip edebilirsin.", "aspect": "IMPERFECTIVE", "conjugation": {"tense": "PRESENT", "ja": "śledzę", "ty": "śledzisz", "onOna": "śledzi", "my": "śledzimy", "wy": "śledzicie", "oni": "śledzą", "pastMasculine": "śledził", "pastFeminine": "śledziła", "imperative": "śledź"}},
+    {"code": "b1-zamowic", "type": "WORD", "partOfSpeech": "VERB", "polish": "zamówić", "turkish": "sipariş vermek", "english": "to order", "example": "Zamówiłam buty przez internet.", "exampleTranslation": "İnternetten ayakkabı sipariş ettim.", "aspect": "PERFECTIVE", "aspectPair": "zamawiać", "conjugation": {"tense": "FUTURE", "ja": "zamówię", "ty": "zamówisz", "onOna": "zamówi", "my": "zamówimy", "wy": "zamówicie", "oni": "zamówią", "pastMasculine": "zamówił", "pastFeminine": "zamówiła", "imperative": "zamów"}},
+    {"code": "b1-paczka-nie-doszla", "type": "EXPRESSION", "polish": "Paczka nie doszła.", "turkish": "Paket gelmedi.", "english": "The parcel hasn't arrived.", "example": "Minął tydzień, a paczka nie doszła.", "exampleTranslation": "Bir hafta geçti ama paket gelmedi."},
+    {"code": "b1-za-pobraniem", "type": "EXPRESSION", "polish": "Za pobraniem", "turkish": "kapıda ödemeli", "english": "cash on delivery", "example": "Zamówiłem książki za pobraniem.", "exampleTranslation": "Kitapları kapıda ödemeli sipariş ettim."},
+    {"code": "b1-zwrot-w-ciagu-30-dni", "type": "EXPRESSION", "polish": "Zwrot w ciągu 30 dni", "turkish": "30 gün içinde iade", "english": "returns within 30 days", "example": "Sklep oferuje darmowy zwrot w ciągu 30 dni.", "exampleTranslation": "Mağaza 30 gün içinde ücretsiz iade imkânı sunuyor."}
+  ]
+}

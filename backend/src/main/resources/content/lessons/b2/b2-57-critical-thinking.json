@@ -1,0 +1,21 @@
+{
+  "code": "b2-57-critical-thinking",
+  "level": "B2",
+  "sequence": 57,
+  "topic": "EDUCATION",
+  "title": "Eleştirel düşünme",
+  "items": [
+    {"code": "b2-analiza", "type": "WORD", "partOfSpeech": "NOUN", "polish": "analiza", "turkish": "analiz", "english": "analysis", "example": "Przeprowadziliśmy dokładną analizę danych.", "exampleTranslation": "Verilerin ayrıntılı analizini yaptık.", "gender": "FEMININE", "plural": "analizy"},
+    {"code": "b2-hipoteza", "type": "WORD", "partOfSpeech": "NOUN", "polish": "hipoteza", "turkish": "hipotez", "english": "hypothesis", "example": "Badanie potwierdziło naszą hipotezę.", "exampleTranslation": "Araştırma hipotezimizi doğruladı.", "gender": "FEMININE", "plural": "hipotezy"},
+    {"code": "b2-wiarygodnosc", "type": "WORD", "partOfSpeech": "NOUN", "polish": "wiarygodność", "turkish": "güvenilirlik", "english": "credibility", "example": "Podważono wiarygodność świadka.", "exampleTranslation": "Tanığın güvenilirliği sorgulandı.", "gender": "FEMININE"},
+    {"code": "b2-interpretacja", "type": "WORD", "partOfSpeech": "NOUN", "polish": "interpretacja", "turkish": "yorum", "english": "interpretation", "example": "To kwestia interpretacji.", "exampleTranslation": "Bu bir yorum meselesi.", "gender": "FEMININE", "plural": "interpretacje"},
+    {"code": "b2-porownanie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "porównanie", "turkish": "karşılaştırma", "english": "comparison", "example": "W porównaniu z zeszłym rokiem jest lepiej.", "exampleTranslation": "Geçen yılla karşılaştırıldığında daha iyi.", "gender": "NEUTER", "plural": "porównania"},
+    {"code": "b2-obiektywny", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "obiektywny", "turkish": "nesnel", "english": "objective", "example": "Staram się być obiektywny.", "exampleTranslation": "Nesnel olmaya çalışıyorum."},
+    {"code": "b2-subiektywny", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "subiektywny", "turkish": "öznel", "english": "subjective", "example": "To moja subiektywna opinia.", "exampleTranslation": "Bu benim öznel görüşüm."},
+    {"code": "b2-uogolnienie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "uogólnienie", "turkish": "genelleme", "english": "generalisation", "example": "To krzywdzące uogólnienie.", "exampleTranslation": "Bu haksız bir genelleme.", "gender": "NEUTER", "plural": "uogólnienia"},
+    {"code": "b2-wyciagnac", "type": "WORD", "partOfSpeech": "VERB", "polish": "wyciągnąć", "turkish": "çıkarmak (sonuç); çekip çıkarmak", "english": "to draw (a conclusion); to pull out", "example": "Jakie wnioski wyciągnąłeś z tej sytuacji?", "exampleTranslation": "Bu durumdan hangi sonuçları çıkardın?", "aspect": "PERFECTIVE", "aspectPair": "wyciągać", "conjugation": {"tense": "FUTURE", "ja": "wyciągnę", "ty": "wyciągniesz", "onOna": "wyciągnie", "my": "wyciągniemy", "wy": "wyciągniecie", "oni": "wyciągną", "pastMasculine": "wyciągnął", "pastFeminine": "wyciągnęła", "imperative": "wyciągnij"}},
+    {"code": "b2-krytyczne-myslenie", "type": "EXPRESSION", "polish": "Krytyczne myślenie", "turkish": "eleştirel düşünme", "english": "critical thinking", "example": "Szkoła powinna uczyć krytycznego myślenia.", "exampleTranslation": "Okul eleştirel düşünmeyi öğretmeli."},
+    {"code": "b2-zwiazek-przyczynowo-skutkowy", "type": "EXPRESSION", "polish": "Związek przyczynowo-skutkowy", "turkish": "neden-sonuç ilişkisi", "english": "cause-and-effect relationship", "example": "Nie ma tu związku przyczynowo-skutkowego.", "exampleTranslation": "Burada bir neden-sonuç ilişkisi yok."},
+    {"code": "b2-wyciagac-pochopne-wnioski", "type": "EXPRESSION", "polish": "Wyciągać pochopne wnioski", "turkish": "aceleci sonuçlar çıkarmak", "english": "to jump to conclusions", "example": "Nie wyciągaj pochopnych wniosków.", "exampleTranslation": "Aceleyle sonuç çıkarma."}
+  ]
+}

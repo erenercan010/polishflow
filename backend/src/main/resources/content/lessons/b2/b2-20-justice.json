@@ -1,0 +1,21 @@
+{
+  "code": "b2-20-justice",
+  "level": "B2",
+  "sequence": 20,
+  "topic": "OFFICIAL_MATTERS",
+  "title": "Yargı",
+  "items": [
+    {"code": "b2-wyrok", "type": "WORD", "partOfSpeech": "NOUN", "polish": "wyrok", "turkish": "karar, hüküm", "english": "verdict, sentence", "example": "Sąd wydał wyrok skazujący.", "exampleTranslation": "Mahkeme mahkûmiyet kararı verdi.", "gender": "MASCULINE_INANIMATE", "plural": "wyroki"},
+    {"code": "b2-oskarzony", "type": "WORD", "partOfSpeech": "NOUN", "polish": "oskarżony", "turkish": "sanık", "english": "defendant", "example": "Oskarżony nie przyznał się do winy.", "exampleTranslation": "Sanık suçunu kabul etmedi.", "gender": "MASCULINE_PERSONAL", "plural": "oskarżeni"},
+    {"code": "b2-prokurator", "type": "WORD", "partOfSpeech": "NOUN", "polish": "prokurator", "turkish": "savcı", "english": "prosecutor", "example": "Prokurator wniósł akt oskarżenia.", "exampleTranslation": "Savcı iddianame hazırladı.", "gender": "MASCULINE_PERSONAL", "plural": "prokuratorzy"},
+    {"code": "b2-sedzia", "type": "WORD", "partOfSpeech": "NOUN", "polish": "sędzia", "turkish": "hâkim; hakem", "english": "judge; referee", "example": "Sędzia odroczył rozprawę.", "exampleTranslation": "Hâkim duruşmayı erteledi.", "gender": "MASCULINE_PERSONAL", "plural": "sędziowie"},
+    {"code": "b2-rozprawa", "type": "WORD", "partOfSpeech": "NOUN", "polish": "rozprawa", "turkish": "duruşma; inceleme yazısı", "english": "hearing; treatise", "example": "Rozprawa odbędzie się w poniedziałek.", "exampleTranslation": "Duruşma pazartesi yapılacak.", "gender": "FEMININE", "plural": "rozprawy"},
+    {"code": "b2-apelacja", "type": "WORD", "partOfSpeech": "NOUN", "polish": "apelacja", "turkish": "istinaf, temyiz", "english": "appeal", "example": "Obrona złożyła apelację.", "exampleTranslation": "Savunma istinafa başvurdu.", "gender": "FEMININE", "plural": "apelacje"},
+    {"code": "b2-uniewinnic", "type": "WORD", "partOfSpeech": "VERB", "polish": "uniewinnić", "turkish": "beraat ettirmek", "english": "to acquit", "example": "Sąd uniewinnił oskarżonego.", "exampleTranslation": "Mahkeme sanığı beraat ettirdi.", "aspect": "PERFECTIVE", "aspectPair": "uniewinniać", "conjugation": {"tense": "FUTURE", "ja": "uniewinnię", "ty": "uniewinnisz", "onOna": "uniewinni", "my": "uniewinnimy", "wy": "uniewinnicie", "oni": "uniewinnią", "pastMasculine": "uniewinnił", "pastFeminine": "uniewinniła", "imperative": "uniewinnij"}},
+    {"code": "b2-skazac", "type": "WORD", "partOfSpeech": "VERB", "polish": "skazać", "turkish": "mahkûm etmek", "english": "to sentence", "example": "Został skazany na pięć lat więzienia.", "exampleTranslation": "Beş yıl hapis cezasına çarptırıldı.", "aspect": "PERFECTIVE", "aspectPair": "skazywać", "conjugation": {"tense": "FUTURE", "ja": "skażę", "ty": "skażesz", "onOna": "skaże", "my": "skażemy", "wy": "skażecie", "oni": "skażą", "pastMasculine": "skazał", "pastFeminine": "skazała", "imperative": "skaż"}},
+    {"code": "b2-grzywna", "type": "WORD", "partOfSpeech": "NOUN", "polish": "grzywna", "turkish": "para cezası", "english": "fine", "example": "Musiał zapłacić wysoką grzywnę.", "exampleTranslation": "Yüksek bir para cezası ödemek zorunda kaldı.", "gender": "FEMININE", "plural": "grzywny"},
+    {"code": "b2-przyznac-sie-do-winy", "type": "EXPRESSION", "polish": "Przyznać się do winy", "turkish": "suçu kabul etmek", "english": "to plead guilty", "example": "Oskarżony przyznał się do winy.", "exampleTranslation": "Sanık suçunu kabul etti."},
+    {"code": "b2-wyrok-w-zawieszeniu", "type": "EXPRESSION", "polish": "Wyrok w zawieszeniu", "turkish": "ertelenmiş ceza", "english": "suspended sentence", "example": "Dostał rok w zawieszeniu na trzy lata.", "exampleTranslation": "Üç yıl ertelemeli bir yıl ceza aldı."},
+    {"code": "b2-domniemanie-niewinnosci", "type": "EXPRESSION", "polish": "Domniemanie niewinności", "turkish": "masumiyet karinesi", "english": "presumption of innocence", "example": "Obowiązuje zasada domniemania niewinności.", "exampleTranslation": "Masumiyet karinesi ilkesi geçerlidir."}
+  ]
+}

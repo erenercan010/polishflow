@@ -1,0 +1,21 @@
+{
+  "code": "b2-39-taxes",
+  "level": "B2",
+  "sequence": 39,
+  "topic": "OFFICIAL_MATTERS",
+  "title": "Vergiler",
+  "items": [
+    {"code": "b2-zeznanie-podatkowe", "type": "WORD", "partOfSpeech": "NOUN", "polish": "zeznanie podatkowe", "turkish": "vergi beyannamesi", "english": "tax return", "example": "Zeznanie podatkowe trzeba złożyć do końca kwietnia.", "exampleTranslation": "Vergi beyannamesi nisan sonuna kadar verilmeli.", "gender": "NEUTER", "plural": "zeznania podatkowe"},
+    {"code": "b2-ulga-podatkowa", "type": "WORD", "partOfSpeech": "NOUN", "polish": "ulga podatkowa", "turkish": "vergi indirimi", "english": "tax relief", "example": "Rodzice mają ulgę podatkową na dzieci.", "exampleTranslation": "Ebeveynlerin çocuklar için vergi indirimi var.", "gender": "FEMININE", "plural": "ulgi podatkowe"},
+    {"code": "b2-odliczenie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "odliczenie", "turkish": "(vergiden) düşme", "english": "deduction", "example": "Darowizny podlegają odliczeniu.", "exampleTranslation": "Bağışlar vergiden düşülebilir.", "gender": "NEUTER", "plural": "odliczenia"},
+    {"code": "b2-rozliczenie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "rozliczenie", "turkish": "hesaplaşma; vergi beyanı", "english": "settlement; tax filing", "example": "Rozliczenie z mężem jest korzystniejsze.", "exampleTranslation": "Eşimle ortak vergi beyanı daha avantajlı.", "gender": "NEUTER", "plural": "rozliczenia"},
+    {"code": "b2-faktura", "type": "WORD", "partOfSpeech": "NOUN", "polish": "faktura", "turkish": "fatura", "english": "invoice", "example": "Proszę wystawić fakturę na firmę.", "exampleTranslation": "Lütfen faturayı şirket adına kesin.", "gender": "FEMININE", "plural": "faktury"},
+    {"code": "b2-podatnik", "type": "WORD", "partOfSpeech": "NOUN", "polish": "podatnik", "turkish": "vergi mükellefi", "english": "taxpayer", "example": "Każdy podatnik ma swój numer.", "exampleTranslation": "Her vergi mükellefinin kendi numarası vardır.", "gender": "MASCULINE_PERSONAL", "plural": "podatnicy"},
+    {"code": "b2-zwrot-podatku", "type": "WORD", "partOfSpeech": "NOUN", "polish": "zwrot podatku", "turkish": "vergi iadesi", "english": "tax refund", "example": "Czekam na zwrot podatku.", "exampleTranslation": "Vergi iademi bekliyorum.", "gender": "MASCULINE_INANIMATE", "plural": "zwroty podatku"},
+    {"code": "b2-vat", "type": "WORD", "partOfSpeech": "NOUN", "polish": "VAT", "turkish": "KDV", "english": "VAT", "example": "Cena zawiera dwadzieścia trzy procent VAT-u.", "exampleTranslation": "Fiyata yüzde yirmi üç KDV dahil.", "gender": "MASCULINE_INANIMATE"},
+    {"code": "b2-rozliczyc-sie", "type": "WORD", "partOfSpeech": "VERB", "polish": "rozliczyć się", "turkish": "hesaplaşmak; vergi beyan etmek", "english": "to settle up; to file taxes", "example": "Rozliczyłem się z urzędem skarbowym przez internet.", "exampleTranslation": "Vergi beyanımı internetten yaptım.", "aspect": "PERFECTIVE", "aspectPair": "rozliczać się", "conjugation": {"tense": "FUTURE", "ja": "rozliczę się", "ty": "rozliczysz się", "onOna": "rozliczy się", "my": "rozliczymy się", "wy": "rozliczycie się", "oni": "rozliczą się", "pastMasculine": "rozliczył się", "pastFeminine": "rozliczyła się", "imperative": "rozlicz się"}},
+    {"code": "b2-brutto-i-netto", "type": "EXPRESSION", "polish": "Brutto i netto", "turkish": "brüt ve net", "english": "gross and net", "example": "Ile to jest netto, a ile brutto?", "exampleTranslation": "Bu net ne kadar, brüt ne kadar?"},
+    {"code": "b2-dzialac-w-szarej-strefie", "type": "EXPRESSION", "polish": "Działać w szarej strefie", "turkish": "kayıt dışı çalışmak", "english": "to operate in the grey economy", "example": "Niektóre firmy działają w szarej strefie.", "exampleTranslation": "Bazı şirketler kayıt dışı çalışıyor."},
+    {"code": "b2-odliczyc-od-podatku", "type": "EXPRESSION", "polish": "Odliczyć od podatku", "turkish": "vergiden düşmek", "english": "to deduct from tax", "example": "Koszty dojazdu można odliczyć od podatku.", "exampleTranslation": "Ulaşım masrafları vergiden düşülebilir."}
+  ]
+}

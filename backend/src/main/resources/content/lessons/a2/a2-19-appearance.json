@@ -1,0 +1,21 @@
+{
+  "code": "a2-19-appearance",
+  "level": "A2",
+  "sequence": 19,
+  "topic": "CLOTHES",
+  "title": "Dış görünüş",
+  "items": [
+    {"code": "a2-broda", "type": "WORD", "partOfSpeech": "NOUN", "polish": "broda", "turkish": "sakal; çene", "english": "beard; chin", "example": "Mój tata ma siwą brodę.", "exampleTranslation": "Babamın kır sakalı var.", "gender": "FEMININE", "plural": "brody"},
+    {"code": "a2-wasy", "type": "WORD", "partOfSpeech": "NOUN", "polish": "wąsy", "turkish": "bıyık", "english": "moustache", "example": "Dziadek od zawsze nosi wąsy.", "exampleTranslation": "Dedemin her zaman bıyığı vardı.", "usageNote": "Genellikle çoğul kullanılır.", "gender": "PLURAL_ONLY"},
+    {"code": "a2-fryzura", "type": "WORD", "partOfSpeech": "NOUN", "polish": "fryzura", "turkish": "saç modeli", "english": "hairstyle", "example": "Podoba mi się twoja nowa fryzura.", "exampleTranslation": "Yeni saç modelini beğendim.", "gender": "FEMININE", "plural": "fryzury"},
+    {"code": "a2-szczuply", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "szczupły", "turkish": "ince, zayıf", "english": "slim", "example": "Ona jest wysoka i szczupła.", "exampleTranslation": "O uzun boylu ve ince."},
+    {"code": "a2-gruby", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "gruby", "turkish": "şişman; kalın", "english": "fat; thick", "example": "Ta książka jest bardzo gruba.", "exampleTranslation": "Bu kitap çok kalın.", "usageNote": "İnsan için kaba kaçabilir; daha nazik söylemek için \"puszysty\" denir."},
+    {"code": "a2-przystojny", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "przystojny", "turkish": "yakışıklı", "english": "handsome", "example": "Jej mąż jest bardzo przystojny.", "exampleTranslation": "Kocası çok yakışıklı."},
+    {"code": "a2-krecony", "type": "WORD", "partOfSpeech": "ADJECTIVE", "polish": "kręcony", "turkish": "kıvırcık", "english": "curly", "example": "Mam kręcone włosy po mamie.", "exampleTranslation": "Kıvırcık saçlarımı annemden aldım."},
+    {"code": "a2-blondyn", "type": "WORD", "partOfSpeech": "NOUN", "polish": "blondyn", "turkish": "sarışın (erkek)", "english": "blond man", "example": "Na zdjęciu to ten blondyn po lewej.", "exampleTranslation": "Fotoğrafta soldaki sarışın adam o.", "usageNote": "Sarışın kadın \"blondynka\"dır.", "gender": "MASCULINE_PERSONAL", "plural": "blondyni"},
+    {"code": "a2-wyglad", "type": "WORD", "partOfSpeech": "NOUN", "polish": "wygląd", "turkish": "görünüş", "english": "appearance", "example": "Nie oceniaj ludzi po wyglądzie.", "exampleTranslation": "İnsanları görünüşlerine göre yargılama.", "gender": "MASCULINE_INANIMATE"},
+    {"code": "a2-jak-wygladam", "type": "EXPRESSION", "polish": "Jak wyglądam?", "turkish": "Nasıl görünüyorum?", "english": "How do I look?", "example": "Jak wyglądam w tej sukience? – Pięknie!", "exampleTranslation": "Bu elbiseyle nasıl görünüyorum? – Çok güzel!"},
+    {"code": "a2-ale-sie-zmieniles", "type": "EXPRESSION", "polish": "Ale się zmieniłeś!", "turkish": "Ne kadar değişmişsin!", "english": "You've changed so much!", "example": "Nie widziałam cię pięć lat. Ale się zmieniłeś!", "exampleTranslation": "Seni beş yıldır görmedim. Ne kadar değişmişsin!", "usageNote": "Bir kadına \"Ale się zmieniłaś!\" denir."},
+    {"code": "a2-ide-do-fryzjera", "type": "EXPRESSION", "polish": "Idę do fryzjera.", "turkish": "Kuaföre gidiyorum.", "english": "I'm going to the hairdresser's.", "example": "Jutro idę do fryzjera, chcę ściąć włosy.", "exampleTranslation": "Yarın kuaföre gidiyorum, saçlarımı kestirmek istiyorum."}
+  ]
+}

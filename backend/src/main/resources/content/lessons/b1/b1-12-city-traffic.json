@@ -1,0 +1,21 @@
+{
+  "code": "b1-12-city-traffic",
+  "level": "B1",
+  "sequence": 12,
+  "topic": "TRANSPORT",
+  "title": "Şehir trafiği",
+  "items": [
+    {"code": "b1-objazd", "type": "WORD", "partOfSpeech": "NOUN", "polish": "objazd", "turkish": "sapma, alternatif güzergâh", "english": "detour", "example": "Z powodu remontu jest objazd.", "exampleTranslation": "Yol çalışması yüzünden sapma var.", "gender": "MASCULINE_INANIMATE", "plural": "objazdy"},
+    {"code": "b1-fotoradar", "type": "WORD", "partOfSpeech": "NOUN", "polish": "fotoradar", "turkish": "hız radarı", "english": "speed camera", "example": "Na tej drodze stoi fotoradar.", "exampleTranslation": "Bu yolda hız radarı var.", "gender": "MASCULINE_INANIMATE", "plural": "fotoradary"},
+    {"code": "b1-pierwszenstwo", "type": "WORD", "partOfSpeech": "NOUN", "polish": "pierwszeństwo", "turkish": "geçiş üstünlüğü; öncelik", "english": "right of way; priority", "example": "Pieszy na pasach ma pierwszeństwo.", "exampleTranslation": "Yaya geçidindeki yayanın geçiş üstünlüğü vardır.", "gender": "NEUTER"},
+    {"code": "b1-pieszy", "type": "WORD", "partOfSpeech": "NOUN", "polish": "pieszy", "turkish": "yaya", "english": "pedestrian", "example": "Kierowca nie zauważył pieszego.", "exampleTranslation": "Sürücü yayayı fark etmedi.", "gender": "MASCULINE_PERSONAL", "plural": "piesi"},
+    {"code": "b1-rowerzysta", "type": "WORD", "partOfSpeech": "NOUN", "polish": "rowerzysta", "turkish": "bisikletli", "english": "cyclist", "example": "Rowerzyści powinni jeździć ścieżką rowerową.", "exampleTranslation": "Bisikletliler bisiklet yolunu kullanmalı.", "gender": "MASCULINE_PERSONAL", "plural": "rowerzyści"},
+    {"code": "b1-godziny-szczytu", "type": "WORD", "partOfSpeech": "NOUN", "polish": "godziny szczytu", "turkish": "yoğun saatler", "english": "rush hour", "example": "W godzinach szczytu autobusy są przepełnione.", "exampleTranslation": "Yoğun saatlerde otobüsler tıklım tıklım.", "gender": "PLURAL_ONLY"},
+    {"code": "b1-wyprzedzac", "type": "WORD", "partOfSpeech": "VERB", "polish": "wyprzedzać", "turkish": "sollamak", "english": "to overtake", "example": "Nie wyprzedzaj na zakręcie!", "exampleTranslation": "Virajda sollama!", "aspect": "IMPERFECTIVE", "aspectPair": "wyprzedzić", "conjugation": {"tense": "PRESENT", "ja": "wyprzedzam", "ty": "wyprzedzasz", "onOna": "wyprzedza", "my": "wyprzedzamy", "wy": "wyprzedzacie", "oni": "wyprzedzają", "pastMasculine": "wyprzedzał", "pastFeminine": "wyprzedzała", "imperative": "wyprzedzaj"}},
+    {"code": "b1-strefa-platnego-parkowania", "type": "WORD", "partOfSpeech": "NOUN", "polish": "strefa płatnego parkowania", "turkish": "ücretli park bölgesi", "english": "paid parking zone", "example": "W centrum jest strefa płatnego parkowania.", "exampleTranslation": "Merkezde ücretli park bölgesi var.", "gender": "FEMININE", "plural": "strefy płatnego parkowania"},
+    {"code": "b1-ruch", "type": "WORD", "partOfSpeech": "NOUN", "polish": "ruch", "turkish": "trafik; hareket", "english": "traffic; movement", "example": "W piątek po południu jest duży ruch.", "exampleTranslation": "Cuma öğleden sonra trafik yoğun.", "gender": "MASCULINE_INANIMATE"},
+    {"code": "b1-utknalem-w-korku", "type": "EXPRESSION", "polish": "Utknąłem w korku.", "turkish": "Trafikte kaldım. (erkek)", "english": "I'm stuck in traffic.", "example": "Przepraszam, spóźnię się, utknąłem w korku.", "exampleTranslation": "Kusura bakma, geç kalacağım, trafikte kaldım.", "usageNote": "Kadınlar \"Utknęłam w korku\" der."},
+    {"code": "b1-prawo-jazdy-i-dowod-rejestracyjny-prosze", "type": "EXPRESSION", "polish": "Prawo jazdy i dowód rejestracyjny, proszę.", "turkish": "Ehliyet ve ruhsat lütfen.", "english": "Driving licence and registration, please.", "example": "Dzień dobry, kontrola drogowa. Prawo jazdy i dowód rejestracyjny, proszę.", "exampleTranslation": "İyi günler, trafik kontrolü. Ehliyet ve ruhsat lütfen."},
+    {"code": "b1-zlapac-gume", "type": "EXPRESSION", "polish": "Złapać gumę", "turkish": "lastik patlatmak", "english": "to get a flat tyre", "example": "W drodze na lotnisko złapaliśmy gumę.", "exampleTranslation": "Havaalanına giderken lastiğimiz patladı.", "usageNote": "Günlük konuşma dilidir."}
+  ]
+}

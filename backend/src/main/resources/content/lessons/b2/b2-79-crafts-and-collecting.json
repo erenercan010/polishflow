@@ -1,0 +1,21 @@
+{
+  "code": "b2-79-crafts-and-collecting",
+  "level": "B2",
+  "sequence": 79,
+  "topic": "HOBBIES",
+  "title": "El sanatları ve koleksiyon",
+  "items": [
+    {"code": "b2-rekodzielo", "type": "WORD", "partOfSpeech": "NOUN", "polish": "rękodzieło", "turkish": "el işi", "english": "handicraft", "example": "Na jarmarku kupiłam piękne rękodzieło.", "exampleTranslation": "Panayırda güzel bir el işi aldım.", "gender": "NEUTER", "plural": "rękodzieła"},
+    {"code": "b2-szydelkowac", "type": "WORD", "partOfSpeech": "VERB", "polish": "szydełkować", "turkish": "tığ işi yapmak", "english": "to crochet", "example": "Babcia szydełkuje serwetki.", "exampleTranslation": "Büyükannem tığla dantel örüyor.", "aspect": "IMPERFECTIVE", "conjugation": {"tense": "PRESENT", "ja": "szydełkuję", "ty": "szydełkujesz", "onOna": "szydełkuje", "my": "szydełkujemy", "wy": "szydełkujecie", "oni": "szydełkują", "pastMasculine": "szydełkował", "pastFeminine": "szydełkowała", "imperative": "szydełkuj"}},
+    {"code": "b2-haft", "type": "WORD", "partOfSpeech": "NOUN", "polish": "haft", "turkish": "nakış", "english": "embroidery", "example": "Ta bluzka ma ręczny haft.", "exampleTranslation": "Bu bluzda el nakışı var.", "gender": "MASCULINE_INANIMATE", "plural": "hafty"},
+    {"code": "b2-ceramika", "type": "WORD", "partOfSpeech": "NOUN", "polish": "ceramika", "turkish": "seramik", "english": "ceramics, pottery", "example": "Chodzę na zajęcia z ceramiki.", "exampleTranslation": "Seramik kursuna gidiyorum.", "gender": "FEMININE"},
+    {"code": "b2-stolarstwo", "type": "WORD", "partOfSpeech": "NOUN", "polish": "stolarstwo", "turkish": "marangozluk", "english": "carpentry", "example": "Stolarstwo to jego pasja.", "exampleTranslation": "Marangozluk onun tutkusu.", "gender": "NEUTER"},
+    {"code": "b2-kolekcjoner", "type": "WORD", "partOfSpeech": "NOUN", "polish": "kolekcjoner", "turkish": "koleksiyoncu", "english": "collector", "example": "Kolekcjonerzy płacą fortunę za rzadkie znaczki.", "exampleTranslation": "Koleksiyoncular nadir pullara servet ödüyor.", "gender": "MASCULINE_PERSONAL", "plural": "kolekcjonerzy"},
+    {"code": "b2-antyk", "type": "WORD", "partOfSpeech": "NOUN", "polish": "antyk", "turkish": "antika", "english": "antique", "example": "W salonie stoi prawdziwy antyk.", "exampleTranslation": "Salonda gerçek bir antika duruyor.", "gender": "MASCULINE_INANIMATE", "plural": "antyki"},
+    {"code": "b2-pchli-targ", "type": "WORD", "partOfSpeech": "NOUN", "polish": "pchli targ", "turkish": "bit pazarı", "english": "flea market", "example": "Na pchlim targu znalazłem stary aparat.", "exampleTranslation": "Bit pazarında eski bir fotoğraf makinesi buldum.", "gender": "MASCULINE_INANIMATE", "plural": "pchle targi"},
+    {"code": "b2-wloczka", "type": "WORD", "partOfSpeech": "NOUN", "polish": "włóczka", "turkish": "yün iplik", "english": "yarn", "example": "Kupiłam włóczkę na szalik.", "exampleTranslation": "Atkı için yün iplik aldım.", "gender": "FEMININE", "plural": "włóczki"},
+    {"code": "b2-robic-na-drutach", "type": "EXPRESSION", "polish": "Robić na drutach", "turkish": "şişle örgü örmek", "english": "to knit", "example": "Zimą robię na drutach swetry.", "exampleTranslation": "Kışın şişle kazak örüyorum."},
+    {"code": "b2-zrobic-cos-wlasnorecznie", "type": "EXPRESSION", "polish": "Zrobić coś własnoręcznie", "turkish": "bir şeyi kendi elleriyle yapmak", "english": "to make something by hand", "example": "Ten stół zrobiłem własnoręcznie.", "exampleTranslation": "Bu masayı kendi ellerimle yaptım."},
+    {"code": "b2-miec-smykalke-do-czegos", "type": "EXPRESSION", "polish": "Mieć smykałkę do czegoś", "turkish": "bir şeye yeteneği olmak", "english": "to have a knack for something", "example": "Masz smykałkę do majsterkowania.", "exampleTranslation": "Tamirat işlerine yeteneğin var."}
+  ]
+}

@@ -1,0 +1,139 @@
+L 64 | WORK | Uzaktan çalışma | remote-work
+W NOUN | nomada cyfrowy | dijital göçebe | digital nomad | Jako nomada cyfrowy pracuję z Lizbony. | Dijital göçebe olarak Lizbon'dan çalışıyorum. | mp:nomadzi cyfrowi
+W NOUN | coworking | ortak çalışma alanı | coworking space | Wynajmuję biurko w coworkingu. | Ortak çalışma alanında bir masa kiralıyorum. | mi:coworkingi
+W NOUN | wideokonferencja | video konferans | video conference | Mam dziś trzy wideokonferencje. | Bugün üç video konferansım var. | f:wideokonferencje
+W NOUN | elastyczność | esneklik | flexibility | Cenię elastyczność pracy zdalnej. | Uzaktan çalışmanın esnekliğine değer veriyorum. | f:
+W NOUN | strefa czasowa | saat dilimi | time zone | Pracujemy w różnych strefach czasowych. | Farklı saat dilimlerinde çalışıyoruz. | f:strefy czasowe
+W NOUN | dostępność | ulaşılabilirlik, erişilebilirlik | availability, accessibility | Szef oczekuje dostępności przez całą dobę. | Patron günün her saati ulaşılabilir olmamızı bekliyor. | f:
+W NOUN | domowe biuro | ev ofisi | home office | Urządziłem domowe biuro w małym pokoju. | Küçük odada bir ev ofisi kurdum. | n:domowe biura
+W NOUN | samodyscyplina | öz disiplin | self-discipline | Praca w domu wymaga samodyscypliny. | Evden çalışmak öz disiplin gerektirir. | f:
+W NOUN | prawo do bycia offline | bağlantıyı kesme hakkı | right to disconnect | Związkowcy walczą o prawo do bycia offline. | Sendikacılar bağlantıyı kesme hakkı için mücadele ediyor. | n:
+E | Wyłączyć kamerę | kamerayı kapatmak | to turn off the camera | Czy mogę wyłączyć kamerę na spotkaniu? | Toplantıda kamerayı kapatabilir miyim?
+E | Masz wyciszony mikrofon. | Mikrofonun kapalı. | You're on mute. | Nic nie słychać, masz wyciszony mikrofon! | Hiçbir şey duyulmuyor, mikrofonun kapalı!
+E | Granica między pracą a domem | iş ile ev arasındaki sınır | the line between work and home | Przy pracy zdalnej zaciera się granica między pracą a domem. | Uzaktan çalışırken iş ile ev arasındaki sınır bulanıklaşıyor.
+
+L 65 | MEDIA_SOCIETY | Sosyal yardımlar | welfare
+W NOUN | świadczenie | (sosyal) yardım, ödenek | benefit | Rodzice dostają świadczenie na każde dziecko. | Ebeveynler her çocuk için yardım alıyor. | n:świadczenia
+W NOUN | zasiłek | (işsizlik vb.) ödenek | allowance | Jest na zasiłku dla bezrobotnych. | İşsizlik ödeneği alıyor. | mi:zasiłki
+W NOUN | pomoc społeczna | sosyal yardım | social assistance | Rodzina korzysta z pomocy społecznej. | Aile sosyal yardımdan yararlanıyor. | f:
+W NOUN | wykluczenie społeczne | sosyal dışlanma | social exclusion | Bezrobocie prowadzi do wykluczenia społecznego. | İşsizlik sosyal dışlanmaya yol açar. | n:
+W NOUN | renta | maluliyet aylığı; kira geliri | disability pension | Po wypadku dostał rentę. | Kazadan sonra maluliyet aylığı aldı. | f:renty
+W NOUN | państwo opiekuńcze | sosyal refah devleti | welfare state | Skandynawia to wzór państwa opiekuńczego. | İskandinavya sosyal refah devletinin örneğidir. | n:państwa opiekuńcze
+W NOUN | minimum socjalne | asgari geçim seviyesi | subsistence minimum | Wiele rodzin żyje poniżej minimum socjalnego. | Birçok aile asgari geçim seviyesinin altında yaşıyor. | n:
+W NOUN | ubezpieczenie społeczne | sosyal güvenlik | social security | Składki na ubezpieczenie społeczne są wysokie. | Sosyal güvenlik primleri yüksek. | n:ubezpieczenia społeczne
+W ADJECTIVE | socjalny | sosyal (yardım ile ilgili) | social, welfare | Firma oferuje pakiet socjalny. | Şirket sosyal haklar paketi sunuyor. | -
+E | Żyć od pierwszego do pierwszego | aydan aya zor geçinmek | to live from paycheck to paycheck | Wiele rodzin żyje od pierwszego do pierwszego. | Birçok aile aydan aya zor geçiniyor.
+E | Wiązać koniec z końcem | iki yakayı bir araya getirmek | to make ends meet | Z jednej pensji trudno związać koniec z końcem. | Tek maaşla iki yakayı bir araya getirmek zor.
+E | Siatka bezpieczeństwa | sosyal güvenlik ağı | safety net | Zasiłki tworzą siatkę bezpieczeństwa dla najbiedniejszych. | Ödenekler en yoksullar için bir güvenlik ağı oluşturuyor.
+
+L 66 | EMOTIONS | Hayranlık ve küçümseme | admiration-and-contempt
+W NOUN | podziw | hayranlık | admiration | Patrzę na nią z podziwem. | Ona hayranlıkla bakıyorum. | mi:
+W NOUN | pogarda | küçümseme, aşağılama | contempt | Mówił o nas z pogardą. | Bizden küçümseyerek bahsetti. | f:
+W NOUN | zawiść | haset | envy | Zawiść niszczy przyjaźnie. | Haset dostlukları yok eder. | f:
+W NOUN | wdzięczność | minnettarlık | gratitude | Z wdzięczności przyniosłem kwiaty. | Minnettarlığımı göstermek için çiçek getirdim. | f:
+W NOUN | uraza | kırgınlık, kin | grudge | Nie chowam do ciebie urazy. | Sana kin beslemiyorum. | f:urazy
+W NOUN | sympatia | sempati; sevgili | liking; girlfriend/boyfriend | Od razu poczułem do niego sympatię. | Ona hemen sempati duydum. | f:sympatie
+W NOUN | niechęć | isteksizlik, antipati | dislike, reluctance | Czuję niechęć do tłumów. | Kalabalıklardan hoşlanmıyorum. | f:
+W NOUN | zachwyt | hayranlık, coşku | delight | Dzieci krzyczały z zachwytu. | Çocuklar coşkuyla bağırdı. | mi:
+W NOUN | współczucie | şefkat, acıma | compassion | Okazała mi dużo współczucia. | Bana büyük bir şefkat gösterdi. | n:
+E | Patrzeć na kogoś z góry | birine tepeden bakmak | to look down on someone | Nie lubię, kiedy ktoś patrzy na mnie z góry. | Birinin bana tepeden bakmasından hoşlanmıyorum.
+E | Chylić czoła | saygıyla eğilmek | to take one's hat off to | Chylę czoła przed twoją odwagą. | Cesaretin karşısında saygıyla eğiliyorum.
+E | Zżerać kogoś z zazdrości | kıskançlıktan çatlamak | to be eaten up with envy | Sąsiada zżera zazdrość o nasz nowy samochód. | Komşu yeni arabamızı kıskançlıktan çatlıyor.
+
+L 67 | EDUCATION | Dil sınavları | language-exams
+W NOUN | certyfikat | sertifika | certificate | Zdałem egzamin i dostałem certyfikat B2. | Sınavı geçtim ve B2 sertifikası aldım. | mi:certyfikaty
+W NOUN | egzaminator | sınav görevlisi | examiner | Egzaminator zadał mi trudne pytanie. | Sınav görevlisi bana zor bir soru sordu. | mp:egzaminatorzy
+W NOUN | rozumienie ze słuchu | dinlediğini anlama | listening comprehension | Rozumienie ze słuchu jest dla mnie najtrudniejsze. | Dinlediğini anlama benim için en zor bölüm. | n:
+W NOUN | część ustna | sözlü bölüm | speaking part | Na części ustnej trzeba opisać obrazek. | Sözlü bölümde bir resmi betimlemek gerekiyor. | f:części ustne
+W NOUN | wypowiedź pisemna | yazılı anlatım | written task | Wypowiedź pisemna powinna mieć dwieście słów. | Yazılı anlatım iki yüz kelime olmalı. | f:wypowiedzi pisemne
+W NOUN | poziom zaawansowania | dil seviyesi | proficiency level | Na jakim poziomie zaawansowania jesteś? | Hangi dil seviyesindesin? | mi:poziomy zaawansowania
+W NOUN | próg zaliczenia | geçme sınırı | pass mark | Próg zaliczenia wynosi sześćdziesiąt procent. | Geçme sınırı yüzde altmış. | mi:progi zaliczenia
+W NOUN | słownictwo | kelime hazinesi | vocabulary | Muszę poszerzyć słownictwo. | Kelime hazinemi genişletmem lazım. | n:
+W NOUN | poprawność | doğruluk (dilbilgisel) | accuracy | Oceniana jest poprawność gramatyczna. | Dilbilgisel doğruluk değerlendiriliyor. | f:
+E | Zdać z wyróżnieniem | dereceyle geçmek | to pass with distinction | Zdała egzamin z wyróżnieniem. | Sınavı dereceyle geçti.
+E | Podejść do egzaminu | sınava girmek | to sit an exam | W czerwcu podchodzę do egzaminu państwowego. | Haziranda devlet sınavına giriyorum.
+E | Mieć pustkę w głowie | kafası bomboş olmak | to go blank | Na egzaminie ustnym miałem pustkę w głowie. | Sözlü sınavda kafam bomboş oldu.
+
+L 68 | HEALTH | Kür ve dinlenme | spa-and-wellness
+W NOUN | uzdrowisko | kaplıca kasabası | spa town | Babcia jedzie na trzy tygodnie do uzdrowiska. | Büyükannem üç haftalığına kaplıcaya gidiyor. | n:uzdrowiska
+W NOUN | kuracja | kür, tedavi | course of treatment | Kuracja obejmuje kąpiele i masaże. | Kür banyo ve masajları kapsıyor. | f:kuracje
+W NOUN | masaż | masaj | massage | Po masażu czuję się jak nowo narodzony. | Masajdan sonra yeniden doğmuş gibi hissediyorum. | mi:masaże
+W NOUN | sauna | sauna | sauna | Po treningu idę do sauny. | Antrenmandan sonra saunaya gidiyorum. | f:sauny
+W NOUN | akupunktura | akupunktur | acupuncture | Akupunktura pomogła mi na ból pleców. | Akupunktur sırt ağrıma iyi geldi. | f:
+W NOUN | medycyna niekonwencjonalna | alternatif tıp | alternative medicine | Lekarze ostrzegają przed niesprawdzoną medycyną niekonwencjonalną. | Doktorlar kanıtlanmamış alternatif tıbba karşı uyarıyor. | f:
+W NOUN | relaks | rahatlama, gevşeme | relaxation | Potrzebuję chwili relaksu. | Biraz rahatlamaya ihtiyacım var. | mi:
+W NOUN | woda mineralna | maden suyu (şifalı) | mineral water | W uzdrowisku pije się wody mineralne. | Kaplıca kasabasında şifalı maden suları içilir. | f:wody mineralne
+W NOUN | sanatorium | sanatoryum | sanatorium | Dziadek dostał skierowanie do sanatorium. | Dedem sanatoryuma sevk aldı. | n:sanatoria | Tekilde çekimde değişmez.
+E | Naładować baterie | pilleri şarj etmek (dinlenmek) | to recharge one's batteries | Weekend w górach pozwolił mi naładować baterie. | Dağlardaki hafta sonu pillerimi şarj etmemi sağladı.
+E | Wyjazd do spa | spa tatili | spa break | Na rocznicę dostałam wyjazd do spa. | Yıl dönümümüzde hediye olarak spa tatili aldım.
+E | Ciało i umysł | beden ve zihin | body and mind | Joga relaksuje ciało i umysł. | Yoga bedeni ve zihni rahatlatır.
+
+L 69 | HOBBIES | Doğa sporları | outdoor-sports
+W NOUN | wspinaczka | tırmanış | climbing | Wspinaczka górska wymaga doświadczenia. | Dağ tırmanışı deneyim gerektirir. | f:wspinaczki
+W NOUN | żeglarstwo | yelkencilik | sailing | Na Mazurach uprawiamy żeglarstwo. | Mazurlar'da yelken yapıyoruz. | n:
+W NOUN | kajak | kano | kayak | Popłynęliśmy kajakiem w dół rzeki. | Nehirde kanoyla aşağı indik. | mi:kajaki
+W NOUN | spływ | (kano ile) nehir turu | river trip | Spływ trwał trzy dni. | Nehir turu üç gün sürdü. | mi:spływy
+W NOUN | nurkowanie | dalış | diving | Nurkowanie w Morzu Czerwonym to niezapomniane przeżycie. | Kızıldeniz'de dalış unutulmaz bir deneyim. | n:
+W NOUN | sprzęt | ekipman | equipment | Sprzęt do wspinaczki jest drogi. | Tırmanış ekipmanı pahalı. | mi:sprzęty
+W NOUN | asekuracja | emniyet (tırmanışta) | belaying, safety line | Bez asekuracji nie wchodź na ściankę. | Emniyet olmadan tırmanma duvarına çıkma. | f:
+W NOUN | ścianka wspinaczkowa | tırmanma duvarı | climbing wall | Zimą trenujemy na ściance wspinaczkowej. | Kışın tırmanma duvarında antrenman yapıyoruz. | f:ścianki wspinaczkowe
+W NOUN | adrenalina | adrenalin | adrenaline | Uwielbiam sporty pełne adrenaliny. | Adrenalin dolu sporlara bayılırım. | f:
+E | Sporty ekstremalne | ekstrem sporlar | extreme sports | Sporty ekstremalne są coraz popularniejsze. | Ekstrem sporlar giderek popülerleşiyor.
+E | Iść na całość | sonuna kadar gitmek | to go all out | Skoro już skaczemy, to idziemy na całość! | Madem atlıyoruz, sonuna kadar gidiyoruz!
+E | Zdobyć szczyt | zirveye çıkmak | to reach the summit | Po ośmiu godzinach zdobyliśmy szczyt. | Sekiz saat sonra zirveye ulaştık.
+
+L 70 | SOCIAL_LIFE | Yaşam törenleri | life-ceremonies
+W NOUN | chrzest | vaftiz | baptism, christening | Chrzest odbył się w małym kościele. | Vaftiz küçük bir kilisede yapıldı. | mi:chrzty
+W NOUN | komunia | komünyon (dinî tören) | First Communion | Na komunię dzieci dostają drogie prezenty. | Komünyon töreninde çocuklar pahalı hediyeler alır. | f:komunie
+W NOUN | żałoba | yas | mourning | Cała rodzina jest w żałobie. | Bütün aile yasta. | f:
+W NOUN | stypa | cenaze yemeği | wake, funeral reception | Po pogrzebie była stypa. | Cenazeden sonra yemek verildi. | f:stypy
+W NOUN | nekrolog | ölüm ilanı | obituary | Nekrolog ukazał się w lokalnej gazecie. | Ölüm ilanı yerel gazetede yayımlandı. | mi:nekrologi
+W NOUN | cmentarz | mezarlık | cemetery | Na cmentarzu palą się tysiące zniczy. | Mezarlıkta binlerce mum yanıyor. | mi:cmentarze
+W NOUN | znicz | mezar mumu | grave candle | Zapaliliśmy znicz na grobie dziadka. | Dedemin mezarına mum yaktık. | mi:znicze
+W NOUN | Wszystkich Świętych | Azizler Günü (1 Kasım) | All Saints' Day | Na Wszystkich Świętych odwiedzamy groby bliskich. | Azizler Günü'nde yakınlarımızın mezarlarını ziyaret ederiz. | n: | Polonya'da 1 Kasım resmî tatildir; mezarlıklar mumlarla aydınlanır.
+W NOUN | chrzestny | vaftiz babası | godfather | Brat został chrzestnym mojej córki. | Kardeşim kızımın vaftiz babası oldu. | mp:chrzestni | Vaftiz annesi "chrzestna"dır.
+E | Składać kondolencje | taziyelerini sunmak | to offer condolences | Przyszli złożyć kondolencje rodzinie. | Aileye taziyelerini sunmaya geldiler.
+E | Świętej pamięci | rahmetli | the late | Świętej pamięci dziadek był stolarzem. | Rahmetli dedem marangozdu. | Yazıda kısaltması "śp."dir.
+E | Odejść na zawsze | ebediyen aramızdan ayrılmak | to pass away | Wczoraj odszedł na zawsze nasz przyjaciel. | Dün dostumuz ebediyen aramızdan ayrıldı.
+
+L 71 | TECHNOLOGY | Elektrikli ulaşım | e-mobility
+W NOUN | samochód elektryczny | elektrikli araba | electric car | Kupiliśmy samochód elektryczny. | Elektrikli araba aldık. | mi:samochody elektryczne
+W NOUN | stacja ładowania | şarj istasyonu | charging station | Na parkingu są dwie stacje ładowania. | Otoparkta iki şarj istasyonu var. | f:stacje ładowania
+W NOUN | hybryda | hibrit (araç) | hybrid | Hybryda pali mniej w mieście. | Hibrit araç şehirde daha az yakıyor. | f:hybrydy
+W NOUN | zasięg | menzil; kapsama alanı | range; coverage | Zasięg tego auta to czterysta kilometrów. | Bu arabanın menzili dört yüz kilometre. | mi:zasięgi
+W ADJECTIVE | autonomiczny | otonom, sürücüsüz | autonomous | Testują autonomiczne autobusy. | Sürücüsüz otobüsleri test ediyorlar. | -
+W NOUN | car sharing | araç paylaşımı | car sharing | W mieście korzystam z car sharingu. | Şehirde araç paylaşımını kullanıyorum. | mi:
+W NOUN | hulajnoga elektryczna | elektrikli scooter | e-scooter | Hulajnogi elektryczne stoją na każdym rogu. | Elektrikli scooterlar her köşede duruyor. | f:hulajnogi elektryczne
+W NOUN | strefa czystego transportu | düşük emisyon bölgesi | clean transport zone | W centrum wprowadzono strefę czystego transportu. | Merkezde düşük emisyon bölgesi uygulamaya kondu. | f:strefy czystego transportu
+W NOUN | silnik spalinowy | içten yanmalı motor | combustion engine | Unia zakaże sprzedaży aut z silnikiem spalinowym. | AB içten yanmalı motorlu araç satışını yasaklayacak. | mi:silniki spalinowe
+E | Lęk przed brakiem zasięgu | menzil kaygısı | range anxiety | Lęk przed brakiem zasięgu zniechęca kierowców. | Menzil kaygısı sürücülerin hevesini kırıyor.
+E | Ładować auto w nocy | arabayı gece şarj etmek | to charge the car overnight | Najtaniej jest ładować auto w nocy. | Arabayı gece şarj etmek en ucuzu.
+E | Mobilność miejska | kentsel hareketlilik | urban mobility | Mobilność miejska szybko się zmienia. | Kentsel hareketlilik hızla değişiyor.
+
+L 72 | HOUSING | İnşaat ve tadilat | construction
+W NOUN | budowa | inşaat | construction, building site | Budowa domu trwała dwa lata. | Evin inşaatı iki yıl sürdü. | f:budowy
+W NOUN | ekipa remontowa | tadilat ekibi | renovation crew | Ekipa remontowa wchodzi w poniedziałek. | Tadilat ekibi pazartesi başlıyor. | f:ekipy remontowe
+W NOUN | kosztorys | maliyet tahmini, keşif | cost estimate | Kosztorys okazał się za niski. | Maliyet tahmini çok düşük çıktı. | mi:kosztorysy
+W NOUN | fachowiec | usta, uzman | tradesman, professional | Trudno znaleźć dobrego fachowca. | İyi bir usta bulmak zor. | mp:fachowcy
+W NOUN | glazura | duvar fayansı | wall tiles | W łazience kładziemy nową glazurę. | Banyoya yeni fayans döşüyoruz. | f:
+W NOUN | tynk | sıva | plaster | Tynk odpada ze ściany. | Duvardan sıva dökülüyor. | mi:tynki
+W NOUN | pozwolenie na budowę | inşaat ruhsatı | building permit | Czekamy na pozwolenie na budowę. | İnşaat ruhsatını bekliyoruz. | n:pozwolenia na budowę
+W NOUN | wykończenie | (iç) bitirme işleri | finishing | Mieszkanie jest w stanie deweloperskim, bez wykończenia. | Daire müteahhit teslim, iç bitirme işleri yapılmamış. | n:wykończenia
+W NOUN | materiały budowlane | inşaat malzemeleri | building materials | Ceny materiałów budowlanych poszły w górę. | İnşaat malzemelerinin fiyatları arttı. | pt:
+E | Pod klucz | anahtar teslim | turnkey | Kupiliśmy mieszkanie wykończone pod klucz. | Anahtar teslim bitmiş bir daire aldık.
+E | Remont się przedłuża. | Tadilat uzuyor. | The renovation is dragging on. | Remont się przedłuża, a koszty rosną. | Tadilat uzuyor, maliyetler de artıyor.
+E | Na budowie | şantiyede | on the building site | Pracuje na budowie od świtu do nocy. | Şantiyede sabahtan akşama kadar çalışıyor.
+
+L 73 | EVERYDAY_CONVERSATION | Para üzerine deyimler | money-idioms
+W ADJECTIVE | oszczędny | tutumlu | thrifty | Moja babcia była bardzo oszczędna. | Büyükannem çok tutumluydu. | -
+W ADJECTIVE | skąpy | cimri | stingy | Nie bądź taki skąpy! | Bu kadar cimri olma! | -
+W ADJECTIVE | rozrzutny | savurgan | extravagant | Jest rozrzutny i wszystko wydaje. | Savurgan biri, her şeyi harcıyor. | -
+W ADJECTIVE | hojny | cömert | generous | Wujek jest bardzo hojny dla dzieci. | Amcam çocuklara karşı çok cömert. | -
+W ADJECTIVE | zamożny | varlıklı | wealthy | Pochodzi z zamożnej rodziny. | Varlıklı bir aileden geliyor. | -
+W NOUN | bogactwo | zenginlik | wealth | Bogactwo nie daje szczęścia. | Zenginlik mutluluk getirmez. | n:bogactwa
+W NOUN | bieda | yoksulluk, sefalet | poverty | Po wojnie panowała straszna bieda. | Savaştan sonra korkunç bir yoksulluk vardı. | f:
+E | Mieć węża w kieszeni | eli sıkı olmak | to be tight-fisted | Nigdy nie stawia, ma węża w kieszeni. | Asla ısmarlamaz, eli çok sıkıdır.
+E | Żyć ponad stan | gelirinin üstünde yaşamak | to live beyond one's means | Żyją ponad stan i mają długi. | Gelirlerinin üstünde yaşıyorlar ve borçları var.
+E | Grosz do grosza | damlaya damlaya göl olur | penny by penny | Grosz do grosza i uzbierałam na wakacje. | Damlaya damlaya tatil parasını biriktirdim.
+E | Zarabiać krocie | çok para kazanmak | to earn a fortune | Programiści zarabiają krocie. | Yazılımcılar çok para kazanıyor.
+E | Bułka z masłem | çocuk oyuncağı | a piece of cake | Ten egzamin to bułka z masłem. | Bu sınav çocuk oyuncağı.

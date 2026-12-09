@@ -1,0 +1,21 @@
+{
+  "code": "b2-88-first-aid",
+  "level": "B2",
+  "sequence": 88,
+  "topic": "HEALTH",
+  "title": "İlk yardım",
+  "items": [
+    {"code": "b2-resuscytacja", "type": "WORD", "partOfSpeech": "NOUN", "polish": "resuscytacja", "turkish": "yeniden canlandırma", "english": "resuscitation, CPR", "example": "Ratownicy prowadzili resuscytację przez pół godziny.", "exampleTranslation": "Sağlık ekibi yarım saat boyunca kalp masajı yaptı.", "gender": "FEMININE"},
+    {"code": "b2-defibrylator", "type": "WORD", "partOfSpeech": "NOUN", "polish": "defibrylator", "turkish": "defibrilatör", "english": "defibrillator", "example": "Defibrylator wisi przy wejściu do galerii.", "exampleTranslation": "Defibrilatör alışveriş merkezinin girişinde asılı.", "gender": "MASCULINE_INANIMATE", "plural": "defibrylatory"},
+    {"code": "b2-uraz", "type": "WORD", "partOfSpeech": "NOUN", "polish": "uraz", "turkish": "yaralanma; travma", "english": "injury; trauma", "example": "Doznał urazu głowy.", "exampleTranslation": "Kafa travması geçirdi.", "gender": "MASCULINE_INANIMATE", "plural": "urazy"},
+    {"code": "b2-wstrzas", "type": "WORD", "partOfSpeech": "NOUN", "polish": "wstrząs", "turkish": "şok; sarsıntı", "english": "shock; tremor", "example": "Poszkodowany jest w stanie wstrząsu.", "exampleTranslation": "Yaralı şok hâlinde.", "gender": "MASCULINE_INANIMATE", "plural": "wstrząsy"},
+    {"code": "b2-krwotok", "type": "WORD", "partOfSpeech": "NOUN", "polish": "krwotok", "turkish": "kanama (şiddetli)", "english": "haemorrhage", "example": "Trzeba zatamować krwotok.", "exampleTranslation": "Kanamayı durdurmak gerekiyor.", "gender": "MASCULINE_INANIMATE", "plural": "krwotoki"},
+    {"code": "b2-oparzenie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "oparzenie", "turkish": "yanık", "english": "burn", "example": "Oparzenie schłodź zimną wodą.", "exampleTranslation": "Yanığı soğuk suyla soğut.", "gender": "NEUTER", "plural": "oparzenia"},
+    {"code": "b2-omdlenie", "type": "WORD", "partOfSpeech": "NOUN", "polish": "omdlenie", "turkish": "bayılma", "english": "fainting", "example": "W upale doszło do omdlenia.", "exampleTranslation": "Sıcakta bayılma yaşandı.", "gender": "NEUTER", "plural": "omdlenia"},
+    {"code": "b2-opatrunek", "type": "WORD", "partOfSpeech": "NOUN", "polish": "opatrunek", "turkish": "pansuman", "english": "dressing", "example": "Zmieniaj opatrunek codziennie.", "exampleTranslation": "Pansumanı her gün değiştir.", "gender": "MASCULINE_INANIMATE", "plural": "opatrunki"},
+    {"code": "b2-poszkodowany", "type": "WORD", "partOfSpeech": "NOUN", "polish": "poszkodowany", "turkish": "yaralı, mağdur", "english": "casualty, victim", "example": "Poszkodowanego przewieziono do szpitala.", "exampleTranslation": "Yaralı hastaneye kaldırıldı.", "gender": "MASCULINE_PERSONAL", "plural": "poszkodowani"},
+    {"code": "b2-pozycja-boczna-ustalona", "type": "EXPRESSION", "polish": "Pozycja boczna ustalona", "turkish": "koma pozisyonu", "english": "recovery position", "example": "Ułóż nieprzytomnego w pozycji bocznej ustalonej.", "exampleTranslation": "Bilinci kapalı kişiyi koma pozisyonuna yatır."},
+    {"code": "b2-udzielic-pierwszej-pomocy", "type": "EXPRESSION", "polish": "Udzielić pierwszej pomocy", "turkish": "ilk yardımda bulunmak", "english": "to give first aid", "example": "Każdy powinien umieć udzielić pierwszej pomocy.", "exampleTranslation": "Herkes ilk yardımda bulunmayı bilmeli."},
+    {"code": "b2-stracic-przytomnosc", "type": "EXPRESSION", "polish": "Stracić przytomność", "turkish": "bilincini kaybetmek", "english": "to lose consciousness", "example": "Uderzył się i stracił przytomność.", "exampleTranslation": "Çarptı ve bilincini kaybetti."}
+  ]
+}

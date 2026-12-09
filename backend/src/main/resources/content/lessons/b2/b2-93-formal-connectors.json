@@ -1,0 +1,21 @@
+{
+  "code": "b2-93-formal-connectors",
+  "level": "B2",
+  "sequence": 93,
+  "topic": "EVERYDAY_CONVERSATION",
+  "title": "Resmî bağlaçlar",
+  "items": [
+    {"code": "b2-ponadto", "type": "WORD", "partOfSpeech": "ADVERB", "polish": "ponadto", "turkish": "bunun yanı sıra", "english": "moreover", "example": "Ponadto firma oferuje szkolenia.", "exampleTranslation": "Bunun yanı sıra şirket eğitimler sunuyor."},
+    {"code": "b2-zatem", "type": "WORD", "partOfSpeech": "CONJUNCTION", "polish": "zatem", "turkish": "dolayısıyla", "english": "therefore", "example": "Nie ma pytań, zatem kończymy.", "exampleTranslation": "Soru yok, dolayısıyla bitiriyoruz."},
+    {"code": "b2-aczkolwiek", "type": "WORD", "partOfSpeech": "CONJUNCTION", "polish": "aczkolwiek", "turkish": "gerçi, her ne kadar", "english": "albeit, although", "example": "Plan jest dobry, aczkolwiek kosztowny.", "exampleTranslation": "Plan iyi, gerçi masraflı."},
+    {"code": "b2-mimo-ze", "type": "WORD", "partOfSpeech": "CONJUNCTION", "polish": "mimo że", "turkish": "-e rağmen", "english": "even though", "example": "Mimo że padało, poszliśmy na spacer.", "exampleTranslation": "Yağmur yağmasına rağmen yürüyüşe çıktık."},
+    {"code": "b2-tym-samym", "type": "WORD", "partOfSpeech": "ADVERB", "polish": "tym samym", "turkish": "böylece, bu sayede", "english": "thereby", "example": "Podpisał umowę, tym samym zgodził się na warunki.", "exampleTranslation": "Sözleşmeyi imzaladı, böylece şartları kabul etmiş oldu."},
+    {"code": "b2-wobec-tego", "type": "WORD", "partOfSpeech": "ADVERB", "polish": "wobec tego", "turkish": "bu durumda", "english": "in that case", "example": "Wobec tego musimy zmienić plany.", "exampleTranslation": "Bu durumda planlarımızı değiştirmeliyiz."},
+    {"code": "b2-jednakze", "type": "WORD", "partOfSpeech": "ADVERB", "polish": "jednakże", "turkish": "ancak, bununla beraber", "english": "however", "example": "Projekt jest ciekawy, jednakże zbyt drogi.", "exampleTranslation": "Proje ilginç, ancak fazla pahalı."},
+    {"code": "b2-notabene", "type": "WORD", "partOfSpeech": "ADVERB", "polish": "notabene", "turkish": "bu arada, aklıma gelmişken", "english": "incidentally", "example": "Notabene, on też tam był.", "exampleTranslation": "Bu arada o da oradaydı."},
+    {"code": "b2-bowiem", "type": "WORD", "partOfSpeech": "CONJUNCTION", "polish": "bowiem", "turkish": "çünkü (yazı dili)", "english": "for, since", "example": "Nie przyszedł, był bowiem chory.", "exampleTranslation": "Gelmedi, çünkü hastaydı.", "usageNote": "Cümlenin başında değil, ikinci sırada kullanılır."},
+    {"code": "b2-niemniej-jednak", "type": "EXPRESSION", "polish": "Niemniej jednak", "turkish": "bununla birlikte", "english": "nevertheless", "example": "Było trudno, niemniej jednak się udało.", "exampleTranslation": "Zordu, bununla birlikte başardık."},
+    {"code": "b2-w-rezultacie", "type": "EXPRESSION", "polish": "W rezultacie", "turkish": "sonuç olarak", "english": "as a result", "example": "W rezultacie firma straciła klientów.", "exampleTranslation": "Sonuç olarak şirket müşterilerini kaybetti."},
+    {"code": "b2-co-wiecej", "type": "EXPRESSION", "polish": "Co więcej", "turkish": "dahası", "english": "what's more", "example": "Hotel był drogi, co więcej, brudny.", "exampleTranslation": "Otel pahalıydı, dahası kirliydi."}
+  ]
+}
