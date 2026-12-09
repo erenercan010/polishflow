@@ -11,8 +11,10 @@ import org.springframework.http.converter.HttpMessageNotReadableException;
 import org.springframework.validation.FieldError;
 import org.springframework.web.HttpRequestMethodNotSupportedException;
 import org.springframework.web.bind.MethodArgumentNotValidException;
+import org.springframework.web.bind.MissingServletRequestParameterException;
 import org.springframework.web.bind.annotation.ExceptionHandler;
 import org.springframework.web.bind.annotation.RestControllerAdvice;
+import org.springframework.web.method.annotation.HandlerMethodValidationException;
 import org.springframework.web.method.annotation.MethodArgumentTypeMismatchException;
 import org.springframework.web.servlet.resource.NoResourceFoundException;
 
@@ -56,6 +58,12 @@ public class GlobalExceptionHandler {
                                                             HttpServletRequest request) {
         return build(HttpStatus.BAD_REQUEST, ErrorCode.MALFORMED_REQUEST,
                 "Invalid value for parameter '" + ex.getName() + "'", request);
+    }
+
+    /** A query parameter is missing or breaks its constraint, e.g. an empty or too long ?text=. */
+    @ExceptionHandler({MissingServletRequestParameterException.class, HandlerMethodValidationException.class})
+    public ResponseEntity<ErrorResponse> handleInvalidParameter(HttpServletRequest request) {
+        return build(HttpStatus.BAD_REQUEST, ErrorCode.VALIDATION_FAILED, "Invalid request parameter", request);
     }
 
     @ExceptionHandler(InvalidCredentialsException.class)
@@ -102,6 +110,21 @@ public class GlobalExceptionHandler {
     @ExceptionHandler(AiLimitReachedException.class)
     public ResponseEntity<ErrorResponse> handleAiLimit(AiLimitReachedException ex, HttpServletRequest request) {
         return build(HttpStatus.TOO_MANY_REQUESTS, ErrorCode.AI_LIMIT_REACHED, ex.getMessage(), request);
+    }
+
+    @ExceptionHandler(TtsDisabledException.class)
+    public ResponseEntity<ErrorResponse> handleTtsDisabled(TtsDisabledException ex, HttpServletRequest request) {
+        return build(HttpStatus.SERVICE_UNAVAILABLE, ErrorCode.TTS_DISABLED, ex.getMessage(), request);
+    }
+
+    @ExceptionHandler(TtsUnavailableException.class)
+    public ResponseEntity<ErrorResponse> handleTtsUnavailable(TtsUnavailableException ex, HttpServletRequest request) {
+        return build(HttpStatus.SERVICE_UNAVAILABLE, ErrorCode.TTS_UNAVAILABLE, ex.getMessage(), request);
+    }
+
+    @ExceptionHandler(TtsLimitReachedException.class)
+    public ResponseEntity<ErrorResponse> handleTtsLimit(TtsLimitReachedException ex, HttpServletRequest request) {
+        return build(HttpStatus.TOO_MANY_REQUESTS, ErrorCode.TTS_LIMIT_REACHED, ex.getMessage(), request);
     }
 
     @ExceptionHandler(NoResourceFoundException.class)

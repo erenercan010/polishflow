@@ -38,6 +38,9 @@ services:
       ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
       AI_MODEL: ${AI_MODEL:-claude-opus-5-5}
       AI_DAILY_LIMIT: ${AI_DAILY_LIMIT:-20}
+      AZURE_SPEECH_KEY: ${AZURE_SPEECH_KEY:-}
+      AZURE_SPEECH_REGION: ${AZURE_SPEECH_REGION:-}
+      TTS_VOICE: ${TTS_VOICE:-pl-PL-ZofiaNeural}
     depends_on:
       db:
         condition: service_healthy

@@ -321,6 +321,43 @@ To switch it on, put `ANTHROPIC_API_KEY=...` in `.env` (see `.env.example`)
 and restart the backend. The model defaults to `claude-opus-5-5` and can be
 changed with `AI_MODEL`.
 
+### Natural Polish pronunciation
+
+| Endpoint                         | Purpose                                     |
+|----------------------------------|---------------------------------------------|
+| `GET /api/tts/status`            | Whether server speech is on, and the voice  |
+| `GET /api/tts?text=…&slow=false` | MP3 of a Polish word or sentence            |
+
+Browsers read Polish only as well as the voices installed on the device; on
+many machines there is no Polish voice at all and the browser silently uses
+a Turkish or English one. So audio is generated on the server with an
+**Azure AI Speech neural voice** (`pl-PL-ZofiaNeural` by default).
+
+- **Explicit Polish.** The text is sent as SSML naming the `pl-PL` voice and
+  language; the backend refuses to start with a non-Polish voice. Text is
+  sent as UTF-8 and normalised (NFC), so ą ć ę ł ń ó ś ź ż arrive intact.
+- **Words and sentences.** A single word is read a little slower (-10%) and
+  clearly; phrases and sentences keep natural speed so their melody and
+  rhythm stay intact. Every speaker button has a slower variant (🐌, -35% /
+  -25%), produced by the voice itself (SSML prosody), not by stretching audio.
+- **One audio service.** Every button uses `frontend/src/services/audioService.ts`:
+  one sound at a time, loading and playing states, clear errors.
+- **Generated once.** Each (voice, speed, text) is stored (`V6`, `tts_audio`)
+  and served from there; the browser also keeps it for the session. A user
+  can cause at most `TTS_DAILY_LIMIT` (default 300) new generations a day.
+- **Never the wrong language.** If Azure is not configured or unreachable,
+  the browser's own voice is used only if it is a Polish one (neural
+  "Natural" voices preferred). Otherwise the learner sees "Lehçe ses şu an
+  kullanılamıyor" instead of Polish read with a Turkish accent.
+- **Key stays on the server.** `AZURE_SPEECH_KEY` is read by the backend only.
+
+To switch it on, create a free (F0) *Speech* resource in the Azure portal and
+put `AZURE_SPEECH_KEY` and `AZURE_SPEECH_REGION` (e.g. `westeurope`) in
+`.env`. `TTS_VOICE` can be `pl-PL-ZofiaNeural`, `pl-PL-MarekNeural` or
+`pl-PL-AgnieszkaNeural`. To compare voices, run
+`node scripts/tts-voice-samples.mjs`: it writes the test sentences in every
+Polish voice and speed to `tts-samples/index.html` (gitignored).
+
 ### Content
 
 The learning content lives in JSON files, not in Java code or SQL:
@@ -401,7 +438,8 @@ The Docker images run anywhere that runs containers. A typical small setup:
 
 - a managed PostgreSQL (for example Neon, Supabase, Render or Railway);
 - the `backend` image with `DB_URL`, `DB_USERNAME`, `DB_PASSWORD`,
-  `JWT_SECRET` and, optionally, `ANTHROPIC_API_KEY` set as secrets;
+  `JWT_SECRET` and, optionally, `ANTHROPIC_API_KEY` and
+  `AZURE_SPEECH_KEY` / `AZURE_SPEECH_REGION` set as secrets;
 - the `frontend` image (or the `dist` folder on any static host, with `/api`
   forwarded to the backend).
 

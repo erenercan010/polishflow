@@ -19,6 +19,9 @@ frontend/coverage/
 .DS_Store
 Thumbs.db
 
+# Generated voice samples (scripts/tts-voice-samples.mjs)
+tts-samples/
+
 # Logs
 *.log
 

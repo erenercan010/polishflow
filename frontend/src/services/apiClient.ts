@@ -17,6 +17,9 @@ export type ErrorCode =
   | 'AI_DISABLED'
   | 'AI_UNAVAILABLE'
   | 'AI_LIMIT_REACHED'
+  | 'TTS_DISABLED'
+  | 'TTS_UNAVAILABLE'
+  | 'TTS_LIMIT_REACHED'
   | 'INTERNAL_ERROR'
   | 'NETWORK_ERROR'
 
@@ -54,6 +57,18 @@ export function setUnauthorizedHandler(handler: (() => void) | null): void {
  * and converts every failure into an ApiError.
  */
 export async function apiRequest<T>(path: string, options: RequestOptions = {}): Promise<T> {
+  const response = await send(path, options)
+  // 204 No Content has no body to parse.
+  return response.status === 204 ? (undefined as T) : ((await response.json()) as T)
+}
+
+/** Like apiRequest, for binary answers such as pronunciation audio. */
+export async function apiRequestBlob(path: string): Promise<Blob> {
+  const response = await send(path, {})
+  return response.blob()
+}
+
+async function send(path: string, options: RequestOptions): Promise<Response> {
   const { method = 'GET', body, authenticated = true } = options
 
   const headers: Record<string, string> = {}
@@ -78,8 +93,7 @@ export async function apiRequest<T>(path: string, options: RequestOptions = {}):
   }
 
   if (response.ok) {
-    // 204 No Content has no body to parse.
-    return response.status === 204 ? (undefined as T) : ((await response.json()) as T)
+    return response
   }
 
   if (response.status === 401 && authenticated) {

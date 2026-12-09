@@ -54,3 +54,13 @@ app:
     model: ${AI_MODEL:claude-opus-5-5}
     # New explanations one user may cause per day (stored ones are free).
     daily-limit: ${AI_DAILY_LIMIT:20}
+  tts:
+    # Optional: natural Polish speech with Azure AI Speech. Without a key the
+    # browser's own Polish voice is used if it has one. Keys belong in .env.
+    azure:
+      key: ${AZURE_SPEECH_KEY:}
+      region: ${AZURE_SPEECH_REGION:}
+    # Must be a pl-PL voice: pl-PL-ZofiaNeural, pl-PL-MarekNeural or pl-PL-AgnieszkaNeural.
+    voice: ${TTS_VOICE:pl-PL-ZofiaNeural}
+    # New pronunciations one user may cause per day (stored ones are free).
+    daily-limit: ${TTS_DAILY_LIMIT:300}
