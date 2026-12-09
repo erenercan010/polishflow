@@ -17,5 +17,7 @@ public enum ErrorCode {
     CONFLICT,
     /** The user has to choose a level before lessons can be given. */
     LEVEL_NOT_SELECTED,
+    /** The card is not due for review yet (for example a double-submitted answer). */
+    REVIEW_NOT_DUE,
     INTERNAL_ERROR
 }

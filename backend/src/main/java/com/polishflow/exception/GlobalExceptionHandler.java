@@ -76,6 +76,11 @@ public class GlobalExceptionHandler {
         return build(HttpStatus.CONFLICT, ErrorCode.LEVEL_NOT_SELECTED, ex.getMessage(), request);
     }
 
+    @ExceptionHandler(ReviewNotDueException.class)
+    public ResponseEntity<ErrorResponse> handleReviewNotDue(ReviewNotDueException ex, HttpServletRequest request) {
+        return build(HttpStatus.CONFLICT, ErrorCode.REVIEW_NOT_DUE, ex.getMessage(), request);
+    }
+
     /** No controller is mapped to the requested URL. */
     @ExceptionHandler(NoResourceFoundException.class)
     public ResponseEntity<ErrorResponse> handleUnknownPath(HttpServletRequest request) {

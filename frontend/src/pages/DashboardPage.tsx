@@ -56,7 +56,15 @@ function TodayContent({ today }: { today: Today }) {
           icon={<RotateCcw className="size-5" aria-hidden />}
           label={tr.today.reviewsDue}
           value={today.reviewsDue}
-          hint={tr.today.reviewsSoon}
+          action={
+            today.reviewsDue > 0 ? (
+              <Link to="/review" className="text-sm font-medium text-indigo-600 hover:text-indigo-800">
+                {tr.today.startReview}
+              </Link>
+            ) : (
+              <span className="text-xs text-slate-400">{tr.today.noReviews}</span>
+            )
+          }
         />
         <StatTile
           icon={<Trophy className="size-5" aria-hidden />}

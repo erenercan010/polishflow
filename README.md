@@ -5,9 +5,9 @@ The application supplies the content: a shared catalog of words and
 expressions organised into short daily lessons. Users only bring their own
 progress, tracked with spaced repetition (SM-2), quizzes and statistics.
 
-> **Status: Stage B (daily lessons).** Users register, choose a level, get one
-> lesson a day, study it card by card and browse the whole catalog.
-> Spaced-repetition reviews and exercises are next.
+> **Status: Stage C (spaced repetition).** Users register, choose a level, get
+> one lesson a day, review what they learned with SM-2 flashcards and browse
+> the whole catalog. Exercises and quizzes are next.
 >
 > PolishFlow started as a personal vocabulary notebook (see the Git history up
 > to "Add vocabulary management") and was then changed into a learning
@@ -163,6 +163,34 @@ shows the same lesson however often it is opened.
 - "Today" is the date in `APP_TIMEZONE` (default Europe/Warsaw).
 - The streak counts days in a row with any learning activity. Today not yet
   studied does not break it, because there is still time until midnight.
+
+### Reviews (SM-2)
+
+| Endpoint                       | Purpose                                      |
+|--------------------------------|----------------------------------------------|
+| `GET /api/reviews/due`         | Cards due today, most overdue first (max 50) |
+| `POST /api/reviews/{itemId}`   | Answer one card: `AGAIN`, `HARD`, `GOOD`, `EASY` |
+
+The algorithm is in `Sm2Scheduler`, a class with no database or clock, so
+every rule has a plain unit test (`Sm2SchedulerTest`).
+
+| Answer  | SM-2 quality | Effect                                              |
+|---------|--------------|-----------------------------------------------------|
+| AGAIN   | 1            | Start over: back tomorrow, easiness factor −0.54    |
+| HARD    | 3            | Correct, easiness factor −0.14                      |
+| GOOD    | 4            | Correct, easiness factor unchanged                  |
+| EASY    | 5            | Correct, easiness factor +0.10                      |
+
+Correct answers space a card out to 1 day, then 6 days, then the previous
+gap × easiness factor (never below 1.3). A gap of 21 days or more counts as
+mastered.
+
+- Only a card that is due can be answered (`409 REVIEW_NOT_DUE` otherwise),
+  so a double-clicked button cannot push a card too far. The card's row is
+  locked while the answer is applied.
+- A card is looked up by user **and** item, so another user's card is `404`.
+- Every answer is counted in `daily_activity.words_reviewed` and keeps the
+  streak alive.
 
 ### Content
 

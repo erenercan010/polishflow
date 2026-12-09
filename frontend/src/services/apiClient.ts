@@ -12,6 +12,7 @@ export type ErrorCode =
   | 'USERNAME_TAKEN'
   | 'CONFLICT'
   | 'LEVEL_NOT_SELECTED'
+  | 'REVIEW_NOT_DUE'
   | 'INTERNAL_ERROR'
   | 'NETWORK_ERROR'
 
