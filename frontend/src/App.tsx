@@ -6,6 +6,7 @@ import { AppLayout } from './layouts/AppLayout'
 import { CatalogPage } from './pages/CatalogPage'
 import { DashboardPage } from './pages/DashboardPage'
 import { LandingPage } from './pages/LandingPage'
+import { LessonPage } from './pages/LessonPage'
 import { LoginPage } from './pages/LoginPage'
 import { OnboardingPage } from './pages/OnboardingPage'
 import { RegisterPage } from './pages/RegisterPage'
@@ -28,6 +29,7 @@ function App() {
         <Route element={<RequireLevel />}>
           <Route element={<AppLayout />}>
             <Route path="/dashboard" element={<DashboardPage />} />
+            <Route path="/lesson" element={<LessonPage />} />
             <Route path="/catalog" element={<CatalogPage />} />
             <Route path="/settings" element={<SettingsPage />} />
           </Route>

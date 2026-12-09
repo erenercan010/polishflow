@@ -5,9 +5,9 @@ The application supplies the content: a shared catalog of words and
 expressions organised into short daily lessons. Users only bring their own
 progress, tracked with spaced repetition (SM-2), quizzes and statistics.
 
-> **Status: Stage A (shared catalog and levels).** Users register, choose a
-> level, and browse the catalog with search and filters. Daily lessons,
-> reviews and exercises are next.
+> **Status: Stage B (daily lessons).** Users register, choose a level, get one
+> lesson a day, study it card by card and browse the whole catalog.
+> Spaced-repetition reviews and exercises are next.
 >
 > PolishFlow started as a personal vocabulary notebook (see the Git history up
 > to "Add vocabulary management") and was then changed into a learning
@@ -139,6 +139,30 @@ before they expire; the token is kept in `localStorage`.
 `GET /api/catalog` accepts `search` (matches the Polish text and both
 translations, case-insensitive), `level`, `topic`, `type` (`WORD`,
 `EXPRESSION`), `page` and `size` (max 100). The catalog is read-only for users.
+
+### Daily lesson
+
+| Endpoint                            | Purpose                                         |
+|-------------------------------------|-------------------------------------------------|
+| `GET /api/lessons/today`            | Today's lesson, streak, reviews due, level progress |
+| `POST /api/lessons/today/complete`  | Finish today's lesson                           |
+
+**Today's lesson is the first lesson of the user's level that they have not
+completed.** It is stored in `user_lessons` with today's date, so the page
+shows the same lesson however often it is opened.
+
+- Skipped days do not skip content: the unfinished lesson becomes today's again.
+- Changing level replaces an unfinished lesson of today; a finished one stays.
+- When every lesson of the level is done, there is no lesson until more
+  content is added or the user moves up a level.
+- Finishing a lesson creates review progress for each item, with the first
+  review the next day, and records the day in `daily_activity`. Finishing
+  twice changes nothing.
+- The first request of the day locks the user row (`SELECT ... FOR UPDATE`),
+  so two requests arriving together cannot both create a lesson.
+- "Today" is the date in `APP_TIMEZONE` (default Europe/Warsaw).
+- The streak counts days in a row with any learning activity. Today not yet
+  studied does not break it, because there is still time until midnight.
 
 ### Content
 

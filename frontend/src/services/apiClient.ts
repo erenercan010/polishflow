@@ -11,6 +11,7 @@ export type ErrorCode =
   | 'EMAIL_TAKEN'
   | 'USERNAME_TAKEN'
   | 'CONFLICT'
+  | 'LEVEL_NOT_SELECTED'
   | 'INTERNAL_ERROR'
   | 'NETWORK_ERROR'
 

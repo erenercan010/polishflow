@@ -9,6 +9,8 @@ import * as userService from '../services/userService'
 import { renderApp } from '../test/renderApp'
 
 vi.mock('../services/authService')
+// The dashboard loads today's lesson; these tests do not need one.
+vi.mock('../services/lessonService', () => ({ getToday: () => new Promise(() => {}), completeToday: vi.fn() }))
 vi.mock('../services/userService')
 
 const NEW_USER = { id: 7, username: 'eren', email: 'eren@example.com', cefrLevel: null, createdAt: '2026-01-01T00:00:00Z' }

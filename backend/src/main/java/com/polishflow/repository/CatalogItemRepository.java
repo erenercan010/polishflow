@@ -9,7 +9,19 @@ import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.data.jpa.repository.Query;
 import org.springframework.data.repository.query.Param;
 
+import java.util.List;
+
 public interface CatalogItemRepository extends JpaRepository<CatalogItem, Long> {
+
+    /** All items of one lesson in lesson order, with lesson and topic loaded. */
+    @Query("""
+            select i from CatalogItem i
+            join fetch i.lesson l
+            join fetch l.topic
+            where l.id = :lessonId
+            order by i.position
+            """)
+    List<CatalogItem> findByLessonInOrder(@Param("lessonId") Long lessonId);
 
     /**
      * One page of the catalog in curriculum order, optionally filtered.

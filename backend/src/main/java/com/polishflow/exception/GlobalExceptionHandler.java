@@ -70,6 +70,12 @@ public class GlobalExceptionHandler {
         return build(HttpStatus.NOT_FOUND, ErrorCode.NOT_FOUND, ex.getMessage(), request);
     }
 
+    @ExceptionHandler(LevelNotSelectedException.class)
+    public ResponseEntity<ErrorResponse> handleLevelNotSelected(LevelNotSelectedException ex,
+                                                                HttpServletRequest request) {
+        return build(HttpStatus.CONFLICT, ErrorCode.LEVEL_NOT_SELECTED, ex.getMessage(), request);
+    }
+
     /** No controller is mapped to the requested URL. */
     @ExceptionHandler(NoResourceFoundException.class)
     public ResponseEntity<ErrorResponse> handleUnknownPath(HttpServletRequest request) {

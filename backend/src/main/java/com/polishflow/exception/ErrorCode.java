@@ -15,5 +15,7 @@ public enum ErrorCode {
     EMAIL_TAKEN,
     USERNAME_TAKEN,
     CONFLICT,
+    /** The user has to choose a level before lessons can be given. */
+    LEVEL_NOT_SELECTED,
     INTERNAL_ERROR
 }
